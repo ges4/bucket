@@ -217,6 +217,9 @@ e60d341ed2aa93e7dbd35c4f7735628a1a80892248509261fe7e82647850917b  Freesm-Launche
 2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67  Ghidra@12.2/64bit/ghidra_12.2_PUBLIC_20261016.zip
 61c3b2828a05e801c8b0f70abfd6df3d8af8c25dfd117d96aadb28f6f326f391  Git@2.56.1.2/64bit/PortableGit-2.56.1.2-64-bit.7z.exe
 6f417e0941afd7fb2db81ffea2984bb77b8df23e595cb183bc38fb3b6d43e30e  Git@2.56.1.2/arm64/PortableGit-2.56.1.2-arm64.7z.exe
+9380bdf991bf57109ab54bcc42df9b8a914610932d5702323646f0ce8a6d1e79  gitoxide@0.62.0/32bit/gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip
+8e808d647f69346d91cc9c6c405febd5b34723f71ccdcfa2020d8192d48836f7  gitoxide@0.62.0/64bit/gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip
+d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.0/arm64/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip
 e93b966cabfc9a85658b3e4630314517ae4efa435978c3c141744a5ca0dd13b7  Google-Chrome-Beta@160.0.8195.19/32bit/160.0.8195.19_chrome_installer_uncompressed.exe
 280ebaaa1b4b73d92ddf6cd4020c694fcbcbb4b0674c44293cb1495f53649a1b  Google-Chrome-Beta@160.0.8195.19/64bit/160.0.8195.19_chrome_installer_uncompressed.exe
 cf6d59834998347d30e6030f043d78573bb45272e0d8ddd1be7005cfc352ce00  Google-Chrome-Canary@161.0.8216.0/64bit/161.0.8216.0_chrome_installer_uncompressed.exe
