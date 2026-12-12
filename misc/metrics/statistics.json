@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "b208e08ff3fd49d2ed54e20df3a8c02a8a57692ecddce30cf0306daa49ef9215",
-  "manifests": 351,
-  "applications": 289,
+  "snapshot_sha256": "4f478da9e4a17568ee3248ab9c7352d8726ff906db77e32d59c153509cb13e0d",
+  "manifests": 353,
+  "applications": 291,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 289,
+  "eligible": 291,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 331,
-      "applications": 269,
+      "manifests": 333,
+      "applications": 271,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -78,6 +78,7 @@
         "EDLClient-Loaders",
         "EVE-IPH",
         "EVEMon",
+        "EditiX",
         "Enjoy-Block",
         "Everything",
         "Everything-beta",
@@ -166,6 +167,7 @@
         "Otto-Blockly",
         "Paint.NET-3",
         "Paint.NET-5",
+        "PascalABCNET",
         "Penumbra",
         "PhysX",
         "PhysX-Legacy",
@@ -394,7 +396,7 @@
   "architectures": {
     "x86": {
       "declared": 96,
-      "unknown": 107,
+      "unknown": 109,
       "not_declared": 86,
       "declared_names": [
         "7zip",
@@ -526,6 +528,7 @@
         "EDLClient-Loaders",
         "EVE-IPH",
         "EVEMon",
+        "EditiX",
         "Extwee",
         "FastStone-Image-Viewer",
         "Google-USB-Driver",
@@ -565,6 +568,7 @@
         "OpenClaw-Gateway",
         "Otto-Blockly",
         "Paint.NET-3",
+        "PascalABCNET",
         "PhysX",
         "PhysX-Legacy",
         "PlanetSide-2",
@@ -694,7 +698,7 @@
     },
     "x64": {
       "declared": 184,
-      "unknown": 105,
+      "unknown": 107,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -914,6 +918,7 @@
         "EDLClient-Loaders",
         "EVE-IPH",
         "EVEMon",
+        "EditiX",
         "Extwee",
         "FastStone-Image-Viewer",
         "Google-USB-Driver",
@@ -952,6 +957,7 @@
         "OpenClaw-Gateway",
         "Otto-Blockly",
         "Paint.NET-3",
+        "PascalABCNET",
         "PhysX",
         "PhysX-Legacy",
         "PlanetSide-2",
@@ -993,7 +999,7 @@
     },
     "arm64": {
       "declared": 111,
-      "unknown": 112,
+      "unknown": 114,
       "not_declared": 66,
       "declared_names": [
         "7zip",
@@ -1140,6 +1146,7 @@
         "EDLClient-Loaders",
         "EVE-IPH",
         "EVEMon",
+        "EditiX",
         "Explorer-Suite",
         "Extwee",
         "FastStone-Image-Viewer",
@@ -1182,6 +1189,7 @@
         "OpenClaw-Gateway",
         "Otto-Blockly",
         "Paint.NET-3",
+        "PascalABCNET",
         "PhysX",
         "PhysX-Legacy",
         "PlanetSide-2",
@@ -1295,7 +1303,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 190,
+    "floss": 192,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
@@ -1351,6 +1359,7 @@
       "DriverStore-Explorer",
       "EDLClient",
       "EVEMon",
+      "EditiX",
       "Enjoy-Block",
       "Extwee",
       "FFmpeg-yt-dlp",
@@ -1408,6 +1417,7 @@
       "OpenSSL-Light",
       "OrcaSlicer",
       "Otto-Blockly",
+      "PascalABCNET",
       "Penumbra",
       "Pomme",
       "Portmaster",
@@ -1597,7 +1607,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.7,
+    "floss_percent": 66.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1665,6 +1675,7 @@
       "EDLClient-Loaders": "Unknown",
       "EVE-IPH": "Unknown",
       "EVEMon": "GPL-2.0-only",
+      "EditiX": "GPL-3.0-or-later",
       "Enjoy-Block": "GPL-2.0-only",
       "Everything": "LicenseRef-Everything",
       "Everything-beta": "LicenseRef-Everything",
@@ -1761,6 +1772,7 @@
       "Otto-Blockly": "GPL-2.0-only",
       "Paint.NET-3": "Freeware",
       "Paint.NET-5": "Freeware",
+      "PascalABCNET": "LGPL-3.0-only",
       "Penumbra": "AGPL-3.0-or-later",
       "PhysX": "Proprietary",
       "PhysX-Legacy": "Proprietary",
@@ -1890,10 +1902,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 237,
-  "autoupdate": 234,
-  "checkver_percent": 82.0,
-  "autoupdate_percent": 81.0,
+  "checkver": 239,
+  "autoupdate": 236,
+  "checkver_percent": 82.1,
+  "autoupdate_percent": 81.1,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
