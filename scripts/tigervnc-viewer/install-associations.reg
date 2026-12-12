@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Add TigerVNC Viewer to Open with; do not change the default app.
+
+[HKEY_CURRENT_USER\Software\Classes\.tigervnc\OpenWithProgIDs]
+"TigerVNC-Viewer.Scoop.tigervnc"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TigerVNC-Viewer.Scoop.tigervnc]
+@="TigerVNC connection configuration"
+
+[HKEY_CURRENT_USER\Software\Classes\TigerVNC-Viewer.Scoop.tigervnc\DefaultIcon]
+@="\"{{app_dir}}\\vncviewer.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TigerVNC-Viewer.Scoop.tigervnc\shell\open\command]
+@="\"{{app_dir}}\\vncviewer.exe\" \"%1\""

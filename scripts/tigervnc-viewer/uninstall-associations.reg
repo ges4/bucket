@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.tigervnc\OpenWithProgIDs]
+"TigerVNC-Viewer.Scoop.tigervnc"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\TigerVNC-Viewer.Scoop.tigervnc]
