@@ -2,6 +2,10 @@
 
 Packages planned for the bucket, not added yet, by category as in the [README](README.md#packages). When one is added, or dropped or replaced, move it to [`DONE.md`](DONE.md); what will not become a package, with the reason, is in [`NOT-PLANNED.md`](NOT-PLANNED.md) (an added package's page in [`docs/packages/`](docs/packages/README.md) and the README take over). For each: upstream, licence, portable vs installer, self-updater, where settings live (`persist`), and which are already in Main/Extras.
 
+## File associations
+
+- [ ] **Associations for existing packages** (asked for on 13 Dec 2026): go through every manifest and add optional `install-associations.reg`/`uninstall-associations.reg` (see the skill's *File associations* and [`PascalABCNET`](bucket/PascalABCNET.json)) where upstream's installer registers file types or URL protocols, or the program opens its own file types. Already done: `PascalABCNET`, `Gale` (own placeholder `{{gale_dir}}`, `$dir` instead of `current`: move it to the common pattern). Note on each package page when a program has none.
+
 ## Games
 
 ### Steam games
