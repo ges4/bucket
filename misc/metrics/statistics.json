@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "10d3eef7a9fdb1ffae86c26f345089a6d60550264c1b7df711a964532203a4fd",
-  "manifests": 354,
-  "applications": 292,
+  "snapshot_sha256": "5f13a8f37b65cd6b56c12097fe3f1d00679e26607f941344278f9af7c2354bc5",
+  "manifests": 355,
+  "applications": 293,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 292,
+  "eligible": 293,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 334,
-      "applications": 272,
+      "manifests": 335,
+      "applications": 273,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -228,6 +228,7 @@
         "Twine-1",
         "Twine-2",
         "UAD-ng",
+        "UltraVNC-Viewer",
         "UsbDk",
         "VCRedist-10",
         "VCRedist-11",
@@ -396,7 +397,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 97,
+      "declared": 98,
       "unknown": 109,
       "not_declared": 86,
       "declared_names": [
@@ -472,6 +473,7 @@
         "TurboWarp",
         "Tweego",
         "UltraDefrag",
+        "UltraVNC-Viewer",
         "UsbDk",
         "VCRedist-10",
         "VCRedist-11",
@@ -699,7 +701,7 @@
       ]
     },
     "x64": {
-      "declared": 185,
+      "declared": 186,
       "unknown": 107,
       "not_declared": 0,
       "declared_names": [
@@ -844,6 +846,7 @@
         "Twine-2",
         "UAD-ng",
         "UltraDefrag",
+        "UltraVNC-Viewer",
         "UsbDk",
         "VCRedist-10",
         "VCRedist-11",
@@ -1002,7 +1005,7 @@
     },
     "arm64": {
       "declared": 111,
-      "unknown": 114,
+      "unknown": 115,
       "not_declared": 67,
       "declared_names": [
         "7zip",
@@ -1212,6 +1215,7 @@
         "SunVox",
         "Total-Registry",
         "Twine-1",
+        "UltraVNC-Viewer",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1307,7 +1311,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 193,
+    "floss": 194,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
@@ -1467,6 +1471,7 @@
       "Twine-2",
       "UAD-ng",
       "UltraDefrag",
+      "UltraVNC-Viewer",
       "UsbDk",
       "VCRedist-AIO",
       "Ventoy",
@@ -1612,7 +1617,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.1,
+    "floss_percent": 66.2,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1843,6 +1848,7 @@
       "Twine-2": "GPL-3.0-only",
       "UAD-ng": "GPL-3.0-only",
       "UltraDefrag": "GPL-2.0-or-later",
+      "UltraVNC-Viewer": "GPL-3.0-or-later",
       "UsbDk": "Apache-2.0",
       "VCRedist-10": "Proprietary",
       "VCRedist-11": "Proprietary",
@@ -1908,9 +1914,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 240,
-  "autoupdate": 237,
-  "checkver_percent": 82.2,
+  "checkver": 241,
+  "autoupdate": 238,
+  "checkver_percent": 82.3,
   "autoupdate_percent": 81.2,
   "alias_names": [
     "Android-Drivers-All",
