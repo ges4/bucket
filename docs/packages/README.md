@@ -237,6 +237,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Twine-1`](twine-1.md)
 - [`Twine-2`](twine-2.md)
 - [`UAD-ng`](uad-ng.md)
+- [`UCraft`](ucraft.md)
 - [`UltraDefrag`](ultradefrag.md)
 - [`UsbDk`](usbdk.md)
 - [`vcpkg`](vcpkg.md)
