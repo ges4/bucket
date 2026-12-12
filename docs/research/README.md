@@ -8,4 +8,6 @@ Research behind some manifests, kept as data where it fits:
 - [`mi-unlock.md`](mi-unlock.md): Mi Unlock's version numbers, the newest build of each line, English and Chinese archives with hashes on Xiaomi's two hosts, the batch tool hidden under Mi Unlock names, and other unlock tools.
 - [`amazing-online.md`](amazing-online.md): AMAZING RolePlay / Amazing Online: its installer, updater, launcher and the SYSTEM service the launcher installs, the APIs that give their downloads, and what a package would take. No package was made.
 
+- [`bareiron/`](bareiron/README.md): exact Windows release hash, VirusTotal detections, APE structure, sandbox observations, historical CVEs and controlled native-build comparison plan.
+
 [Back to the main README](../../README.md)
