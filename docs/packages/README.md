@@ -212,6 +212,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`SiLabs-CP210x-Driver`](silabs-cp210x-driver.md)
 - [`simplewall`](simplewall.md)
 - [`simplewall-beta`](simplewall-beta.md)
+- [`Soulshale`](soulshale.md)
 - [`Spacewar`](spacewar.md)
 - [`Steam`](steam.md)
 - [`Steam-Link`](steam-link.md)

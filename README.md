@@ -128,6 +128,7 @@ Each package has a page with its notes: requirements, what the manifest does dif
 | [`SteelMC`](docs/packages/steelmc.md) | [steelmc.dev](https://steelmc.dev/) ([Steel-Foundation/SteelMC](https://github.com/Steel-Foundation/SteelMC)) | Minecraft server in Rust tracking the latest release, pre-alpha |
 | [`FerrumC`](docs/packages/ferrumc.md) | [ferrumc.com](https://www.ferrumc.com/) ([ferrumc-rs/ferrumc](https://github.com/ferrumc-rs/ferrumc)) | Minecraft 1.21.8 server in Rust, imports vanilla worlds |
 | [`MCHPRS`](docs/packages/mchprs.md) | [MCHPR/MCHPRS](https://github.com/MCHPR/MCHPRS) | Minecraft 1.20.4 creative server for computational redstone |
+| [`Soulshale`](docs/packages/soulshale.md) | [hthoene/soulshale](https://github.com/hthoene/soulshale) | Minecraft server in Rust with experimental Bukkit plugin support |
 | [`UCraft`](docs/packages/ucraft.md) | [vimpop/UCraft](https://github.com/vimpop/UCraft) | Minimal Minecraft 1.21.10 server in C |
 | [`bareiron`](docs/packages/bareiron.md) | [p2r3/bareiron](https://github.com/p2r3/bareiron) | Minimal Minecraft 1.21.8 server in C, designed for embedded devices |
 
@@ -141,6 +142,7 @@ scoop install gesu/Pumpkin            # Minecraft server in Rust (Java and Bedro
 scoop install gesu/SteelMC            # Minecraft server in Rust, pre-alpha
 scoop install gesu/FerrumC            # Minecraft 1.21.8 server in Rust
 scoop install gesu/MCHPRS             # Minecraft 1.20.4 redstone server in Rust
+scoop install gesu/Soulshale           # Minecraft server in Rust with experimental Bukkit plugin support
 scoop install gesu/UCraft              # Minimal Minecraft 1.21.10 server in C
 scoop install gesu/bareiron            # Minimal Minecraft 1.21.8 server in C, designed for embedded devices
 ```
