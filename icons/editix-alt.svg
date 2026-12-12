@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Sheet with a folded corner -->
+  <path d="M112 40 H330 L432 142 V448 A24 24 0 0 1 408 472 H112 A24 24 0 0 1 88 448 V64 A24 24 0 0 1 112 40 Z"
+    fill="#f4f8fb" stroke="#0f6c74" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M330 40 V118 A24 24 0 0 0 354 142 H432" fill="#cfe6e8" stroke="#0f6c74"
+    stroke-width="16" stroke-linejoin="round"/>
+  <!-- XML tag -->
+  <g fill="none" stroke="#14919b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M196 150 L142 200 L196 250"/>
+  <path d="M296 150 L350 200 L296 250"/>
+  <path d="M270 136 L222 264" stroke="#f08a24"/>
+  </g>
+  <!-- Element tree -->
+  <g fill="none" stroke="#0f6c74" stroke-width="12" stroke-linecap="round">
+  <path d="M160 312 V420 M160 356 H214 M160 420 H214"/>
+  </g>
+  <g fill="#14919b">
+  <rect x="132" y="296" width="140" height="32" rx="10"/>
+  <rect x="214" y="340" width="150" height="32" rx="10" fill="#f08a24"/>
+  <rect x="214" y="404" width="120" height="32" rx="10"/>
+  </g>
+</svg>

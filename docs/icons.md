@@ -15,6 +15,9 @@
 | [`apple-mobile-drivers-installer-alt.png`](../icons/apple-mobile-drivers-installer-alt.png) | 192×192 | PNG render of `apple-mobile-drivers-installer-alt.svg`, used for UniGetUI |
 | [`radmin-vpn-192.png`](../icons/radmin-vpn-192.png) | 192×192 | Upstream icon: the 256×256 frame of `ProductIcon` from the Radmin VPN 2.1.4951.1 installer's MSI, scaled down. Trademark of Famatech Corp. |
 | [`jkdefrag-192.png`](../icons/jkdefrag-192.png) | 192×192 | Upstream icon: the 64×64 frame of `JkDefrag.ico` from the JkDefrag 3.36 sources (GPL v2 or later), scaled up with Lanczos. |
+| [`editix-alt.svg`](../icons/editix-alt.svg) | vector | Original icon (EditiX has none of its own; its window icon is a white 32×32 stock glyph): a sheet with an XML tag and an element tree. Written by [`scripts/editix/make_icon.py`](../scripts/editix/make_icon.py) |
+| [`editix-alt.png`](../icons/editix-alt.png) | 192×192 | PNG render of `editix-alt.svg`, used for UniGetUI |
+| [`editix-alt.ico`](../icons/editix-alt.ico) | 16–256 | ICO of `editix-alt.svg` (same script), copied into the app folder for the Start menu shortcut |
 | [`jeveassets-192.png`](../icons/jeveassets-192.png) | 192×192 | Upstream icon: `misc_assets_64.png` from `jeveassets.jar` 8.2.2, the window icon of the app, scaled up with Lanczos. Part of jEveAssets (GPL v2 or later); the credits name no other source for it. |
 | [`evemon-192.png`](../icons/evemon-192.png) | 192×192 | Upstream icon: the 128×128 frame of [`EVEMon.ico`](https://github.com/mgoeppner/evemon/blob/HEAD/src/EVEMon.Common/Resources/Icons/EVEMon.ico), scaled up with Lanczos (GPL v2). |
 | [`eve-iph-192.png`](../icons/eve-iph-192.png) | 192×192 | Upstream [16×16 icon](https://github.com/EVEIPH/EVE-IPH/blob/HEAD/icon07_02.ico), the only size it has, scaled ×12 with nearest neighbour |
