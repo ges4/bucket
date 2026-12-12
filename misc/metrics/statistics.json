@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "8997ea0b43de91f97b9fb1020e801f2817e7b17a2ef75bb8a6ec51aef56ac8f3",
-  "manifests": 349,
-  "applications": 287,
+  "snapshot_sha256": "0f7a5526e654174bd192dae9d7aea40a7e9cca5e948d3444a12b1a714e4fbf16",
+  "manifests": 350,
+  "applications": 288,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 287,
+  "eligible": 288,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 329,
-      "applications": 267,
+      "manifests": 330,
+      "applications": 268,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -216,6 +216,7 @@
         "Tftpd64",
         "TinyWall",
         "Tixati",
+        "TortoiseSVN",
         "Total-Registry",
         "TrueConf",
         "TurboWarp",
@@ -348,7 +349,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.0
+      "application_percent": 93.1
     },
     "daily": {
       "manifests": 16,
@@ -391,7 +392,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 95,
+      "declared": 96,
       "unknown": 106,
       "not_declared": 86,
       "declared_names": [
@@ -461,6 +462,7 @@
         "Tftpd64",
         "TinyWall",
         "Tixati",
+        "TortoiseSVN",
         "TrueConf",
         "TurboWarp",
         "Tweego",
@@ -689,7 +691,7 @@
       ]
     },
     "x64": {
-      "declared": 183,
+      "declared": 184,
       "unknown": 104,
       "not_declared": 0,
       "declared_names": [
@@ -826,6 +828,7 @@
         "Tftpd64",
         "TinyWall",
         "Tixati",
+        "TortoiseSVN",
         "TrueConf",
         "TurboWarp",
         "Tweego",
@@ -986,7 +989,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 110,
+      "declared": 111,
       "unknown": 111,
       "not_declared": 66,
       "declared_names": [
@@ -1070,6 +1073,7 @@
         "System-Informer-Canary",
         "TG-WS-Proxy",
         "TinyWall",
+        "TortoiseSVN",
         "TurboWarp",
         "VCRedist-10",
         "VCRedist-11",
@@ -1287,7 +1291,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 189,
+    "floss": 190,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
@@ -1436,6 +1440,7 @@
       "Tabby",
       "Tftpd64",
       "TinyWall",
+      "TortoiseSVN",
       "Total-Registry",
       "TurboWarp",
       "Tweego",
@@ -1587,7 +1592,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.9,
+    "floss_percent": 66.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1805,6 +1810,7 @@
       "Tftpd64": "EUPL-1.2",
       "TinyWall": "GPL-3.0-only",
       "Tixati": "Freeware",
+      "TortoiseSVN": "GPL-2.0-only",
       "Total-Registry": "MIT",
       "TrueConf": "Proprietary",
       "TurboWarp": "GPL-3.0-only",
@@ -1878,10 +1884,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 235,
-  "autoupdate": 232,
+  "checkver": 236,
+  "autoupdate": 233,
   "checkver_percent": 81.9,
-  "autoupdate_percent": 80.8,
+  "autoupdate_percent": 80.9,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
