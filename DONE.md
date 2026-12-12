@@ -4,6 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 12 Dec 2026
 
+- [x] **UltraVNC-Server**: added as [`UltraVNC-Server`](docs/packages/ultravnc-server.md) 1.8.3.2, global only, portable INI, disabled initial listeners, no automatic service registration/start or driver installation; Windows validation remains in TODO.
 - [x] **UltraVNC-Viewer**: added as [`UltraVNC-Viewer`](docs/packages/ultravnc-viewer.md) 1.8.3.2 from the official x86/x64 ZIP, with a matching upstream SHA-256. Server, Repeater and Launcher remain separate TODO entries.
 - [x] **TigerVNC-Viewer**: added as [`TigerVNC-Viewer`](docs/packages/tigervnc-viewer.md) 1.16.2 (standalone x64 and x86, SHA-256 verified from supplied files); the unmaintained Windows server remains a separate TODO entry.
 
