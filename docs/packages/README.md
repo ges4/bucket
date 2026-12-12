@@ -25,6 +25,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Claude-Code`](claude-code.md)
 - [`Claude-Desktop`](claude-desktop.md)
 - [`CopyQ`](copyq.md)
+- [`cosmocc`](cosmocc.md)
 - [`Cromite`](cromite.md)
 - [`Cygwin-Runtime`](cygwin-runtime.md)
 - [`DarkMX`](darkmx.md)
