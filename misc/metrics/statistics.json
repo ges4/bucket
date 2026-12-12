@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "0f7a5526e654174bd192dae9d7aea40a7e9cca5e948d3444a12b1a714e4fbf16",
-  "manifests": 350,
-  "applications": 288,
+  "snapshot_sha256": "b208e08ff3fd49d2ed54e20df3a8c02a8a57692ecddce30cf0306daa49ef9215",
+  "manifests": 351,
+  "applications": 289,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 288,
+  "eligible": 289,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 330,
-      "applications": 268,
+      "manifests": 331,
+      "applications": 269,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -137,6 +137,7 @@
         "MiUnlockTool",
         "Microsoft-Teams",
         "Microsoft-Teams-Provisioned",
+        "MobaXterm",
         "Mono.Nat",
         "MonoTorrent-Samples",
         "NetFx-3.5",
@@ -374,7 +375,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 5.6
+      "application_percent": 5.5
     },
     "eol": {
       "manifests": 4,
@@ -393,7 +394,7 @@
   "architectures": {
     "x86": {
       "declared": 96,
-      "unknown": 106,
+      "unknown": 107,
       "not_declared": 86,
       "declared_names": [
         "7zip",
@@ -546,6 +547,7 @@
         "MiFlash-2022",
         "MiTool",
         "MiUnlockTool",
+        "MobaXterm",
         "Mono.Nat",
         "MonoTorrent-Samples",
         "NBT-Explorer",
@@ -692,7 +694,7 @@
     },
     "x64": {
       "declared": 184,
-      "unknown": 104,
+      "unknown": 105,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -933,6 +935,7 @@
         "MiFlash-2022",
         "MiTool",
         "MiUnlockTool",
+        "MobaXterm",
         "Mono.Nat",
         "MonoTorrent-Samples",
         "NBT-Explorer",
@@ -990,7 +993,7 @@
     },
     "arm64": {
       "declared": 111,
-      "unknown": 111,
+      "unknown": 112,
       "not_declared": 66,
       "declared_names": [
         "7zip",
@@ -1161,6 +1164,7 @@
         "MiFlash-2022",
         "MiTool",
         "MiUnlockTool",
+        "MobaXterm",
         "Mono.Nat",
         "MonoTorrent-Samples",
         "NBT-Explorer",
@@ -1295,7 +1299,7 @@
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 20,
+    "unknown": 21,
     "floss_names": [
       "3X-UI",
       "Apple-Mobile-Drivers-Installer",
@@ -1579,6 +1583,7 @@
       "FastStone-Image-Viewer",
       "KSP-Mod-Admin",
       "LibreWolf",
+      "MobaXterm",
       "NBT-Studio",
       "NetTime",
       "Nmap",
@@ -1592,7 +1597,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.0,
+    "floss_percent": 65.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1723,6 +1728,7 @@
       "MiUnlockTool": "Apache-2.0",
       "Microsoft-Teams": "Proprietary",
       "Microsoft-Teams-Provisioned": "Proprietary",
+      "MobaXterm": "LicenseRef-MobaXterm",
       "Mono.Nat": "MIT",
       "MonoTorrent-Samples": "MIT",
       "NBT-Explorer": "MIT",
@@ -1884,10 +1890,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 236,
-  "autoupdate": 233,
-  "checkver_percent": 81.9,
-  "autoupdate_percent": 80.9,
+  "checkver": 237,
+  "autoupdate": 234,
+  "checkver_percent": 82.0,
+  "autoupdate_percent": 81.0,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
