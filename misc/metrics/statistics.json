@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "4f478da9e4a17568ee3248ab9c7352d8726ff906db77e32d59c153509cb13e0d",
-  "manifests": 353,
-  "applications": 291,
+  "snapshot_sha256": "10d3eef7a9fdb1ffae86c26f345089a6d60550264c1b7df711a964532203a4fd",
+  "manifests": 354,
+  "applications": 292,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 291,
+  "eligible": 292,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 333,
-      "applications": 271,
+      "manifests": 334,
+      "applications": 272,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -217,6 +217,7 @@
         "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
+        "TigerVNC-Viewer",
         "TinyWall",
         "Tixati",
         "TortoiseSVN",
@@ -352,7 +353,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.1
+      "application_percent": 93.2
     },
     "daily": {
       "manifests": 16,
@@ -395,7 +396,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 96,
+      "declared": 97,
       "unknown": 109,
       "not_declared": 86,
       "declared_names": [
@@ -463,6 +464,7 @@
         "System-Informer-Canary",
         "TG-WS-Proxy",
         "Tftpd64",
+        "TigerVNC-Viewer",
         "TinyWall",
         "Tixati",
         "TortoiseSVN",
@@ -697,7 +699,7 @@
       ]
     },
     "x64": {
-      "declared": 184,
+      "declared": 185,
       "unknown": 107,
       "not_declared": 0,
       "declared_names": [
@@ -832,6 +834,7 @@
         "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
+        "TigerVNC-Viewer",
         "TinyWall",
         "Tixati",
         "TortoiseSVN",
@@ -1000,7 +1003,7 @@
     "arm64": {
       "declared": 111,
       "unknown": 114,
-      "not_declared": 66,
+      "not_declared": 67,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1277,6 +1280,7 @@
         "SteelMC",
         "Tabby",
         "Tftpd64",
+        "TigerVNC-Viewer",
         "Tixati",
         "TrueConf",
         "Tweego",
@@ -1303,7 +1307,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 192,
+    "floss": 193,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
@@ -1453,6 +1457,7 @@
       "TG-WS-Proxy",
       "Tabby",
       "Tftpd64",
+      "TigerVNC-Viewer",
       "TinyWall",
       "TortoiseSVN",
       "Total-Registry",
@@ -1607,7 +1612,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.0,
+    "floss_percent": 66.1,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1826,6 +1831,7 @@
       "TG-WS-Proxy": "MIT",
       "Tabby": "MIT",
       "Tftpd64": "EUPL-1.2",
+      "TigerVNC-Viewer": "GPL-2.0-or-later",
       "TinyWall": "GPL-3.0-only",
       "Tixati": "Freeware",
       "TortoiseSVN": "GPL-2.0-only",
@@ -1902,10 +1908,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 239,
-  "autoupdate": 236,
-  "checkver_percent": 82.1,
-  "autoupdate_percent": 81.1,
+  "checkver": 240,
+  "autoupdate": 237,
+  "checkver_percent": 82.2,
+  "autoupdate_percent": 81.2,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
