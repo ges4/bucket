@@ -223,6 +223,9 @@ ad2fac204c4162087935a1930e92a21b7dc8c8276719ef8d1c237cc1b96bfad0  gitoxide-lean@
 848f1952db674babd8bb4a58532ecfe795876b490e2427a363bd297f42108f0f  gitoxide-max-pure@0.62.0/32bit/gitoxide-max-pure-v0.62.0-i686-pc-windows-msvc.zip
 f7f4918b24b39b3d430ac0067b00a0575576a0cdc46b8c9440a26b0435a1b676  gitoxide-max-pure@0.62.0/64bit/gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc.zip
 99979fa28cd6824d9ad914b212f73948853ff95e4e734662ee83809e5df1febb  gitoxide-max-pure@0.62.0/arm64/gitoxide-max-pure-v0.62.0-aarch64-pc-windows-msvc.zip
+2c45134ebdd8834b40c18cde68d82ebe87d37f9666a3acbadb24213c343c48e5  gitoxide-small@0.62.0/32bit/gitoxide-small-v0.62.0-i686-pc-windows-msvc.zip
+74776f6b15ed3db2da4a5c85417037cec3cf4c6415bbda2263b8979b7f389410  gitoxide-small@0.62.0/64bit/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip
+97a985ec00bdc50cd7bbb52e72c12c36663f6742af411e51c4f541610434bb49  gitoxide-small@0.62.0/arm64/gitoxide-small-v0.62.0-aarch64-pc-windows-msvc.zip
 9380bdf991bf57109ab54bcc42df9b8a914610932d5702323646f0ce8a6d1e79  gitoxide@0.62.0/32bit/gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip
 8e808d647f69346d91cc9c6c405febd5b34723f71ccdcfa2020d8192d48836f7  gitoxide@0.62.0/64bit/gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip
 d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.0/arm64/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip
