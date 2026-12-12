@@ -171,11 +171,12 @@ scoop install gesu/EVE-IPH
 | [`BYOND-515`](docs/packages/byond-515.md) | [byond.com](https://www.byond.com/download/build/515/) (BYOND Software, freeware) | BYOND 515.1647, the last build of the 515 line |
 | [`BYOND-514`](docs/packages/byond-514.md) | [byond.com](https://www.byond.com/download/build/514/) (BYOND Software, freeware) | BYOND 514.1589, the last build of the 514 line; Visual C++ 2013 DLLs included |
 | [`BYOND-513`](docs/packages/byond-513.md) | [byond.com](https://www.byond.com/download/build/513/) (BYOND Software, freeware) | BYOND 513.1542, the last build of the 513 line; Visual C++ 2013 DLLs included |
+| [`BYOND-512`](docs/packages/byond-512.md) | [byond.com](https://www.byond.com/download/build/512/) (BYOND Software, freeware) | BYOND 512.1488, the last build of the 512 line; Visual C++ 2013 DLLs included |
 
 ```powershell
 scoop install gesu/BYOND         # alias of BYOND-516; conflicts with lucy/byond
 scoop install gesu/BYOND-Beta    # instead of BYOND, not next to it
-scoop install gesu/BYOND-515     # legacy line, one BYOND at a time
+scoop install gesu/BYOND-515     # legacy lines: BYOND-512 to BYOND-515, one BYOND at a time
 ```
 
 #### Other games
