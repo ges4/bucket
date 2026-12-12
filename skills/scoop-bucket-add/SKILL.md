@@ -60,6 +60,15 @@ Every package gets a [shortcut](https://github.com/ScoopInstaller/Scoop/wiki/App
 - **Write it in `pre_install`:** Scoop creates the *Scoop Apps* shortcuts before `post_install` runs, so a micro-launcher written in `post_install` is missing when Scoop makes its shortcut (*Creating shortcut … failed: Couldn't find …*).
 - **Micro-launcher style:** `@ECHO OFF`, commands in upper case, `::` comments, CRLF. Batch files have no shebang. Logic that does not fit in a `.cmd` goes into a `.ps1` that the `.cmd` micro-launcher calls: Scoop points the shortcut at the file itself, and opening a `.ps1` starts Notepad by default.
 
+### File associations
+
+Give every package the file associations (and URL protocols) the program can handle, wherever that is possible: what upstream's installer registers, and, when it has no installer, the file types the program opens.
+
+- **Optional, by `.reg`:** templates `scripts/<app-id>/install-associations.reg` and `uninstall-associations.reg` (UTF-8, CRLF, a `{{app_dir}}` placeholder). `post_install` writes them into the app folder, with `{{app_dir}}` replaced by the `current` path (not `$dir`, so they survive `scoop update` and `scoop cleanup`) and `HKEY_CURRENT_USER` by `HKEY_LOCAL_MACHINE` for `-g`. Nothing is imported by default; `notes` and the package page give the `reg import` command for cmd and PowerShell. The `uninstaller` script imports `uninstall-associations.reg` on `uninstall` only. Example: [`PascalABCNET`](https://github.com/ges4/bucket/blob/HEAD/bucket/PascalABCNET.json) ([`scripts/pascalabcnet`](https://github.com/ges4/bucket/tree/HEAD/scripts/pascalabcnet)); older packages use their own placeholder name, as [`Gale`](https://github.com/ges4/bucket/blob/HEAD/bucket/Gale.json) does.
+- **Own ProgIDs** (`<Product-Name>.Scoop.<ext>`) under `Software\Classes`, with `OpenWithProgIDs`, the icon (`DefaultIcon`) and upstream's extra verbs (such as *Compile*, *Edit*), so a copy from upstream's installer is not touched. The uninstall file drops the extension's default and the package's ProgIDs, never the extension key itself.
+- Leave out types the build cannot open (a parser or plugin it does not ship), and say why on the package page. If the program registers associations itself on start (as Gale does its links), say so instead of duplicating them.
+- When a program has no associations at all, say so on the package page in one line.
+
 ### User data (persist)
 
 - Everything the program writes next to its exe (settings, profiles, databases, logs) goes into `persist`, so it survives updates and reinstalls; only `scoop uninstall -p` deletes it.
