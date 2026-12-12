@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "21a4a9473b006bef829e371673beb62d2894e18c49e2182ad025a2a64d00947c",
-  "manifests": 360,
-  "applications": 298,
+  "snapshot_sha256": "750df239d96efadda825a2ac0d736f096f3f85135d73617eef773c4c0d31cde2",
+  "manifests": 361,
+  "applications": 299,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 298,
+  "eligible": 299,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,13 +12,14 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 340,
-      "applications": 278,
+      "manifests": 341,
+      "applications": 279,
       "aliases": 62,
       "application_names": [
         "3X-UI",
         "7zip",
         "Ahwoo",
+        "Americas-Launcher",
         "Android-CLI",
         "Apple-Mobile-Device-Support",
         "AspNet-4",
@@ -404,7 +405,7 @@
     "x86": {
       "declared": 100,
       "unknown": 109,
-      "not_declared": 89,
+      "not_declared": 90,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -620,6 +621,7 @@
       ],
       "not_declared_names": [
         "3X-UI",
+        "Americas-Launcher",
         "Android-CLI",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
@@ -711,12 +713,13 @@
       ]
     },
     "x64": {
-      "declared": 191,
+      "declared": 192,
       "unknown": 107,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
         "7zip",
+        "Americas-Launcher",
         "Android-CLI",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
@@ -1021,7 +1024,7 @@
     "arm64": {
       "declared": 111,
       "unknown": 117,
-      "not_declared": 70,
+      "not_declared": 71,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1256,6 +1259,7 @@
       ],
       "not_declared_names": [
         "3X-UI",
+        "Americas-Launcher",
         "Android-CLI",
         "Bambu-Studio",
         "CKAN",
@@ -1331,13 +1335,14 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 199,
+    "floss": 200,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
     "unknown": 21,
     "floss_names": [
       "3X-UI",
+      "Americas-Launcher",
       "Apple-Mobile-Drivers-Installer",
       "Bambu-Studio",
       "Borderless-Gaming",
@@ -1642,11 +1647,12 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.8,
+    "floss_percent": 66.9,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
       "Ahwoo": "Proprietary",
+      "Americas-Launcher": "GPL-3.0-only",
       "Android-CLI": "Proprietary",
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
@@ -1944,10 +1950,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 246,
-  "autoupdate": 243,
+  "checkver": 247,
+  "autoupdate": 244,
   "checkver_percent": 82.6,
-  "autoupdate_percent": 81.5,
+  "autoupdate_percent": 81.6,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
