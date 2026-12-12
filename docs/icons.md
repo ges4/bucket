@@ -4,6 +4,7 @@
 
 | File | Size | Notes |
 |---|---|---|
+| [`americas-launcher-192.png`](../icons/americas-launcher-192.png) | 192×192 | Upstream [logo.png](https://github.com/isaac-btw/AmericasLauncher/blob/v3.0.6/src/AmericasLauncher/assets/logo.png), scaled proportionally with Lanczos and centered on a transparent square. Upstream declares GPL-3.0-only for the project; no separate logo license was found. |
 | [`nbt-studio-alt.svg`](../icons/nbt-studio-alt.svg) | vector | Redrawn icon in the spirit of the upstream one: same isometric blue book and palette, new artwork |
 | [`nbt-studio-alt.png`](../icons/nbt-studio-alt.png) | 192×192 | PNG render of `nbt-studio-alt.svg`, used for UniGetUI |
 | [`nbt-studio-256.png`](../icons/nbt-studio-256.png) | 256×256 | Upstream icon, unchanged copy of [`nbt_studio_icon_256.png`](https://github.com/tryashtar/nbt-studio/blob/master/NbtStudio/Resources/nbt_studio_icon_256.png) |

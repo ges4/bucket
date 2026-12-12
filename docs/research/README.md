@@ -10,4 +10,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`bareiron/`](bareiron/README.md): exact Windows release hash, VirusTotal detections, APE structure, sandbox observations, historical CVEs and controlled native-build comparison plan.
 
+- [`americas-launcher/`](americas-launcher/README.md): archive integrity, VirusTotal reports, the certificate-store Sigma event and the scope of the launcher review.
+
 [Back to the main README](../../README.md)
