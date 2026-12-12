@@ -753,6 +753,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`WSL`](docs/packages/wsl.md)[`-pre`](docs/packages/wsl-pre.md) | [microsoft/WSL](https://github.com/microsoft/WSL) (MIT) | Windows Subsystem for Linux from GitHub: stable or pre-release channel; official MSI, global; takes an existing WSL over |
 | [`Git`](docs/packages/git.md) | [git-for-windows/git](https://github.com/git-for-windows/git) (GPL-2.0-only) | Git for Windows (PortableGit): git, Git Bash, Git GUI, Credential Manager |
 | [`gitoxide`](docs/packages/gitoxide.md) | [GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide) (MIT or Apache-2.0) | Git in pure Rust (gix and ein), upstream's default max build |
+| [`gitoxide-max-pure`](docs/packages/gitoxide-max-pure.md) | [GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide) (MIT or Apache-2.0) | gitoxide, max-pure build: pure Rust, HTTP through rustls instead of curl |
 | [`TortoiseSVN`](docs/packages/tortoisesvn.md) | [tortoisesvn.net](https://tortoisesvn.net) (GPL-2.0-only) | Subversion client in Explorer's menu, with TortoiseMerge and the svn command line; official MSI unpacked |
 | [`RenderDoc`](docs/packages/renderdoc.md) | [baldurk/renderdoc](https://github.com/baldurk/renderdoc) ([renderdoc.org](https://renderdoc.org), MIT) | Graphics debugger: frame capture for Vulkan, D3D11/12 and OpenGL; Vulkan capture layer registered |
 | [`aria2`](docs/packages/aria2.md) | [aria2/aria2](https://github.com/aria2/aria2) (GPL-2.0-or-later) | Multi-connection downloader; Scoop's download helper |
