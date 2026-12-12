@@ -58,6 +58,7 @@
 | [`total-registry-alt.png`](../icons/total-registry-alt.png) | 192×192 | PNG render of `total-registry-alt.svg`, used for UniGetUI. UniGetUI has an empty entry `totalregistry`, not `total-registry` |
 | [`miflash-192.png`](../icons/miflash-192.png) | 192×192 | Upstream icon: `Source\mi.ico` from the MiFlash 2020.3.14 archive (the same 48×48 image is the exe's icon, its only size), scaled up with Lanczos. The Mi logo is Xiaomi's trademark; this bucket is not affiliated with Xiaomi. Also used for `miflash-2022`: its `Source\mi.ico` is the same file. |
 | [`notepad3-192.png`](../icons/notepad3-192.png) | 192×192 | Upstream icon: the 256×256 frame of [`Notepad3.ico`](https://github.com/rizonesoft/Notepad3/blob/69b6bd3be4fa5bbdc337139865cae5cdf8a1cf8a/res/Notepad3.ico) (the exe's icon; part of Notepad3, BSD-3-Clause), scaled down with Lanczos |
+| [`mobaxterm-192.png`](../icons/mobaxterm-192.png) | 192×192 | Upstream icon, the 256×256 `MAINICON` of `MobaXterm_Personal_26.7.exe`, scaled down with Lanczos. MobaXterm® is a registered trademark of Mobatek; this bucket is not affiliated with Mobatek. |
 
 File names: `<package>[-<variant>][-<size>].<ext>`. Upstream-based icons carry their size; `alt` is the redrawn one.
 

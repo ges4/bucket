@@ -428,6 +428,7 @@ scoop install gesu/Syncthing-Tray   # conflicts with extras/syncthingtray
 | [`Tabby`](docs/packages/tabby.md) | [tabby.sh](https://tabby.sh) ([Eugeny/tabby](https://github.com/Eugeny/tabby), MIT) | Terminal with SSH, SFTP and serial |
 | [`FileZilla`](docs/packages/filezilla.md) | [filezilla-project.org](https://filezilla-project.org) (GPL-2.0-or-later) | FTP, FTPS and SFTP client; official installer from Chocolatey's package, portable settings |
 | [`OpenSSH`](docs/packages/openssh.md) | [PowerShell/Win32-OpenSSH](https://github.com/PowerShell/Win32-OpenSSH) (Microsoft, SSH-OpenSSH) | OpenSSH client and key tools, newer than the one built into Windows; sshd on request |
+| [`MobaXterm`](docs/packages/mobaxterm.md) | [mobaxterm.mobatek.net](https://mobaxterm.mobatek.net) (Mobatek, freeware Home Edition) | SSH, RDP, VNC, serial and SFTP client with an X server and Unix tools; portable, sessions kept across updates |
 
 ```powershell
 scoop install gesu/PuTTY
@@ -435,6 +436,7 @@ scoop install gesu/Windows-Terminal   # conflicts with extras/windows-terminal; 
 scoop install gesu/Tabby
 scoop install gesu/FileZilla  # conflicts with extras/filezilla
 scoop install gesu/OpenSSH   # Windows' own OpenSSH Client comes first on the PATH while it is on
+scoop install gesu/MobaXterm   # conflicts with extras/mobaxterm; Home Edition: one user, installed by himself
 ```
 
 #### Remote desktop

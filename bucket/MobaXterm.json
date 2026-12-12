@@ -1,0 +1,84 @@
+{
+    "version": "26.7",
+    "description": "MobaXterm Home Edition: tabbed SSH, RDP, VNC, serial and SFTP client with a built-in X server and Unix tools (Cygwin).",
+    "homepage": "https://mobaxterm.mobatek.net",
+    "license": {
+        "identifier": "LicenseRef-MobaXterm",
+        "url": "https://github.com/ges4/bucket/blob/HEAD/licenses/MobaXterm.txt"
+    },
+    "notes": [
+        "Portable Home Edition. Settings and saved sessions (MobaXterm.ini, *.mxt3) are kept in",
+        "%USERPROFILE%\\scoop\\persist\\MobaXterm and copied back on every update; the home and slash folders",
+        "(Unix home, /etc, installed plugins) are persisted directly. 'scoop uninstall -p MobaXterm' deletes them.",
+        "Saved passwords are kept with the sessions in MobaXterm.ini (protected by the master password, if set).",
+        "",
+        "License: Home Edition is for one user who downloads and installs it himself; a shared or deployed",
+        "install inside a company needs the Professional Edition. Do not install it with -g for several users.",
+        "",
+        "Update with 'scoop update MobaXterm', not with MobaXterm's own update prompt."
+    ],
+    "url": "https://download.mobatek.net/2672026112783353/MobaXterm_Portable_v26.7.zip",
+    "hash": "cbce2c663fc30fe3df9b5de3a40cd731f7c8c22c05a918f74f2a6347812faffe",
+    "pre_install": [
+        "if ($cmd -eq 'install') {",
+        "  # Both copies would share the X server, so a fresh install stops while MobaXterm runs from anywhere",
+        "  # (scripts/common/Test-AppBusy.ps1). Updates are checked in pre_uninstall.",
+        "$busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "  if (!(Test-Path -LiteralPath $busyCheck)) { error \"Cannot check whether MobaXterm is running: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; break }",
+        "  $busy = @(& $busyCheck -ProcessName 'MobaXterm', 'MobaXterm_Personal*', 'XWin_MobaX')",
+        "  if ($busy) { error \"MobaXterm is running. Close it (and its X server in the tray) and try again. Scoop has already downloaded and unpacked ${app}: 'scoop uninstall $app' or simply installing again cleans that up.`n  $($busy -join \"`n  \")\"; break }",
+        "}",
+        "",
+        "# The exe is named after the version (MobaXterm_Personal_26.7.exe); a fixed name keeps bin and the shortcut stable.",
+        "Get-ChildItem -LiteralPath $dir -Filter 'MobaXterm_Personal_*.exe' -File | Select-Object -First 1 | Rename-Item -NewName 'MobaXterm.exe'",
+        "",
+        "# MobaXterm saves MobaXterm.ini by writing a new file, which would break the hard link Scoop uses to persist",
+        "# a file, so settings and sessions are copied in here and back out in pre_uninstall.",
+        "ensure $persist_dir | Out-Null",
+        "$saved = @(Get-ChildItem -LiteralPath $persist_dir -File -ErrorAction SilentlyContinue | Where-Object { $n = $_.Name; @('MobaXterm.ini', '*.mxt3', '*.mxtpro', 'MobaXterm backup.zip') | Where-Object { $n -like $_ } })",
+        "if (!$saved -and !$global) {",
+        "  # First install: take the settings of a copy installed with upstream's installer; the original stays.",
+        "  $old = \"$env:APPDATA\\MobaXterm\\MobaXterm.ini\"",
+        "  if (Test-Path -LiteralPath $old -PathType Leaf) {",
+        "    info \"Copying MobaXterm's settings and sessions from '$($old -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' (the original stays in place).\"",
+        "    Copy-Item -LiteralPath $old -Destination $persist_dir -Force",
+        "    $saved = @(Get-Item -LiteralPath \"$persist_dir\\MobaXterm.ini\")",
+        "  }",
+        "}",
+        "$saved | ForEach-Object { Copy-Item -LiteralPath $_.FullName -Destination $dir -Force }",
+        "if (!(Test-Path -LiteralPath \"$dir\\MobaXterm.ini\")) {",
+        "  # Keep the Unix home and / next to the exe, in the persisted folders, instead of in %APPDATA%.",
+        "  Set-Content -LiteralPath \"$dir\\MobaXterm.ini\" -Value '[Misc]', 'HomeDir=_MobaFolder_\\home', 'SlashDir=_MobaFolder_\\slash' -Encoding ascii",
+        "}"
+    ],
+    "bin": "MobaXterm.exe",
+    "shortcuts": [
+        [
+            "MobaXterm.exe",
+            "MobaXterm"
+        ]
+    ],
+    "persist": [
+        "home",
+        "slash"
+    ],
+    "pre_uninstall": [
+        "# 'scoop update' and 'scoop uninstall' stop here, before anything is removed, if MobaXterm is running:",
+        "# it writes MobaXterm.ini on exit, after the copy below.",
+        "$busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "if (!(Test-Path -LiteralPath $busyCheck)) { warn \"Cannot check whether MobaXterm is running: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\" }",
+        "else {",
+        "  $busy = @(& $busyCheck -ProcessName 'MobaXterm', 'XWin_MobaX')",
+        "  if ($busy) { error \"MobaXterm is running. Close it (and its X server in the tray) and try again:`n  $($busy -join \"`n  \")\"; break }",
+        "}",
+        "ensure $persist_dir | Out-Null",
+        "@('MobaXterm.ini', '*.mxt3', '*.mxtpro', 'MobaXterm backup.zip') | ForEach-Object { Get-ChildItem -Path $dir -Filter $_ -File -ErrorAction SilentlyContinue } | Copy-Item -Destination $persist_dir -Force"
+    ],
+    "checkver": {
+        "url": "https://mobaxterm.mobatek.net/download-home-edition.html",
+        "regex": "download\\.mobatek\\.net/(?<build>\\d+)/MobaXterm_Portable_v([\\d.]+)\\.zip"
+    },
+    "autoupdate": {
+        "url": "https://download.mobatek.net/$matchBuild/MobaXterm_Portable_v$version.zip"
+    }
+}
