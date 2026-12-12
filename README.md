@@ -167,9 +167,11 @@ scoop install gesu/EVE-IPH
 | Package | Upstream | About |
 |---|---|---|
 | [`BYOND`](docs/packages/byond.md)[`-516`](docs/packages/byond-516.md) | [byond.com](https://www.byond.com/download/) (BYOND Software, freeware) | BYOND 516, the platform of Space Station 13: pager, Dream Seeker client, Dream Daemon server, Dream Maker compiler; user folder in persist, one BYOND package at a time |
+| [`BYOND-Beta`](docs/packages/byond-beta.md) | [byond.com](https://www.byond.com/download/) (BYOND Software, freeware) | BYOND's newest build: the beta while there is one, the stable release otherwise |
 
 ```powershell
 scoop install gesu/BYOND         # alias of BYOND-516; conflicts with lucy/byond
+scoop install gesu/BYOND-Beta    # instead of BYOND, not next to it
 ```
 
 #### Other games
