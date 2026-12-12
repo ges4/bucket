@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Add UltraVNC Viewer to Open with; leave existing defaults alone.
+
+[HKEY_CURRENT_USER\Software\Classes\.vnc\OpenWithProgIDs]
+"UltraVNC-Viewer.Scoop.vnc"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\UltraVNC-Viewer.Scoop.vnc]
+@="UltraVNC connection configuration"
+
+[HKEY_CURRENT_USER\Software\Classes\UltraVNC-Viewer.Scoop.vnc\DefaultIcon]
+@="\"{{app_dir}}\\vncviewer.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\UltraVNC-Viewer.Scoop.vnc\shell\open\command]
+@="\"{{app_dir}}\\vncviewer.exe\" -config \"%1\""

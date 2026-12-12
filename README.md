@@ -448,6 +448,7 @@ scoop install gesu/MobaXterm   # conflicts with extras/mobaxterm; Home Edition: 
 | [`RustDesk-Server`](docs/packages/rustdesk-server.md) | [rustdesk/rustdesk-server](https://github.com/rustdesk/rustdesk-server) (AGPL-3.0) | Self-hosted ID (hbbs) and relay (hbbr) servers for RustDesk clients |
 | [`RustDesk-Server-Service`](docs/packages/rustdesk-server-service.md) | [rustdesk/rustdesk-server](https://github.com/rustdesk/rustdesk-server) (AGPL-3.0) | hbbs and hbbr as Windows services through Shawl (Local Service account); only one of RustDesk-Server and RustDesk-Server-Service |
 | [`TigerVNC-Viewer`](docs/packages/tigervnc-viewer.md) | [tigervnc.org](https://tigervnc.org/) ([TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc), GPL-2.0-or-later) | Standalone VNC viewer, x64 and x86; no service |
+| [`UltraVNC-Viewer`](docs/packages/ultravnc-viewer.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Portable VNC viewer with SecureVNCPlugin, without server or drivers |
 
 ```powershell
 scoop install gesu/RustDesk
@@ -455,6 +456,7 @@ scoop install -g gesu/RustDesk-Service   # global, elevated shell; instead of Ru
 scoop install gesu/RustDesk-Server
 scoop install -g gesu/RustDesk-Server-Service   # global, elevated shell; instead of RustDesk-Server
 scoop install gesu/TigerVNC-Viewer
+scoop install gesu/UltraVNC-Viewer
 ```
 
 #### CLI

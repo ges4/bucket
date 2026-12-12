@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.vnc\OpenWithProgIDs]
+"UltraVNC-Viewer.Scoop.vnc"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\UltraVNC-Viewer.Scoop.vnc]
