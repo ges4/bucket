@@ -450,6 +450,7 @@ scoop install gesu/MobaXterm   # conflicts with extras/mobaxterm; Home Edition: 
 | [`TigerVNC-Viewer`](docs/packages/tigervnc-viewer.md) | [tigervnc.org](https://tigervnc.org/) ([TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc), GPL-2.0-or-later) | Standalone VNC viewer, x64 and x86; no service |
 | [`UltraVNC-Viewer`](docs/packages/ultravnc-viewer.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Portable VNC viewer with SecureVNCPlugin, without server or drivers |
 | [`UltraVNC-Server`](docs/packages/ultravnc-server.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Global VNC server; listeners disabled initially, optional manual service |
+| [`UltraVNC-Repeater`](docs/packages/ultravnc-repeater.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Standalone VNC relay; interactive, no automatic service |
 
 ```powershell
 scoop install gesu/RustDesk
@@ -459,6 +460,7 @@ scoop install -g gesu/RustDesk-Server-Service   # global, elevated shell; instea
 scoop install gesu/TigerVNC-Viewer
 scoop install gesu/UltraVNC-Viewer
 scoop install -g gesu/UltraVNC-Server   # global, elevated shell
+scoop install gesu/UltraVNC-Repeater
 ```
 
 #### CLI
