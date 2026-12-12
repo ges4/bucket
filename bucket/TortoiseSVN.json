@@ -1,0 +1,215 @@
+{
+    "version": "1.15.0.29830",
+    "description": "TortoiseSVN: Apache Subversion (SVN) client as a Windows Explorer extension, with TortoiseMerge, the repository browser and the svn command line; unpacked from the official MSI.",
+    "homepage": "https://tortoisesvn.net",
+    "license": {
+        "identifier": "GPL-2.0-only",
+        "url": "https://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-preface-source.html"
+    },
+    "notes": [
+        "Commands: svn, svnadmin, svnlook, svnserve, svnsync, svnversion, SubWCRev and others. Scoop Apps: TortoiseSVN\\*.",
+        "Settings stay in HKCU\\Software\\TortoiseSVN and %APPDATA%\\TortoiseSVN (svn's own in %APPDATA%\\Subversion).",
+        "",
+        "Explorer menu, svn:/tsvn: links, run once (global install: HKLM, %ProgramData%\\scoop\\apps\\TortoiseSVN\\current):",
+        "  In cmd:",
+        "    reg import \"%USERPROFILE%\\scoop\\apps\\TortoiseSVN\\current\\install-context.reg\"",
+        "  .diff and .patch files in TortoiseUDiff:",
+        "    reg import \"%USERPROFILE%\\scoop\\apps\\TortoiseSVN\\current\\install-associations.reg\"",
+        "  In PowerShell:",
+        "    reg import \"$env:USERPROFILE\\scoop\\apps\\TortoiseSVN\\current\\install-context.reg\"",
+        "    reg import \"$env:USERPROFILE\\scoop\\apps\\TortoiseSVN\\current\\install-associations.reg\"",
+        "Status overlays only with a global install (Explorer reads them from HKLM), from an elevated shell:",
+        "    reg import \"%ProgramData%\\scoop\\apps\\TortoiseSVN\\current\\install-overlays.reg\"",
+        "    reg import \"%ProgramData%\\scoop\\apps\\TortoiseSVN\\current\\install-overlays-dll.reg\"",
+        "Then restart Explorer (or sign out). 'scoop uninstall TortoiseSVN' imports the uninstall-*.reg files;",
+        "Explorer keeps the extension loaded until it restarts, so restart it if Scoop cannot delete the folder."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://downloads.sourceforge.net/project/tortoisesvn/1.15.0/Application/TortoiseSVN-1.15.0.29830-x64-svn-1.15.0.msi",
+            "hash": "cc769c4baff4cd2deb2018f8415ecdb3a065bc740e954641c4d92dfdb8102000"
+        },
+        "32bit": {
+            "url": "https://downloads.sourceforge.net/project/tortoisesvn/1.15.0/Application/TortoiseSVN-1.15.0.29830-win32-svn-1.15.0.msi",
+            "hash": "f5fcbdac89e488c976f9280fe77c8952d544899594e94b02cb7dc923c6df0380"
+        },
+        "arm64": {
+            "url": "https://downloads.sourceforge.net/project/tortoisesvn/1.15.0/Application/TortoiseSVN-1.15.0.29830-ARM64-svn-1.15.0.msi",
+            "hash": "4e20d2cbc4e7532e3e23c336919d98591a1c4bc46843eaea0718c31600581c8a"
+        }
+    },
+    "extract_dir": "Program Files\\TortoiseSVN",
+    "suggest": {
+        "Visual C++ v14 runtime": "gesu/VCRedist-14"
+    },
+    "pre_install": [
+        "# A copy installed with upstream's MSI registers the same Explorer extension (same CLSIDs) and its own",
+        "# TSVNCache.exe: two copies would fight over Explorer, and Scoop cannot take an MSI install over. No bypass.",
+        "if ($cmd -eq 'install') {",
+        "  $msi = foreach ($root in 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall') {",
+        "    Get-ChildItem -LiteralPath $root -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -like 'TortoiseSVN*' }",
+        "  }",
+        "  if ($msi) {",
+        "    $found = @($msi)[0]",
+        "    $where = if ($found.PSObject.Properties['InstallLocation'] -and $found.InstallLocation) { $found.InstallLocation -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%' } else { 'its installer' }",
+        "    error \"$($found.DisplayName) is already installed without Scoop ($where). Uninstall it in Settings > Apps > Installed apps first (your settings in HKCU\\Software\\TortoiseSVN and %APPDATA%\\TortoiseSVN stay), then install again. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "    break",
+        "  }",
+        "  # Other copies of svn and friends: another Scoop app with the same shims stops a fresh install; a copy outside",
+        "  # Scoop (SlikSVN, VisualSVN, CollabNet) only gets a warning (scripts/common/Find-CommandConflict.ps1).",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'svn', 'svnadmin', 'svnserve', 'svnlook', 'svnsync', 'svnversion' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which is installed and owns the same commands (svn). Run 'scoop uninstall $list' first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside' | Select-Object -First 1)) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another $($copy.Command) is on the PATH, installed without Scoop: $where. Both work; whichever comes first on the PATH answers.\"",
+        "    }",
+        "  }",
+        "}",
+        "# The MSI puts the Visual C++ runtime into the system folders; the unpacked copy gets it next to its programs",
+        "# (System64 on 64-bit, System on 32-bit; the ARM64 MSI ships none).",
+        "$runtime = if ($architecture -eq '32bit') { \"$dir\\System\" } elseif ($architecture -eq '64bit') { \"$dir\\System64\" } else { $null }",
+        "if ($runtime -and (Test-Path -LiteralPath $runtime)) {",
+        "  Get-ChildItem -LiteralPath $runtime -Filter '*.dll' -File | Where-Object { !(Test-Path -LiteralPath \"$dir\\bin\\$($_.Name)\") } | Copy-Item -Destination \"$dir\\bin\"",
+        "}",
+        "Remove-Item -LiteralPath \"$dir\\System\", \"$dir\\System64\" -Recurse -Force -ErrorAction SilentlyContinue",
+        "# Micro-launcher for the Subversion command line, for the shortcut in Scoop Apps.",
+        "@(",
+        "  '@ECHO OFF',",
+        "  ':: Subversion command line from TortoiseSVN (gesu bucket); the commands are on the PATH through Scoop.',",
+        "  'TITLE Subversion command line',",
+        "  'ECHO Subversion command-line client, bundled with TortoiseSVN.',",
+        "  'ECHO Commands: svn, svnadmin, svnbench, svndumpfilter, svnlook, svnmucc, svnrdump, svnserve, svnsync,',",
+        "  'ECHO svnversion and SubWCRev. Example: svn checkout https://svn.example.org/repo/trunk work',",
+        "  'ECHO.',",
+        "  'CALL \"%~dp0bin\\svn.exe\" --version --quiet',",
+        "  'ECHO.',",
+        "  'CALL \"%~dp0bin\\svn.exe\" help',",
+        "  'PAUSE'",
+        ") | Set-Content -LiteralPath \"$dir\\Subversion.cmd\" -Encoding ascii"
+    ],
+    "post_install": [
+        "# .reg files from the bucket's templates in scripts\\tortoisesvn (made from the MSI's own registry table), pointing at",
+        "# the 'current' folder; import them yourself (see notes). HKCU for a user install, HKLM for a global one.",
+        "$bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "$templates = if ($bucketDir) { Join-Path $bucketDir 'scripts\\tortoisesvn' } else { $null }",
+        "if (!$templates -or !(Test-Path -LiteralPath $templates)) { return }",
+        "$current = (Split-Path -Path $dir -Parent) + '\\current'",
+        "$appDir = $current -replace '\\\\', '\\\\'",
+        "$names = @('context', 'associations')",
+        "if ($global) {",
+        "  $names += 'overlays'",
+        "  # TortoiseOverlays.dll is shared with TortoiseGit: register this copy only if no other one is registered.",
+        "  $overlayKey = 'Registry::HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\CLSID\\{C5994560-53D9-4125-87C9-F193FC689CB2}\\InProcServer32'",
+        "  $registered = (Get-ItemProperty -LiteralPath $overlayKey -ErrorAction SilentlyContinue).'(default)'",
+        "  if (!$registered -or $registered -like \"$(Split-Path -Path $dir -Parent)\\*\") {",
+        "    $names += 'overlays-dll'",
+        "  } else {",
+        "    info \"TortoiseOverlays is already registered from $($registered -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%') (TortoiseGit?); TortoiseSVN's overlays will use it.\"",
+        "  }",
+        "}",
+        "foreach ($name in $names) {",
+        "  foreach ($prefix in 'install', 'uninstall') {",
+        "    $content = Get-Content -LiteralPath \"$templates\\$prefix-$name.reg\" -Encoding utf8",
+        "    if ($global) { $content = $content -replace 'HKEY_CURRENT_USER', 'HKEY_LOCAL_MACHINE' }",
+        "    if ($architecture -eq '32bit') { $content = $content -replace 'TortoiseStub\\.dll', 'TortoiseStub32.dll' }",
+        "    $content -replace '{{tsvn_dir}}', $appDir | Set-Content -LiteralPath \"$dir\\$prefix-$name.reg\" -Encoding unicode",
+        "  }",
+        "}",
+        "# The shell extension runs inside Explorer, which takes the Visual C++ runtime from Windows, not from bin.",
+        "$vcArch = @{ '64bit' = 'x64'; '32bit' = 'x86'; 'arm64' = 'arm64' }[$architecture]",
+        "$vc = [Microsoft.Win32.RegistryKey]::OpenBaseKey('LocalMachine', 'Registry64').OpenSubKey(\"SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\$vcArch\")",
+        "if (!$vc -or $vc.GetValue('Installed') -ne 1) { warn \"The Visual C++ v14 runtime ($vcArch) was not found; the Explorer menu and overlays need it. From an elevated shell: scoop install -g gesu/VCRedist-14\" }"
+    ],
+    "bin": [
+        "bin\\svn.exe",
+        "bin\\svnadmin.exe",
+        "bin\\svnbench.exe",
+        "bin\\svndumpfilter.exe",
+        "bin\\svnlook.exe",
+        "bin\\svnmucc.exe",
+        "bin\\svnrdump.exe",
+        "bin\\svnserve.exe",
+        "bin\\svnsync.exe",
+        "bin\\svnversion.exe",
+        "bin\\SubWCRev.exe"
+    ],
+    "shortcuts": [
+        [
+            "bin\\TortoiseProc.exe",
+            "TortoiseSVN\\TortoiseSVN Repository Browser",
+            "/command:repobrowser"
+        ],
+        [
+            "bin\\TortoiseProc.exe",
+            "TortoiseSVN\\TortoiseSVN Project Monitor",
+            "/command:monitor"
+        ],
+        [
+            "bin\\TortoiseProc.exe",
+            "TortoiseSVN\\TortoiseSVN Settings",
+            "/command:settings"
+        ],
+        [
+            "bin\\TortoiseMerge.exe",
+            "TortoiseSVN\\TortoiseMerge"
+        ],
+        [
+            "bin\\TortoiseIDiff.exe",
+            "TortoiseSVN\\TortoiseIDiff"
+        ],
+        [
+            "Subversion.cmd",
+            "TortoiseSVN\\Subversion command line"
+        ]
+    ],
+    "pre_uninstall": [
+        "# TSVNCache.exe (the status cache behind the overlays) keeps running from the app folder; it starts again on demand.",
+        "Get-Process -Name 'TSVNCache' -ErrorAction SilentlyContinue | Where-Object { $_.Path -and $_.Path -like \"$(Split-Path -Path $dir -Parent)\\*\" } | Stop-Process -Force -ErrorAction SilentlyContinue"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -eq 'uninstall') {",
+            "  foreach ($name in 'associations', 'overlays', 'context') {",
+            "    if (Test-Path -LiteralPath \"$dir\\uninstall-$name.reg\") { reg import \"$dir\\uninstall-$name.reg\" *> $null }",
+            "  }",
+            "  # The shared TortoiseOverlays handler goes only if it is still this copy (TortoiseGit may have taken it over).",
+            "  $overlayKey = 'Registry::HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\CLSID\\{C5994560-53D9-4125-87C9-F193FC689CB2}\\InProcServer32'",
+            "  $registered = (Get-ItemProperty -LiteralPath $overlayKey -ErrorAction SilentlyContinue).'(default)'",
+            "  if ((Test-Path -LiteralPath \"$dir\\uninstall-overlays-dll.reg\") -and $registered -like \"$(Split-Path -Path $dir -Parent)\\*\") {",
+            "    reg import \"$dir\\uninstall-overlays-dll.reg\" *> $null",
+            "  }",
+            "  # The Windows 11 menu, if registered with 'TortoiseProc.exe /command:registerwin11contextmenu' from this copy.",
+            "  Get-AppxPackage -Name '*TortoiseSVN*' -ErrorAction SilentlyContinue | Where-Object { $_.InstallLocation -like \"$(Split-Path -Path $dir -Parent)\\*\" } | Remove-AppxPackage -ErrorAction SilentlyContinue",
+            "}"
+        ]
+    },
+    "checkver": {
+        "url": "https://sourceforge.net/projects/tortoisesvn/best_release.json",
+        "regex": "/(?<dir>[\\d.]+)/Application/TortoiseSVN-([\\d.]+)-x64-svn-(?<svn>[\\d.]+)\\.msi"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://downloads.sourceforge.net/project/tortoisesvn/$matchDir/Application/TortoiseSVN-$version-x64-svn-$matchSvn.msi"
+            },
+            "32bit": {
+                "url": "https://downloads.sourceforge.net/project/tortoisesvn/$matchDir/Application/TortoiseSVN-$version-win32-svn-$matchSvn.msi"
+            },
+            "arm64": {
+                "url": "https://downloads.sourceforge.net/project/tortoisesvn/$matchDir/Application/TortoiseSVN-$version-ARM64-svn-$matchSvn.msi"
+            }
+        },
+        "hash": {
+            "url": "https://sourceforge.net/projects/tortoisesvn/files/$matchDir/Application/",
+            "regex": "\"$basename\":\\{[^}]*?\"sha256\":\"$sha256\""
+        }
+    }
+}

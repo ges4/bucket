@@ -706,6 +706,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Zed`](docs/packages/zed.md) | [zed-industries/zed](https://github.com/zed-industries/zed) ([zed.dev](https://zed.dev/), GPL-3.0-or-later) | Fast code editor in Rust with an agent panel; unpacked from the installer, no self-update needed |
 | [`WSL`](docs/packages/wsl.md)[`-pre`](docs/packages/wsl-pre.md) | [microsoft/WSL](https://github.com/microsoft/WSL) (MIT) | Windows Subsystem for Linux from GitHub: stable or pre-release channel; official MSI, global; takes an existing WSL over |
 | [`Git`](docs/packages/git.md) | [git-for-windows/git](https://github.com/git-for-windows/git) (GPL-2.0-only) | Git for Windows (PortableGit): git, Git Bash, Git GUI, Credential Manager |
+| [`TortoiseSVN`](docs/packages/tortoisesvn.md) | [tortoisesvn.net](https://tortoisesvn.net) (GPL-2.0-only) | Subversion client in Explorer's menu, with TortoiseMerge and the svn command line; official MSI unpacked |
 | [`RenderDoc`](docs/packages/renderdoc.md) | [baldurk/renderdoc](https://github.com/baldurk/renderdoc) ([renderdoc.org](https://renderdoc.org), MIT) | Graphics debugger: frame capture for Vulkan, D3D11/12 and OpenGL; Vulkan capture layer registered |
 | [`aria2`](docs/packages/aria2.md) | [aria2/aria2](https://github.com/aria2/aria2) (GPL-2.0-or-later) | Multi-connection downloader; Scoop's download helper |
 
@@ -730,6 +731,7 @@ scoop install gesu/PowerShell     # not with main/pwsh installed
 scoop install gesu/Rustup         # conflicts with main/rustup; needs VS Build Tools for the msvc toolchain
 scoop install gesu/vcpkg          # conflicts with main/vcpkg; Git recommended
 scoop install gesu/Git            # conflicts with main/git
+scoop install gesu/TortoiseSVN    # conflicts with extras/tortoisesvn; -g for overlays
 scoop install gesu/aria2           # conflicts with main/aria2; Scoop then downloads with it
 scoop install gesu/Claude-Code     # conflicts with main/claude-code
 scoop install gesu/Cline
