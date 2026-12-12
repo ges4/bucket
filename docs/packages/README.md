@@ -13,6 +13,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`AspNet-4`](aspnet-4.md)
 - [`AspNet-4.8`](aspnet-4.8.md)
 - [`Bambu-Studio`](bambu-studio.md)
+- [`bareiron`](bareiron.md)
 - [`Borderless-Gaming`](borderless-gaming.md)
 - [`Browsers-All`](browsers-all.md)
 - [`Bulk-Crap-Uninstaller`](bulk-crap-uninstaller.md)

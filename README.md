@@ -128,6 +128,7 @@ Each package has a page with its notes: requirements, what the manifest does dif
 | [`SteelMC`](docs/packages/steelmc.md) | [steelmc.dev](https://steelmc.dev/) ([Steel-Foundation/SteelMC](https://github.com/Steel-Foundation/SteelMC)) | Minecraft server in Rust tracking the latest release, pre-alpha |
 | [`FerrumC`](docs/packages/ferrumc.md) | [ferrumc.com](https://www.ferrumc.com/) ([ferrumc-rs/ferrumc](https://github.com/ferrumc-rs/ferrumc)) | Minecraft 1.21.8 server in Rust, imports vanilla worlds |
 | [`MCHPRS`](docs/packages/mchprs.md) | [MCHPR/MCHPRS](https://github.com/MCHPR/MCHPRS) | Minecraft 1.20.4 creative server for computational redstone |
+| [`bareiron`](docs/packages/bareiron.md) | [p2r3/bareiron](https://github.com/p2r3/bareiron) | Minimal Minecraft 1.21.8 server in C, designed for embedded devices |
 
 ```powershell
 scoop install gesu/NBT-Studio
@@ -139,6 +140,7 @@ scoop install gesu/Pumpkin            # Minecraft server in Rust (Java and Bedro
 scoop install gesu/SteelMC            # Minecraft server in Rust, pre-alpha
 scoop install gesu/FerrumC            # Minecraft 1.21.8 server in Rust
 scoop install gesu/MCHPRS             # Minecraft 1.20.4 redstone server in Rust
+scoop install gesu/bareiron            # Minimal Minecraft 1.21.8 server in C, designed for embedded devices
 ```
 
 #### EVE Online
