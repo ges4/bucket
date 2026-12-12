@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "description": "Alias of BYOND-516: BYOND, the current stable line, under the plain name. Nothing of its own; it only installs gesu/BYOND-516.",
+    "homepage": "https://github.com/ges4/bucket/blob/HEAD/docs/packages/byond.md",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://www.byond.com/TOS"
+    },
+    "notes": [
+        "An alias: the work is done by gesu/BYOND-516, which this package depends on. Its only download is the",
+        "bucket's LICENSE. 'scoop uninstall BYOND' leaves BYOND-516 in place; 'scoop uninstall BYOND-516' removes BYOND.",
+        "Older lines are gesu/BYOND-512 to gesu/BYOND-515, the beta channel gesu/BYOND-Beta (one BYOND package at a time)."
+    ],
+    "url": "https://raw.githubusercontent.com/ges4/bucket/7459aa8a609a302bb7bfbade260a5a944af78d1f/LICENSE",
+    "hash": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "depends": "gesu/BYOND-516"
+}
