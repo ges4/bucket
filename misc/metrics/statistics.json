@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "35bc8335700257d6d75e624536f012bfe6219a8e35d20568cbf6a83f3774051a",
-  "manifests": 356,
-  "applications": 294,
+  "snapshot_sha256": "c1e44b727b19f77a3bdb53a43c97e41d92f239c983d746498e45d3cdf713a12c",
+  "manifests": 357,
+  "applications": 295,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 294,
+  "eligible": 295,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 336,
-      "applications": 274,
+      "manifests": 337,
+      "applications": 275,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -228,6 +228,7 @@
         "Twine-1",
         "Twine-2",
         "UAD-ng",
+        "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "UsbDk",
@@ -398,7 +399,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 99,
+      "declared": 100,
       "unknown": 109,
       "not_declared": 86,
       "declared_names": [
@@ -474,6 +475,7 @@
         "TurboWarp",
         "Tweego",
         "UltraDefrag",
+        "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "UsbDk",
@@ -703,7 +705,7 @@
       ]
     },
     "x64": {
-      "declared": 187,
+      "declared": 188,
       "unknown": 107,
       "not_declared": 0,
       "declared_names": [
@@ -848,6 +850,7 @@
         "Twine-2",
         "UAD-ng",
         "UltraDefrag",
+        "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "UsbDk",
@@ -1008,7 +1011,7 @@
     },
     "arm64": {
       "declared": 111,
-      "unknown": 116,
+      "unknown": 117,
       "not_declared": 67,
       "declared_names": [
         "7zip",
@@ -1218,6 +1221,7 @@
         "SunVox",
         "Total-Registry",
         "Twine-1",
+        "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "VCRedist-7.0",
@@ -1315,7 +1319,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 195,
+    "floss": 196,
     "proprietary": 78,
     "source_available": 0,
     "mixed": 0,
@@ -1475,6 +1479,7 @@
       "Twine-2",
       "UAD-ng",
       "UltraDefrag",
+      "UltraVNC-Repeater",
       "UltraVNC-Server",
       "UltraVNC-Viewer",
       "UsbDk",
@@ -1622,7 +1627,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.3,
+    "floss_percent": 66.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1853,6 +1858,7 @@
       "Twine-2": "GPL-3.0-only",
       "UAD-ng": "GPL-3.0-only",
       "UltraDefrag": "GPL-2.0-or-later",
+      "UltraVNC-Repeater": "GPL-3.0-or-later",
       "UltraVNC-Server": "GPL-3.0-or-later",
       "UltraVNC-Viewer": "GPL-3.0-or-later",
       "UsbDk": "Apache-2.0",
@@ -1920,10 +1926,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 242,
-  "autoupdate": 239,
-  "checkver_percent": 82.3,
-  "autoupdate_percent": 81.3,
+  "checkver": 243,
+  "autoupdate": 240,
+  "checkver_percent": 82.4,
+  "autoupdate_percent": 81.4,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
