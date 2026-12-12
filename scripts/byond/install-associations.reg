@@ -1,0 +1,142 @@
+Windows Registry Editor Version 5.00
+
+; Open BYOND files with this BYOND (Scoop) and handle byond:// links, like upstream's
+; installer does. Own ProgIDs (BYOND.Scoop.<ext>), so a copy from upstream's installer
+; keeps its BYOND.<ext>_file entries.
+
+[HKEY_CURRENT_USER\Software\Classes\.dm]
+@="BYOND.Scoop.dm"
+
+[HKEY_CURRENT_USER\Software\Classes\.dm\OpenWithProgIDs]
+"BYOND.Scoop.dm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dm]
+@="BYOND Code"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dm\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,0"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dm\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dmb]
+@="BYOND.Scoop.dmb"
+
+[HKEY_CURRENT_USER\Software\Classes\.dmb\OpenWithProgIDs]
+"BYOND.Scoop.dmb"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmb]
+@="BYOND Executable"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmb\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,1"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmb\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreamseeker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmb\shell\host]
+@="Host"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmb\shell\host\command]
+@="\"{{app_dir}}\\bin\\dreamdaemon.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dme]
+@="BYOND.Scoop.dme"
+
+[HKEY_CURRENT_USER\Software\Classes\.dme\OpenWithProgIDs]
+"BYOND.Scoop.dme"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dme]
+@="BYOND Environment"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dme\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,2"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dme\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dmf]
+@="BYOND.Scoop.dmf"
+
+[HKEY_CURRENT_USER\Software\Classes\.dmf\OpenWithProgIDs]
+"BYOND.Scoop.dmf"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmf]
+@="BYOND Interface"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmf\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,3"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmf\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dmi]
+@="BYOND.Scoop.dmi"
+
+[HKEY_CURRENT_USER\Software\Classes\.dmi\OpenWithProgIDs]
+"BYOND.Scoop.dmi"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmi]
+@="BYOND Icon"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmi\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,4"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmi\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dmm]
+@="BYOND.Scoop.dmm"
+
+[HKEY_CURRENT_USER\Software\Classes\.dmm\OpenWithProgIDs]
+"BYOND.Scoop.dmm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmm]
+@="BYOND Map"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmm\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,5"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dmm\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dms]
+@="BYOND.Scoop.dms"
+
+[HKEY_CURRENT_USER\Software\Classes\.dms\OpenWithProgIDs]
+"BYOND.Scoop.dms"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dms]
+@="BYOND Script"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dms\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,6"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.dms\shell\open\command]
+@="\"{{app_dir}}\\bin\\dreammaker.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.byond]
+@="BYOND.Scoop.byond"
+
+[HKEY_CURRENT_USER\Software\Classes\.byond\OpenWithProgIDs]
+"BYOND.Scoop.byond"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.byond]
+@="BYOND Download"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.byond\DefaultIcon]
+@="{{app_dir}}\\bin\\byondwin.dll,1"
+
+[HKEY_CURRENT_USER\Software\Classes\BYOND.Scoop.byond\shell\open\command]
+@="\"{{app_dir}}\\bin\\byond.exe\" \"%1\""
+
+; byond:// links from the website and the pager.
+[HKEY_CURRENT_USER\Software\Classes\byond]
+@="URL:BYOND protocol"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\byond\DefaultIcon]
+@="{{app_dir}}\\bin\\byond.exe"
+
+[HKEY_CURRENT_USER\Software\Classes\byond\shell\open\command]
+@="\"{{app_dir}}\\bin\\byond.exe\" \"%1\""

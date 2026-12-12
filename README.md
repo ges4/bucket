@@ -24,6 +24,7 @@ Breaking changes (renamed or removed packages and what to do about them) are lis
   - [Games](#games)
     - [Minecraft](#minecraft)
     - [EVE Online](#eve-online)
+    - [BYOND](#byond)
     - [Other games](#other-games)
     - [Mods and tools](#mods-and-tools)
   - [Apple tools](#apple-tools)
@@ -159,6 +160,16 @@ scoop install gesu/bareiron            # Minimal Minecraft 1.21.8 server in C, d
 scoop install gesu/jEveAssets   # needs Java 8+, suggests java/temurin-jre
 scoop install gesu/EVEMon
 scoop install gesu/EVE-IPH
+```
+
+#### BYOND
+
+| Package | Upstream | About |
+|---|---|---|
+| [`BYOND-516`](docs/packages/byond-516.md) | [byond.com](https://www.byond.com/download/) (BYOND Software, freeware) | BYOND 516, the platform of Space Station 13: pager, Dream Seeker client, Dream Daemon server, Dream Maker compiler; user folder in persist, one BYOND package at a time |
+
+```powershell
+scoop install gesu/BYOND-516     # one BYOND package at a time
 ```
 
 #### Other games

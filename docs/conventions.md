@@ -20,6 +20,8 @@ Non-portable packages (`NetTime`, `TinyWall`, `Radmin-VPN`, `Samsung-Magician`, 
 
 `Android-CLI` stops a fresh install while Google's own copy is installed (by `install.cmd`, `install_admin.cmd` or winget): both answer `android`. `GESU_ALLOW_EXISTING` lets both be installed; the one first on the `PATH` wins.
 
+The BYOND packages (`BYOND-512` to `BYOND-516`, `BYOND-Beta`) are portable too, but stop if BYOND from upstream's installer is installed (an uninstall entry named `BYOND`): both copies would answer `byond://` links and share one user folder. `GESU_ALLOW_EXISTING` keeps both copies; Scoop does not take the other one over. They also install one at a time among themselves, since every BYOND version reads the same `userpath` ([BYOND-516](packages/byond-516.md#one-byond-at-a-time)).
+
 `Deno`, `FFmpeg-yt-dlp`, `yt-dlp` and `yt-dlp-nightly` are portable command-line tools that register nothing, so a copy installed without Scoop (pip, winget, an install script, an unpacked zip) found on the `PATH` only gets a warning: both work, and the one first on the `PATH` answers. A fresh install stops only while another Scoop app owns a shim of the same name, since Scoop overwrites the shim with the app installed last and uninstalling either one deletes it. [`scripts/common/Find-CommandConflict.ps1`](../scripts/common/Find-CommandConflict.ps1) does both checks.
 
 ## Firewalls
