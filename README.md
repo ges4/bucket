@@ -170,6 +170,7 @@ scoop install gesu/EVE-IPH
 | [`BYOND-Beta`](docs/packages/byond-beta.md) | [byond.com](https://www.byond.com/download/) (BYOND Software, freeware) | BYOND's newest build: the beta while there is one, the stable release otherwise |
 | [`BYOND-515`](docs/packages/byond-515.md) | [byond.com](https://www.byond.com/download/build/515/) (BYOND Software, freeware) | BYOND 515.1647, the last build of the 515 line |
 | [`BYOND-514`](docs/packages/byond-514.md) | [byond.com](https://www.byond.com/download/build/514/) (BYOND Software, freeware) | BYOND 514.1589, the last build of the 514 line; Visual C++ 2013 DLLs included |
+| [`BYOND-513`](docs/packages/byond-513.md) | [byond.com](https://www.byond.com/download/build/513/) (BYOND Software, freeware) | BYOND 513.1542, the last build of the 513 line; Visual C++ 2013 DLLs included |
 
 ```powershell
 scoop install gesu/BYOND         # alias of BYOND-516; conflicts with lucy/byond
