@@ -1,0 +1,28 @@
+Windows Registry Editor Version 5.00
+
+; Undo install-associations.reg. Drops the extensions' defaults and this
+; package's ProgIDs; the extension keys may hold other apps' data and stay.
+
+[HKEY_CURRENT_USER\Software\Classes\.pas]
+@=-
+
+[HKEY_CURRENT_USER\Software\Classes\.pas\OpenWithProgIDs]
+"PascalABCNET.Scoop.pas"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas]
+
+[HKEY_CURRENT_USER\Software\Classes\.pys]
+@=-
+
+[HKEY_CURRENT_USER\Software\Classes\.pys\OpenWithProgIDs]
+"PascalABCNET.Scoop.pys"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys]
+
+[HKEY_CURRENT_USER\Software\Classes\.pabcproj]
+@=-
+
+[HKEY_CURRENT_USER\Software\Classes\.pabcproj\OpenWithProgIDs]
+"PascalABCNET.Scoop.pabcproj"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pabcproj]

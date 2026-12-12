@@ -1,0 +1,62 @@
+Windows Registry Editor Version 5.00
+
+; Open .pas, .pys and .pabcproj files with PascalABC.NET (Scoop) and add a
+; Compile entry for programs, like upstream's installer does. Own ProgIDs, so
+; a copy from upstream's installer is not touched.
+
+[HKEY_CURRENT_USER\Software\Classes\.pas]
+@="PascalABCNET.Scoop.pas"
+
+[HKEY_CURRENT_USER\Software\Classes\.pas\OpenWithProgIDs]
+"PascalABCNET.Scoop.pas"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas]
+@="Pascal program"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas\DefaultIcon]
+@="{{app_dir}}\\Ico\\pas.ico"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas\shell\open\command]
+@="\"{{app_dir}}\\PascalABCNET.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas\shell\compile]
+@="Compile"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pas\shell\compile\command]
+@="\"{{app_dir}}\\pabcnetc.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pys]
+@="PascalABCNET.Scoop.pys"
+
+[HKEY_CURRENT_USER\Software\Classes\.pys\OpenWithProgIDs]
+"PascalABCNET.Scoop.pys"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys]
+@="SPython program"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys\DefaultIcon]
+@="{{app_dir}}\\Ico\\pas.ico"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys\shell\open\command]
+@="\"{{app_dir}}\\PascalABCNET.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys\shell\compile]
+@="Compile"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pys\shell\compile\command]
+@="\"{{app_dir}}\\pabcnetc.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pabcproj]
+@="PascalABCNET.Scoop.pabcproj"
+
+[HKEY_CURRENT_USER\Software\Classes\.pabcproj\OpenWithProgIDs]
+"PascalABCNET.Scoop.pabcproj"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pabcproj]
+@="PascalABC.NET project"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pabcproj\DefaultIcon]
+@="{{app_dir}}\\Ico\\pabcproj.ico"
+
+[HKEY_CURRENT_USER\Software\Classes\PascalABCNET.Scoop.pabcproj\shell\open\command]
+@="\"{{app_dir}}\\PascalABCNET.exe\" \"%1\""

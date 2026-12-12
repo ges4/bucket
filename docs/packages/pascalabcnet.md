@@ -11,7 +11,17 @@ PascalABC.NET, a Pascal dialect for .NET (classic Pascal and most of Delphi, plu
 
 **Portable.** The download is upstream's NSIS setup; Scoop unpacks it, so the setup never runs and needs no admin rights. What the setup does and this package does not:
 
-- `.pas`, `.pabcproj`, `.pys` and `.pl0` files are not associated with PascalABC.NET: open them from the IDE.
+- `.pas`, `.pys` and `.pabcproj` files are not associated with PascalABC.NET by default. To open them with it (and get *Compile* in the menu of `.pas` and `.pys`, as the setup adds), import the `.reg` file that the install writes from [`scripts/pascalabcnet`](../../scripts/pascalabcnet), pointed at `current` so it survives updates:
+
+  ```cmd
+  reg import "%USERPROFILE%\scoop\apps\PascalABCNET\current\install-associations.reg"
+  ```
+
+  ```powershell
+  reg import "$env:USERPROFILE\scoop\apps\PascalABCNET\current\install-associations.reg"
+  ```
+
+  It uses its own ProgIDs (`PascalABCNET.Scoop.*`) under `HKCU` (`HKLM` for `-g`), so a copy from upstream's installer keeps its own; whichever was set last opens the files. `scoop uninstall` imports `uninstall-associations.reg` and removes them. `.pl0` is left out: this build has no PL/0 parser.
 - `PABCRtl.dll` and the other libraries in `Lib` (HelixToolkit, NUnit, InteractiveDataDisplay) are not put into the GAC. The compiler finds them in `Lib`; a compiled program that references them gets a copy next to its exe. This is the point to check on Windows (see below).
 - Nothing is precompiled with ngen, so the IDE and the compiler start more slowly the first time.
 - The Russian IntelliSense files for the .NET Framework that the setup writes into `%WINDIR%\Microsoft.NET` are dropped, as is the setup's copy of `gacutil`.

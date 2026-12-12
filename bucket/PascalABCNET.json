@@ -11,8 +11,14 @@
         "  cmd:        %USERPROFILE%\\scoop\\persist\\PascalABCNET\\PABCWork.NET",
         "  PowerShell: $env:USERPROFILE\\scoop\\persist\\PascalABCNET\\PABCWork.NET",
         "The samples there are refreshed on every install and update: edit copies of them, not the originals.",
-        "Not done (upstream's installer does these): .pas files are not associated, PABCRtl and other libraries are not",
-        "put into the GAC, nothing is precompiled with ngen (the first start is slower)."
+        "Not done (upstream's installer does these): libraries in Lib are not put into the GAC and nothing is",
+        "precompiled with ngen (the first start is slower). .pas, .pys and .pabcproj files are not associated by",
+        "default; to open them with this PascalABC.NET (and get 'Compile' in their menu), execute:",
+        "In cmd:",
+        "  reg import \"%USERPROFILE%\\scoop\\apps\\PascalABCNET\\current\\install-associations.reg\"",
+        "In PowerShell:",
+        "  reg import \"$env:USERPROFILE\\scoop\\apps\\PascalABCNET\\current\\install-associations.reg\"",
+        "'scoop uninstall PascalABCNET' removes them again."
     ],
     "url": "https://pascalabc.net/downloads/PascalABCNETSetup.exe#/dl.7z",
     "hash": "9becad62ba95656f416f91be5e2a985df89a11434eeb95171f6c7526cd3d8eb2",
@@ -37,7 +43,20 @@
     ],
     "post_install": [
         "# Refresh upstream's samples in the working folder; the user's own files are left alone.",
-        "Copy-Item -LiteralPath \"$dir\\Samples\" -Destination \"$persist_dir\\PABCWork.NET\" -Recurse -Force"
+        "Copy-Item -LiteralPath \"$dir\\Samples\" -Destination \"$persist_dir\\PABCWork.NET\" -Recurse -Force",
+        "# Registry templates for the optional file associations (scripts/pascalabcnet), pointed at",
+        "# 'current' so they survive 'scoop update' and 'scoop cleanup'.",
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\pascalabcnet'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) {",
+        "    warn \"Registry templates not found in '$($templates -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')', the file associations are unavailable.\"",
+        "    return",
+        "}",
+        "$appDir = (Join-Path (Split-Path $dir) 'current') -replace '\\\\', '\\\\'",
+        "Get-ChildItem -LiteralPath $templates -Filter '*.reg' -File | ForEach-Object {",
+        "    $content = Get-Content -LiteralPath $_.FullName -Encoding utf8",
+        "    if ($global) { $content = $content -replace 'HKEY_CURRENT_USER', 'HKEY_LOCAL_MACHINE' }",
+        "    $content -replace '\\{\\{app_dir\\}\\}', $appDir | Set-Content -LiteralPath \"$dir\\$($_.Name)\" -Encoding unicode",
+        "}"
     ],
     "pre_uninstall": [
         "# 'scoop update' and 'scoop uninstall' stop here, before anything is removed, if the IDE or a program",
@@ -47,6 +66,13 @@
         "$busy = @(& $busyCheck -ProcessName 'PascalABCNET', 'pabcnetc', 'pabcnetcclear')",
         "if ($busy) { error \"PascalABC.NET is running. Close it and try again:`n  $($busy -join \"`n  \")\"; break }"
     ],
+    "uninstaller": {
+        "script": [
+            "# Only on 'scoop uninstall', not on update: drop the associations if they were imported.",
+            "if ($cmd -ne 'uninstall') { return }",
+            "if (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\") { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
+        ]
+    },
     "bin": [
         "pabcnetc.exe",
         "pabcnetcclear.exe"
