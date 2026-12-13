@@ -37,9 +37,7 @@
         "if (!(Test-Path -LiteralPath \"$dir\\artcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
         "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name 'artcraft' -ErrorAction SilentlyContinue) { error 'Close ArtCraft before updating or uninstalling.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name 'artcraft' -ErrorAction SilentlyContinue) { error 'Close ArtCraft before updating or uninstalling.'; break }",
     "shortcuts": [
         [
             "artcraft.exe",
