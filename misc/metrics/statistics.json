@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "037055f6935958535be59977d8b44bdfec6b3ed3ffe960cdf71b2e1c1769de11",
+  "snapshot_sha256": "0104c508c9049d2b4f3c0e00ead2a826e425e79bdcd211773672e8b987441f73",
   "manifests": 389,
   "applications": 324,
   "aliases": 65,
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 369,
-      "applications": 304,
+      "manifests": 368,
+      "applications": 303,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -114,7 +114,6 @@
         "IIS",
         "ILSpy",
         "ILSpyCmd",
-        "Impactor",
         "KML",
         "KSP-Retooled-Launcher",
         "KeePass",
@@ -388,7 +387,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.8
+      "application_percent": 93.5
     },
     "daily": {
       "manifests": 16,
@@ -416,17 +415,18 @@
       "application_percent": 4.9
     },
     "eol": {
-      "manifests": 4,
-      "applications": 4,
+      "manifests": 5,
+      "applications": 5,
       "aliases": 0,
       "application_names": [
+        "Impactor",
         "KSP-Mod-Admin",
         "NetFx-4",
         "Regshot",
         "XiaoMiTool-V2"
       ],
       "alias_names": [],
-      "application_percent": 1.2
+      "application_percent": 1.5
     }
   },
   "architectures": {
