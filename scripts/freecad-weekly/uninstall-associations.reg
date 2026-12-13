@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.FCStd\OpenWithProgIDs]
+"FreeCAD-Weekly.Scoop.FCStd"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\${prog}]

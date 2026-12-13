@@ -4,6 +4,7 @@
 
 | File | Size | Notes |
 |---|---|---|
+| [`freecad-weekly-192.png`](../icons/freecad-weekly-192.png) | 192×192 | Upstream [freecad.svg](https://github.com/FreeCAD/FreeCAD/blob/26.3/src/Gui/Icons/freecad.svg), rendered at 192×192; no separate icon license identified. |
 | [`freecad-192.png`](../icons/freecad-192.png) | 192×192 | Upstream [freecad.svg](https://github.com/FreeCAD/FreeCAD/blob/26.3/src/Gui/Icons/freecad.svg), rendered at 192×192; no separate icon license identified. |
 | [`rtlsdr-scanner-192.png`](../icons/rtlsdr-scanner-192.png) | 192×192 | Upstream `res/icon.png` (96×96 RGBA) extracted from the official [1.3.0 standalone executable](https://github.com/EarToEarOak/RTLSDR-Scanner/releases/download/v1.3.0/rtlsdr_scan-windows-64bit.exe), scaled with Lanczos. Part of the GPLv3 project; no separate icon licence confirmed. |
 | [`americas-launcher-192.png`](../icons/americas-launcher-192.png) | 192×192 | Upstream [logo.png](https://github.com/isaac-btw/AmericasLauncher/blob/v3.0.6/src/AmericasLauncher/assets/logo.png), scaled proportionally with Lanczos and centered on a transparent square. Upstream declares GPL-3.0-only for the project; no separate logo license was found. |

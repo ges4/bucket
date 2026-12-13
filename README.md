@@ -737,9 +737,11 @@ scoop install gesu/RTLSDR-Scanner
 | Package | Upstream | About |
 |---|---|---|
 | [`FreeCAD`](docs/packages/freecad.md) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric 3D CAD modeler; portable |
+| [`FreeCAD-Weekly`](docs/packages/freecad-weekly.md) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric 3D CAD modeler; portable weekly builds |
 
 ```powershell
 scoop install gesu/FreeCAD          # conflicts with extras/freecad
+scoop install gesu/FreeCAD-Weekly   # conflicts with versions/freecad-weekly
 ```
 
 ### 3D printing

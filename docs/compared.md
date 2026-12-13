@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`FreeCAD-Weekly`](packages/freecad-weekly.md) | `versions/freecad-weekly` | Experimental ARM64 build; isolated profile through launchers; optional .FCStd associations; separate CLI shim; GitHub digest rather than missing checksum sidecar | Direct executable shim without a launcher |
 | [`FreeCAD`](packages/freecad.md) | `extras/freecad` | Experimental ARM64 build; isolated profile through launchers; optional .FCStd associations | Direct executable shim without a launcher |
 | [`7zip`](packages/7zip.md) | `main/7zip` | Same files and hashes. ARM64: `7zr.exe` downloaded with the package and hash-checked, instead of fetched at install time; `.reg` templates in this bucket; checks for other `7z` | |
 | [`Android-CLI`](packages/android-cli.md) | `main/android-cli` | Same `android-cli.exe`. Changes no environment variable, so the CLI shares the SDK and `.android` folder with Android Studio and [`platform-tools`](packages/platform-tools.md); micro-launcher shortcut; stops while Google's own copy is installed | Sets `ANDROID_HOME` and `ANDROID_USER_HOME` into its persist folder for the whole account, so the SDK and user data stay inside Scoop |
