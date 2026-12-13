@@ -1,0 +1,96 @@
+{
+    "version": "0.21.0",
+    "description": "Word processor with DOCX support.",
+    "homepage": "https://github.com/storytold/wordcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/wordcraft/blob/v0.21.0/LICENSE-MIT"
+    },
+    "notes": [
+        "Use Scoop for updates.",
+        "Numbered releases may still be early development builds.",
+        "Upstream documents settings or logs in %APPDATA%\\WordCraft. Data outside the Scoop install is not covered by persist.",
+        "Optional Open with entries do not change defaults.",
+        "cmd: reg import \"%USERPROFILE%\\scoop\\apps\\WordCraft\\current\\install-associations.reg\"",
+        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\WordCraft\\current\\install-associations.reg\"",
+        "For global installations import the matching file as administrator from %ProgramData%\\scoop\\apps\\WordCraft\\current.",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-x64-portable.zip",
+            "hash": "84a967c288c661a6ed08575501e33608cc975da788725a1a3fce170a714b66e0",
+            "extract_dir": "wordcraft-0.21.0-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-windows-arm64-portable.zip",
+            "hash": "e1266bb4ba3bc5060a4b6549864ecbd7f756ee950c4ff51b5bc042d8daa26ff7",
+            "extract_dir": "wordcraft-0.21.0-windows-arm64-portable"
+        }
+    },
+    "pre_install": [
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^WordCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing WordCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'WordCraft') 'wordcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\wordcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "$conflictHelper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "if (!(Test-Path -LiteralPath $conflictHelper)) { error 'The bucket command-conflict helper is missing. Update the bucket and retry.'; break }",
+        "$conflicts = @(& $conflictHelper -App $app -Command 'wordcraft-cli' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
+        "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }"
+    ],
+    "post_install": [
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\wordcraft'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) { warn 'Registry templates not found; optional file associations are unavailable.'; return }",
+        "$appDir = (Join-Path (Split-Path $dir) 'current').Replace('\\', '\\\\')",
+        "foreach ($file in 'install-associations.reg', 'uninstall-associations.reg') {",
+        "    $content = Get-Content -LiteralPath (Join-Path $templates $file) -Raw -Encoding utf8",
+        "    if ($global) { $content = $content.Replace('HKEY_CURRENT_USER', 'HKEY_LOCAL_MACHINE') }",
+        "    $content.Replace('{{app_dir}}', $appDir) | Set-Content -LiteralPath (Join-Path $dir $file) -Encoding unicode",
+        "}"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name @('wordcraft', 'wordcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "if (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\") { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
+        ]
+    },
+    "bin": "wordcraft-cli.exe",
+    "shortcuts": [
+        [
+            "wordcraft.exe",
+            "WordCraft"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/storytold/wordcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/wordcraft/releases/download/v$version/wordcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "wordcraft-$version-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/storytold/wordcraft/releases/download/v$version/wordcraft-$version-windows-arm64-portable.zip",
+                "extract_dir": "wordcraft-$version-windows-arm64-portable"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

@@ -572,6 +572,7 @@ scoop install gesu/YubiKey-Manager   # ykman; FIDO commands need an elevated con
 | [`PdfCraft`](docs/packages/pdfcraft.md) | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | PDF reader and editor; portable x64 and ARM64, settings in persist |
 | [`DeckCraft`](docs/packages/deckcraft.md) | [storytold/deckcraft](https://github.com/storytold/deckcraft) | Presentation and slide designer; x64 and ARM64 archives, settings in AppData |
 | [`GridCraft`](docs/packages/gridcraft.md) | [storytold/gridcraft](https://github.com/storytold/gridcraft) | Spreadsheet editor; x64 and ARM64 archives, settings in AppData |
+| [`WordCraft`](docs/packages/wordcraft.md) | [storytold/wordcraft](https://github.com/storytold/wordcraft) | Word processor with DOCX support; x64 and ARM64 archives, settings in AppData |
 
 ```powershell
 scoop install gesu/SumatraPDF   # conflicts with extras/sumatrapdf; optional file associations
@@ -585,6 +586,7 @@ scoop install gesu/DesignCraft # conflicts with extras/designcraft
 scoop install gesu/PdfCraft # conflicts with extras/pdfcraft
 scoop install gesu/DeckCraft # conflicts with extras/deckcraft
 scoop install gesu/GridCraft # conflicts with extras/gridcraft
+scoop install gesu/WordCraft # conflicts with extras/wordcraft
 ```
 
 ### Media

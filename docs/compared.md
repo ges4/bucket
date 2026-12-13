@@ -155,6 +155,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`Craft-Anything`](packages/craft-anything.md) | `extras/craft-anything` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence | Global installation without per-user guard |
 | [`DeckCraft`](packages/deckcraft.md) | `extras/deckcraft` | Standalone, running-process and CLI conflict checks; optional Open with entries; tagged license/profile evidence | Direct install without standalone checks |
 | [`GridCraft`](packages/gridcraft.md) | `extras/gridcraft` | Standalone, running-process and CLI conflict checks; optional Open with entries; tagged license/profile evidence | Direct install without standalone checks |
+| [`WordCraft`](packages/wordcraft.md) | `extras/wordcraft` | Standalone, running-process and CLI conflict checks; optional Open with entries; tagged license/profile evidence | Direct install without standalone checks |
 
 Packages with no counterpart in these buckets: every package here not in the table above.
 

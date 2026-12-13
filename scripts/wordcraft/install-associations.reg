@@ -1,0 +1,123 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.docx\OpenWithProgIDs]
+"WordCraft.Scoop.docx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docx]
+@="WordCraft (Scoop) DOCX file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docx\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docx\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.docm\OpenWithProgIDs]
+"WordCraft.Scoop.docm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docm]
+@="WordCraft (Scoop) DOCM file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docm\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.docm\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dotx\OpenWithProgIDs]
+"WordCraft.Scoop.dotx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotx]
+@="WordCraft (Scoop) DOTX file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotx\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotx\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dotm\OpenWithProgIDs]
+"WordCraft.Scoop.dotm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotm]
+@="WordCraft (Scoop) DOTM file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotm\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dotm\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.doc\OpenWithProgIDs]
+"WordCraft.Scoop.doc"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.doc]
+@="WordCraft (Scoop) DOC file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.doc\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.doc\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dot\OpenWithProgIDs]
+"WordCraft.Scoop.dot"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dot]
+@="WordCraft (Scoop) DOT file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dot\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.dot\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.rtf\OpenWithProgIDs]
+"WordCraft.Scoop.rtf"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.rtf]
+@="WordCraft (Scoop) RTF file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.rtf\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.rtf\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.odt\OpenWithProgIDs]
+"WordCraft.Scoop.odt"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.odt]
+@="WordCraft (Scoop) ODT file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.odt\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.odt\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.md\OpenWithProgIDs]
+"WordCraft.Scoop.md"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.md]
+@="WordCraft (Scoop) MD file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.md\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.md\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.txt\OpenWithProgIDs]
+"WordCraft.Scoop.txt"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.txt]
+@="WordCraft (Scoop) TXT file"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.txt\DefaultIcon]
+@="\"{{app_dir}}\\wordcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\WordCraft.Scoop.txt\shell\open\command]
+@="\"{{app_dir}}\\wordcraft.exe\" \"%1\""
