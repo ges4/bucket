@@ -32,9 +32,7 @@
         "  }",
         "}"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name 'claude-code-usage-monitor' -ErrorAction SilentlyContinue) { error \"Close all Claude Code Usage Monitor windows and tray instances before continuing. On a failed fresh install, run 'scoop uninstall $app' or install again to clean up.\"; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name 'claude-code-usage-monitor' -ErrorAction SilentlyContinue) { error \"Close all Claude Code Usage Monitor windows and tray instances before continuing. On a failed fresh install, run 'scoop uninstall $app' or install again to clean up.\"; break }",
     "bin": "claude-code-usage-monitor.exe",
     "shortcuts": [
         [
