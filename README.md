@@ -734,6 +734,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`STM32CubeIDE`](docs/packages/stm32cubeide.md) | [st.com](https://www.st.com/en/development-tools/stm32cubeide.html) (STMicroelectronics, free, myST login to download) | Eclipse-based IDE for STM32 microcontrollers; installs from the zip you download yourself |
 | [`Scratch`](docs/packages/scratch.md) | [scratch.mit.edu](https://scratch.mit.edu/download) (Scratch Foundation, AGPL-3.0) | Scratch 3 offline editor, the official desktop app; portable |
 | [`TurboWarp`](docs/packages/turbowarp.md) | [TurboWarp/desktop](https://github.com/TurboWarp/desktop) (GPL-3.0) | Faster Scratch 3 editor with dark theme, addons and custom extensions; portable |
+| [`Codecraft-Lite`](docs/packages/codecraft-lite.md) | [Seeed-Studio/CodeCraft](https://github.com/Seeed-Studio/CodeCraft) (Apache-2.0) | Scratch 3-based programming editor for educational microcontrollers; portable x64 |
 | [`Otto-Blockly`](docs/packages/otto-blockly.md) | [OttoDIY/blockly](https://github.com/OttoDIY/blockly) (GPL-2.0) | Block-based Arduino and MicroPython IDE for Otto DIY robots, with its own Arduino CLI; portable |
 | [`Enjoy-Block`](docs/packages/enjoy-block.md) | [enjoy-robotics.ru](https://enjoy-robotics.ru/download) (Enjoy Robotics, a rebrand of [OttoDIY/blockly](https://github.com/OttoDIY/blockly), GPL-2.0) | Block-based Arduino and MicroPython IDE for Enjoy Robotics kits, with its own Arduino CLI; from Yandex Disk |
 | [`libusb`](docs/packages/libusb.md) | [libusb.info](https://libusb.info) ([libusb/libusb](https://github.com/libusb/libusb), LGPL-2.1-or-later) | USB access library (header, DLL, libraries for Visual Studio and MinGW) with its tools listdevs, testlibusb, xusb, hotplugtest and fxload |
@@ -776,6 +777,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 scoop install gesu/STM32CubeIDE   # download STM32CubeIDE-Win from st.com into Downloads first
 scoop install gesu/Scratch       # conflicts with extras/scratch
 scoop install gesu/TurboWarp
+scoop install gesu/Codecraft-Lite   # not with -g
 scoop install gesu/Otto-Blockly   # not with -g
 scoop install gesu/Enjoy-Block    # about 700 MB from Yandex Disk; not with -g
 scoop install gesu/libusb
