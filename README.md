@@ -667,6 +667,7 @@ scoop install gesu/MaterialCraft # conflicts with extras/materialcraft
 | [`Character-Map-UWP`](docs/packages/character-map-uwp.md) | [character-map-uwp/Character-Map-UWP](https://github.com/character-map-uwp/Character-Map-UWP) (MIT), [Microsoft Store](https://apps.microsoft.com/detail/9wzdncrdxf41) | Modern character map and font viewer; Store app, per user |
 | [`Windows-Calculator`](docs/packages/windows-calculator.md) | [microsoft/calculator](https://github.com/microsoft/calculator) (MIT), Microsoft Store | Windows' own Calculator, put back from the Store's delivery service with its frameworks; per user |
 | [`Windows-Character-Map`](docs/packages/windows-character-map.md) | part of Windows (Microsoft) | Scoop Apps shortcut to the built-in Character Map (`charmap.exe`) |
+| [`ArtCraft-Launcher`](docs/packages/artcraft-launcher.md) | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | Launcher and application manager for the Craft App Suite; x64 and ARM64 archives, settings in persist |
 
 ```powershell
 scoop install gesu/ShareX   # conflicts with extras/sharex; per user only
@@ -692,6 +693,7 @@ scoop install gesu/BabelMap            # conflicts with extras/babelmap
 scoop install gesu/Character-Map-UWP    # Store app, per user
 scoop install gesu/Windows-Character-Map # shortcut to the built-in charmap.exe
 scoop install gesu/Windows-Calculator   # Store app, per user
+scoop install gesu/ArtCraft-Launcher # conflicts with extras/artcraft-launcher
 ```
 
 ### OS maintenance
