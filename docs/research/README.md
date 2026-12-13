@@ -12,4 +12,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`americas-launcher/`](americas-launcher/README.md): archive integrity, VirusTotal reports, the certificate-store Sigma event and the scope of the launcher review.
 
+- [`aegis-claude/`](aegis-claude/README.md): tagged-source security review, network destinations, destructive reset and incomplete rollback, Scoop conflicts and outstanding validation.
+
 [Back to the main README](../../README.md)
