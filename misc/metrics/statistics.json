@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "eddd3bad0eb1cb7ee87fe29a4b330f57a25e25f6ea39785e761dc0d5647f5217",
-  "manifests": 411,
-  "applications": 346,
+  "snapshot_sha256": "03eb64013ef2ae60c786a04bfc4bdfed640f6234ed2781221c017437e95250bb",
+  "manifests": 413,
+  "applications": 348,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 346,
+  "eligible": 348,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 387,
-      "applications": 322,
+      "manifests": 389,
+      "applications": 324,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -35,6 +35,7 @@
         "Bambu-Studio",
         "Borderless-Gaming",
         "Bun",
+        "CADCraft",
         "CKAN",
         "CKAN-NetFx",
         "Character-Map-UWP",
@@ -50,6 +51,7 @@
         "Codex",
         "Codex-Desktop",
         "CopyQ",
+        "Craft-Anything",
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
@@ -455,7 +457,7 @@
     "x86": {
       "declared": 112,
       "unknown": 121,
-      "not_declared": 113,
+      "not_declared": 115,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -701,6 +703,7 @@
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
+        "CADCraft",
         "CKAN",
         "Claude-Code",
         "Claude-Code-Usage-Monitor",
@@ -709,6 +712,7 @@
         "Codecraft-Lite",
         "Codex",
         "CopyQ",
+        "Craft-Anything",
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
@@ -810,7 +814,7 @@
       ]
     },
     "x64": {
-      "declared": 227,
+      "declared": 229,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -822,6 +826,7 @@
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
+        "CADCraft",
         "CKAN",
         "Claude-Code",
         "Claude-Code-Usage-Monitor",
@@ -830,6 +835,7 @@
         "Codecraft-Lite",
         "Codex",
         "CopyQ",
+        "Craft-Anything",
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
@@ -1166,7 +1172,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 131,
+      "declared": 133,
       "unknown": 129,
       "not_declared": 86,
       "declared_names": [
@@ -1174,10 +1180,12 @@
         "AniCraft",
         "Bulk-Crap-Uninstaller",
         "Bun",
+        "CADCraft",
         "Claude-Code",
         "Claude-Desktop",
         "Cline",
         "Codex",
+        "Craft-Anything",
         "Cursor",
         "Deno",
         "DesignCraft",
@@ -1526,7 +1534,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 231,
+    "floss": 233,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1541,6 +1549,7 @@
       "Borderless-Gaming",
       "Bulk-Crap-Uninstaller",
       "Bun",
+      "CADCraft",
       "CKAN",
       "CKAN-NetFx",
       "Character-Map-UWP",
@@ -1553,6 +1562,7 @@
       "Codecraft-Lite",
       "Codex",
       "CopyQ",
+      "Craft-Anything",
       "Cromite",
       "Cygwin-Runtime",
       "Deno",
@@ -1885,7 +1895,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.8,
+    "floss_percent": 67.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1908,6 +1918,7 @@
       "Borderless-Gaming": "GPL-2.0-only",
       "Bulk-Crap-Uninstaller": "Apache-2.0",
       "Bun": "MIT",
+      "CADCraft": "MIT OR Apache-2.0",
       "CKAN": "MIT",
       "CKAN-NetFx": "MIT",
       "Character-Map-UWP": "MIT",
@@ -1923,6 +1934,7 @@
       "Codex": "Apache-2.0",
       "Codex-Desktop": "Proprietary",
       "CopyQ": "GPL-3.0-or-later",
+      "Craft-Anything": "MIT OR Apache-2.0",
       "Cromite": "GPL-3.0-only",
       "Cursor": "Proprietary",
       "Cygwin-Runtime": "LGPL-3.0-or-later",
@@ -2235,10 +2247,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 288,
-  "autoupdate": 285,
-  "checkver_percent": 83.2,
-  "autoupdate_percent": 82.4,
+  "checkver": 290,
+  "autoupdate": 287,
+  "checkver_percent": 83.3,
+  "autoupdate_percent": 82.5,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
