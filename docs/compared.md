@@ -150,6 +150,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`FilmCraft`](packages/filmcraft.md) | `extras/filmcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence | Global installation without per-user guard |
 | [`DesignCraft`](packages/designcraft.md) | `extras/designcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence; optional Open with entries | Global installation without per-user guard |
 | [`PdfCraft`](packages/pdfcraft.md) | `extras/pdfcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence; optional Open with entries | Global installation without per-user guard |
+| [`FigCraft`](packages/figcraft.md) | `extras/figcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence; optional Open with entries | Global installation without per-user guard |
 
 Packages with no counterpart in these buckets: every package here not in the table above.
 

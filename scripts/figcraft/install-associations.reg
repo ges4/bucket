@@ -1,0 +1,99 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.figcraft\OpenWithProgIDs]
+"FigCraft.Scoop.figcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.figcraft]
+@="FigCraft (Scoop) FIGCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.figcraft\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.figcraft\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.svg\OpenWithProgIDs]
+"FigCraft.Scoop.svg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.svg]
+@="FigCraft (Scoop) SVG file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.svg\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.svg\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.png\OpenWithProgIDs]
+"FigCraft.Scoop.png"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.png]
+@="FigCraft (Scoop) PNG file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.png\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.png\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.jpg\OpenWithProgIDs]
+"FigCraft.Scoop.jpg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpg]
+@="FigCraft (Scoop) JPG file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpg\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpg\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.jpeg\OpenWithProgIDs]
+"FigCraft.Scoop.jpeg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpeg]
+@="FigCraft (Scoop) JPEG file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpeg\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jpeg\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.sketch\OpenWithProgIDs]
+"FigCraft.Scoop.sketch"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.sketch]
+@="FigCraft (Scoop) SKETCH file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.sketch\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.sketch\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.fig\OpenWithProgIDs]
+"FigCraft.Scoop.fig"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.fig]
+@="FigCraft (Scoop) FIG file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.fig\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.fig\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.jam\OpenWithProgIDs]
+"FigCraft.Scoop.jam"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jam]
+@="FigCraft (Scoop) JAM file"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jam\DefaultIcon]
+@="\"{{app_dir}}\\figcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\FigCraft.Scoop.jam\shell\open\command]
+@="\"{{app_dir}}\\figcraft.exe\" \"%1\""

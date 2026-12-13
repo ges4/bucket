@@ -605,6 +605,7 @@ scoop install gesu/PdfCraft # conflicts with extras/pdfcraft
 | [`VectorCraft`](docs/packages/vectorcraft.md) | [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | Vector illustration editor; portable x64 and ARM64, settings in persist |
 | [`SoundCraft`](docs/packages/soundcraft.md) | [storytold/soundcraft](https://github.com/storytold/soundcraft) | Digital audio workstation; portable x64 and ARM64, settings in persist |
 | [`FilmCraft`](docs/packages/filmcraft.md) | [storytold/filmcraft](https://github.com/storytold/filmcraft) | Non-linear video editor; portable x64 and ARM64, settings in persist |
+| [`FigCraft`](docs/packages/figcraft.md) | [storytold/figcraft](https://github.com/storytold/figcraft) | Interface design and prototyping application; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/FFmpeg-yt-dlp    # conflicts with other ffmpeg packages
@@ -626,6 +627,7 @@ scoop install gesu/LightCraft # conflicts with extras/lightcraft
 scoop install gesu/VectorCraft # conflicts with extras/vectorcraft
 scoop install gesu/SoundCraft # conflicts with extras/soundcraft
 scoop install gesu/FilmCraft # conflicts with extras/filmcraft
+scoop install gesu/FigCraft # conflicts with extras/figcraft
 ```
 
 ### Desktop tools
