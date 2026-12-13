@@ -48,9 +48,7 @@
         "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
         "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name @('vectorcraft', 'vectorcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name @('vectorcraft', 'vectorcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }",
     "bin": "vectorcraft-cli.exe",
     "shortcuts": [
         [
