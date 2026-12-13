@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "f174f5b9ea966604b4d6c759635755285d6d3802d84c28b267edaf8ccac4ebdb",
-  "manifests": 394,
-  "applications": 329,
+  "snapshot_sha256": "d91bba1b626dc9d2669051e1d044a2b85ebf2ad0e78104cbc2b6689983f4bd9b",
+  "manifests": 399,
+  "applications": 334,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 329,
+  "eligible": 334,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 371,
-      "applications": 306,
+      "manifests": 375,
+      "applications": 310,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -216,6 +216,9 @@
         "Samsung-Magician",
         "Samsung-USB-Driver",
         "Scratch",
+        "SenseCAP-Node-Configuration-Tool",
+        "SenseCAP-One-Configuration-Tool",
+        "Sensor-Hub-Configuration-Tool-NG",
         "ShareX",
         "Shawl",
         "SiLabs-CP210x-Driver",
@@ -302,6 +305,7 @@
         "gitoxide-small",
         "gsudo",
         "iloader",
+        "innoextract-crazy-max",
         "jEveAssets",
         "lessmsi",
         "libusb",
@@ -390,7 +394,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.0
+      "application_percent": 92.8
     },
     "daily": {
       "manifests": 16,
@@ -415,11 +419,11 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.9
+      "application_percent": 4.8
     },
     "eol": {
-      "manifests": 7,
-      "applications": 7,
+      "manifests": 8,
+      "applications": 8,
       "aliases": 0,
       "application_names": [
         "Impactor",
@@ -428,17 +432,18 @@
         "RTLSDR-Scanner",
         "Regshot",
         "Reset-Windows-Update-Tool-11",
-        "XiaoMiTool-V2"
+        "XiaoMiTool-V2",
+        "innoextract"
       ],
       "alias_names": [],
-      "application_percent": 2.1
+      "application_percent": 2.4
     }
   },
   "architectures": {
     "x86": {
-      "declared": 109,
-      "unknown": 120,
-      "not_declared": 100,
+      "declared": 111,
+      "unknown": 121,
+      "not_declared": 102,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -496,6 +501,8 @@
         "RustDesk",
         "Rustup",
         "Samsung-USB-Driver",
+        "SenseCAP-One-Configuration-Tool",
+        "Sensor-Hub-Configuration-Tool-NG",
         "Shawl",
         "SiLabs-CP210x-Driver",
         "SignTool",
@@ -664,6 +671,7 @@
         "XNA-4",
         "Zadig",
         "auxtools",
+        "innoextract",
         "jEveAssets",
         "lessmsi",
         "mpv-chapterskip",
@@ -743,6 +751,7 @@
         "RustDesk-Server-Service",
         "RustDesk-Service",
         "STM32CubeIDE",
+        "SenseCAP-Node-Configuration-Tool",
         "ShareX",
         "Soulshale",
         "SpacemanDMM",
@@ -764,6 +773,7 @@
         "bareiron",
         "cosmocc",
         "iloader",
+        "innoextract-crazy-max",
         "mtk_uartboot",
         "opencode",
         "q-DNS",
@@ -776,8 +786,8 @@
       ]
     },
     "x64": {
-      "declared": 211,
-      "unknown": 118,
+      "declared": 215,
+      "unknown": 119,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -907,6 +917,9 @@
         "Rustup",
         "STM32CubeIDE",
         "Samsung-USB-Driver",
+        "SenseCAP-Node-Configuration-Tool",
+        "SenseCAP-One-Configuration-Tool",
+        "Sensor-Hub-Configuration-Tool-NG",
         "ShareX",
         "Shawl",
         "SiLabs-CP210x-Driver",
@@ -976,6 +989,7 @@
         "gitoxide-small",
         "gsudo",
         "iloader",
+        "innoextract-crazy-max",
         "libusb",
         "mpv",
         "mtg-multi",
@@ -1105,6 +1119,7 @@
         "XNA-4",
         "Zadig",
         "auxtools",
+        "innoextract",
         "jEveAssets",
         "lessmsi",
         "mpv-chapterskip",
@@ -1116,8 +1131,8 @@
     },
     "arm64": {
       "declared": 120,
-      "unknown": 128,
-      "not_declared": 81,
+      "unknown": 129,
+      "not_declared": 85,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1362,6 +1377,7 @@
         "XNA-4",
         "Zadig",
         "auxtools",
+        "innoextract",
         "jEveAssets",
         "lessmsi",
         "mpv-chapterskip",
@@ -1419,6 +1435,9 @@
         "RustDesk-Server",
         "RustDesk-Server-Service",
         "STM32CubeIDE",
+        "SenseCAP-Node-Configuration-Tool",
+        "SenseCAP-One-Configuration-Tool",
+        "Sensor-Hub-Configuration-Tool-NG",
         "ShareX",
         "Shawl",
         "Soulshale",
@@ -1447,6 +1466,7 @@
         "dnslookup",
         "doggo",
         "iloader",
+        "innoextract-crazy-max",
         "mtk_uartboot",
         "zapret",
         "zapret-discord-youtube-1",
@@ -1458,7 +1478,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 214,
+    "floss": 219,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1609,6 +1629,9 @@
       "RustDesk-Server-Service",
       "RustDesk-Service",
       "Scratch",
+      "SenseCAP-Node-Configuration-Tool",
+      "SenseCAP-One-Configuration-Tool",
+      "Sensor-Hub-Configuration-Tool-NG",
       "ShareX",
       "Shawl",
       "Soulshale",
@@ -1659,6 +1682,8 @@
       "doggo",
       "gsudo",
       "iloader",
+      "innoextract",
+      "innoextract-crazy-max",
       "jEveAssets",
       "lessmsi",
       "libusb",
@@ -1800,7 +1825,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.0,
+    "floss_percent": 65.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2021,6 +2046,9 @@
       "Samsung-Magician": "Freeware",
       "Samsung-USB-Driver": "Proprietary",
       "Scratch": "AGPL-3.0-only",
+      "SenseCAP-Node-Configuration-Tool": "MIT",
+      "SenseCAP-One-Configuration-Tool": "MIT",
+      "Sensor-Hub-Configuration-Tool-NG": "MIT",
       "ShareX": "GPL-3.0-or-later",
       "Shawl": "MIT",
       "SiLabs-CP210x-Driver": "Proprietary",
@@ -2110,6 +2138,8 @@
       "gitoxide-small": "MIT|Apache-2.0",
       "gsudo": "MIT",
       "iloader": "MIT",
+      "innoextract": "Zlib",
+      "innoextract-crazy-max": "Zlib",
       "jEveAssets": "GPL-2.0-or-later",
       "lessmsi": "MIT",
       "libusb": "LGPL-2.1-or-later",
@@ -2133,10 +2163,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 275,
-  "autoupdate": 272,
-  "checkver_percent": 83.6,
-  "autoupdate_percent": 82.7,
+  "checkver": 277,
+  "autoupdate": 274,
+  "checkver_percent": 82.9,
+  "autoupdate_percent": 82.0,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2240,6 +2270,9 @@
     "SP-Flash-Tool-5",
     "SP-Flash-Tool-6",
     "Samsung-USB-Driver",
+    "SenseCAP-Node-Configuration-Tool",
+    "SenseCAP-One-Configuration-Tool",
+    "Sensor-Hub-Configuration-Tool-NG",
     "SiLabs-CP210x-Driver",
     "Spacewar",
     "Steam",
@@ -2299,6 +2332,9 @@
     "SP-Flash-Tool-5",
     "SP-Flash-Tool-6",
     "Samsung-USB-Driver",
+    "SenseCAP-Node-Configuration-Tool",
+    "SenseCAP-One-Configuration-Tool",
+    "Sensor-Hub-Configuration-Tool-NG",
     "SiLabs-CP210x-Driver",
     "Spacewar",
     "Steam",
