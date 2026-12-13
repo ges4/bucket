@@ -173,12 +173,14 @@ scoop install gesu/EVE-IPH
 | [`BYOND-513`](docs/packages/byond-513.md) | [byond.com](https://www.byond.com/download/build/513/) (BYOND Software, freeware) | BYOND 513.1542, the last build of the 513 line; Visual C++ 2013 DLLs included |
 | [`BYOND-512`](docs/packages/byond-512.md) | [byond.com](https://www.byond.com/download/build/512/) (BYOND Software, freeware) | BYOND 512.1488, the last build of the 512 line; Visual C++ 2013 DLLs included |
 | [`SpacemanDMM`](docs/packages/spacemandmm.md) | [SpaceManiac/SpacemanDMM](https://github.com/SpaceManiac/SpacemanDMM) (GPL-3.0-or-later) | DreamMaker tools: dreamchecker static analysis, dmdoc, dmm-tools map renderer, dm-langserver |
+| [`StrongDMM`](docs/packages/strongdmm.md) | [SpaiR/StrongDMM](https://github.com/SpaiR/StrongDMM) (GPL-3.0-only) | Fast BYOND map editor with TGM and a built-in map merger; listed under *Open with* for `.dme`/`.dmm` |
 
 ```powershell
 scoop install gesu/BYOND         # alias of BYOND-516; conflicts with lucy/byond
 scoop install gesu/BYOND-Beta    # instead of BYOND, not next to it
 scoop install gesu/BYOND-515     # legacy lines: BYOND-512 to BYOND-515, one BYOND at a time
 scoop install gesu/SpacemanDMM   # conflicts with lucy/spacemandmm
+scoop install gesu/StrongDMM     # turn its Auto Update off, update with Scoop
 ```
 
 #### Other games

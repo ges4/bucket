@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Undo install-associations.reg: drop StrongDMM's ProgIDs and its 'Open with' entries.
+
+[HKEY_CURRENT_USER\Software\Classes\.dme\OpenWithProgIDs]
+"StrongDMM.Scoop.dme"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dme]
+
+[HKEY_CURRENT_USER\Software\Classes\.dmm\OpenWithProgIDs]
+"StrongDMM.Scoop.dmm"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dmm]

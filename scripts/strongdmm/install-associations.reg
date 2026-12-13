@@ -1,0 +1,28 @@
+Windows Registry Editor Version 5.00
+
+; List StrongDMM under 'Open with' for BYOND maps and environments. The extensions' defaults are
+; not changed: pick StrongDMM as the default in 'Open with' if you want it to open .dmm files.
+
+[HKEY_CURRENT_USER\Software\Classes\.dme\OpenWithProgIDs]
+"StrongDMM.Scoop.dme"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dme]
+@="BYOND Environment (StrongDMM)"
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dme\DefaultIcon]
+@="{{app_dir}}\\StrongDMM.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dme\shell\open\command]
+@="\"{{app_dir}}\\StrongDMM.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dmm\OpenWithProgIDs]
+"StrongDMM.Scoop.dmm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dmm]
+@="BYOND Map (StrongDMM)"
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dmm\DefaultIcon]
+@="{{app_dir}}\\StrongDMM.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\StrongDMM.Scoop.dmm\shell\open\command]
+@="\"{{app_dir}}\\StrongDMM.exe\" \"%1\""
