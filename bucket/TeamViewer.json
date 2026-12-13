@@ -1,0 +1,81 @@
+{
+    "version": "15.84.8",
+    "description": "TeamViewer Full Client: remote control, screen sharing and file transfer. Installs the official machine-wide MSI, including the TeamViewer service.",
+    "homepage": "https://www.teamviewer.com/en-us/download/windows/",
+    "license": {
+        "identifier": "Shareware",
+        "url": "https://www.teamviewer.com/en/eula/"
+    },
+    "notes": [
+        "GLOBAL ONLY. The official MSI runs silently in Program Files, installs and starts TeamViewer's LocalSystem service, configures firewall rules and registers file types and protocols. This is not a portable or run-only package.",
+        "The MSI defaults its terms-of-use property to accepted; review the TeamViewer EULA and MSI deployment licence before installing. Personal-use terms do not grant commercial or mass-deployment rights.",
+        "Optional printer, VPN, security-key and audio drivers are not requested; virtual monitor installation is blocked by MSI properties. STARTWITHWINDOWS=0 requests no GUI autostart, but does not prevent the service from starting. Outlook plugin loading is requested off; MSI may still register components.",
+        "Install, update and uninstall from native elevated PowerShell. Close TeamViewer sessions before updates and do not update through a remote session that depends on TeamViewer.",
+        "Scoop never takes over another installation. An ownership record in HKLM\\SOFTWARE\\gesu\\Scoop\\TeamViewer identifies the installed MSI product and service path. If an external update changes the product code, Scoop stops rather than removing the other copy.",
+        "Settings and logs in Program Files, AppData and the registry are outside Scoop. The MSI is asked to retain settings on uninstall; back them up yourself. No automatic import or credential assignment.",
+        "Use scoop update -g TeamViewer rather than the in-app updater; disable vendor automatic updates through supported TeamViewer settings/policies if available.",
+        "Regional service restrictions and vendor infrastructure dependency apply. For attended support without installation use gesu/TeamViewer-QuickSupport."
+    ],
+    "architecture": {
+        "32bit": {
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8.zip",
+            "hash": "e5309884f753a1bd39bed6060692f2cb560bf4afd91cc26760f287077dfba7d8"
+        },
+        "64bit": {
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8_x64.zip",
+            "hash": "4380f6c67125d249be7d8a93edba3a0e1874f8463680c99cb101875edc65c63e"
+        },
+        "arm64": {
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8_arm64.zip",
+            "hash": "7308fee2e9933c30c517414cdbd0c19538243c5286c0dd9ac3f345980f2279a0"
+        }
+    },
+    "pre_install": [
+        "if (!$global -or !(is_admin)) { error 'TeamViewer installs a machine-wide service. Run scoop install -g gesu/TeamViewer from elevated native PowerShell.'; break }",
+        "if ((installed 'TeamViewer-Host' $false) -or (installed 'TeamViewer-Host' $true) -or (installed 'TeamViewer-Portable' $false) -or (installed 'TeamViewer-Portable' $true)) { error 'Remove the other TeamViewer edition before installing Full Client.'; break }",
+        "$bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "$helper = if ($bucketDir) { Join-Path $bucketDir 'scripts\\teamviewer\\Manage-TeamViewer.ps1' } else { $null }",
+        "if (!$helper -or !(Test-Path -LiteralPath $helper -PathType Leaf)) { error 'The TeamViewer management script is missing. Restore the gesu bucket and try again.'; break }",
+        "Copy-Item -LiteralPath $helper -Destination \"$dir\\Manage-TeamViewer.ps1\" -Force -ErrorAction Stop",
+        "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'CheckInstall' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
+    ],
+    "installer": {
+        "script": [
+            "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Install' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
+        ]
+    },
+    "pre_uninstall": [
+        "if (!$global -or !(is_admin)) { error 'TeamViewer requires elevated native PowerShell for update or uninstall.'; break }",
+        "if (!(Test-Path -LiteralPath \"$dir\\Manage-TeamViewer.ps1\" -PathType Leaf)) { error 'The installed TeamViewer management script is missing. Do not remove the service manually without checking ownership.'; break }",
+        "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'PrepareRemove' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -eq 'uninstall') { try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Remove' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break } }"
+        ]
+    },
+    "shortcuts": [
+        [
+            "TeamViewer.cmd",
+            "TeamViewer"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.teamviewer.com/en/download/portal/windows/",
+        "useragent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.26 Safari/537.36",
+        "regex": "Current version[^\\d]*([\\d.]+)</span>"
+    },
+    "autoupdate": {
+        "architecture": {
+            "32bit": {
+                "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_$version.zip"
+            },
+            "64bit": {
+                "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_$version_x64.zip"
+            },
+            "arm64": {
+                "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_$version_arm64.zip"
+            }
+        }
+    }
+}

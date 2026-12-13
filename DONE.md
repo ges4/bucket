@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 13 Dec 2026
+
+- [x] **TeamViewer**: added as [`TeamViewer`](docs/packages/teamviewer.md) 15.84.8, official Full Client MSI for x86/x64/ARM64; global installation in Program Files, ownership checks and vendor MSI removal. Supplied archives match WinGet. Windows validation remains in TODO.
+
 ## 12 Dec 2026
 - [x] **TeamViewer-QuickSupport**: added as [`TeamViewer-QuickSupport`](docs/packages/teamviewer-quicksupport.md) 15.84.8 for x86 and x64; supplied executables verified offline, no installer run by Scoop. Full Client, Host and licensed Portable remain TODO.
 
