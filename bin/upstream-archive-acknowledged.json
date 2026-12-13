@@ -1,3 +1,4 @@
 {
-    "Impactor": ["claration/impactor"]
+    "Impactor": ["claration/impactor"],
+    "Reset-Windows-Update-Tool-11": ["manuelgil/reset-windows-update-tool"]
 }

@@ -3,13 +3,13 @@
 | | |
 |---|---|
 | Manifest | [`bucket/Reset-Windows-Update-Tool-11.json`](../../bucket/Reset-Windows-Update-Tool-11.json) |
-| Upstream | [ManuelGil/Reset-Windows-Update-Tool](https://github.com/ManuelGil/Reset-Windows-Update-Tool) (MIT), [wureset.com](https://wureset.com/) |
+| Upstream | [ManuelGil/Reset-Windows-Update-Tool](https://github.com/ManuelGil/Reset-Windows-Update-Tool) ([MS-PL](https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/v11.1.0/LICENSE)), [wureset.com](https://wureset.com/) |
 | Install | `scoop install gesu/Reset-Windows-Update-Tool-11` |
 | UniGetUI | `unigetui://package?manager=scoop&source=gesu&id=Reset-Windows-Update-Tool-11` |
 
 **Reset Windows Update Tool** (wureset) by Manuel Gil, the compiled edition (C++, Dev-C++): a console menu that stops the Windows Update services, renames `SoftwareDistribution` and `catroot2`, re-registers the update DLLs and resets Winsock and the proxy, and also runs SFC, DISM (scan, check, restore, component cleanup) and CHKDSK, and opens the related settings pages. The plain name [`Reset-Windows-Update-Tool`](reset-windows-update-tool.md) is an alias of this package; the batch-file edition is [`Reset-Windows-Update-Tool-10`](reset-windows-update-tool-10.md). Other aliases: [`wureset`](wureset.md) (via the plain name) and [`wureset-exe`](wureset-exe.md).
 
-Downloads `Portable.zip` from the v11.1.0 release (5 April 2023): `wureset.exe`, `settings.ini` and the language files (English, French, German, Indonesian, Italian, Polish, Portuguese, Spanish). The exe is a 64-bit build only; ARM64 gets the same zip and runs it under emulation. The official site's [downloads page](https://wureset.com/downloads) links this same zip. Upstream publishes no hash file. The repository is reported archived (January 2026), so 11.1.0 is most likely the last release; `checkver` stays, in case it ever moves.
+Downloads `Portable.zip` from the v11.1.0 release (5 April 2023): `wureset.exe`, `settings.ini` and the language files (English, French, German, Indonesian, Italian, Polish, Portuguese, Spanish). The exe is a 64-bit build only; ARM64 gets the same zip and runs it under emulation. The official site's [downloads page](https://wureset.com/downloads) links this same zip. Upstream publishes no hash file. **End of life:** GitHub confirms the repository is archived, and the [upstream README](https://github.com/ManuelGil/Reset-Windows-Update-Tool#readme) explicitly states that this legacy implementation is no longer maintained and has no supported migration path. The last release is 11.1.0. The package stays installable in the monthly EOL tier; `checkver` and `autoupdate` remain available in case upstream resumes releases. The batch edition is not a maintained successor. The release tag's license is MS-PL, not MIT.
 
 ## Using it
 

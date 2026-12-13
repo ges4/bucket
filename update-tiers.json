@@ -11,6 +11,7 @@
         "XiaoMiTool-V2": "2026-11-25: added by hand: upstream semi-abandoned, last release 20.7.28 beta on 2020-07-28",
         "Regshot": "2026-12-01: added by hand: upstream abandoned, last build 1.9.1-beta r321 on 2015-08-01",
         "Impactor": "2026-12-13: added by hand: upstream archived, last release 2.7.3 on 2026-11-17; use iloader instead",
+        "Reset-Windows-Update-Tool-11": "2026-12-13: upstream archived and unsupported, last release 11.1.0 on 2023-04-05",
         "RTLSDR-Scanner": "2026-12-13: added by hand: last standalone Windows build 1.3.0 on 2017-08-07"
     },
     "returned": {}
