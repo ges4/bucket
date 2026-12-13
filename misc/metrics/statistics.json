@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "2747ef223cddb773b55e0744a057979b44eb4cc7b5072b83a2d7b6fb3ba12d91",
-  "manifests": 387,
-  "applications": 322,
+  "snapshot_sha256": "3ba939593751443ccf80270d90fc89e93d753d8ea4e60f8839a41116f531b0d4",
+  "manifests": 388,
+  "applications": 323,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 322,
+  "eligible": 323,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 367,
-      "applications": 302,
+      "manifests": 368,
+      "applications": 303,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -192,6 +192,7 @@
         "Python-3",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "RTL-SDR-Blog",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "RenderDoc",
@@ -429,7 +430,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 107,
+      "declared": 108,
       "unknown": 119,
       "not_declared": 96,
       "declared_names": [
@@ -482,6 +483,7 @@
         "Python-2",
         "Python-3",
         "Qualcomm-QDLoader-Driver",
+        "RTL-SDR-Blog",
         "Regshot",
         "RenderDoc",
         "Ruffle",
@@ -762,7 +764,7 @@
       ]
     },
     "x64": {
-      "declared": 205,
+      "declared": 206,
       "unknown": 117,
       "not_declared": 0,
       "declared_names": [
@@ -874,6 +876,7 @@
         "Python-3",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "RTL-SDR-Blog",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "Regshot",
@@ -1096,7 +1099,7 @@
     "arm64": {
       "declared": 117,
       "unknown": 127,
-      "not_declared": 78,
+      "not_declared": 79,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1383,6 +1386,7 @@
         "Python-2",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "RTL-SDR-Blog",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "RenderDoc",
@@ -1430,7 +1434,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 208,
+    "floss": 209,
     "proprietary": 87,
     "source_available": 0,
     "mixed": 0,
@@ -1560,6 +1564,7 @@
       "Python-2",
       "Python-3",
       "QDL",
+      "RTL-SDR-Blog",
       "RealiTLScanner",
       "RealiTLScanner-GUI",
       "Regshot",
@@ -1765,7 +1770,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1957,6 +1962,7 @@
       "Python-3": "PSF-2.0",
       "QDL": "BSD-3-Clause",
       "Qualcomm-QDLoader-Driver": "Proprietary",
+      "RTL-SDR-Blog": "GPL-2.0-or-later",
       "Radmin-VPN": "Freeware",
       "RealiTLScanner": "MPL-2.0",
       "RealiTLScanner-GUI": "MPL-2.0",
@@ -2091,10 +2097,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 268,
-  "autoupdate": 265,
-  "checkver_percent": 83.2,
-  "autoupdate_percent": 82.3,
+  "checkver": 269,
+  "autoupdate": 266,
+  "checkver_percent": 83.3,
+  "autoupdate_percent": 82.4,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
