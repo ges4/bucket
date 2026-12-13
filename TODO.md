@@ -295,7 +295,7 @@ Native libraries from the [BRUTAL](https://github.com/ahwootech/BRUTAL) framewor
 
 ## Radio (SDR)
 
-Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clones, HackRF). No README category yet: the first one added creates *Radio*.
+Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clones, HackRF). See the [Radio](README.md#radio) category in the README.
 
 - [ ] **SDR++**: cross-platform SDR receiver ([AlexandreRouma/SDRPlusPlus](https://github.com/AlexandreRouma/SDRPlusPlus), GPL-3.0), RTL-SDR, Airspy, SDRplay, HackRF and others, plus SoapySDR. To check: the Windows zip in releases (portable), `config.json` and the modules' settings for `persist`, nightly vs. releases (a `-nightly` package?), drivers it needs (Zadig/WinUSB for RTL-SDR).
 - [ ] **SDRangel**: SDR receiver and transmitter with many demodulators and decoders ([f4exb/sdrangel](https://github.com/f4exb/sdrangel), GPL-3.0); the same author's libmirisdr-4 drives MSi2500 clones on Linux. To check: the Windows installer or zip in releases, whether the Windows build includes MSi2500 support, settings location, size.

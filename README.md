@@ -48,6 +48,7 @@ Breaking changes (renamed or removed packages and what to do about them) are lis
   - [Desktop tools](#desktop-tools)
   - [OS maintenance](#os-maintenance)
   - [Hardware tools](#hardware-tools)
+  - [Radio](#radio)
   - [3D printing](#3d-printing)
   - [Development](#development)
   - [Reverse engineering](#reverse-engineering)
@@ -716,6 +717,16 @@ scoop install gesu/Victoria   # runs elevated (UAC prompt)
 scoop install gesu/Samsung-Magician
 scoop install gesu/OCCT       # runs elevated (UAC prompt)
 scoop install gesu/Ventoy     # conflicts with extras/ventoy; Ventoy2Disk runs elevated (UAC prompt)
+```
+
+### Radio
+
+| Package | Upstream | About |
+|---|---|---|
+| [`RTL-SDR-Blog`](docs/packages/rtl-sdr-blog.md) | [rtlsdrblog/rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog) (GPL-2.0-or-later) | RTL-SDR command-line tools and library, with Blog V3, V4 and V4L support |
+
+```powershell
+scoop install gesu/RTL-SDR-Blog
 ```
 
 ### 3D printing
