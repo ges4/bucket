@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "0e9d292f35b3a401a6ce849535b1fc605f78d53dd43469651d54ff112ed10e7d",
-  "manifests": 403,
-  "applications": 338,
+  "snapshot_sha256": "5214fd98739aee629689ee1eec81f1a997fd64b0349521342561e92612a902db",
+  "manifests": 405,
+  "applications": 340,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 338,
+  "eligible": 340,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 379,
-      "applications": 314,
+      "manifests": 381,
+      "applications": 316,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -131,6 +131,7 @@
         "King-Arthurs-Gold",
         "Kontur-Talk",
         "LibreWolf",
+        "LightCraft",
         "LocalSend",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
@@ -185,6 +186,7 @@
         "Paint.NET-5",
         "PascalABCNET",
         "Penumbra",
+        "PhotoCraft",
         "PhysX",
         "PhysX-Legacy",
         "PlanetSide-2-LaunchPad",
@@ -447,7 +449,7 @@
     "x86": {
       "declared": 112,
       "unknown": 121,
-      "not_declared": 105,
+      "not_declared": 107,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -729,6 +731,7 @@
         "Kilo-Code-Extension",
         "Kontur-Talk",
         "LibreWolf",
+        "LightCraft",
         "LocalSend",
         "MCHPRS",
         "MTKClient",
@@ -745,6 +748,7 @@
         "OrcaSlicer",
         "Paint.NET-5",
         "Penumbra",
+        "PhotoCraft",
         "Pomme",
         "Portmaster",
         "PrusaSlicer",
@@ -794,7 +798,7 @@
       ]
     },
     "x64": {
-      "declared": 219,
+      "declared": 221,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -875,6 +879,7 @@
         "Kilo-Code-Extension",
         "Kontur-Talk",
         "LibreWolf",
+        "LightCraft",
         "LocalSend",
         "Lua",
         "MCHPRS",
@@ -902,6 +907,7 @@
         "OrcaSlicer",
         "Paint.NET-5",
         "Penumbra",
+        "PhotoCraft",
         "Pomme",
         "Portmaster",
         "PowerShell",
@@ -1142,7 +1148,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 123,
+      "declared": 125,
       "unknown": 129,
       "not_declared": 86,
       "declared_names": [
@@ -1197,6 +1203,7 @@
         "Kilo-Code-Extension",
         "Kontur-Talk",
         "LibreWolf",
+        "LightCraft",
         "LocalSend",
         "MCHPRS",
         "MTKClient",
@@ -1214,6 +1221,7 @@
         "OpenSSL-Light",
         "OrcaSlicer",
         "Paint.NET-5",
+        "PhotoCraft",
         "PowerShell",
         "PuTTY",
         "Pumpkin",
@@ -1494,7 +1502,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 223,
+    "floss": 225,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1587,6 +1595,7 @@
       "KeePassXC-Beta",
       "Kilo-Code",
       "Kilo-Code-Extension",
+      "LightCraft",
       "LocalSend",
       "Loyalsoldier-GeoIP",
       "Loyalsoldier-v2ray-rules-dat",
@@ -1621,6 +1630,7 @@
       "Otto-Blockly",
       "PascalABCNET",
       "Penumbra",
+      "PhotoCraft",
       "Pomme",
       "Portmaster",
       "PowerShell",
@@ -1845,7 +1855,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.0,
+    "floss_percent": 66.2,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1971,6 +1981,7 @@
       "King-Arthurs-Gold": "Freeware",
       "Kontur-Talk": "Proprietary",
       "LibreWolf": "MPL-2.0,GPL-3.0-only",
+      "LightCraft": "MIT OR Apache-2.0",
       "LocalSend": "Apache-2.0",
       "Loyalsoldier-GeoIP": "CC-BY-SA-4.0",
       "Loyalsoldier-v2ray-rules-dat": "GPL-3.0-only",
@@ -2029,6 +2040,7 @@
       "Paint.NET-5": "Freeware",
       "PascalABCNET": "LGPL-3.0-only",
       "Penumbra": "AGPL-3.0-or-later",
+      "PhotoCraft": "MIT OR Apache-2.0",
       "PhysX": "Proprietary",
       "PhysX-Legacy": "Proprietary",
       "PlanetSide-2": "Freeware",
@@ -2187,10 +2199,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 280,
-  "autoupdate": 277,
-  "checkver_percent": 82.8,
-  "autoupdate_percent": 82.0,
+  "checkver": 282,
+  "autoupdate": 279,
+  "checkver_percent": 82.9,
+  "autoupdate_percent": 82.1,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
