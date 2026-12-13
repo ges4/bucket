@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "cd8a77f19c04d8068c5963748434eeaa7238463b4ac13390159f829e77c8b143",
-  "manifests": 362,
-  "applications": 300,
+  "snapshot_sha256": "3d7b9730f0ab9e5886e96b17b82d0d54f5fb0c273115c5ec284b317f08a4d42a",
+  "manifests": 363,
+  "applications": 301,
   "aliases": 62,
   "deprecated": 2,
-  "eligible": 300,
+  "eligible": 301,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 342,
-      "applications": 280,
+      "manifests": 343,
+      "applications": 281,
       "aliases": 62,
       "application_names": [
         "3X-UI",
@@ -218,6 +218,7 @@
         "System-Informer-Canary",
         "TG-WS-Proxy",
         "Tabby",
+        "TeamViewer-QuickSupport",
         "Tftpd64",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -361,7 +362,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.3
+      "application_percent": 93.4
     },
     "daily": {
       "manifests": 16,
@@ -404,7 +405,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 100,
+      "declared": 101,
       "unknown": 109,
       "not_declared": 91,
       "declared_names": [
@@ -471,6 +472,7 @@
         "System-Informer",
         "System-Informer-Canary",
         "TG-WS-Proxy",
+        "TeamViewer-QuickSupport",
         "Tftpd64",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -715,7 +717,7 @@
       ]
     },
     "x64": {
-      "declared": 193,
+      "declared": 194,
       "unknown": 107,
       "not_declared": 0,
       "declared_names": [
@@ -851,6 +853,7 @@
         "System-Informer-Canary",
         "TG-WS-Proxy",
         "Tabby",
+        "TeamViewer-QuickSupport",
         "Tftpd64",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -1027,7 +1030,7 @@
     "arm64": {
       "declared": 111,
       "unknown": 117,
-      "not_declared": 72,
+      "not_declared": 73,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1308,6 +1311,7 @@
         "Soulshale",
         "SteelMC",
         "Tabby",
+        "TeamViewer-QuickSupport",
         "Tftpd64",
         "TigerVNC-Viewer",
         "Tixati",
@@ -1340,7 +1344,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 201,
-    "proprietary": 78,
+    "proprietary": 79,
     "source_available": 0,
     "mixed": 0,
     "unknown": 21,
@@ -1605,6 +1609,7 @@
       "Steam-Link",
       "SunVox",
       "Sysinternals",
+      "TeamViewer-QuickSupport",
       "Tixati",
       "TrueConf",
       "VCRedist-10",
@@ -1652,7 +1657,7 @@
       "Zed",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.0,
+    "floss_percent": 66.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1872,6 +1877,7 @@
       "System-Informer-Canary": "MIT",
       "TG-WS-Proxy": "MIT",
       "Tabby": "MIT",
+      "TeamViewer-QuickSupport": "Shareware",
       "Tftpd64": "EUPL-1.2",
       "TigerVNC-Viewer": "GPL-2.0-or-later",
       "TinyWall": "GPL-3.0-only",
@@ -1956,8 +1962,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 248,
-  "autoupdate": 245,
+  "checkver": 249,
+  "autoupdate": 246,
   "checkver_percent": 82.7,
   "autoupdate_percent": 81.7,
   "alias_names": [
