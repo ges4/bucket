@@ -9,6 +9,13 @@
 #                with the manifest's version and '$tag' with the release tag from the manifest's GitHub URL
 #                (keep such URLs in single quotes).
 @{
+  SignTool = @(
+    @{
+      name        = 'nuget-cdn'
+      description = "Official NuGet CDN used by Main; same archive SHA-256 recorded for 10.0.28000.3231"
+      url         = 'https://globalcdn.nuget.org/packages/microsoft.windows.sdk.buildtools.$version.nupkg#/dl.zip'
+    }
+  )
   TrueConf = @(
     @{
       name        = 'trueconf.ru'
