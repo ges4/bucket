@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "ed895b60ae89c8ca0b2b345b7d0f697a4d3d071dd95e39b8bf2f6ebfeb40901f",
-  "manifests": 402,
-  "applications": 337,
+  "snapshot_sha256": "0e9d292f35b3a401a6ce849535b1fc605f78d53dd43469651d54ff112ed10e7d",
+  "manifests": 403,
+  "applications": 338,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 337,
+  "eligible": 338,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 378,
-      "applications": 313,
+      "manifests": 379,
+      "applications": 314,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -317,6 +317,7 @@
         "mtg-multi",
         "mtk_uartboot",
         "opencode",
+        "osmo-fl2k",
         "platform-tools",
         "q-DNS",
         "runetfreedom-russia-v2ray-rules-dat",
@@ -444,7 +445,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 111,
+      "declared": 112,
       "unknown": 121,
       "not_declared": 105,
       "declared_names": [
@@ -557,6 +558,7 @@
         "libusb",
         "mpv",
         "mtg-multi",
+        "osmo-fl2k",
         "simplewall",
         "x64dbg"
       ],
@@ -792,7 +794,7 @@
       ]
     },
     "x64": {
-      "declared": 218,
+      "declared": 219,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -1004,6 +1006,7 @@
         "mtg-multi",
         "mtk_uartboot",
         "opencode",
+        "osmo-fl2k",
         "q-DNS",
         "simplewall",
         "simplewall-beta",
@@ -1141,7 +1144,7 @@
     "arm64": {
       "declared": 123,
       "unknown": 129,
-      "not_declared": 85,
+      "not_declared": 86,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1480,6 +1483,7 @@
         "iloader",
         "innoextract-crazy-max",
         "mtk_uartboot",
+        "osmo-fl2k",
         "zapret",
         "zapret-discord-youtube-1",
         "zapret-discord-youtube-2",
@@ -1490,7 +1494,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 222,
+    "floss": 223,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1706,6 +1710,7 @@
       "mtg-multi",
       "mtk_uartboot",
       "opencode",
+      "osmo-fl2k",
       "q-DNS",
       "runetfreedom-russia-v2ray-rules-dat",
       "simplewall",
@@ -1840,7 +1845,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.9,
+    "floss_percent": 66.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2166,6 +2171,7 @@
       "mtg-multi": "MIT",
       "mtk_uartboot": "AGPL-3.0-only",
       "opencode": "MIT",
+      "osmo-fl2k": "GPL-2.0-or-later",
       "platform-tools": "Proprietary",
       "q-DNS": "GPL-3.0-only",
       "runetfreedom-russia-v2ray-rules-dat": "GPL-3.0-only",
@@ -2183,8 +2189,8 @@
   },
   "checkver": 280,
   "autoupdate": 277,
-  "checkver_percent": 83.1,
-  "autoupdate_percent": 82.2,
+  "checkver_percent": 82.8,
+  "autoupdate_percent": 82.0,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2309,7 +2315,8 @@
     "Windows-Character-Map",
     "XNA-3.0",
     "XNA-3.1",
-    "XNA-4"
+    "XNA-4",
+    "osmo-fl2k"
   ],
   "missing_autoupdate": [
     "AspNet-4",
@@ -2371,6 +2378,7 @@
     "Windows-Character-Map",
     "XNA-3.0",
     "XNA-3.1",
-    "XNA-4"
+    "XNA-4",
+    "osmo-fl2k"
   ]
 }
