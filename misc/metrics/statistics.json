@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "a6f7617d20e3c1c2632546253a4078d2a36a697d308ffc95eba0608ebb3c589b",
-  "manifests": 376,
-  "applications": 313,
-  "aliases": 63,
+  "snapshot_sha256": "0666b1bbb2f2112fe03d3e9e436cfd374012ad5f6d6a3ce81187e04b254a28ad",
+  "manifests": 381,
+  "applications": 317,
+  "aliases": 64,
   "deprecated": 2,
-  "eligible": 313,
+  "eligible": 317,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 356,
-      "applications": 293,
-      "aliases": 63,
+      "manifests": 361,
+      "applications": 297,
+      "aliases": 64,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -168,6 +168,8 @@
         "OpenClaw-Gateway",
         "OpenClaw-Hub",
         "OpenCode-Desktop",
+        "OpenDream-Compiler",
+        "OpenDream-Server",
         "OpenSSH",
         "OpenSSL-Light",
         "OrcaSlicer",
@@ -217,6 +219,7 @@
         "Steam",
         "Steam-Link",
         "SteelMC",
+        "StrongDMM",
         "SumatraPDF",
         "SunVox",
         "Syncthing-Tray",
@@ -279,6 +282,7 @@
         "Zadig",
         "Zed",
         "aria2",
+        "auxtools",
         "bareiron",
         "cosmocc",
         "dnSpyEx",
@@ -344,6 +348,7 @@
         "NetFx",
         "NetFx-3",
         "NetFx-All",
+        "OpenDream",
         "Paint.NET",
         "PhysX-All",
         "Python",
@@ -375,7 +380,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.6
+      "application_percent": 93.7
     },
     "daily": {
       "manifests": 16,
@@ -400,7 +405,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 5.1
+      "application_percent": 5.0
     },
     "eol": {
       "manifests": 4,
@@ -419,8 +424,8 @@
   "architectures": {
     "x86": {
       "declared": 106,
-      "unknown": 115,
-      "not_declared": 92,
+      "unknown": 116,
+      "not_declared": 95,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -639,6 +644,7 @@
         "XNA-3.1",
         "XNA-4",
         "Zadig",
+        "auxtools",
         "jEveAssets",
         "mpv-chapterskip",
         "platform-tools",
@@ -694,6 +700,8 @@
         "Ollama-ROCm",
         "OpenClaw-Hub",
         "OpenCode-Desktop",
+        "OpenDream-Compiler",
+        "OpenDream-Server",
         "OrcaSlicer",
         "Paint.NET-5",
         "Penumbra",
@@ -714,6 +722,7 @@
         "Soulshale",
         "SpacemanDMM",
         "SteelMC",
+        "StrongDMM",
         "Sysinternals",
         "Tabby",
         "Twine-2",
@@ -742,8 +751,8 @@
       ]
     },
     "x64": {
-      "declared": 200,
-      "unknown": 113,
+      "declared": 203,
+      "unknown": 114,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -836,6 +845,8 @@
         "OpenAL-Soft",
         "OpenClaw-Hub",
         "OpenCode-Desktop",
+        "OpenDream-Compiler",
+        "OpenDream-Server",
         "OpenSSH",
         "OpenSSL-Light",
         "OrcaSlicer",
@@ -871,6 +882,7 @@
         "Soulshale",
         "SpacemanDMM",
         "SteelMC",
+        "StrongDMM",
         "SumatraPDF",
         "SunVox",
         "Syncthing-Tray",
@@ -1056,6 +1068,7 @@
         "XNA-3.1",
         "XNA-4",
         "Zadig",
+        "auxtools",
         "jEveAssets",
         "mpv-chapterskip",
         "platform-tools",
@@ -1066,8 +1079,8 @@
     },
     "arm64": {
       "declared": 116,
-      "unknown": 123,
-      "not_declared": 74,
+      "unknown": 124,
+      "not_declared": 77,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1304,6 +1317,7 @@
         "XNA-3.1",
         "XNA-4",
         "Zadig",
+        "auxtools",
         "jEveAssets",
         "mpv-chapterskip",
         "platform-tools",
@@ -1339,6 +1353,8 @@
         "Netinstall",
         "Notepad3",
         "Ollama-ROCm",
+        "OpenDream-Compiler",
+        "OpenDream-Server",
         "Penumbra",
         "Pomme",
         "Portmaster",
@@ -1359,6 +1375,7 @@
         "Soulshale",
         "SpacemanDMM",
         "SteelMC",
+        "StrongDMM",
         "Tabby",
         "TeamViewer-QuickSupport",
         "Tftpd64",
@@ -1392,7 +1409,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 202,
+    "floss": 206,
     "proprietary": 86,
     "source_available": 0,
     "mixed": 0,
@@ -1504,6 +1521,8 @@
       "OpenClaw-Gateway",
       "OpenClaw-Hub",
       "OpenCode-Desktop",
+      "OpenDream-Compiler",
+      "OpenDream-Server",
       "OpenSSL-Light",
       "OrcaSlicer",
       "Otto-Blockly",
@@ -1539,6 +1558,7 @@
       "Soulshale",
       "SpacemanDMM",
       "SteelMC",
+      "StrongDMM",
       "Syncthing-Tray",
       "System-Informer",
       "System-Informer-Canary",
@@ -1575,6 +1595,7 @@
       "YubiKey-Manager",
       "Zadig",
       "aria2",
+      "auxtools",
       "bareiron",
       "cosmocc",
       "dnSpyEx",
@@ -1718,7 +1739,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.5,
+    "floss_percent": 65.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1884,6 +1905,8 @@
       "OpenClaw-Gateway": "MIT",
       "OpenClaw-Hub": "MIT",
       "OpenCode-Desktop": "MIT",
+      "OpenDream-Compiler": "MIT",
+      "OpenDream-Server": "MIT",
       "OpenSSH": "SSH-OpenSSH",
       "OpenSSL-Light": "Apache-2.0",
       "OrcaSlicer": "AGPL-3.0-only",
@@ -1937,6 +1960,7 @@
       "Steam": "Freeware",
       "Steam-Link": "Freeware",
       "SteelMC": "AGPL-3.0-or-later",
+      "StrongDMM": "GPL-3.0-only",
       "SumatraPDF": "GPL-3.0-only,BSD-2-Clause",
       "SunVox": "Freeware",
       "Syncthing-Tray": "GPL-2.0-or-later",
@@ -2002,6 +2026,7 @@
       "Zadig": "GPL-3.0-or-later",
       "Zed": "GPL-3.0-or-later,AGPL-3.0-or-later,Apache-2.0",
       "aria2": "GPL-2.0-or-later",
+      "auxtools": "GPL-3.0-only",
       "bareiron": "GPL-3.0",
       "cosmocc": "ISC",
       "dnSpyEx": "GPL-3.0-or-later",
@@ -2035,10 +2060,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 261,
-  "autoupdate": 258,
-  "checkver_percent": 83.4,
-  "autoupdate_percent": 82.4,
+  "checkver": 265,
+  "autoupdate": 262,
+  "checkver_percent": 83.6,
+  "autoupdate_percent": 82.6,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2073,6 +2098,7 @@
     "NetFx-3",
     "NetFx-All",
     "NetFx",
+    "OpenDream",
     "Paint.NET",
     "PhysX-All",
     "Python",
