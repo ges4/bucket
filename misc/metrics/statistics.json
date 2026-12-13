@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "067ab1d262395327efea24a2cde65ba15d7b5ce376620548db1372eaa259a238",
-  "manifests": 418,
-  "applications": 353,
+  "snapshot_sha256": "668867313af48b549c88f87a95e8ee8056966bceb7e006b6f9d57e8df1a4db3f",
+  "manifests": 419,
+  "applications": 354,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 353,
+  "eligible": 354,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 394,
-      "applications": 329,
+      "manifests": 395,
+      "applications": 330,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -255,6 +255,7 @@
         "TeamViewer",
         "TeamViewer-Host",
         "TeamViewer-QuickSupport",
+        "TextureCraft",
         "Tftpd64",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -462,7 +463,7 @@
     "x86": {
       "declared": 112,
       "unknown": 123,
-      "not_declared": 118,
+      "not_declared": 119,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -795,6 +796,7 @@
         "StrongDMM",
         "Sysinternals",
         "Tabby",
+        "TextureCraft",
         "Twine-2",
         "UAD-ng",
         "UCraft",
@@ -824,7 +826,7 @@
       ]
     },
     "x64": {
-      "declared": 232,
+      "declared": 233,
       "unknown": 121,
       "not_declared": 0,
       "declared_names": [
@@ -991,6 +993,7 @@
         "TeamViewer",
         "TeamViewer-Host",
         "TeamViewer-QuickSupport",
+        "TextureCraft",
         "Tftpd64",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -1187,7 +1190,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 136,
+      "declared": 137,
       "unknown": 131,
       "not_declared": 86,
       "declared_names": [
@@ -1289,6 +1292,7 @@
         "TG-WS-Proxy",
         "TeamViewer",
         "TeamViewer-Host",
+        "TextureCraft",
         "TinyWall",
         "TortoiseSVN",
         "TurboWarp",
@@ -1554,7 +1558,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 238,
+    "floss": 239,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1733,6 +1737,7 @@
       "System-Informer-Canary",
       "TG-WS-Proxy",
       "Tabby",
+      "TextureCraft",
       "Tftpd64",
       "TigerVNC-Viewer",
       "TinyWall",
@@ -1920,7 +1925,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.4,
+    "floss_percent": 67.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2180,6 +2185,7 @@
       "TeamViewer": "Shareware",
       "TeamViewer-Host": "Shareware",
       "TeamViewer-QuickSupport": "Shareware",
+      "TextureCraft": "MIT OR Apache-2.0",
       "Tftpd64": "EUPL-1.2",
       "TigerVNC-Viewer": "GPL-2.0-or-later",
       "TinyWall": "GPL-3.0-only",
@@ -2277,10 +2283,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 295,
-  "autoupdate": 292,
+  "checkver": 296,
+  "autoupdate": 293,
   "checkver_percent": 83.6,
-  "autoupdate_percent": 82.7,
+  "autoupdate_percent": 82.8,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
