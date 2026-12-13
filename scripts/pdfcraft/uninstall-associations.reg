@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; Remove only this package's registrations.
+
+[HKEY_CURRENT_USER\Software\Classes\.pdf\OpenWithProgIDs]
+"PdfCraft.Scoop.pdf"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\PdfCraft.Scoop.pdf]

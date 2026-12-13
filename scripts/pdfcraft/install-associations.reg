@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.pdf\OpenWithProgIDs]
+"PdfCraft.Scoop.pdf"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PdfCraft.Scoop.pdf]
+@="PdfCraft (Scoop) PDF file"
+
+[HKEY_CURRENT_USER\Software\Classes\PdfCraft.Scoop.pdf\DefaultIcon]
+@="\"{{app_dir}}\\pdfcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PdfCraft.Scoop.pdf\shell\open\command]
+@="\"{{app_dir}}\\pdfcraft.exe\" \"%1\""

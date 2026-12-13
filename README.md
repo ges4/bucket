@@ -569,6 +569,7 @@ scoop install gesu/YubiKey-Manager   # ykman; FIDO commands need an elevated con
 | [`Twine`](docs/packages/twine.md)[`-2`](docs/packages/twine-2.md) | [twinery.org](https://twinery.org) ([klembot/twinejs](https://github.com/klembot/twinejs), GPL-3.0) | Twine 2, editor for interactive, nonlinear stories published as HTML |
 | [`Twine-1`](docs/packages/twine-1.md) | [tweecode/twine](https://github.com/tweecode/twine) (GPL-3.0) | Twine 1, the classic desktop Twine for .tws stories (no longer developed); needs the Visual C++ 2008 runtime |
 | [`DesignCraft`](docs/packages/designcraft.md) | [storytold/designcraft](https://github.com/storytold/designcraft) | Desktop publishing and page layout studio; portable x64 and ARM64, settings in persist |
+| [`PdfCraft`](docs/packages/pdfcraft.md) | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | PDF reader and editor; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/SumatraPDF   # conflicts with extras/sumatrapdf; optional file associations
@@ -579,6 +580,7 @@ scoop install gesu/Twine-2        # conflicts with extras/twine; stories stay in
 scoop install gesu/Twine    # alias of Twine-2
 scoop install gesu/Twine-1      # needs the Visual C++ 2008 runtime: scoop install -g gesu/VCRedist-9
 scoop install gesu/DesignCraft # conflicts with extras/designcraft
+scoop install gesu/PdfCraft # conflicts with extras/pdfcraft
 ```
 
 ### Media
