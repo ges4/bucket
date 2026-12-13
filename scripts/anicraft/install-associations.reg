@@ -1,0 +1,39 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change the default application.
+
+[HKEY_CURRENT_USER\Software\Classes\.anicraft\OpenWithProgIDs]
+"AniCraft.Scoop.anicraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.anicraft]
+@="AniCraft (Scoop) ANICRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.anicraft\DefaultIcon]
+@="\"{{app_dir}}\\anicraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.anicraft\shell\open\command]
+@="\"{{app_dir}}\\anicraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.fla\OpenWithProgIDs]
+"AniCraft.Scoop.fla"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.fla]
+@="AniCraft (Scoop) FLA file"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.fla\DefaultIcon]
+@="\"{{app_dir}}\\anicraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.fla\shell\open\command]
+@="\"{{app_dir}}\\anicraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.xfl\OpenWithProgIDs]
+"AniCraft.Scoop.xfl"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.xfl]
+@="AniCraft (Scoop) XFL file"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.xfl\DefaultIcon]
+@="\"{{app_dir}}\\anicraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\AniCraft.Scoop.xfl\shell\open\command]
+@="\"{{app_dir}}\\anicraft.exe\" \"%1\""
