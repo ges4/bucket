@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "e995b2d13725a5d5dbe62970b6e6cf8ad958dbd8ea8809e7f029bd98f7d728a5",
-  "manifests": 407,
-  "applications": 342,
+  "snapshot_sha256": "eddd3bad0eb1cb7ee87fe29a4b330f57a25e25f6ea39785e761dc0d5647f5217",
+  "manifests": 411,
+  "applications": 346,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 342,
+  "eligible": 346,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 383,
-      "applications": 318,
+      "manifests": 387,
+      "applications": 322,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -56,6 +56,7 @@
         "Deno",
         "Dependencies",
         "Dependency-Walker",
+        "DesignCraft",
         "DesktopOK",
         "DirectX-June2010",
         "DismPP",
@@ -99,7 +100,9 @@
         "FFmpeg-yt-dlp",
         "FastStone-Image-Viewer",
         "FerrumC",
+        "FigCraft",
         "FileZilla",
+        "FilmCraft",
         "Firefox",
         "Firefox-Developer",
         "Firefox-ESR",
@@ -185,6 +188,7 @@
         "Paint.NET-3",
         "Paint.NET-5",
         "PascalABCNET",
+        "PdfCraft",
         "Penumbra",
         "PhotoCraft",
         "PhysX",
@@ -402,7 +406,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.0
+      "application_percent": 93.1
     },
     "daily": {
       "manifests": 16,
@@ -427,7 +431,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.7
+      "application_percent": 4.6
     },
     "eol": {
       "manifests": 8,
@@ -451,7 +455,7 @@
     "x86": {
       "declared": 112,
       "unknown": 121,
-      "not_declared": 109,
+      "not_declared": 113,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -709,10 +713,13 @@
         "Cursor",
         "Cygwin-Runtime",
         "Deno",
+        "DesignCraft",
         "EDLClient",
         "EffectCraft",
         "Enjoy-Block",
         "FerrumC",
+        "FigCraft",
+        "FilmCraft",
         "Fort-Firewall",
         "FreeCAD",
         "FreeCAD-Weekly",
@@ -749,6 +756,7 @@
         "OpenDream-Server",
         "OrcaSlicer",
         "Paint.NET-5",
+        "PdfCraft",
         "Penumbra",
         "PhotoCraft",
         "Pomme",
@@ -802,7 +810,7 @@
       ]
     },
     "x64": {
-      "declared": 223,
+      "declared": 227,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -829,6 +837,7 @@
         "Deno",
         "Dependencies",
         "Dependency-Walker",
+        "DesignCraft",
         "DesktopOK",
         "DotNet-Desktop-10",
         "DotNet-Desktop-11",
@@ -852,7 +861,9 @@
         "Explorer-Suite",
         "FFmpeg-yt-dlp",
         "FerrumC",
+        "FigCraft",
         "FileZilla",
+        "FilmCraft",
         "Firefox",
         "Firefox-Developer",
         "Firefox-ESR",
@@ -910,6 +921,7 @@
         "OpenSSL-Light",
         "OrcaSlicer",
         "Paint.NET-5",
+        "PdfCraft",
         "Penumbra",
         "PhotoCraft",
         "Pomme",
@@ -1154,7 +1166,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 127,
+      "declared": 131,
       "unknown": 129,
       "not_declared": 86,
       "declared_names": [
@@ -1168,6 +1180,7 @@
         "Codex",
         "Cursor",
         "Deno",
+        "DesignCraft",
         "DotNet-Desktop-10",
         "DotNet-Desktop-11",
         "DotNet-Desktop-3.0",
@@ -1187,6 +1200,8 @@
         "Everything",
         "Everything-beta",
         "FFmpeg-yt-dlp",
+        "FigCraft",
+        "FilmCraft",
         "Firefox",
         "Firefox-Developer",
         "Firefox-ESR",
@@ -1227,6 +1242,7 @@
         "OpenSSL-Light",
         "OrcaSlicer",
         "Paint.NET-5",
+        "PdfCraft",
         "PhotoCraft",
         "PowerShell",
         "PuTTY",
@@ -1510,7 +1526,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 227,
+    "floss": 231,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1541,6 +1557,7 @@
       "Cygwin-Runtime",
       "Deno",
       "Dependencies",
+      "DesignCraft",
       "DismPP",
       "DotNet-AspNetCore-10",
       "DotNet-AspNetCore-11",
@@ -1577,7 +1594,9 @@
       "Extwee",
       "FFmpeg-yt-dlp",
       "FerrumC",
+      "FigCraft",
       "FileZilla",
+      "FilmCraft",
       "Firefox",
       "Firefox-Developer",
       "Firefox-ESR",
@@ -1637,6 +1656,7 @@
       "OrcaSlicer",
       "Otto-Blockly",
       "PascalABCNET",
+      "PdfCraft",
       "Penumbra",
       "PhotoCraft",
       "Pomme",
@@ -1865,7 +1885,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.4,
+    "floss_percent": 66.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1910,6 +1930,7 @@
       "Deno": "MIT",
       "Dependencies": "MIT",
       "Dependency-Walker": "Freeware",
+      "DesignCraft": "MIT OR Apache-2.0",
       "DesktopOK": "Freeware",
       "DirectX-June2010": "Proprietary",
       "DismPP": "MIT",
@@ -1954,7 +1975,9 @@
       "FFmpeg-yt-dlp": "GPL-3.0-or-later",
       "FastStone-Image-Viewer": "LicenseRef-FastStone",
       "FerrumC": "MIT",
+      "FigCraft": "MIT OR Apache-2.0",
       "FileZilla": "GPL-2.0-or-later",
+      "FilmCraft": "MIT OR Apache-2.0",
       "Firefox": "MPL-2.0",
       "Firefox-Developer": "MPL-2.0",
       "Firefox-ESR": "MPL-2.0",
@@ -2049,6 +2072,7 @@
       "Paint.NET-3": "Freeware",
       "Paint.NET-5": "Freeware",
       "PascalABCNET": "LGPL-3.0-only",
+      "PdfCraft": "MIT OR Apache-2.0",
       "Penumbra": "AGPL-3.0-or-later",
       "PhotoCraft": "MIT OR Apache-2.0",
       "PhysX": "Proprietary",
@@ -2211,10 +2235,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 284,
-  "autoupdate": 281,
-  "checkver_percent": 83.0,
-  "autoupdate_percent": 82.2,
+  "checkver": 288,
+  "autoupdate": 285,
+  "checkver_percent": 83.2,
+  "autoupdate_percent": 82.4,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
