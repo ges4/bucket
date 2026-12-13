@@ -8,10 +8,10 @@
   "stale_reports": 0,
   "no_detections": 30,
   "detected": 5,
-  "no_report": 13,
+  "no_report": 14,
   "stale_no_report": 0,
-  "not_cached": 428,
-  "last_lookup": "2026-12-12T23:16:44+00:00",
+  "not_cached": 427,
+  "last_lookup": "2026-12-13T00:40:25+00:00",
   "oldest_analysis_date": "2026-04-01T22:14:28+00:00",
   "newest_analysis_date": "2026-12-12T23:03:39+00:00"
 }
