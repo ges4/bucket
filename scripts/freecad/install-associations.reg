@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\${prog}]
+@="FreeCAD Document (Scoop)"
+
+[HKEY_CURRENT_USER\Software\Classes\${prog}\DefaultIcon]
+@="{{app_dir}}\\bin\\FreeCAD.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\${prog}\shell\open\command]
+@="wscript.exe \"{{app_dir}}\\Launch-FreeCAD.vbs\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.FCStd\OpenWithProgIDs]
+"FreeCAD.Scoop.FCStd"=hex(0):

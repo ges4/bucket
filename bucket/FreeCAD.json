@@ -1,0 +1,131 @@
+{
+    "version": "26.3",
+    "description": "Free and open-source parametric 3D CAD modeler.",
+    "homepage": "https://www.freecad.org/",
+    "license": {
+        "identifier": "LGPL-2.1-or-later",
+        "url": "https://github.com/FreeCAD/FreeCAD/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Portable profile: %USERPROFILE%\\scoop\\persist\\FreeCAD\\profile.",
+        "Use the Scoop Apps shortcut or the CLI shim to keep the profile separate.",
+        "Launching the raw executables bypasses portable mode.",
+        "Windows ARM64 builds are experimental.",
+        "The GUI launcher uses Windows Script Host. Settings are not copied from other installations.",
+        "Optional .FCStd Open with registration (does not change the default):",
+        "In cmd:",
+        "  reg import \"%USERPROFILE%\\scoop\\apps\\FreeCAD\\current\\install-associations.reg\"",
+        "In PowerShell:",
+        "  reg import \"$env:USERPROFILE\\scoop\\apps\\FreeCAD\\current\\install-associations.reg\""
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64.7z",
+            "hash": "097f7bb05e43770583599ed9f079ae3a70649be23a776fa7c426cb33c3413a5a",
+            "extract_dir": "FreeCAD_26.3-Windows-x86_64"
+        },
+        "arm64": {
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-arm64-experimental.7z",
+            "hash": "af6d5c0ba09f7dd3b6bbf2d5813b4d4f3ef83697d783aa542cece8af021bbbca",
+            "extract_dir": "FreeCAD_26.3-Windows-arm64-experimental"
+        }
+    },
+    "pre_install": [
+        "$roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "$other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'FreeCAD*' } | Select-Object -First 1",
+        "if ($other -and ($cmd -eq 'install')) { warn 'FreeCAD is also installed outside Scoop. The Scoop launchers use a separate profile; no existing settings are copied.' }",
+        "New-Item -ItemType Directory -Force -Path \"$dir\\profile\\home\", \"$dir\\profile\\data\", \"$dir\\profile\\temp\" | Out-Null",
+        "@(",
+        "    'Option Explicit'",
+        "    'Dim shell, fso, appDir, env, command, argument'",
+        "    'Set shell = CreateObject(\"WScript.Shell\")'",
+        "    'Set fso = CreateObject(\"Scripting.FileSystemObject\")'",
+        "    'appDir = fso.GetParentFolderName(WScript.ScriptFullName)'",
+        "    'Set env = shell.Environment(\"PROCESS\")'",
+        "    'env(\"FREECAD_USER_HOME\") = appDir & \"\\profile\\home\"'",
+        "    'env(\"FREECAD_USER_DATA\") = appDir & \"\\profile\\data\"'",
+        "    'env(\"FREECAD_USER_TEMP\") = appDir & \"\\profile\\temp\"'",
+        "    'command = QuoteArgument(appDir & \"\\bin\\FreeCAD.exe\")'",
+        "    'For Each argument In WScript.Arguments'",
+        "    '  command = command & \" \" & QuoteArgument(CStr(argument))'",
+        "    'Next'",
+        "    'shell.Run command, 1, False'",
+        "    ''",
+        "    'Function QuoteArgument(value)'",
+        "    '  Dim i, ch, slashes, result'",
+        "    '  result = Chr(34)'",
+        "    '  slashes = 0'",
+        "    '  For i = 1 To Len(value)'",
+        "    '    ch = Mid(value, i, 1)'",
+        "    '    If ch = \"\\\" Then'",
+        "    '      slashes = slashes + 1'",
+        "    '    ElseIf ch = Chr(34) Then'",
+        "    '      result = result & String(slashes * 2 + 1, \"\\\") & Chr(34)'",
+        "    '      slashes = 0'",
+        "    '    Else'",
+        "    '      result = result & String(slashes, \"\\\") & ch'",
+        "    '      slashes = 0'",
+        "    '    End If'",
+        "    '  Next'",
+        "    '  QuoteArgument = result & String(slashes * 2, \"\\\") & Chr(34)'",
+        "    'End Function'",
+        ") | Set-Content -LiteralPath \"$dir\\Launch-FreeCAD.vbs\" -Encoding ascii",
+        "@(",
+        "    '@ECHO OFF'",
+        "    'SETLOCAL'",
+        "    'SET \"FREECAD_USER_HOME=%~dp0profile\\home\"'",
+        "    'SET \"FREECAD_USER_DATA=%~dp0profile\\data\"'",
+        "    'SET \"FREECAD_USER_TEMP=%~dp0profile\\temp\"'",
+        "    '\"%~dp0bin\\FreeCADCmd.exe\" %*'",
+        "    'EXIT /B %ERRORLEVEL%'",
+        ") | Set-Content -LiteralPath \"$dir\\Launch-FreeCADCmd.cmd\" -Encoding ascii"
+    ],
+    "post_install": [
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\freecad'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) { warn 'Registry templates are missing; file associations are unavailable.'; return }",
+        "$appDir = (Join-Path (Split-Path $dir) 'current') -replace '\\\\', '\\\\'",
+        "Get-ChildItem -LiteralPath $templates -Filter '*.reg' -File | ForEach-Object {",
+        "    $content = Get-Content -LiteralPath $_.FullName -Encoding utf8",
+        "    if ($global) { $content = $content -replace 'HKEY_CURRENT_USER', 'HKEY_LOCAL_MACHINE' }",
+        "    $content -replace '\\{\\{app_dir\\}\\}', $appDir | Set-Content -LiteralPath \"$dir\\$($_.Name)\" -Encoding unicode",
+        "}"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "if (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\") { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
+        ]
+    },
+    "bin": [
+        [
+            "Launch-FreeCADCmd.cmd",
+            "freecadcmd"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Launch-FreeCAD.vbs",
+            "FreeCAD",
+            "",
+            "bin\\FreeCAD.exe"
+        ]
+    ],
+    "persist": "profile",
+    "checkver": {
+        "url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "^([\\d.]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/FreeCAD/FreeCAD/releases/download/$version/FreeCAD_$version-Windows-x86_64.7z",
+                "extract_dir": "FreeCAD_$version-Windows-x86_64"
+            },
+            "arm64": {
+                "url": "https://github.com/FreeCAD/FreeCAD/releases/download/$version/FreeCAD_$version-Windows-arm64-experimental.7z",
+                "extract_dir": "FreeCAD_$version-Windows-arm64-experimental"
+            }
+        }
+    }
+}

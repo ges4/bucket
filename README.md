@@ -49,6 +49,7 @@ Breaking changes (renamed or removed packages and what to do about them) are lis
   - [OS maintenance](#os-maintenance)
   - [Hardware tools](#hardware-tools)
   - [Radio](#radio)
+  - [CAD](#cad)
   - [3D printing](#3d-printing)
   - [Development](#development)
   - [Reverse engineering](#reverse-engineering)
@@ -729,6 +730,16 @@ scoop install gesu/Ventoy     # conflicts with extras/ventoy; Ventoy2Disk runs e
 ```powershell
 scoop install gesu/RTL-SDR-Blog
 scoop install gesu/RTLSDR-Scanner
+```
+
+### CAD
+
+| Package | Upstream | About |
+|---|---|---|
+| [`FreeCAD`](docs/packages/freecad.md) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric 3D CAD modeler; portable |
+
+```powershell
+scoop install gesu/FreeCAD          # conflicts with extras/freecad
 ```
 
 ### 3D printing
