@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "7f1a454c71191d288f780d77350cb72b17cfc5b65c1af7552afbf02d6daaf1e0",
-  "manifests": 400,
-  "applications": 335,
+  "snapshot_sha256": "ddd0fbfeda9df9baf8e1fc8f9acdc5abdab4ac9e71418a6a324583aed3d376e0",
+  "manifests": 401,
+  "applications": 336,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 335,
+  "eligible": 336,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 376,
-      "applications": 311,
+      "manifests": 377,
+      "applications": 312,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -21,6 +21,7 @@
         "Ahwoo",
         "Americas-Launcher",
         "Android-CLI",
+        "AniCraft",
         "Apple-Mobile-Device-Support",
         "AspNet-4",
         "BOSSA-Seeeduino",
@@ -395,7 +396,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 92.8
+      "application_percent": 92.9
     },
     "daily": {
       "manifests": 16,
@@ -444,7 +445,7 @@
     "x86": {
       "declared": 111,
       "unknown": 121,
-      "not_declared": 103,
+      "not_declared": 104,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -685,6 +686,7 @@
         "3X-UI",
         "Americas-Launcher",
         "Android-CLI",
+        "AniCraft",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -788,7 +790,7 @@
       ]
     },
     "x64": {
-      "declared": 216,
+      "declared": 217,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -796,6 +798,7 @@
         "7zip",
         "Americas-Launcher",
         "Android-CLI",
+        "AniCraft",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -1133,11 +1136,12 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 121,
+      "declared": 122,
       "unknown": 129,
       "not_declared": 85,
       "declared_names": [
         "7zip",
+        "AniCraft",
         "Bulk-Crap-Uninstaller",
         "Bun",
         "Claude-Code",
@@ -1482,7 +1486,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 220,
+    "floss": 221,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1490,6 +1494,7 @@
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
+      "AniCraft",
       "Apple-Mobile-Drivers-Installer",
       "BOSSA-Seeeduino",
       "Bambu-Studio",
@@ -1830,13 +1835,14 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.7,
+    "floss_percent": 65.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
       "Ahwoo": "Proprietary",
       "Americas-Launcher": "GPL-3.0-only",
       "Android-CLI": "Proprietary",
+      "AniCraft": "MIT OR Apache-2.0",
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
       "AspNet-4": "Proprietary",
@@ -2169,8 +2175,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 278,
-  "autoupdate": 275,
+  "checkver": 279,
+  "autoupdate": 276,
   "checkver_percent": 83.0,
   "autoupdate_percent": 82.1,
   "alias_names": [
