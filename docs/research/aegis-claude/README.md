@@ -17,7 +17,26 @@ Review date: 2026-12-13 UTC. Status: deferred; no Scoop manifest.
 
 GitHub metadata on the review date: repository created 2026-10-02, not archived, 104 stars, 3 forks, last push 2026-12-13. Popularity and activity are not security evidence. The upstream README recommends a moving main.zip. That is not equivalent to the released source; the stable candidate should be reviewed and hashed separately.
 
-This is a targeted static review of source files retrieved through GitHub, not an exhaustive audit. The release ZIP was not downloaded, its exact bytes and SHA-256 are unverified, and no VirusTotal report or Windows execution was examined. macOS behavior was not audited. No known malicious behavior was established in the inspected sections; no trust certification is implied.
+This is a targeted static review of source files retrieved through GitHub, not an exhaustive audit. The maintainer downloaded the release ZIP and supplied its bytes for independent integrity verification (see below). No Windows execution was performed; The maintainer's subsequent VirusTotal screenshot shows 0/64 detections for the supplied archive. macOS behavior was not audited. No known malicious behavior was established in the inspected sections; no trust certification is implied.
+
+## Archive integrity and VirusTotal
+
+The maintainer downloaded the public tagged ZIP on 2026-12-13. Independent local inspection of the supplied archive reproduced the reported SHA-256 and size. Python zipfile.testzip returned no CRC failures. The ZIP comment identifies the reviewed commit.
+
+| Property | Verified result |
+|---|---|
+| Archive | aegis-claude-2.0.0.zip |
+| Bytes | 121,951 |
+| SHA-256 | `8db7b191b1c30d1ca50b40edcb8659cea19d66ee1fc8431a49b1155f292b7054` |
+| Uncompressed file bytes | 421,469 |
+| Files / directories | 20 / 4 |
+| ZIP comment | a7dc2a500c2fa3b0346934e431aff1e15afa3799 |
+| Git blob hashes | 20 of 20 match |
+| Added / missing files | None |
+
+Every file's Git blob SHA-1 was independently calculated as SHA-1 of the standard Git blob header followed by its contents and compared against the [recursive Git tree](https://api.github.com/repos/Soulringen/aegis-claude/git/trees/a7dc2a500c2fa3b0346934e431aff1e15afa3799?recursive=1). Only CRLF to LF normalization of .bat and .ps1 files was necessary, consistent with the [tagged .gitattributes](https://github.com/Soulringen/aegis-claude/blob/v2.0.0/.gitattributes). The normalized file total is 416,233 bytes; the 5,236-byte difference consists of line-ending conversions. No executable files in PE format or packaged DLLs were listed. This establishes source correspondence for the supplied archive, not publisher authentication or benign runtime behavior. No independently published upstream archive checksum was identified.
+
+**VirusTotal: 0/64 detections (2026-12-13).** The maintainer initially supplied a screenshot showing Item not found for the exact archive SHA-256. A subsequent screenshot on the same day shows [0/64 detections](https://www.virustotal.com/gui/file/8db7b191b1c30d1ca50b40edcb8659cea19d66ee1fc8431a49b1155f292b7054/detection), with the filename aegis-claude-2.0.0.zip, the matching SHA-256 and a fresh analysis. The initial NO_REPORT state is therefore superseded by this observed result. The reviewer did not submit the archive or independently retrieve the live report. No Behavior, Relations or individual extracted-file reports were supplied for this scan. Zero detections is not a safety guarantee or evidence of successful Windows execution.
 
 ## Architecture and external effects
 
@@ -96,7 +115,7 @@ See the [tagged tree](https://github.com/Soulringen/aegis-claude/tree/v2.0.0/lib
 
 ## Scoop compatibility
 
-Proposed name: Aegis-Claude; category: Security. No required external dependency is declared upstream beyond the Windows facilities used by the scripts; actual architecture compatibility still needs testing. No manifest, checksum or automatic update configuration is proposed as ready to publish.
+Proposed name: Aegis-Claude; category: Security. No required external dependency is declared upstream beyond the Windows facilities used by the scripts; actual architecture compatibility still needs testing. The archive checksum is verified for the supplied ZIP; no manifest or automatic update configuration is proposed as ready to publish.
 
 - [Claude-Code](../../../bucket/Claude-Code.json) owns the claude.exe shim. RuntimeProfile searches PATH and installs its own claude wrapper in a higher-priority user directory. The effective command can change independently of Scoop; verify resolution after install, update and removal.
 - [Claude-Desktop](../../../bucket/Claude-Desktop.json) provisions the official MSIX for all users. The stable release detects MSIX, but runtime isolation is unverified. The later main branch offers removal of the Store package and replacement with the classic installer; this can leave Scoop's recorded package state inconsistent. Do not automate migration in a Scoop hook.
@@ -105,8 +124,8 @@ Proposed name: Aegis-Claude; category: Security. No required external dependency
 
 ## Outstanding validation
 
-- Download the tagged ZIP, verify its archive type, CRC, contents, size and SHA-256 against the exact source revision; check for upstream checksums and existing public VirusTotal reports. Record no report as unknown, not clean.
-- Search other Scoop buckets; record any counterpart under the bucket comparison convention.
+- Archive integrity and source correspondence: completed for the supplied ZIP. VirusTotal: 0/64 detections for the archive, based on the maintainer's screenshot dated 2026-12-13. Dynamic analysis and any separate script-level reports remain outstanding.
+- Main, Extras and Versions: recursive repository trees checked on 2026-12-13; no Aegis Claude manifest found. All-bucket search remains incomplete; the scoop.sh JavaScript index was not accessible to the reviewer. Record any counterpart under the bucket comparison convention.
 - Use an isolated Windows VM with a snapshot, synthetic settings and no real credentials. Capture file, registry, process and network changes separately for startup, diagnostics, repair, restore and reset. Verify the permissions and contents of backup files using dummy secrets.
 - Test Windows PowerShell 5.1 on supported architectures, Scoop install/update/uninstall and purge, shim precedence, MSIX coexistence, and later PATH edits. Check which runtime files and shortcuts survive removal. Verify rollback failures and interruption handling.
 - Re-review the entire next release, including new download/install and browser code, rather than inheriting the conclusion for v2.0.0.
