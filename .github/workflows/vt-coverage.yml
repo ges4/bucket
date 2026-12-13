@@ -16,7 +16,7 @@ on:
       - bin/check-virustotal.py
       - .github/workflows/vt-coverage.yml
   workflow_run:
-    workflows: [VirusTotal, Excavator 4h, Excavator 1d, Excavator 1mo, Hashes]
+    workflows: [vt-get, Excavator 4h, Excavator 1d, Excavator 1mo, Hashes]
     branches: [main]
     types: [completed]
 

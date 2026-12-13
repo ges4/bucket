@@ -1,4 +1,4 @@
-name: VirusTotal
+name: vt-get
 
 # Offset from Excavator so that its separate SHA256SUMS commit usually lands first.
 # Scheduled budgets are intentionally smaller than the manual cap.

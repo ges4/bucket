@@ -1,0 +1,66 @@
+name: vt-add
+
+on:
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 'Exact manifest name (no wildcards). Public upstream files only.'
+        required: true
+        type: string
+      sha256:
+        description: 'Optional exact SHA-256 to select one download.'
+        required: false
+        type: string
+      max_files:
+        description: 'Maximum unique selected hashes (1-5).'
+        required: true
+        default: '1'
+        type: string
+      submit:
+        description: 'Publicly submit verified unknown files to VirusTotal; false = offline preview.'
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: virustotal
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test report lookup and submission offline
+        run: |
+          python3 bin/test-check-virustotal.py
+          python3 bin/test-submit-virustotal.py
+      - name: Preview or submit verified public downloads
+        env:
+          VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
+          VIRUSTOTAL_USER_ID: ${{ secrets.VIRUSTOTAL_USER_ID }}
+          APP: ${{ inputs.app }}
+          SHA256: ${{ inputs.sha256 }}
+          MAX_FILES: ${{ inputs.max_files }}
+          SUBMIT: ${{ inputs.submit }}
+        shell: bash
+        run: |
+          args=(--app="$APP" --max-files="$MAX_FILES")
+          if [[ -n "$SHA256" ]]; then args+=(--sha256="$SHA256"); fi
+          if [[ "$SUBMIT" == true ]]; then args+=(--submit); fi
+          python3 bin/submit-virustotal.py "${args[@]}"
+      - name: Upload submission report
+        if: always() && hashFiles('vt-add-results.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vt-add-results
+          path: vt-add-results.json
+          retention-days: 14

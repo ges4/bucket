@@ -17,6 +17,8 @@ Maintainer scripts, run from the bucket root.
 | [`test-bucket-statistics.py`](test-bucket-statistics.py) | Offline statistics regression tests |
 | [`check-virustotal.py`](check-virustotal.py) | Looks up existing reports by SHA-256, with shared quotas, tiers, optional caching and index validation; see [Checking VirusTotal](../docs/automation.md#checking-virustotal) |
 | [`test-check-virustotal.py`](test-check-virustotal.py) | Offline regression tests for VirusTotal lookups and caching |
+| [`submit-virustotal.py`](submit-virustotal.py) | Preview or submit selected, verified public downloads with no existing report; see [Submitting files to VirusTotal](../docs/automation.md#submitting-files-to-virustotal) |
+| [`test-submit-virustotal.py`](test-submit-virustotal.py) | Offline submission regression tests; never contacts VirusTotal |
 | [`add-unigetui-links.py`](add-unigetui-links.py) | Adds the `UniGetUI` row with the package's `unigetui://` link to every package page that lacks it; `--check` only reports them |
 | [`update-host-notes.py`](update-host-notes.py) | Refreshes the host survey in [`docs/research/`](../docs/research/README.md) |
 | `checkver.ps1`, `checkurls.ps1`, `checkhashes.ps1`, `formatjson.ps1`, `missing-checkver.ps1`, `auto-pr.ps1`, `test.ps1` | Wrappers that run Scoop's own maintainer scripts and tests against this bucket |

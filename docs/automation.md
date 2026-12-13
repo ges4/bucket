@@ -14,8 +14,9 @@ GitHub Actions from Scoop's [BucketTemplate](https://github.com/ScoopInstaller/B
 | [`pull_request.yml`](../.github/workflows/pull_request.yml) | new PRs, `/verify` comments | Checks the changed manifests and posts the results |
 | [`iph-watch.yml`](../.github/workflows/iph-watch.yml) | every 4 hours at :30 (00:30 UTC, 04:30 …), or by hand | Checks a new EVE-IPH build with [`bin/Test-NetMetadata.ps1`](../bin/Test-NetMetadata.ps1) and opens a pull request with the update, or an issue when the check is red ([see below](#checking-eve-iph-builds)) |
 | [`adblock.yml`](../.github/workflows/adblock.yml) | by hand, or on pushes to `main` that change image-related files | Runs [`bin/check-adblock.py`](../bin/check-adblock.py) against Markdown images and hosted icons and screenshots ([see below](#checking-image-urls)) |
-| [`virustotal.yml`](../.github/workflows/virustotal.yml) | by hand | Looks up existing VirusTotal reports for unique SHA-256 hashes in `SHA256SUMS` ([see below](#checking-virustotal)) |
-| [`vt-coverage.yml`](../.github/workflows/vt-coverage.yml) | after VirusTotal, Excavator and Hashes runs on main, on relevant pushes, daily at 01:15 UTC, or by hand | Publishes the cached VirusTotal report coverage badge and aggregate report without API requests ([see below](#vt-coverage)) |
+| [`vt-get.yml`](../.github/workflows/vt-get.yml) | scheduled by tier, or by hand | Looks up existing VirusTotal reports for unique SHA-256 hashes in `SHA256SUMS` ([see below](#checking-virustotal)) |
+| [`vt-add.yml`](../.github/workflows/vt-add.yml) | by hand, main only | Previews or submits explicitly selected, hash-verified public downloads with no existing report ([see below](#submitting-files-to-virustotal)) |
+| [`vt-coverage.yml`](../.github/workflows/vt-coverage.yml) | after vt-get, Excavator and Hashes runs on main, on relevant pushes, daily at 01:15 UTC, or by hand | Publishes the cached VirusTotal report coverage badge and aggregate report without API requests ([see below](#vt-coverage)) |
 | [`statistics.yml`](../.github/workflows/statistics.yml) | on manifest or statistics script changes, after Excavator on main, daily at 01:25 UTC, or by hand | Publishes manifest counts and update configuration coverage ([see below](#bucket-statistics)) |
 
 The scheduled runs are spread over 00:00-00:50 UTC (03:00-03:50 Moscow time), daily ones first: TLS :00 (it can wait best, and :00 is the minute GitHub delays most), Excavator 1d :10, Excavator 4h :20 (then every 4 hours), EVE-IPH watch :30 (every 4 hours), Excavator 1mo :40 (the 1st), Hashes :50 (the 1st). GitHub often starts scheduled runs late, by minutes up to half an hour; the two Excavators that update share a concurrency group, so a late one waits for the other instead of racing it.
@@ -30,7 +31,7 @@ Notes:
 
 ## Running workflows by hand
 
-The three Excavators, TLS, Hashes, Adblock, VirusTotal and CI can be started from the [Actions tab](https://github.com/ges4/bucket/actions) (pick the workflow, then **Run workflow**) or with the [GitHub CLI](https://cli.github.com/):
+The three Excavators, TLS, Hashes, Adblock, vt-get, vt-add and CI can be started from the [Actions tab](https://github.com/ges4/bucket/actions) (pick the workflow, then **Run workflow**) or with the [GitHub CLI](https://cli.github.com/):
 
 ```powershell
 gh workflow run excavator-4h.yml -R ges4/bucket
@@ -45,7 +46,7 @@ gh workflow run hashes.yml -R ges4/bucket -f app=NetTime,Privoxy
 gh workflow run ci.yml -R ges4/bucket
 gh workflow run adblock.yml -R ges4/bucket
 gh workflow run adblock.yml -R ges4/bucket -f url=https://raw.githubusercontent.com/ges4/bucket/main/icons/windivert-alt.png
-gh workflow run virustotal.yml -R ges4/bucket -f app=MTKClient*
+gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient*
 gh run watch -R ges4/bucket
 ```
 
@@ -65,18 +66,35 @@ gh run list -R ges4/bucket --workflow adblock.yml
 
 ## Checking VirusTotal
 
-The *VirusTotal* workflow runs [`bin/check-virustotal.py`](../bin/check-virustotal.py) with the [VirusTotal API v3](https://docs.virustotal.com/reference/overview). Create a repository Actions secret named `VIRUSTOTAL_API_KEY` with a [VirusTotal API key](https://www.virustotal.com/gui/my-apikey). Use the public API only for permitted non-commercial use; see its [limits and terms](https://docs.virustotal.com/reference/public-vs-premium-api).
+The *vt-get* workflow runs [`bin/check-virustotal.py`](../bin/check-virustotal.py) with the [VirusTotal API v3](https://docs.virustotal.com/reference/overview). Create a repository Actions secret named `VIRUSTOTAL_API_KEY` with a [VirusTotal API key](https://www.virustotal.com/gui/my-apikey). Use the public API only for permitted non-commercial use; see its [limits and terms](https://docs.virustotal.com/reference/public-vs-premium-api).
 
 The workflow runs automatically by tier and also supports manual dispatch. The `app` input selects comma-separated manifest names or wildcards, `tier` selects an Excavator tier (`all` by default), and `max_requests` caps API requests, excluding cache hits (480 by default). It checks the committed `SHA256SUMS` snapshot, not fresh downloads or files installed by package hooks. Update the index first if manifests changed. The same hash is looked up once, even if several architectures or aliases share it. There are 16 seconds between API requests; the public API allows four requests per minute and 500 per day. A cold full run may take hours. The cap applies per run and is further restricted by the shared server-side quota budget described below. The workflow never downloads, executes, uploads or requests a new scan of a package.
 
 ```powershell
-gh workflow run virustotal.yml -R ges4/bucket -f app=MTKClient*
-gh workflow run virustotal.yml -R ges4/bucket -f app='*'
-gh workflow run virustotal.yml -R ges4/bucket -f tier=frequent
-gh workflow run virustotal.yml -R ges4/bucket -f tier=daily
-gh workflow run virustotal.yml -R ges4/bucket -f tier=eol
-gh workflow run virustotal.yml -R ges4/bucket -f app=MTKClient* -f refresh=true
+gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient*
+gh workflow run vt-get.yml -R ges4/bucket -f app='*'
+gh workflow run vt-get.yml -R ges4/bucket -f tier=frequent
+gh workflow run vt-get.yml -R ges4/bucket -f tier=daily
+gh workflow run vt-get.yml -R ges4/bucket -f tier=eol
+gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient* -f refresh=true
 ```
+
+### Submitting files to VirusTotal
+
+The separate [vt-add workflow](../.github/workflows/vt-add.yml) is manual only, on main. It uses the same secrets, quota reserve, 16-second request spacing and concurrency group as vt-get. It never submits local files, installed files, private assets, credentials, or files from outside the current committed manifests. The maintainer is responsible for confirming the selected upstream downloads may be publicly shared. VirusTotal adds submissions to its shared dataset; do not submit confidential or personal data.
+
+Select one exact package name, not a wildcard. The default is an offline preview; `submit=true` explicitly authorises public submission. A run selects at most one unique hash by default (raise `max_files` to at most five for packages with more files). It fails rather than silently trimming the selection. Optional `sha256` narrows selection to a specific indexed hash. It validates the complete manifest/index mapping first, including version, architecture, filename and SHA-256; only HTTPS downloads with a SHA-256 in the manifest are supported by this initial implementation. Manifests with missing, non-SHA-256 or ambiguous hashes must be handled manually.
+
+```powershell
+gh workflow run vt-add.yml -R ges4/bucket -f app=cosmocc
+gh workflow run vt-add.yml -R ges4/bucket -f app=cosmocc -f submit=true
+gh workflow run vt-get.yml -R ges4/bucket -f app=cosmocc -f refresh=true
+```
+
+With submission enabled, vt-add checks the live quota before using the API, makes a fresh hash lookup (no cached NO_REPORT), and downloads only files returning NO_REPORT. It strips Scoop's URL fragment and streams the download to a temporary file, enforcing the 650 MB limit and checking SHA-256 before sending any bytes to VirusTotal. Existing or incomplete reports are not resubmitted. Files of 32 MB or more use the [large-file upload URL](https://docs.virustotal.com/reference/files-upload-url); smaller files use [POST /files](https://docs.virustotal.com/reference/files-scan). Upload URLs are single-use, restricted to HTTPS on www.virustotal.com, and never written to logs or artifacts. No downloads are executed or extracted. The API key is never attached to upstream download requests. The script does not retry POST requests because an interrupted response may still represent an accepted submission.
+
+The run summary and `vt-add-results` JSON artifact record file names, SHA-256, status, report URL, and analysis ID when available. `SUBMITTED` means accepted for analysis, not a verdict; `EXISTING_REPORT` is not a clean verdict either. The run does not wait for scanning, poll for completion or update the report cache. After VirusTotal finishes, run vt-get with refresh=true to retrieve the verdict and refresh coverage. Unknown results and failures are not suppressed; an uncertain POST is explicitly marked and requires checking the report before retrying. No submissions happen automatically. API access, upload permission and the returned large-file URL must be verified with a live run; offline tests do not establish that the account is permitted to upload large files.
+
 
 ### Excavator tiers
 
@@ -98,9 +116,9 @@ The workflow uses independent UTC cron triggers, offset from the matching Excava
 
 These caps allow at most 360 automatic file requests on a normal schedule day (400 on the first), before cache hits and the actual server-side quota restrictions. Manual runs keep their own per-run cap but share the same server quota and concurrency group. GitHub may delay scheduled jobs or replace a pending run in the group; an offset is not a guarantee that Excavator has finished. The next scheduled or manual run can retry deferred work. No new workflow privileges or upload/scan operations are needed.
 
-Scheduled runs use `--validate-index`: compare current selected manifests with their committed index entries by version, per-architecture file count and SHA-256 values where the manifest provides SHA-256. Skip missing or stale packages, list them under `index_issues` in the JSON report and fail the run after checking the remaining valid entries. Removed manifests are ignored in scheduled selection. For manifests using other hash algorithms, only version and count can be checked offline; their SHA-256 still depends on the verified index builder. This is not a download-integrity check. Empty tiers with no index issues are valid. Manual lookups continue to use the committed snapshot by default; opt into the guard with the `validate_index` workflow input or the local flags `--validate-index --tier all`. For a small manual smoke test, run `gh workflow run virustotal.yml -R ges4/bucket -f tier=eol -f validate_index=true -f max_requests=40`. Repair the index through the existing hash update process, never by accepting unchecked hashes.
+Scheduled runs use `--validate-index`: compare current selected manifests with their committed index entries by version, per-architecture file count and SHA-256 values where the manifest provides SHA-256. Skip missing or stale packages, list them under `index_issues` in the JSON report and fail the run after checking the remaining valid entries. Removed manifests are ignored in scheduled selection. For manifests using other hash algorithms, only version and count can be checked offline; their SHA-256 still depends on the verified index builder. This is not a download-integrity check. Empty tiers with no index issues are valid. Manual lookups continue to use the committed snapshot by default; opt into the guard with the `validate_index` workflow input or the local flags `--validate-index --tier all`. For a small manual smoke test, run `gh workflow run vt-get.yml -R ges4/bucket -f tier=eol -f validate_index=true -f max_requests=40`. Repair the index through the existing hash update process, never by accepting unchecked hashes.
 
-The VirusTotal workflow badge shows the latest main-branch run (manual or scheduled); VT coverage remains a separate metric.
+The VT get workflow badge shows the latest main-branch run (manual or scheduled); VT coverage remains a separate metric.
 
 ### Shared API budget
 
@@ -134,7 +152,7 @@ The **VT coverage** badge next to VirusTotal links to [`misc/metrics/vt-coverage
 
 The report records the index's SHA-256, total and covered counts, fresh and stale reports, detections, missing reports and uncached hashes, the most recent lookup and available analysis-date range. Uncached hashes may have never been queried or may have had errors, incomplete results, or evicted cache entries; those reasons cannot be distinguished from the cache alone. This is coverage of the committed index, not of files omitted from it or new content not yet indexed. The badge uses a GitHub Actions-like compact style and colours the actual coverage ratio: red below 25%, orange from 25% to below 50%, yellow from 50% to below 75%, green from 75% to below 100%, dark green at exactly 100%, and grey when unknown. Colours indicate report coverage only, never a safety verdict. The GitHub mark is from [Octicons](https://github.com/primer/octicons/blob/main/icons/mark-github-16.svg) under the [MIT licence](../licenses/octicons.txt).
 
-[`vt-coverage.yml`](../.github/workflows/vt-coverage.yml) recalculates after main-branch VirusTotal, Excavator and Hashes runs (even on failure), on changes to the index or coverage scripts, daily at 01:15 UTC, and on manual request. It restores the same report cache read-only and uses [`bin/vt-coverage.py`](../bin/vt-coverage.py); it needs no VirusTotal key or API requests. It publishes only the generated SVG and aggregate JSON on `main` when their content changes, retrying against the latest index on a concurrent push. A missing or evicted cache can reduce known coverage or make it unknown. The report is a snapshot from the last successful publication; GitHub image caching can delay the displayed value. Local offline tests: `python bin/test-vt-coverage.py`.
+[`vt-coverage.yml`](../.github/workflows/vt-coverage.yml) recalculates after main-branch vt-get, Excavator and Hashes runs (even on failure), on changes to the index or coverage scripts, daily at 01:15 UTC, and on manual request. It restores the same report cache read-only and uses [`bin/vt-coverage.py`](../bin/vt-coverage.py); it needs no VirusTotal key or API requests. It publishes only the generated SVG and aggregate JSON on `main` when their content changes, retrying against the latest index on a concurrent push. A missing or evicted cache can reduce known coverage or make it unknown. The report is a snapshot from the last successful publication; GitHub image caching can delay the displayed value. Local offline tests: `python bin/test-vt-coverage.py`.
 
 ## Update tiers
 
