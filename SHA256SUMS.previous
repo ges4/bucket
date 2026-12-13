@@ -1,16 +1,16 @@
-6fb206f50e57019c39ad275262ee57f24df2b3da556440b561137d4587b73701  Americas-Launcher@3.0.6/64bit/AmericasLauncher-v3.0.6-win-x64.zip
+ac0687983fc4400bc33d75183ea55997a21d30a22e9a6edaf99001d9b2c6686b  Americas-Launcher@3.1.0/64bit/AmericasLauncher-v3.1.0-win-x64.zip
 ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.1.17123800/64bit/android-cli.exe
-3576c9fcc8a87648db3a5696a720eb2ac0bb1ed7dd30d21f1b9e0859d29505eb  Chocolate4U-Iran-v2ray-rules@202612081552/geoip.dat
-1a7a5f6b1186174c60187cdb870485788c90e59aabc9bca2cbcce61ea0346c46  Chocolate4U-Iran-v2ray-rules@202612081552/Country.mmdb
-6d94afb59ec3edd62cd5ffbe428ae7c95fcce882522f771c20d217a13227de5e  Chocolate4U-Iran-v2ray-rules@202612081552/Country-lite.mmdb
-80fb9ec259ad611be77dc4795e8b7ce2b5452456810d2e8bd03f78e9e1abafcf  Chocolate4U-Iran-v2ray-rules@202612081552/Services.mmdb
-929d4e67d38204982863faec6c55d444eb6f4e21ba2bb7a1c7258d20eab2ca03  Chocolate4U-Iran-v2ray-rules@202612081552/Security-ip.mmdb
-f0d739d7c4f533aadb1348696523ab3ad04de802654a59ac4839bcf145db5b00  Chocolate4U-Iran-v2ray-rules@202612081552/geosite.dat
-b765fb01ab029a1a23aecd3c591cffedb3975c9836d3c4b6427f263ebb4af50e  Chocolate4U-Iran-v2ray-rules@202612081552/geoip-lite.dat
-36941cbc93c4d2a27c7cd0f802bd76e77943d3b4cfb24cd427c14f0880c8778a  Chocolate4U-Iran-v2ray-rules@202612081552/geosite-lite.dat
-f2eed31bc0e01195af2039524efeb333dbd778e99d471250b4140ed9badbdcbe  Chocolate4U-Iran-v2ray-rules@202612081552/geoip-services.dat
-c71216e6ed774d3ffbc2d408d51f4ccea9d07e2d63a39ea058f82c54a17fec4e  Chocolate4U-Iran-v2ray-rules@202612081552/security.dat
-30c15ded7dc37567e2b052d35ced394b827a5ca55f318df4947f2220bb8d0821  Chocolate4U-Iran-v2ray-rules@202612081552/security-ip.dat
+c0d28739b9d8f3dc17ed38d340b075e40d586afe20c89638fa652f14d116afe5  Chocolate4U-Iran-v2ray-rules@202612102006/geoip.dat
+517bbd0f9136bc3a6dbccab3292cf6b92e00e1e38c594f8eb7b86864615ba65c  Chocolate4U-Iran-v2ray-rules@202612102006/geosite.dat
+b765fb01ab029a1a23aecd3c591cffedb3975c9836d3c4b6427f263ebb4af50e  Chocolate4U-Iran-v2ray-rules@202612102006/geoip-lite.dat
+c3a5ef8be55573c744013c209f26ee7c520487734a21d3c6f2b2df1da2ca14e7  Chocolate4U-Iran-v2ray-rules@202612102006/geosite-lite.dat
+99ca1a259f2acc1b436c35cac6541d8d8546bd05f2b902d2167d037be54ee22f  Chocolate4U-Iran-v2ray-rules@202612102006/geoip-services.dat
+a07f80541f96d701f4454bb6b5a78c49292cfa588a0ea2f21d8c322babe08f8a  Chocolate4U-Iran-v2ray-rules@202612102006/security.dat
+2db70446f78fc326040e3149c2b5f8e99b2520201750b3d085a9f02011e8108f  Chocolate4U-Iran-v2ray-rules@202612102006/security-ip.dat
+5ac67e7b4b4cf05bcdda9838e6fb3486842e06616cae75246a0dad3f019b48b5  Chocolate4U-Iran-v2ray-rules@202612102006/Country.mmdb
+4ab311cedf6017f9e7bbb5515dac48cb2badf10d247bb158c8e65e4aa722d67b  Chocolate4U-Iran-v2ray-rules@202612102006/Country-lite.mmdb
+8be952deddbc8bbe3502ecf24c942ee0f7f98ded33ea91aa6c198e7713bc7cae  Chocolate4U-Iran-v2ray-rules@202612102006/Services.mmdb
+a7cb763ad9e0dd6462660d9f9771df35dc86205ed9b280092107c097020ce25e  Chocolate4U-Iran-v2ray-rules@202612102006/Security-ip.mmdb
 80e6fb7edc7adc550fb0845e47e0b260ab1b94bd7a32c12e501966723a0da6e2  Claude-Code@2.1.345/64bit/claude.exe
 90d5dbb0a8d3f822da7b17703a11161c9d65db2ec8578c3c2086622b744387de  Claude-Code@2.1.345/arm64/claude.exe
 e3998128143b607e284d83064d700ed927c6993615d0124207054b93928a64db  Codex@0.177.3/64bit/codex-package-x86_64-pc-windows-msvc.tar.gz
@@ -34,9 +34,9 @@ aa2f8c7d538b1361e452307d6830b7e1c7c9495bd0dbeca33fda10be5f9b4e41  FFmpeg-yt-dlp@
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-182bee1c1078768780e5a42959cbf83c0c8960476eb9423256b0a84313d6cb13  Firefox-Nightly@164.0a1.20261212091610/32bit/firefox-164.0a1.en-US.win32.installer.exe
-04c72321bb07c587724709fc7f71e957b19da8e79eeeb349fa696656d15ed1b2  Firefox-Nightly@164.0a1.20261212091610/64bit/firefox-164.0a1.en-US.win64.installer.exe
-cbb99ae9dbd8f5342ade61adac70a17bd47f4fc7dc7df7eb3bc6bfc6fce51675  Firefox-Nightly@164.0a1.20261212091610/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+b609418c64fde16843f853b0a07be86800d990b7504bcba658016872f905b739  Firefox-Nightly@164.0a1.20261212214817/32bit/firefox-164.0a1.en-US.win32.installer.exe
+37b8677d5c118391ea1bdb66d26e926c6ab4685899ded2c3b0a00c3f810f06ff  Firefox-Nightly@164.0a1.20261212214817/64bit/firefox-164.0a1.en-US.win64.installer.exe
+97fe1ed735ba57f3899c49f0230eb16337e3f13a70c9a8d16d83ac87f62cc408  Firefox-Nightly@164.0a1.20261212214817/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 122028b1457fca2ddde9a5bd4c494b34ea126f97c28398d3492abcf4c83b87b7  Firefox@161.0.1/32bit/Firefox Setup 161.0.1.exe
 49a1848f084113096369bb5ad24747a0adbc1aedc308218fd3b0af29349849c2  Firefox@161.0.1/64bit/Firefox Setup 161.0.1.exe
 eec49e45799ab5b9849376aa8bf25e877c524b3c889617ce81dccc0377fa5cff  Firefox@161.0.1/arm64/Firefox Setup 161.0.1.exe
@@ -56,6 +56,7 @@ a174171e376bfde16df8de8b38faab6184d2b54459c81d586498d21b8701b99d  Google-Chrome@
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
 945118c82e025526c62a82b10933dd85795e497e61c32eef53cabc87b66f4a16  Horizon-Launcher@0.2.108/64bit/horizon-launcher-windows-x64.zip
 38280faefc4ea6ba9ff0ca79b1ca79c2eb10a1b7163ac0b8d7e16e93b3ebe4f1  Horizon-Launcher@0.2.108/arm64/horizon-launcher-windows-arm64.zip
+e43e3eb688df47307f3b769cac460cb743d8709368f4f8bb27d93afe7dc731aa  iloader@2.4.3/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
 b67478eb22fedff149c37e7dd4512d716c5e1dbe7425a591ae8cf8eb773da158  ILSpyCmd@11.2.0.10050/64bit/ilspycmd.win-x64.11.2.0.10050.nupkg
@@ -63,6 +64,8 @@ b67478eb22fedff149c37e7dd4512d716c5e1dbe7425a591ae8cf8eb773da158  ILSpyCmd@11.2.
 c7bf8d12311e932fe754abfe3c6b515ed7c33a1fa12d5e06e217efc0ce5d462f  KSP-Retooled-Launcher@0.2.10/64bit/KSPRetooled.Launcher-windows-x64-Portable.zip
 ce829b951a0852af7f8697944ab3180b184309822c7c6dde3359463bb0d8a845  LibreWolf@161.0.1-1/64bit/librewolf-161.0.1-1-windows-x86_64-portable.zip
 f014b5670b1e7c36e4c3b72323907af7ec29e612ed53d79106d3f3978a3e400b  LibreWolf@161.0.1-1/arm64/librewolf-161.0.1-1-windows-arm64-portable.zip
+7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19  LightCraft@0.22.0/64bit/lightcraft-0.22.0-windows-x64-portable.zip
+4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc  LightCraft@0.22.0/arm64/lightcraft-0.22.0-windows-arm64-portable.zip
 1b131a225e30bb46c7b4ffee23577716b2d0605108aded27899375033ff69abc  LocalSend@1.19.0/64bit/LocalSend-1.19.0-windows-x86-64.zip
 581f4daa9bc2a8ae1015abd0090d0b3f434a805ce7bf578eae67265866678309  LocalSend@1.19.0/arm64/LocalSend-1.19.0-windows-arm-64.zip
 507da9bf6396e9f88458bf8cd1d87bfba9bc34c10e50095ed82e46f493bb095a  Loyalsoldier-GeoIP@202612100020/Country.mmdb
@@ -74,7 +77,7 @@ a63938a2af350871834c8274f5ca1c250c3278717d736c1d8c34677579efb063  Loyalsoldier-G
 48e08c0f15cb75f22eedbd9bb3ea882b85f1bdcaf90978856740702939ca11ce  Loyalsoldier-GeoIP@202612100020/geoip-asn.dat
 e3662bc6568855afa6cae08394e96a67b7a4aeca9b857e025d7e6b7256f7aa0c  Loyalsoldier-GeoIP@202612100020/cn.dat
 ac3e7bb90566c300e97c7f24028636391726958ee0d566410d7db27310517f68  Loyalsoldier-v2ray-rules-dat@202612102204/geoip.dat
-593c8b7bc379ca8eebf068fb5b2abebe18a5e5e5283ab118e1a077e77d05f6b0  Loyalsoldier-v2ray-rules-dat@202612112204/geosite.dat
+eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb  Loyalsoldier-v2ray-rules-dat@202612122204/geosite.dat
 47aec4d71a5866e8c354846db6db5b546125f30abb4002e3c0417241cd401a92  Microsoft-Teams-Provisioned@26304.1207.5384.858/32bit/MSTeams-x86.msix
 25118cfe0a79554cc4b0e22c9c4e4e599c9dc0623a41f4202fab191c3ad7d978  Microsoft-Teams-Provisioned@26304.1207.5384.858/64bit/MSTeams-x64.msix
 a634263aa24290198f2b65a1ea01dbd1f4c24f4a0f9859acc0a38a0dbb4da574  Microsoft-Teams-Provisioned@26304.1207.5384.858/arm64/MSTeams-arm64.msix
@@ -86,6 +89,8 @@ a78f6b4dd7336be31f25721565b286b8ee932b832054c38feda11e8151d1556a  OCCT@17.2.6/os
 02d41adc23dbf7dd42cd569ae2efd2dd45681e497ac628f98a4a17e317964e87  opencode@2.5.0/64bit/cli-windows-x64-2.5.0.tgz
 a7a816364acd5abb58a80953c5f9e67e32c9517bf0c368b3909a2bcbc3ba0e02  opencode@2.5.0/64bit/cli-windows-x64-baseline-2.5.0.tgz
 57ec24577359dd6016e7986418e27cd2688db49a1b34b59fd180c3809bd56963  opencode@2.5.0/arm64/cli-windows-arm64-2.5.0.tgz
+a74fc5aae9ab91b5c60293a576eedd672d8c8b2d1f27593cd14729508e3bc813  OpenDream-Compiler@20261207.1843/64bit/DMCompiler_win-x64.tar.gz
+e5eed724169a07c6fab25bf55e53f63b6b7f3dea563279d9ac63018eaf49a453  OpenDream-Server@20261207.1843/64bit/OpenDreamServer_win-x64.tar.gz
 c09a9f04955e1b711424ec5b0236b064ce53bd20cd8c9ca7de1c9687ec8bd850  OpenSSL-Light@4.1.0/32bit/Win32OpenSSL_Light-4_1_0.exe
 7d1d4022eea9b89c5c6b691b01145f2e0f69aeaf6668635c8010a5f3f1c8c25d  OpenSSL-Light@4.1.0/64bit/Win64OpenSSL_Light-4_1_0.exe
 c8c78294710f7dced49f125d5f2d9b9892789c8dbab44aa41b32de9c9793b968  OpenSSL-Light@4.1.0/arm64/Win64ARMOpenSSL_Light-4_1_0.exe
@@ -95,14 +100,15 @@ a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-L
 5d4f395aeb6c344b300e0e1be37a0e1931622b642c3c3085eb19cdae211bc008  PrusaSlicer@2.9.7/64bit/PrusaSlicer-2.9.7.zip
 9a0370da82dd156b88421e74bc87deebdb13601a79b67ef3de0b64e2baae876d  Pumpkin@0.2.2/64bit/pumpkin-X64-Windows.exe
 38748e5f211ef4a6e3191056b1c7b2663d549a978291b34708b49634f4990bf1  Pumpkin@0.2.2/arm64/pumpkin-ARM64-Windows.exe
-720f445d609ab608ec4d8ec8856496a119683deedec33ecf7d9e40cfaba49ccf  runetfreedom-russia-v2ray-rules-dat@202612120243/geoip.dat
-a02f1023936b90d69ca900a4e28a8d88737f14bf51681120a841d0ccf5ffc670  runetfreedom-russia-v2ray-rules-dat@202612120243/geosite.dat
+c59ca25f501694c270c1ae2fb02b52a351fdd8c2ace77c75038054cc493ae86a  runetfreedom-russia-v2ray-rules-dat@202612121847/geoip.dat
+5f6f61bc675bf2d6f53eb0de73df8c9a79b9d22075f20f0d1d2c4bc2e899ff52  runetfreedom-russia-v2ray-rules-dat@202612121847/geosite.dat
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk-Service@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
 284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c  RustDesk-Service@1.5.4/arm64/rustdesk-1.5.4-aarch64.msi
 5601b408dc8a9daedcd576cab65ba824c9ae1d4835d38143827a7b3a1e6b5de1  RustDesk@1.5.4/32bit/rustdesk-1.5.4-x86-sciter.exe
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
 284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c  RustDesk@1.5.4/arm64/rustdesk-1.5.4-aarch64.msi
 645cc9f19e411645cc3d8c862359b8a41c8cc53c7b1c1d262c25caed67f46624  Samsung-Magician@9.0.2.500/Samsung_Magician_Installer_Official_9.0.2.500.exe
+067e2c6ed86f3bd361a1995608fb624089a4de88bc6c931cbe60f6a1f88716d4  Soulshale@0.1.0-beta.29/64bit/soulshale-0.1.0-beta.29-mc26.4-windows-x86_64.exe
 1591ad79dd0540be350d9a81385054616994f4dc0ed2a579ed6f1775203a9f8d  SteelMC@0.17.1/64bit/steel-windows.exe
 3686119dd6901c1fbd9ec7c42d1792cfe511526e3018c719a1b0b96c6ca36274  STM32CubeIDE@2.3.0/64bit/Scoop-README.txt
 e7f49d1f4477e416b3051636dc44929b20ae025b46a1ee4cd8c1f1e869af6ae6  Sysinternals@2026.11.05/64bit/SysinternalsSuite.zip
@@ -128,8 +134,9 @@ e5b603efad3138900df44735e7b430bfd1bc5e34a265c7e92c01e444e848b211  Total-Registry
 ba875afe9d190f61218985ac0292a99d1db710bf93e13c68944ca9d89f0d82d1  WinGet@1.29.380/DesktopAppInstaller_Dependencies.zip
 c3bd915305aef0cfaffb29981790623f97b8aa673fb5c790b1c64a3fd85c1e94  Wireshark@4.6.10/64bit/Wireshark-4.6.10-x64.exe
 4de19eef05ce5904cb0fe5d0bdd49490ea16d4f70435417d7bb106597e8bb138  Wireshark@4.6.10/arm64/Wireshark-4.6.10-arm64.exe
-bd0f9fc85bfe83fd1f1a3272591c93274a939759def86d5468ae930e1edf8c8b  yt-dlp-nightly@2026.12.10.232943/64bit/yt-dlp_win.zip
-e7c9a6c520ca997ab673d986f853f477a3e4e76dd3e5d2716abfcf1391aa2aed  yt-dlp-nightly@2026.12.10.232943/arm64/yt-dlp_win_arm64.zip
+9b07408151896089f1d8f940fba5e372b47c9e0242c1773c8921a9d03d0e49f3  yt-dlp-nightly@2026.12.12.235104/64bit/yt-dlp_win.zip
+f728e653dbccc03483827a300c8da0311c2373233cb665a7d8d02b955368fbb3  yt-dlp-nightly@2026.12.12.235104/arm64/yt-dlp_win_arm64.zip
 f5b1b60670e58b85079603c2c86e4a55ca71f50247061322ed7eec193dd65ea5  yt-dlp@2026.12.06/64bit/yt-dlp_win.zip
 ff524d2f4765d60ad5c34b09516bbfcd33a9870b698649c12b22af56e2fbc117  yt-dlp@2026.12.06/arm64/yt-dlp_win_arm64.zip
 6e38644d827d6bbb11eda142198faff3b0d199567d021e56540776d72e73a096  zapret-discord-youtube-rc@2.0.0-rc3/64bit/zapret-discord-youtube-2.0.0-rc3.zip
+f2b84934a72536ec0ab4fdf71881a7d596ba67aef3f241dc8c9bc6260e534dd2  zapret2@1.0.8/64bit/zapret2-v1.0.8.zip
