@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "5214fd98739aee629689ee1eec81f1a997fd64b0349521342561e92612a902db",
-  "manifests": 405,
-  "applications": 340,
+  "snapshot_sha256": "e995b2d13725a5d5dbe62970b6e6cf8ad958dbd8ea8809e7f029bd98f7d728a5",
+  "manifests": 407,
+  "applications": 342,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 340,
+  "eligible": 342,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 381,
-      "applications": 316,
+      "manifests": 383,
+      "applications": 318,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -229,6 +229,7 @@
         "SiLabs-CP210x-Driver",
         "SignTool",
         "Soulshale",
+        "SoundCraft",
         "SpacemanDMM",
         "Spacewar",
         "Steam",
@@ -273,6 +274,7 @@
         "VCRedist-9",
         "VCRedist-AIO",
         "VSTOR-4",
+        "VectorCraft",
         "Ventoy",
         "Victoria",
         "Vulkan-SDK",
@@ -400,7 +402,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 92.9
+      "application_percent": 93.0
     },
     "daily": {
       "manifests": 16,
@@ -442,14 +444,14 @@
         "innoextract"
       ],
       "alias_names": [],
-      "application_percent": 2.4
+      "application_percent": 2.3
     }
   },
   "architectures": {
     "x86": {
       "declared": 112,
       "unknown": 121,
-      "not_declared": 107,
+      "not_declared": 109,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -766,6 +768,7 @@
         "SenseCAP-Node-Configuration-Tool",
         "ShareX",
         "Soulshale",
+        "SoundCraft",
         "SpacemanDMM",
         "SteelMC",
         "StrongDMM",
@@ -774,6 +777,7 @@
         "Twine-2",
         "UAD-ng",
         "UCraft",
+        "VectorCraft",
         "Vulkan-SDK",
         "WSL",
         "WSL-pre",
@@ -798,7 +802,7 @@
       ]
     },
     "x64": {
-      "declared": 221,
+      "declared": 223,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -942,6 +946,7 @@
         "SiLabs-CP210x-Driver",
         "SignTool",
         "Soulshale",
+        "SoundCraft",
         "SpacemanDMM",
         "SteelMC",
         "StrongDMM",
@@ -979,6 +984,7 @@
         "VCRedist-8",
         "VCRedist-9",
         "VCRedist-AIO",
+        "VectorCraft",
         "Ventoy",
         "Vulkan-SDK",
         "WCH-CH341SER-Driver",
@@ -1148,7 +1154,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 125,
+      "declared": 127,
       "unknown": 129,
       "not_declared": 86,
       "declared_names": [
@@ -1233,6 +1239,7 @@
         "Samsung-USB-Driver",
         "SiLabs-CP210x-Driver",
         "SignTool",
+        "SoundCraft",
         "SumatraPDF",
         "Syncthing-Tray",
         "Sysinternals",
@@ -1251,6 +1258,7 @@
         "VCRedist-8",
         "VCRedist-9",
         "VCRedist-AIO",
+        "VectorCraft",
         "Ventoy",
         "Vulkan-SDK",
         "WCH-CH341SER-Driver",
@@ -1502,7 +1510,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 225,
+    "floss": 227,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1664,6 +1672,7 @@
       "ShareX",
       "Shawl",
       "Soulshale",
+      "SoundCraft",
       "SpacemanDMM",
       "SteelMC",
       "StrongDMM",
@@ -1689,6 +1698,7 @@
       "UltraVNC-Viewer",
       "UsbDk",
       "VCRedist-AIO",
+      "VectorCraft",
       "Ventoy",
       "WSL",
       "WSL-pre",
@@ -1855,7 +1865,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.2,
+    "floss_percent": 66.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2089,6 +2099,7 @@
       "SiLabs-CP210x-Driver": "Proprietary",
       "SignTool": "Proprietary",
       "Soulshale": "Apache-2.0",
+      "SoundCraft": "MIT OR Apache-2.0",
       "SpacemanDMM": "GPL-3.0-or-later",
       "Spacewar": "Freeware",
       "Steam": "Freeware",
@@ -2134,6 +2145,7 @@
       "VCRedist-9": "Proprietary",
       "VCRedist-AIO": "Unlicense",
       "VSTOR-4": "Proprietary",
+      "VectorCraft": "MIT OR Apache-2.0",
       "Ventoy": "GPL-3.0-or-later",
       "Victoria": "Freeware",
       "Vulkan-SDK": "Apache-2.0,MIT,BSD-3-Clause,...",
@@ -2199,10 +2211,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 282,
-  "autoupdate": 279,
-  "checkver_percent": 82.9,
-  "autoupdate_percent": 82.1,
+  "checkver": 284,
+  "autoupdate": 281,
+  "checkver_percent": 83.0,
+  "autoupdate_percent": 82.2,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
