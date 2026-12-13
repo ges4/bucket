@@ -1,0 +1,80 @@
+{
+    "version": "0.25.3",
+    "description": "Vector illustration editor.",
+    "homepage": "https://github.com/storytold/vectorcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/vectorcraft/blob/v0.25.3/LICENSE-MIT"
+    },
+    "notes": [
+        "Use Scoop for updates.",
+        "Numbered releases may still be early development builds.",
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\VectorCraft\\VectorCraftData. Install without -g.",
+        "Upstream has first-run migration logic; Scoop creates the persisted folder during installation, so back up existing settings and do not rely on automatic migration.",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-x64-portable.zip",
+            "hash": "50eb9d6138d41836ed98fd36b428a51e3784a0ff9c4e25ef96089d14064eb8f2",
+            "extract_dir": "vectorcraft-0.25.3-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-windows-arm64-portable.zip",
+            "hash": "7357a0157b207eb2c805c8ab8096e3c60b9f6fa99b3dd960f1de620bc1ada34c",
+            "extract_dir": "vectorcraft-0.25.3-windows-arm64-portable"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'This portable profile writes beside the executable. Install without -g. Use scoop uninstall -g VectorCraft to remove leftovers from a failed global install.'; break }",
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^VectorCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing VectorCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'VectorCraft') 'vectorcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\vectorcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "if (!(Test-Path -LiteralPath \"$dir\\portable.txt\" -PathType Leaf)) { Set-Content -LiteralPath \"$dir\\portable.txt\" -Value '' -Encoding ascii }",
+        "$conflictHelper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "if (!(Test-Path -LiteralPath $conflictHelper)) { error 'The bucket command-conflict helper is missing. Update the bucket and retry.'; break }",
+        "$conflicts = @(& $conflictHelper -App $app -Command 'vectorcraft-cli' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
+        "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name @('vectorcraft', 'vectorcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
+    ],
+    "bin": "vectorcraft-cli.exe",
+    "shortcuts": [
+        [
+            "vectorcraft.exe",
+            "VectorCraft"
+        ]
+    ],
+    "persist": "VectorCraftData",
+    "checkver": {
+        "github": "https://github.com/storytold/vectorcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/vectorcraft/releases/download/v$version/vectorcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "vectorcraft-$version-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/storytold/vectorcraft/releases/download/v$version/vectorcraft-$version-windows-arm64-portable.zip",
+                "extract_dir": "vectorcraft-$version-windows-arm64-portable"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
