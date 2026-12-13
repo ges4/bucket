@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "aa3eb8278371d1f394ee0c7f462d8aa44c7777596f3f5a827ecf7d4fd765b57d",
-  "manifests": 383,
-  "applications": 319,
+  "snapshot_sha256": "50dc2ec5a23b72eda3ce5f737980b37dab5095d4db172186a93206c5425e045e",
+  "manifests": 384,
+  "applications": 320,
   "aliases": 64,
   "deprecated": 2,
-  "eligible": 319,
+  "eligible": 320,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 363,
-      "applications": 299,
+      "manifests": 364,
+      "applications": 300,
       "aliases": 64,
       "application_names": [
         "3X-UI",
@@ -43,6 +43,7 @@
         "ClawHub",
         "Cline",
         "Cline-Extension",
+        "Codecraft-Lite",
         "Codex",
         "Codex-Desktop",
         "CopyQ",
@@ -382,7 +383,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.7
+      "application_percent": 93.8
     },
     "daily": {
       "manifests": 16,
@@ -420,14 +421,14 @@
         "XiaoMiTool-V2"
       ],
       "alias_names": [],
-      "application_percent": 1.3
+      "application_percent": 1.2
     }
   },
   "architectures": {
     "x86": {
       "declared": 107,
       "unknown": 117,
-      "not_declared": 95,
+      "not_declared": 96,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -667,6 +668,7 @@
         "Claude-Code",
         "Claude-Desktop",
         "Cline",
+        "Codecraft-Lite",
         "Codex",
         "CopyQ",
         "Cromite",
@@ -755,7 +757,7 @@
       ]
     },
     "x64": {
-      "declared": 204,
+      "declared": 205,
       "unknown": 115,
       "not_declared": 0,
       "declared_names": [
@@ -770,6 +772,7 @@
         "Claude-Code",
         "Claude-Desktop",
         "Cline",
+        "Codecraft-Lite",
         "Codex",
         "CopyQ",
         "Cromite",
@@ -1086,7 +1089,7 @@
     "arm64": {
       "declared": 117,
       "unknown": 125,
-      "not_declared": 77,
+      "not_declared": 78,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1339,6 +1342,7 @@
         "Android-CLI",
         "Bambu-Studio",
         "CKAN",
+        "Codecraft-Lite",
         "CopyQ",
         "Cromite",
         "Cygwin-Runtime",
@@ -1417,7 +1421,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 207,
+    "floss": 208,
     "proprietary": 87,
     "source_available": 0,
     "mixed": 0,
@@ -1438,6 +1442,7 @@
       "ClawHub",
       "Cline",
       "Cline-Extension",
+      "Codecraft-Lite",
       "Codex",
       "CopyQ",
       "Cromite",
@@ -1749,7 +1754,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.9,
+    "floss_percent": 65.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1780,6 +1785,7 @@
       "ClawHub": "MIT",
       "Cline": "Apache-2.0",
       "Cline-Extension": "Apache-2.0",
+      "Codecraft-Lite": "Apache-2.0",
       "Codex": "Apache-2.0",
       "Codex-Desktop": "Proprietary",
       "CopyQ": "GPL-3.0-or-later",
@@ -2072,9 +2078,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 267,
-  "autoupdate": 264,
-  "checkver_percent": 83.7,
+  "checkver": 268,
+  "autoupdate": 265,
+  "checkver_percent": 83.8,
   "autoupdate_percent": 82.8,
   "alias_names": [
     "Android-Drivers-All",
