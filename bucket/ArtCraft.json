@@ -1,0 +1,64 @@
+{
+    "version": "0.41.1",
+    "description": "IDE for AI-assisted image and video creation.",
+    "homepage": "https://github.com/storytold/artcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/artcraft/blob/artcraft-v0.41.1/LICENSE-MIT"
+    },
+    "notes": [
+        "The upstream NSIS installer is unpacked, not executed. Only the x64 build is published for this release.",
+        "Microsoft Edge WebView2 Runtime is required; use the installed Evergreen Runtime or Microsoft's official installer. The optional fixed-version gesu/WebView2-Runtime package changes a machine-wide policy and is not installed automatically.",
+        "Use Scoop for updates.",
+        "Numbered releases may still be early development builds.",
+        "The default data folder is %USERPROFILE%\\Artcraft, including settings, assets and credentials. It is not managed by Scoop persist; protect backups and do not share credential files.",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/ArtCraft_0.41.1_x64-setup.exe#/dl.7z",
+            "hash": "fb80cad705a182fdd7bbc17bb2bd34f1bd74561c539d97e69ba6143b616ab038"
+        }
+    },
+    "pre_install": [
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^ArtCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing ArtCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'ArtCraft') 'artcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\artcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name 'artcraft' -ErrorAction SilentlyContinue) { error 'Close ArtCraft before updating or uninstalling.'; break }"
+    ],
+    "shortcuts": [
+        [
+            "artcraft.exe",
+            "ArtCraft"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/storytold/artcraft/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "^artcraft-v([\\d.]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v$version/ArtCraft_$version_x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

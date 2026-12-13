@@ -614,6 +614,7 @@ scoop install gesu/WordCraft # conflicts with extras/wordcraft
 | [`FigCraft`](docs/packages/figcraft.md) | [storytold/figcraft](https://github.com/storytold/figcraft) | Interface design and prototyping application; portable x64 and ARM64, settings in persist |
 | [`TextureCraft`](docs/packages/texturecraft.md) | [storytold/texturecraft](https://github.com/storytold/texturecraft) | 3D texture painting application; x64 and ARM64 archives, data outside Scoop persist |
 | [`MaterialCraft`](docs/packages/materialcraft.md) | [storytold/materialcraft](https://github.com/storytold/materialcraft) | Node-based procedural material designer; x64 and ARM64 archives, data outside Scoop persist |
+| [`ArtCraft`](docs/packages/artcraft.md) | [storytold/artcraft](https://github.com/storytold/artcraft) | AI-assisted image and video creation; unpacked x64 NSIS, needs WebView2 |
 
 ```powershell
 scoop install gesu/FFmpeg-yt-dlp    # conflicts with other ffmpeg packages
@@ -638,6 +639,7 @@ scoop install gesu/FilmCraft # conflicts with extras/filmcraft
 scoop install gesu/FigCraft # conflicts with extras/figcraft
 scoop install gesu/TextureCraft # conflicts with extras/texturecraft
 scoop install gesu/MaterialCraft # conflicts with extras/materialcraft
+scoop install gesu/ArtCraft # conflicts with extras/artcraft; needs WebView2
 ```
 
 ### Desktop tools

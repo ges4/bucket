@@ -159,6 +159,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`TextureCraft`](packages/texturecraft.md) | `extras/texturecraft` | Standalone, running-process and CLI conflict checks; optional Open with entries; tagged license/profile evidence | Direct install without standalone checks |
 | [`MaterialCraft`](packages/materialcraft.md) | `extras/materialcraft` | Standalone, running-process and CLI conflict checks, optional Open with entries and tagged license/profile evidence | Direct install without standalone checks |
 | [`ArtCraft-Launcher`](packages/artcraft-launcher.md) | `extras/artcraft-launcher` | Standalone and running-process checks, per-user guard, tagged license and profile evidence; warning against managing Scoop apps | Global install without per-user guard |
+| [`ArtCraft`](packages/artcraft.md) | `extras/artcraft` | Standalone and running-process checks; tagged dual-license links; upstream SHA256SUMS autoupdate | WebView2 suggestion; direct installation without standalone checks |
 
 Packages with no counterpart in these buckets: every package here not in the table above.
 
