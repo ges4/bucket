@@ -771,6 +771,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Rustup`](docs/packages/rustup.md) | [rustup.rs](https://rustup.rs) ([rust-lang/rustup](https://github.com/rust-lang/rustup), MIT or Apache-2.0) | Rust toolchain installer and manager: rustc and cargo in %USERPROFILE%\.cargo |
 | [`vcpkg`](docs/packages/vcpkg.md) | [microsoft/vcpkg](https://github.com/microsoft/vcpkg) ([vcpkg.io](https://vcpkg.io), MIT) | C and C++ library manager with Visual Studio and CMake integration |
 | [`Claude-Code`](docs/packages/claude-code.md) | [code.claude.com](https://code.claude.com) (Anthropic, proprietary) | Anthropic's agentic coding tool for the terminal; updated by Scoop |
+| [`Claude-Code-Usage-Monitor`](docs/packages/claude-code-usage-monitor.md) | [CodeZeno/Claude-Code-Usage-Monitor](https://github.com/CodeZeno/Claude-Code-Usage-Monitor) (MIT) | Windows taskbar widget for AI coding service usage limits and reset times, including Claude Code and Codex |
 | [`Cline`](docs/packages/cline.md) | [cline/cline](https://github.com/cline/cline) (Apache-2.0) | Cline CLI, AI coding agent for the terminal; native build from npm |
 | [`Cline-Extension`](docs/packages/cline-extension.md) | [Open VSX](https://open-vsx.org/extension/saoudrizwan/claude-dev) (Apache-2.0) | Cline extension, installed into every VS Code-based editor on the PATH |
 | [`Codex`](docs/packages/codex.md) | [openai/codex](https://github.com/openai/codex) (Apache-2.0) | OpenAI's Codex CLI, AI coding agent for the terminal |
@@ -821,6 +822,7 @@ scoop install gesu/gitoxide       # conflicts with main/gitoxide; or -max-pure, 
 scoop install gesu/TortoiseSVN    # conflicts with extras/tortoisesvn; -g for overlays
 scoop install gesu/aria2           # conflicts with main/aria2; Scoop then downloads with it
 scoop install gesu/Claude-Code     # conflicts with main/claude-code
+scoop install gesu/Claude-Code-Usage-Monitor
 scoop install gesu/Cline
 scoop install gesu/Cline-Extension  # into VS Code, Cursor, VSCodium, Windsurf
 scoop install gesu/Codex           # conflicts with main/codex
