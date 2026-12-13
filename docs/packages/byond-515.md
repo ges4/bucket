@@ -48,6 +48,8 @@ scoop install -g gesu/VCRedist-14 gesu/DirectX-June2010
 
 On the `PATH`: `dm` (the command-line compiler: `dm mygame.dme`), `byond-dd` (`dd.exe`, Dream Daemon without a window: `byond-dd mygame.dmb 5000 -trusted`; renamed because `dd` is the disk copy tool of coreutils and busybox), and `byond`, `dreamseeker`, `dreamdaemon`, `dreammaker` for scripts. Build tools that look BYOND up through the `installpath` value of upstream's installer will not find it; give them the folder `%USERPROFILE%\scoop\apps\BYOND-515\current` (its `bin\dm.exe`). In VS Code's DreamMaker Language Client (see [`SpacemanDMM`](spacemandmm.md)) that is the `dreammaker.byondPath` setting.
 
+The package also sets the user environment variable `BYOND_SYSTEM` to `%USERPROFILE%\scoop\apps\BYOND-515\current` (with `-g`: a machine variable under `%ProgramData%\scoop`), the variable BYOND itself uses on Linux and which [`auxtools`](auxtools.md) reads before the registry, so it finds this BYOND without `--byond`. `scoop uninstall` removes it.
+
 ## File associations and byond:// links
 
 Upstream's installer makes `.dm`, `.dme`, `.dmf`, `.dmi`, `.dmm` and `.dms` open in Dream Maker, `.dmb` in Dream Seeker (with *Host* for Dream Daemon), `.byond` in the pager, and registers `byond://` links, which the website's *Play* buttons and the pager use. Here the same entries are a template, with ProgIDs of its own (`BYOND.Scoop.<ext>`), so a copy from upstream's installer keeps its `BYOND.<ext>_file` entries. Import it after install (see [File associations](../conventions.md#file-associations)):
