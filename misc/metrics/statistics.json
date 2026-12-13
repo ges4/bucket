@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "3ba939593751443ccf80270d90fc89e93d753d8ea4e60f8839a41116f531b0d4",
-  "manifests": 388,
-  "applications": 323,
+  "snapshot_sha256": "037055f6935958535be59977d8b44bdfec6b3ed3ffe960cdf71b2e1c1769de11",
+  "manifests": 389,
+  "applications": 324,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 323,
+  "eligible": 324,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 368,
-      "applications": 303,
+      "manifests": 369,
+      "applications": 304,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -217,6 +217,7 @@
         "ShareX",
         "Shawl",
         "SiLabs-CP210x-Driver",
+        "SignTool",
         "Soulshale",
         "SpacemanDMM",
         "Spacewar",
@@ -412,7 +413,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 5.0
+      "application_percent": 4.9
     },
     "eol": {
       "manifests": 4,
@@ -430,7 +431,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 108,
+      "declared": 109,
       "unknown": 119,
       "not_declared": 96,
       "declared_names": [
@@ -492,6 +493,7 @@
         "Samsung-USB-Driver",
         "Shawl",
         "SiLabs-CP210x-Driver",
+        "SignTool",
         "SumatraPDF",
         "SunVox",
         "Syncthing-Tray",
@@ -764,7 +766,7 @@
       ]
     },
     "x64": {
-      "declared": 206,
+      "declared": 207,
       "unknown": 117,
       "not_declared": 0,
       "declared_names": [
@@ -894,6 +896,7 @@
         "ShareX",
         "Shawl",
         "SiLabs-CP210x-Driver",
+        "SignTool",
         "Soulshale",
         "SpacemanDMM",
         "SteelMC",
@@ -1097,7 +1100,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 117,
+      "declared": 118,
       "unknown": 127,
       "not_declared": 79,
       "declared_names": [
@@ -1174,6 +1177,7 @@
         "Rustup",
         "Samsung-USB-Driver",
         "SiLabs-CP210x-Driver",
+        "SignTool",
         "SumatraPDF",
         "Syncthing-Tray",
         "Sysinternals",
@@ -1435,7 +1439,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 209,
-    "proprietary": 87,
+    "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
     "unknown": 27,
@@ -1709,6 +1713,7 @@
       "Samsung-Magician",
       "Samsung-USB-Driver",
       "SiLabs-CP210x-Driver",
+      "SignTool",
       "Spacewar",
       "Steam",
       "Steam-Link",
@@ -1770,7 +1775,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.7,
+    "floss_percent": 64.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1989,6 +1994,7 @@
       "ShareX": "GPL-3.0-or-later",
       "Shawl": "MIT",
       "SiLabs-CP210x-Driver": "Proprietary",
+      "SignTool": "Proprietary",
       "Soulshale": "Apache-2.0",
       "SpacemanDMM": "GPL-3.0-or-later",
       "Spacewar": "Freeware",
@@ -2097,8 +2103,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 269,
-  "autoupdate": 266,
+  "checkver": 270,
+  "autoupdate": 267,
   "checkver_percent": 83.3,
   "autoupdate_percent": 82.4,
   "alias_names": [
