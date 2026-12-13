@@ -176,6 +176,7 @@ scoop install gesu/EVE-IPH
 | [`StrongDMM`](docs/packages/strongdmm.md) | [SpaiR/StrongDMM](https://github.com/SpaiR/StrongDMM) (GPL-3.0-only) | Fast BYOND map editor with TGM and a built-in map merger; listed under *Open with* for `.dme`/`.dmm` |
 | [`auxtools`](docs/packages/auxtools.md) | [auxtools/auxtools](https://github.com/auxtools/auxtools) (GPL-3.0-only) | Debugger, profiler and launcher for BYOND worlds (`auxtools launch WORLD.dmb`); finds BYOND through `BYOND_SYSTEM` |
 | [`OpenDream-Compiler`](docs/packages/opendream-compiler.md) | [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) (MIT) | OpenDream's DMCompiler: `.dme` to `.json` for the OpenDream server; rolling build, .NET 10 |
+| [`OpenDream-Server`](docs/packages/opendream-server.md) | [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) (MIT) | OpenDream's server; players join with the Space Station 14 launcher; config in persist; rolling build, .NET 10 |
 
 ```powershell
 scoop install gesu/BYOND         # alias of BYOND-516; conflicts with lucy/byond
