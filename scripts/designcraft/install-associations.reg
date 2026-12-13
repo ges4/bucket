@@ -1,0 +1,27 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.designcraft\OpenWithProgIDs]
+"DesignCraft.Scoop.designcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.designcraft]
+@="DesignCraft (Scoop) DESIGNCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.designcraft\DefaultIcon]
+@="\"{{app_dir}}\\designcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.designcraft\shell\open\command]
+@="\"{{app_dir}}\\designcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.idml\OpenWithProgIDs]
+"DesignCraft.Scoop.idml"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.idml]
+@="DesignCraft (Scoop) IDML file"
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.idml\DefaultIcon]
+@="\"{{app_dir}}\\designcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.idml\shell\open\command]
+@="\"{{app_dir}}\\designcraft.exe\" \"%1\""

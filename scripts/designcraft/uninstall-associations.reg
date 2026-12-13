@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Remove only this package's registrations.
+
+[HKEY_CURRENT_USER\Software\Classes\.designcraft\OpenWithProgIDs]
+"DesignCraft.Scoop.designcraft"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.designcraft]
+
+[HKEY_CURRENT_USER\Software\Classes\.idml\OpenWithProgIDs]
+"DesignCraft.Scoop.idml"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\DesignCraft.Scoop.idml]
