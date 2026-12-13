@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "3979556d7f039b33049bb43ff3ae9c7d019e2f2bda9954b6df61956d3b619672",
+  "snapshot_sha256": "bfe9ce28e69c84b60f873e95e3fce8cd8fa62dde0ceda400c4543e5689429f8d",
   "manifests": 392,
   "applications": 327,
   "aliases": 65,
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 370,
-      "applications": 305,
+      "manifests": 369,
+      "applications": 304,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -199,7 +199,6 @@
         "RenderDoc",
         "Reset-WSUS-Client-ID",
         "Reset-Windows-Update-Tool-10",
-        "Reset-Windows-Update-Tool-11",
         "Reset-Windows-Update-Tool-Lite",
         "RimSort",
         "Rodina-Demo",
@@ -389,7 +388,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.3
+      "application_percent": 93.0
     },
     "daily": {
       "manifests": 16,
@@ -417,8 +416,8 @@
       "application_percent": 4.9
     },
     "eol": {
-      "manifests": 6,
-      "applications": 6,
+      "manifests": 7,
+      "applications": 7,
       "aliases": 0,
       "application_names": [
         "Impactor",
@@ -426,10 +425,11 @@
         "NetFx-4",
         "RTLSDR-Scanner",
         "Regshot",
+        "Reset-Windows-Update-Tool-11",
         "XiaoMiTool-V2"
       ],
       "alias_names": [],
-      "application_percent": 1.8
+      "application_percent": 2.1
     }
   },
   "architectures": {
@@ -1993,7 +1993,7 @@
       "RenderDoc": "MIT",
       "Reset-WSUS-Client-ID": "MIT",
       "Reset-Windows-Update-Tool-10": "MIT",
-      "Reset-Windows-Update-Tool-11": "MIT",
+      "Reset-Windows-Update-Tool-11": "MS-PL",
       "Reset-Windows-Update-Tool-Lite": "MIT",
       "RimSort": "GPL-3.0-or-later",
       "Rodina-Demo": "Freeware",
