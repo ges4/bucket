@@ -1,0 +1,255 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.pcraft\OpenWithProgIDs]
+"PhotoCraft.Scoop.pcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pcraft]
+@="PhotoCraft (Scoop) PCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pcraft\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pcraft\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.psd\OpenWithProgIDs]
+"PhotoCraft.Scoop.psd"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psd]
+@="PhotoCraft (Scoop) PSD file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psd\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psd\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.psb\OpenWithProgIDs]
+"PhotoCraft.Scoop.psb"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psb]
+@="PhotoCraft (Scoop) PSB file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psb\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.psb\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pdn\OpenWithProgIDs]
+"PhotoCraft.Scoop.pdn"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pdn]
+@="PhotoCraft (Scoop) PDN file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pdn\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.pdn\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ora\OpenWithProgIDs]
+"PhotoCraft.Scoop.ora"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ora]
+@="PhotoCraft (Scoop) ORA file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ora\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ora\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.kra\OpenWithProgIDs]
+"PhotoCraft.Scoop.kra"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.kra]
+@="PhotoCraft (Scoop) KRA file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.kra\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.kra\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.krz\OpenWithProgIDs]
+"PhotoCraft.Scoop.krz"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.krz]
+@="PhotoCraft (Scoop) KRZ file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.krz\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.krz\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.png\OpenWithProgIDs]
+"PhotoCraft.Scoop.png"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.png]
+@="PhotoCraft (Scoop) PNG file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.png\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.png\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.jpg\OpenWithProgIDs]
+"PhotoCraft.Scoop.jpg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpg]
+@="PhotoCraft (Scoop) JPG file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpg\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpg\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.jpeg\OpenWithProgIDs]
+"PhotoCraft.Scoop.jpeg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpeg]
+@="PhotoCraft (Scoop) JPEG file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpeg\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.jpeg\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.tif\OpenWithProgIDs]
+"PhotoCraft.Scoop.tif"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tif]
+@="PhotoCraft (Scoop) TIF file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tif\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tif\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.tiff\OpenWithProgIDs]
+"PhotoCraft.Scoop.tiff"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tiff]
+@="PhotoCraft (Scoop) TIFF file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tiff\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tiff\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.webp\OpenWithProgIDs]
+"PhotoCraft.Scoop.webp"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.webp]
+@="PhotoCraft (Scoop) WEBP file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.webp\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.webp\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.gif\OpenWithProgIDs]
+"PhotoCraft.Scoop.gif"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.gif]
+@="PhotoCraft (Scoop) GIF file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.gif\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.gif\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.bmp\OpenWithProgIDs]
+"PhotoCraft.Scoop.bmp"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.bmp]
+@="PhotoCraft (Scoop) BMP file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.bmp\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.bmp\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.tga\OpenWithProgIDs]
+"PhotoCraft.Scoop.tga"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tga]
+@="PhotoCraft (Scoop) TGA file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tga\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.tga\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.exr\OpenWithProgIDs]
+"PhotoCraft.Scoop.exr"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.exr]
+@="PhotoCraft (Scoop) EXR file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.exr\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.exr\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.hdr\OpenWithProgIDs]
+"PhotoCraft.Scoop.hdr"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.hdr]
+@="PhotoCraft (Scoop) HDR file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.hdr\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.hdr\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.avif\OpenWithProgIDs]
+"PhotoCraft.Scoop.avif"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.avif]
+@="PhotoCraft (Scoop) AVIF file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.avif\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.avif\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.qoi\OpenWithProgIDs]
+"PhotoCraft.Scoop.qoi"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.qoi]
+@="PhotoCraft (Scoop) QOI file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.qoi\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.qoi\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ico\OpenWithProgIDs]
+"PhotoCraft.Scoop.ico"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ico]
+@="PhotoCraft (Scoop) ICO file"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ico\DefaultIcon]
+@="\"{{app_dir}}\\photocraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\PhotoCraft.Scoop.ico\shell\open\command]
+@="\"{{app_dir}}\\photocraft.exe\" \"%1\""

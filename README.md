@@ -596,6 +596,7 @@ scoop install gesu/Twine-1      # needs the Visual C++ 2008 runtime: scoop insta
 | [`yt-dlp-nightly`](docs/packages/yt-dlp-nightly.md) | [yt-dlp/yt-dlp-nightly-builds](https://github.com/yt-dlp/yt-dlp-nightly-builds) (Unlicense) | yt-dlp nightly builds, upstream's recommendation for regular users; fixes arrive sooner |
 | [`AniCraft`](docs/packages/anicraft.md) | [storytold/anicraft](https://github.com/storytold/anicraft) | 2D vector animation studio; portable x64 and ARM64, settings in persist |
 | [`EffectCraft`](docs/packages/effectcraft.md) | [storytold/effectcraft](https://github.com/storytold/effectcraft) | Motion graphics and visual effects compositor; portable x64 and ARM64, settings in persist |
+| [`PhotoCraft`](docs/packages/photocraft.md) | [storytold/photocraft](https://github.com/storytold/photocraft) | Raster image editor with PSD support; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/FFmpeg-yt-dlp    # conflicts with other ffmpeg packages
@@ -612,6 +613,7 @@ scoop install gesu/yt-dlp           # stable; install one of the two; installs g
 scoop install gesu/yt-dlp-nightly   # nightly; install one of the two; installs gesu/Deno
 scoop install gesu/AniCraft
 scoop install gesu/EffectCraft # conflicts with extras/effectcraft
+scoop install gesu/PhotoCraft # conflicts with extras/photocraft
 ```
 
 ### Desktop tools
