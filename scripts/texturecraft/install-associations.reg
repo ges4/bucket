@@ -1,0 +1,159 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.tcraft\OpenWithProgIDs]
+"TextureCraft.Scoop.tcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.tcraft]
+@="TextureCraft (Scoop) TCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.tcraft\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.tcraft\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.glb\OpenWithProgIDs]
+"TextureCraft.Scoop.glb"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.glb]
+@="TextureCraft (Scoop) GLB file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.glb\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.glb\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.gltf\OpenWithProgIDs]
+"TextureCraft.Scoop.gltf"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.gltf]
+@="TextureCraft (Scoop) GLTF file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.gltf\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.gltf\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.fbx\OpenWithProgIDs]
+"TextureCraft.Scoop.fbx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.fbx]
+@="TextureCraft (Scoop) FBX file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.fbx\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.fbx\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dae\OpenWithProgIDs]
+"TextureCraft.Scoop.dae"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.dae]
+@="TextureCraft (Scoop) DAE file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.dae\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.dae\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.usd\OpenWithProgIDs]
+"TextureCraft.Scoop.usd"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usd]
+@="TextureCraft (Scoop) USD file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usd\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usd\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.usda\OpenWithProgIDs]
+"TextureCraft.Scoop.usda"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usda]
+@="TextureCraft (Scoop) USDA file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usda\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usda\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.usdc\OpenWithProgIDs]
+"TextureCraft.Scoop.usdc"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdc]
+@="TextureCraft (Scoop) USDC file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdc\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdc\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.usdz\OpenWithProgIDs]
+"TextureCraft.Scoop.usdz"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdz]
+@="TextureCraft (Scoop) USDZ file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdz\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.usdz\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.abc\OpenWithProgIDs]
+"TextureCraft.Scoop.abc"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.abc]
+@="TextureCraft (Scoop) ABC file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.abc\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.abc\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.obj\OpenWithProgIDs]
+"TextureCraft.Scoop.obj"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.obj]
+@="TextureCraft (Scoop) OBJ file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.obj\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.obj\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ply\OpenWithProgIDs]
+"TextureCraft.Scoop.ply"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.ply]
+@="TextureCraft (Scoop) PLY file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.ply\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.ply\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.stl\OpenWithProgIDs]
+"TextureCraft.Scoop.stl"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.stl]
+@="TextureCraft (Scoop) STL file"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.stl\DefaultIcon]
+@="\"{{app_dir}}\\texturecraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\TextureCraft.Scoop.stl\shell\open\command]
+@="\"{{app_dir}}\\texturecraft.exe\" \"%1\""
