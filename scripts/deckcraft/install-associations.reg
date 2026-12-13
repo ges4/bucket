@@ -1,0 +1,87 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.deckcraft\OpenWithProgIDs]
+"DeckCraft.Scoop.deckcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.deckcraft]
+@="DeckCraft (Scoop) DECKCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.deckcraft\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.deckcraft\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pptx\OpenWithProgIDs]
+"DeckCraft.Scoop.pptx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pptx]
+@="DeckCraft (Scoop) PPTX file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pptx\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pptx\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.potx\OpenWithProgIDs]
+"DeckCraft.Scoop.potx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.potx]
+@="DeckCraft (Scoop) POTX file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.potx\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.potx\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ppsx\OpenWithProgIDs]
+"DeckCraft.Scoop.ppsx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppsx]
+@="DeckCraft (Scoop) PPSX file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppsx\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppsx\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ppt\OpenWithProgIDs]
+"DeckCraft.Scoop.ppt"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppt]
+@="DeckCraft (Scoop) PPT file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppt\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.ppt\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pot\OpenWithProgIDs]
+"DeckCraft.Scoop.pot"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pot]
+@="DeckCraft (Scoop) POT file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pot\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pot\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.pps\OpenWithProgIDs]
+"DeckCraft.Scoop.pps"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pps]
+@="DeckCraft (Scoop) PPS file"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pps\DefaultIcon]
+@="\"{{app_dir}}\\deckcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\DeckCraft.Scoop.pps\shell\open\command]
+@="\"{{app_dir}}\\deckcraft.exe\" \"%1\""

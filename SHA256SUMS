@@ -76,6 +76,8 @@ c6bda273c9353b52758a4502ace7e6c5a3d2aa99de43273a8c9b0131662cee2b  Cursor@3.34.14
 b5115799f46d4b10864aaff7a8a1b5e3e7b1bce03727c774f94d678c8dd69275  Cygwin-Runtime@3.6.12-1/64bit/cygwin-3.6.12-1-x86_64.tar.xz
 9babeb509903e3501663131e3bfcf4d184edc16eb3a78a06bb101a23b486350b  DarkMX@1.42/32bit/darkmx-1.42-win32.zip
 7771c877bab6c9f981fdaba1c558bbfee79011672d63b7b66230cc9e94e104ba  DarkMX@1.42/64bit/darkmx-1.42-win64.zip
+742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5  DeckCraft@0.20.0/64bit/deckcraft-0.20.0-windows-x64-portable.zip
+a4f4c7eeb41f7ea4262458579832d9f480efdaf8f53e1b30f8f2f3fd73411479  DeckCraft@0.20.0/arm64/deckcraft-0.20.0-windows-arm64-portable.zip
 efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade  Deno@2.9.9/64bit/deno-x86_64-pc-windows-msvc.zip
 ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41  Deno@2.9.9/arm64/deno-aarch64-pc-windows-msvc.zip
 3e6bc62b4163c4e8035e8a597515c116343fcb76fa4315317c3cafe0bdc9e257  Dependencies@1.11.1/32bit/Dependencies_x86_Release.zip
