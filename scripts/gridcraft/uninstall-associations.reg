@@ -1,0 +1,33 @@
+Windows Registry Editor Version 5.00
+
+; Remove only this package's registrations.
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsx\OpenWithProgIDs]
+"GridCraft.Scoop.xlsx"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsx]
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsm\OpenWithProgIDs]
+"GridCraft.Scoop.xlsm"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsm]
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsb\OpenWithProgIDs]
+"GridCraft.Scoop.xlsb"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsb]
+
+[HKEY_CURRENT_USER\Software\Classes\.ods\OpenWithProgIDs]
+"GridCraft.Scoop.ods"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.ods]
+
+[HKEY_CURRENT_USER\Software\Classes\.csv\OpenWithProgIDs]
+"GridCraft.Scoop.csv"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.csv]
+
+[HKEY_CURRENT_USER\Software\Classes\.tsv\OpenWithProgIDs]
+"GridCraft.Scoop.tsv"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.tsv]

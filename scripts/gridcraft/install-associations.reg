@@ -1,0 +1,75 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsx\OpenWithProgIDs]
+"GridCraft.Scoop.xlsx"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsx]
+@="GridCraft (Scoop) XLSX file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsx\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsx\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsm\OpenWithProgIDs]
+"GridCraft.Scoop.xlsm"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsm]
+@="GridCraft (Scoop) XLSM file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsm\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsm\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.xlsb\OpenWithProgIDs]
+"GridCraft.Scoop.xlsb"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsb]
+@="GridCraft (Scoop) XLSB file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsb\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.xlsb\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.ods\OpenWithProgIDs]
+"GridCraft.Scoop.ods"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.ods]
+@="GridCraft (Scoop) ODS file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.ods\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.ods\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.csv\OpenWithProgIDs]
+"GridCraft.Scoop.csv"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.csv]
+@="GridCraft (Scoop) CSV file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.csv\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.csv\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.tsv\OpenWithProgIDs]
+"GridCraft.Scoop.tsv"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.tsv]
+@="GridCraft (Scoop) TSV file"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.tsv\DefaultIcon]
+@="\"{{app_dir}}\\gridcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\GridCraft.Scoop.tsv\shell\open\command]
+@="\"{{app_dir}}\\gridcraft.exe\" \"%1\""
