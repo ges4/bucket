@@ -164,6 +164,16 @@
     }
   )
 
+  'v2fly-domain-list-community' = @(
+    @{
+      name        = 'raw'
+      description = "Upstream release branch; mutable latest build. Published checksum files match 20261212083538; download bytes not independently checked. Use only with matching manifest hashes."
+      url         = @(
+        'https://raw.githubusercontent.com/v2fly/domain-list-community/release/dlc.dat'
+      )
+    }
+  )
+
   'Loyalsoldier-v2ray-rules-dat' = @(
     @{
       name        = 'raw'
