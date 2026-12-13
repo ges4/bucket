@@ -4,6 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 13 Dec 2026
 
+- [x] **SP Flash Tool**: added as [`SP-Flash-Tool-5`](docs/packages/sp-flash-tool-5.md) 5.2404, [`SP-Flash-Tool-6`](docs/packages/sp-flash-tool-6.md) 6.2404 and [alias](docs/packages/sp-flash-tool.md); supplied x86 ZIPs checked offline, unofficial mirror and unsigned main EXEs disclosed. Security provenance and Windows validation remain in TODO.
 - [x] **TeamViewer-Host**: added as [`TeamViewer-Host`](docs/packages/teamviewer-host.md) 15.84.8, verified x86/x64/ARM64 MSI ZIPs; global only, separate ownership checks, no automatic account assignment. Windows validation remains in TODO.
 - [x] **TeamViewer**: added as [`TeamViewer`](docs/packages/teamviewer.md) 15.84.8, official Full Client MSI for x86/x64/ARM64; global installation in Program Files, ownership checks and vendor MSI removal. Supplied archives match WinGet. Windows validation remains in TODO.
 

@@ -214,6 +214,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`simplewall`](simplewall.md)
 - [`simplewall-beta`](simplewall-beta.md)
 - [`Soulshale`](soulshale.md)
+- [`SP-Flash-Tool`](sp-flash-tool.md)
 - [`SP-Flash-Tool-5`](sp-flash-tool-5.md)
 - [`SP-Flash-Tool-6`](sp-flash-tool-6.md)
 - [`Spacewar`](spacewar.md)
