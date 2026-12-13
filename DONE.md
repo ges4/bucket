@@ -4,6 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 13 Dec 2026
 
+- [x] **TeamViewer-Host**: added as [`TeamViewer-Host`](docs/packages/teamviewer-host.md) 15.84.8, verified x86/x64/ARM64 MSI ZIPs; global only, separate ownership checks, no automatic account assignment. Windows validation remains in TODO.
 - [x] **TeamViewer**: added as [`TeamViewer`](docs/packages/teamviewer.md) 15.84.8, official Full Client MSI for x86/x64/ARM64; global installation in Program Files, ownership checks and vendor MSI removal. Supplied archives match WinGet. Windows validation remains in TODO.
 
 ## 12 Dec 2026
