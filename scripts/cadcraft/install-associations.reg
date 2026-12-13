@@ -1,0 +1,27 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.dxf\OpenWithProgIDs]
+"CADCraft.Scoop.dxf"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dxf]
+@="CADCraft (Scoop) DXF file"
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dxf\DefaultIcon]
+@="\"{{app_dir}}\\cadcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dxf\shell\open\command]
+@="\"{{app_dir}}\\cadcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.dwg\OpenWithProgIDs]
+"CADCraft.Scoop.dwg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dwg]
+@="CADCraft (Scoop) DWG file"
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dwg\DefaultIcon]
+@="\"{{app_dir}}\\cadcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dwg\shell\open\command]
+@="\"{{app_dir}}\\cadcraft.exe\" \"%1\""

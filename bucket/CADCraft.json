@@ -1,0 +1,104 @@
+{
+    "version": "0.21.0",
+    "description": "2D and 3D computer-aided design application.",
+    "homepage": "https://github.com/storytold/cadcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/cadcraft/blob/v0.21.0/LICENSE-MIT"
+    },
+    "notes": [
+        "Use Scoop for updates.",
+        "Numbered releases may still be early development builds.",
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\CADCraft\\CADCraftData. Install without -g.",
+        "The CLI ignores portable.txt. The CLI shim selects CADCraftData when CADCRAFT_CONFIG_DIR is not set. A custom --config-dir can override it. Window preferences may remain in %APPDATA%\\ai.storyteller.cadcraft.",
+        "Optional Open with entries do not change defaults.",
+        "cmd: reg import \"%USERPROFILE%\\scoop\\apps\\CADCraft\\current\\install-associations.reg\"",
+        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\CADCraft\\current\\install-associations.reg\"",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-x64-portable.zip",
+            "hash": "643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2",
+            "extract_dir": "cadcraft-0.21.0-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-windows-arm64-portable.zip",
+            "hash": "54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a",
+            "extract_dir": "cadcraft-0.21.0-windows-arm64-portable"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'This portable profile writes beside the executable. Install without -g. Use scoop uninstall -g CADCraft to remove leftovers from a failed global install.'; break }",
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^CADCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing CADCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'CADCraft') 'cadcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\cadcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "if (!(Test-Path -LiteralPath \"$dir\\portable.txt\" -PathType Leaf)) { Set-Content -LiteralPath \"$dir\\portable.txt\" -Value '' -Encoding ascii }",
+        "$conflictHelper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "if (!(Test-Path -LiteralPath $conflictHelper)) { error 'The bucket command-conflict helper is missing. Update the bucket and retry.'; break }",
+        "$conflicts = @(& $conflictHelper -App $app -Command 'cadcraft-cli' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
+        "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }",
+        "@('@ECHO OFF', 'SETLOCAL', 'IF NOT DEFINED CADCRAFT_CONFIG_DIR SET \"CADCRAFT_CONFIG_DIR=%~dp0CADCraftData\"', '\"%~dp0cadcraft-cli.exe\" %*', 'EXIT /B %ERRORLEVEL%') | Set-Content -LiteralPath \"$dir\\cadcraft-cli.cmd\" -Encoding ascii"
+    ],
+    "post_install": [
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\cadcraft'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) { warn 'Registry templates not found; optional file associations are unavailable.'; return }",
+        "$appDir = (Join-Path (Split-Path $dir) 'current').Replace('\\', '\\\\')",
+        "foreach ($file in 'install-associations.reg', 'uninstall-associations.reg') {",
+        "    $content = Get-Content -LiteralPath (Join-Path $templates $file) -Raw -Encoding utf8",
+        "    $content.Replace('{{app_dir}}', $appDir) | Set-Content -LiteralPath (Join-Path $dir $file) -Encoding unicode",
+        "}"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name @('cadcraft', 'cadcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "if (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\") { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
+        ]
+    },
+    "bin": [
+        [
+            "cadcraft-cli.cmd",
+            "cadcraft-cli"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "cadcraft.exe",
+            "CADCraft"
+        ]
+    ],
+    "persist": "CADCraftData",
+    "checkver": {
+        "github": "https://github.com/storytold/cadcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/cadcraft/releases/download/v$version/cadcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "cadcraft-$version-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/storytold/cadcraft/releases/download/v$version/cadcraft-$version-windows-arm64-portable.zip",
+                "extract_dir": "cadcraft-$version-windows-arm64-portable"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}

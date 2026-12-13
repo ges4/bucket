@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Remove only this package's registrations.
+
+[HKEY_CURRENT_USER\Software\Classes\.dxf\OpenWithProgIDs]
+"CADCraft.Scoop.dxf"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dxf]
+
+[HKEY_CURRENT_USER\Software\Classes\.dwg\OpenWithProgIDs]
+"CADCraft.Scoop.dwg"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\CADCraft.Scoop.dwg]

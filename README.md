@@ -772,10 +772,12 @@ scoop install gesu/osmo-fl2k
 |---|---|---|
 | [`FreeCAD`](docs/packages/freecad.md) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric 3D CAD modeler; portable |
 | [`FreeCAD-Weekly`](docs/packages/freecad-weekly.md) | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Parametric 3D CAD modeler; portable weekly builds |
+| [`CADCraft`](docs/packages/cadcraft.md) | [storytold/cadcraft](https://github.com/storytold/cadcraft) | 2D and 3D computer-aided design application; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/FreeCAD          # conflicts with extras/freecad
 scoop install gesu/FreeCAD-Weekly   # conflicts with versions/freecad-weekly
+scoop install gesu/CADCraft # conflicts with extras/cadcraft
 ```
 
 ### 3D printing
