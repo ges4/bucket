@@ -175,6 +175,7 @@ scoop install gesu/EVE-IPH
 | [`SpacemanDMM`](docs/packages/spacemandmm.md) | [SpaceManiac/SpacemanDMM](https://github.com/SpaceManiac/SpacemanDMM) (GPL-3.0-or-later) | DreamMaker tools: dreamchecker static analysis, dmdoc, dmm-tools map renderer, dm-langserver |
 | [`StrongDMM`](docs/packages/strongdmm.md) | [SpaiR/StrongDMM](https://github.com/SpaiR/StrongDMM) (GPL-3.0-only) | Fast BYOND map editor with TGM and a built-in map merger; listed under *Open with* for `.dme`/`.dmm` |
 | [`auxtools`](docs/packages/auxtools.md) | [auxtools/auxtools](https://github.com/auxtools/auxtools) (GPL-3.0-only) | Debugger, profiler and launcher for BYOND worlds (`auxtools launch WORLD.dmb`); finds BYOND through `BYOND_SYSTEM` |
+| [`OpenDream`](docs/packages/opendream.md) | [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) (MIT) | Open-source reimplementation of BYOND: installs the two packages below |
 | [`OpenDream-Compiler`](docs/packages/opendream-compiler.md) | [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) (MIT) | OpenDream's DMCompiler: `.dme` to `.json` for the OpenDream server; rolling build, .NET 10 |
 | [`OpenDream-Server`](docs/packages/opendream-server.md) | [OpenDreamProject/OpenDream](https://github.com/OpenDreamProject/OpenDream) (MIT) | OpenDream's server; players join with the Space Station 14 launcher; config in persist; rolling build, .NET 10 |
 
@@ -185,6 +186,7 @@ scoop install gesu/BYOND-515     # legacy lines: BYOND-512 to BYOND-515, one BYO
 scoop install gesu/SpacemanDMM   # conflicts with lucy/spacemandmm
 scoop install gesu/StrongDMM     # turn its Auto Update off, update with Scoop
 scoop install gesu/auxtools      # finds BYOND through BYOND_SYSTEM
+scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; needs .NET 10 (-g gesu/DotNet-Desktop-10)
 ```
 
 #### Other games
