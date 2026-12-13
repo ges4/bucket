@@ -456,6 +456,7 @@ scoop install gesu/MobaXterm   # conflicts with extras/mobaxterm; Home Edition: 
 | [`RustDesk-Server`](docs/packages/rustdesk-server.md) | [rustdesk/rustdesk-server](https://github.com/rustdesk/rustdesk-server) (AGPL-3.0) | Self-hosted ID (hbbs) and relay (hbbr) servers for RustDesk clients |
 | [`RustDesk-Server-Service`](docs/packages/rustdesk-server-service.md) | [rustdesk/rustdesk-server](https://github.com/rustdesk/rustdesk-server) (AGPL-3.0) | hbbs and hbbr as Windows services through Shawl (Local Service account); only one of RustDesk-Server and RustDesk-Server-Service |
 | [`TigerVNC-Viewer`](docs/packages/tigervnc-viewer.md) | [tigervnc.org](https://tigervnc.org/) ([TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc), GPL-2.0-or-later) | Standalone VNC viewer, x64 and x86; no service |
+| [`TeamViewer-QuickSupport`](docs/packages/teamviewer-quicksupport.md) | [teamviewer.com](https://www.teamviewer.com/) (proprietary) | Attended remote support, x86/x64; official standalone executable, no service installed by Scoop |
 | [`UltraVNC-Viewer`](docs/packages/ultravnc-viewer.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Portable VNC viewer with SecureVNCPlugin, without server or drivers |
 | [`UltraVNC-Server`](docs/packages/ultravnc-server.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Global VNC server; listeners disabled initially, optional manual service |
 | [`UltraVNC-Repeater`](docs/packages/ultravnc-repeater.md) | [uvnc.com](https://uvnc.com/) ([ultravnc/UltraVNC](https://github.com/ultravnc/UltraVNC), GPL-3.0-or-later) | Standalone VNC relay; interactive, no automatic service |
@@ -466,6 +467,7 @@ scoop install -g gesu/RustDesk-Service   # global, elevated shell; instead of Ru
 scoop install gesu/RustDesk-Server
 scoop install -g gesu/RustDesk-Server-Service   # global, elevated shell; instead of RustDesk-Server
 scoop install gesu/TigerVNC-Viewer
+scoop install gesu/TeamViewer-QuickSupport
 scoop install gesu/UltraVNC-Viewer
 scoop install -g gesu/UltraVNC-Server   # global, elevated shell
 scoop install gesu/UltraVNC-Repeater

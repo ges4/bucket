@@ -3,6 +3,7 @@
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
 ## 12 Dec 2026
+- [x] **TeamViewer-QuickSupport**: added as [`TeamViewer-QuickSupport`](docs/packages/teamviewer-quicksupport.md) 15.84.8 for x86 and x64; supplied executables verified offline, no installer run by Scoop. Full Client, Host and licensed Portable remain TODO.
 
 - [x] **UltraVNC-Repeater**: added as [`UltraVNC-Repeater`](docs/packages/ultravnc-repeater.md) 1.8.3.2, interactive only, data snapshot on update/uninstall instead of precreating settings2.txt. Windows validation remains in TODO.
 - [x] **UltraVNC-Server**: added as [`UltraVNC-Server`](docs/packages/ultravnc-server.md) 1.8.3.2, global only, portable INI, disabled initial listeners, no automatic service registration/start or driver installation; Windows validation remains in TODO.
