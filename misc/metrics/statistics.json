@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "668867313af48b549c88f87a95e8ee8056966bceb7e006b6f9d57e8df1a4db3f",
-  "manifests": 419,
-  "applications": 354,
+  "snapshot_sha256": "c66c5fb443b73ed6fbb873f2164e46401dc6168224a24b963cb1005a290cc6c1",
+  "manifests": 422,
+  "applications": 357,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 354,
+  "eligible": 357,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 395,
-      "applications": 330,
+      "manifests": 398,
+      "applications": 333,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -23,6 +23,8 @@
         "Android-CLI",
         "AniCraft",
         "Apple-Mobile-Device-Support",
+        "ArtCraft",
+        "ArtCraft-Launcher",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -146,6 +148,7 @@
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
+        "MaterialCraft",
         "MediaTek-VCOM-Driver",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
@@ -414,7 +417,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.2
+      "application_percent": 93.3
     },
     "daily": {
       "manifests": 16,
@@ -456,14 +459,14 @@
         "innoextract"
       ],
       "alias_names": [],
-      "application_percent": 2.3
+      "application_percent": 2.2
     }
   },
   "architectures": {
     "x86": {
       "declared": 112,
       "unknown": 123,
-      "not_declared": 119,
+      "not_declared": 122,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -708,6 +711,8 @@
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
+        "ArtCraft",
+        "ArtCraft-Launcher",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -759,6 +764,7 @@
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
+        "MaterialCraft",
         "NBT-Studio",
         "NodeJS",
         "NodeJS-LTS",
@@ -826,7 +832,7 @@
       ]
     },
     "x64": {
-      "declared": 233,
+      "declared": 236,
       "unknown": 121,
       "not_declared": 0,
       "declared_names": [
@@ -835,6 +841,8 @@
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
+        "ArtCraft",
+        "ArtCraft-Launcher",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -920,6 +928,7 @@
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
+        "MaterialCraft",
         "MediaTek-VCOM-Driver",
         "Microsoft-Teams",
         "Microsoft-Teams-Provisioned",
@@ -1190,12 +1199,13 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 137,
+      "declared": 139,
       "unknown": 131,
-      "not_declared": 86,
+      "not_declared": 87,
       "declared_names": [
         "7zip",
         "AniCraft",
+        "ArtCraft-Launcher",
         "Bulk-Crap-Uninstaller",
         "Bun",
         "CADCraft",
@@ -1257,6 +1267,7 @@
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
+        "MaterialCraft",
         "Microsoft-Teams",
         "Microsoft-Teams-Provisioned",
         "NodeJS",
@@ -1469,6 +1480,7 @@
         "3X-UI",
         "Americas-Launcher",
         "Android-CLI",
+        "ArtCraft",
         "Bambu-Studio",
         "CKAN",
         "Claude-Code-Usage-Monitor",
@@ -1558,7 +1570,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 239,
+    "floss": 242,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1568,6 +1580,8 @@
       "Americas-Launcher",
       "AniCraft",
       "Apple-Mobile-Drivers-Installer",
+      "ArtCraft",
+      "ArtCraft-Launcher",
       "BOSSA-Seeeduino",
       "Bambu-Studio",
       "Borderless-Gaming",
@@ -1666,6 +1680,7 @@
       "MCHPRS",
       "MTKClient",
       "MTKClient-Git",
+      "MaterialCraft",
       "MiCommunityTool",
       "MiTool",
       "MiUnlockTool",
@@ -1925,7 +1940,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.5,
+    "floss_percent": 67.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1935,6 +1950,8 @@
       "AniCraft": "MIT OR Apache-2.0",
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
+      "ArtCraft": "MIT OR Apache-2.0",
+      "ArtCraft-Launcher": "MIT OR Apache-2.0",
       "AspNet-4": "Proprietary",
       "BOSSA-Seeeduino": "BSD-3-Clause",
       "BYOND-512": "Freeware",
@@ -2066,6 +2083,7 @@
       "MCHPRS": "MIT",
       "MTKClient": "GPL-3.0-only",
       "MTKClient-Git": "GPL-3.0-only",
+      "MaterialCraft": "MIT OR Apache-2.0",
       "MediaTek-VCOM-Driver": "Proprietary",
       "Mi-Unlock-5.5.224.55-EN": "Freeware",
       "Mi-Unlock-6.5.406.31-EN": "Freeware",
@@ -2283,10 +2301,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 296,
-  "autoupdate": 293,
-  "checkver_percent": 83.6,
-  "autoupdate_percent": 82.8,
+  "checkver": 299,
+  "autoupdate": 296,
+  "checkver_percent": 83.8,
+  "autoupdate_percent": 82.9,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
