@@ -599,6 +599,7 @@ scoop install gesu/Twine-1      # needs the Visual C++ 2008 runtime: scoop insta
 | [`PhotoCraft`](docs/packages/photocraft.md) | [storytold/photocraft](https://github.com/storytold/photocraft) | Raster image editor with PSD support; portable x64 and ARM64, settings in persist |
 | [`LightCraft`](docs/packages/lightcraft.md) | [storytold/lightcraft](https://github.com/storytold/lightcraft) | Photo library and non-destructive RAW developer; portable x64 and ARM64, settings in persist |
 | [`VectorCraft`](docs/packages/vectorcraft.md) | [storytold/vectorcraft](https://github.com/storytold/vectorcraft) | Vector illustration editor; portable x64 and ARM64, settings in persist |
+| [`SoundCraft`](docs/packages/soundcraft.md) | [storytold/soundcraft](https://github.com/storytold/soundcraft) | Digital audio workstation; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/FFmpeg-yt-dlp    # conflicts with other ffmpeg packages
@@ -618,6 +619,7 @@ scoop install gesu/EffectCraft # conflicts with extras/effectcraft
 scoop install gesu/PhotoCraft # conflicts with extras/photocraft
 scoop install gesu/LightCraft # conflicts with extras/lightcraft
 scoop install gesu/VectorCraft # conflicts with extras/vectorcraft
+scoop install gesu/SoundCraft # conflicts with extras/soundcraft
 ```
 
 ### Desktop tools

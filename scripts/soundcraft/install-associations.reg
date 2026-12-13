@@ -1,0 +1,99 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.scraft\OpenWithProgIDs]
+"SoundCraft.Scoop.scraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.scraft]
+@="SoundCraft (Scoop) SCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.scraft\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.scraft\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.wav\OpenWithProgIDs]
+"SoundCraft.Scoop.wav"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.wav]
+@="SoundCraft (Scoop) WAV file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.wav\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.wav\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.aif\OpenWithProgIDs]
+"SoundCraft.Scoop.aif"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aif]
+@="SoundCraft (Scoop) AIF file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aif\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aif\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.aiff\OpenWithProgIDs]
+"SoundCraft.Scoop.aiff"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aiff]
+@="SoundCraft (Scoop) AIFF file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aiff\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.aiff\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.flac\OpenWithProgIDs]
+"SoundCraft.Scoop.flac"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.flac]
+@="SoundCraft (Scoop) FLAC file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.flac\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.flac\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.mp3\OpenWithProgIDs]
+"SoundCraft.Scoop.mp3"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mp3]
+@="SoundCraft (Scoop) MP3 file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mp3\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mp3\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.mid\OpenWithProgIDs]
+"SoundCraft.Scoop.mid"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mid]
+@="SoundCraft (Scoop) MID file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mid\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.mid\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.midi\OpenWithProgIDs]
+"SoundCraft.Scoop.midi"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.midi]
+@="SoundCraft (Scoop) MIDI file"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.midi\DefaultIcon]
+@="\"{{app_dir}}\\soundcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\SoundCraft.Scoop.midi\shell\open\command]
+@="\"{{app_dir}}\\soundcraft.exe\" \"%1\""
