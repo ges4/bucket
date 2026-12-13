@@ -110,6 +110,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`iloader`](iloader.md)
 - [`Impactor`](impactor.md)
 - [`innoextract`](innoextract.md)
+- [`innoextract-crazy-max`](innoextract-crazy-max.md)
 - [`jEveAssets`](jeveassets.md)
 - [`JkDefrag`](jkdefrag.md)
 - [`KeePass`](keepass.md)

@@ -187,6 +187,8 @@ Research limits: exact 4PDA post URLs and binary downloads were unavailable; san
 
 ## Desktop tools
 
+- [ ] **luducat-innoextract**: [luducat/luducat-innoextract](https://github.com/luducat/luducat-innoextract), Zlib fork supporting Inno Setup through 7.1. As of 13 Dec 2026 no published release assets; revisit when official Windows builds are available. The crazy-max fork already provides a separate Windows CLI package.
+
 - [ ] **AutoHotkey**: scripting for hotkeys and automation (GPL-2.0). To check: v2 and v1 (legacy scripts) as two packages?
 - [ ] **Open-Shell**: classic Start menu ([Open-Shell/Open-Shell-Menu](https://github.com/Open-Shell/Open-Shell-Menu), MIT), 4.4.198. To check: the setup's MSIs, Explorer shell extension registration (global, restart Explorer), uninstall cleanly; Nonportable has one?
 - [ ] **OneDrive**: (Microsoft, proprietary) per-user `OneDriveSetup.exe`. To check: whether a package that runs Microsoft's installer makes sense (it is preinstalled on Windows 11 and updates itself), or only a removal/restore helper.
