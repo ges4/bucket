@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Optional Open with entries; never change defaults.
+
+[HKEY_CURRENT_USER\Software\Classes\.mcraft\OpenWithProgIDs]
+"MaterialCraft.Scoop.mcraft"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\MaterialCraft.Scoop.mcraft]
+@="MaterialCraft (Scoop) MCRAFT file"
+
+[HKEY_CURRENT_USER\Software\Classes\MaterialCraft.Scoop.mcraft\DefaultIcon]
+@="\"{{app_dir}}\\materialcraft.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\MaterialCraft.Scoop.mcraft\shell\open\command]
+@="\"{{app_dir}}\\materialcraft.exe\" \"%1\""
