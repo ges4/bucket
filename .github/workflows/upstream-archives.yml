@@ -1,0 +1,51 @@
+name: Upstream archives
+
+on:
+  schedule:
+    - cron: '35 1 * * *'
+  workflow_dispatch:
+    inputs:
+      app:
+        description: 'Manifest name or wildcard (* for all).'
+        required: false
+        default: '*'
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/upstream-archives.yml'
+      - 'bin/check-upstream-archives.py'
+      - 'bin/test-upstream-archives.py'
+      - 'bin/upstream-archive-acknowledged.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upstream-archives
+  cancel-in-progress: false
+
+jobs:
+  archives:
+    name: Check GitHub repository archive flags
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run offline tests
+        run: python3 bin/test-upstream-archives.py
+      - name: Check upstream repositories
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APP: ${{ inputs.app || '*' }}
+        run: python3 bin/check-upstream-archives.py --app "$APP"
+      - name: Upload archive report
+        if: always() && hashFiles('upstream-archives.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: upstream-archives
+          path: upstream-archives.json
+          retention-days: 14
