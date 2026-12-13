@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "ab53896427b7b8632e3cec7ed7aab1a82a7feb75009578364010219b00cf6428",
-  "manifests": 390,
-  "applications": 325,
+  "snapshot_sha256": "a5a48369ee92479ed2f7bcd6e8f36faee4368b18c7c96d585c8c25a00fe9cc77",
+  "manifests": 391,
+  "applications": 326,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 325,
+  "eligible": 326,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 369,
-      "applications": 304,
+      "manifests": 370,
+      "applications": 305,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -40,6 +40,7 @@
         "Chocolate4U-Iran-v2ray-rules",
         "Chocolatey",
         "Claude-Code",
+        "Claude-Code-Usage-Monitor",
         "Claude-Desktop",
         "ClawHub",
         "Cline",
@@ -388,7 +389,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.5
+      "application_percent": 93.6
     },
     "daily": {
       "manifests": 16,
@@ -434,7 +435,7 @@
     "x86": {
       "declared": 109,
       "unknown": 120,
-      "not_declared": 96,
+      "not_declared": 97,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -677,6 +678,7 @@
         "Bun",
         "CKAN",
         "Claude-Code",
+        "Claude-Code-Usage-Monitor",
         "Claude-Desktop",
         "Cline",
         "Codecraft-Lite",
@@ -768,7 +770,7 @@
       ]
     },
     "x64": {
-      "declared": 207,
+      "declared": 208,
       "unknown": 118,
       "not_declared": 0,
       "declared_names": [
@@ -781,6 +783,7 @@
         "Bun",
         "CKAN",
         "Claude-Code",
+        "Claude-Code-Usage-Monitor",
         "Claude-Desktop",
         "Cline",
         "Codecraft-Lite",
@@ -1105,7 +1108,7 @@
     "arm64": {
       "declared": 118,
       "unknown": 128,
-      "not_declared": 79,
+      "not_declared": 80,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1362,6 +1365,7 @@
         "Android-CLI",
         "Bambu-Studio",
         "CKAN",
+        "Claude-Code-Usage-Monitor",
         "Codecraft-Lite",
         "CopyQ",
         "Cromite",
@@ -1442,7 +1446,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 210,
+    "floss": 211,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1461,6 +1465,7 @@
       "Character-Map-UWP",
       "Chocolate4U-Iran-v2ray-rules",
       "Chocolatey",
+      "Claude-Code-Usage-Monitor",
       "ClawHub",
       "Cline",
       "Cline-Extension",
@@ -1780,7 +1785,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1808,6 +1813,7 @@
       "Chocolate4U-Iran-v2ray-rules": "GPL-3.0-only",
       "Chocolatey": "Apache-2.0",
       "Claude-Code": "Proprietary",
+      "Claude-Code-Usage-Monitor": "MIT",
       "Claude-Desktop": "Proprietary",
       "ClawHub": "MIT",
       "Cline": "Apache-2.0",
@@ -2109,8 +2115,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 271,
-  "autoupdate": 268,
+  "checkver": 272,
+  "autoupdate": 269,
   "checkver_percent": 83.4,
   "autoupdate_percent": 82.5,
   "alias_names": [
