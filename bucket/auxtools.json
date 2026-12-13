@@ -1,0 +1,93 @@
+{
+    "version": "4.1.3",
+    "description": "auxtools: debugger, instruction profiler, experimental hot reloader, static bug checker and command-line launcher for BYOND worlds (auxtools.exe and debug_server.dll).",
+    "homepage": "https://github.com/auxtools/auxtools",
+    "license": {
+        "identifier": "GPL-3.0-only",
+        "url": "https://github.com/auxtools/auxtools/blob/HEAD/debug_server/LICENSE"
+    },
+    "notes": [
+        "Command: auxtools (auxtools launch WORLD.dmb). The 'auxtools' shortcut in Scoop Apps shows how to use it.",
+        "BYOND is found through BYOND_SYSTEM, which this bucket's BYOND packages set, or --byond PATH.",
+        "The VS Code extension 'auxtools Debugger' (sohpea.auxtools) bundles its own copy of both files.",
+        "More: https://github.com/ges4/bucket/blob/HEAD/docs/packages/auxtools.md"
+    ],
+    "url": [
+        "https://github.com/auxtools/auxtools/releases/download/v4.1.3/auxtools.exe",
+        "https://github.com/auxtools/auxtools/releases/download/v4.1.3/debug_server.dll"
+    ],
+    "hash": [
+        "9f6ad86a777676097610c8f9938cc413f991553ede0c5ce8482b30d7c10fa22c",
+        "ae0fa65a05316bfd14e2696d2a4816531d9cac9eadab3156a53085ceee6ba0ca"
+    ],
+    "suggest": {
+        "BYOND": "gesu/BYOND"
+    },
+    "pre_install": [
+        "# Other copies of these commands (scripts/common/Find-CommandConflict.ps1): another Scoop app with the same",
+        "# shims stops a fresh install, since installing or removing either one breaks the other; a copy installed",
+        "# without Scoop only gets a warning: both work, and whichever comes first on the PATH answers.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'auxtools' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which is installed and owns the same commands (auxtools). Run 'scoop uninstall $list' first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another $($copy.Command) is on the PATH, installed without Scoop: $where. Both work; whichever comes first on the PATH answers '$($copy.Command)'. Remove that copy if you want this one to answer.\"",
+        "    }",
+        "  }",
+        "}",
+        "# The tools are console programs that exit at once, so the Scoop Apps shortcut opens this micro-launcher.",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  ':: auxtools: shows what the commands do and how to run them, then waits for a key.',",
+        "  ':: Written by the gesu Scoop bucket at install time.',",
+        "  'ECHO auxtools: debugger, instruction profiler, hot reloader and launcher for BYOND worlds.',",
+        "  'ECHO.',",
+        "  'ECHO   auxtools launch WORLD.dmb',",
+        "  'ECHO       Runs the world in Dream Daemon (dd.exe, -trusted) with the debug library loaded',",
+        "  'ECHO   auxtools launch --server dreamseeker WORLD.dmb',",
+        "  'ECHO       The same in Dream Seeker',",
+        "  'ECHO.',",
+        "  'ECHO BYOND is found through BYOND_SYSTEM (set by this bucket''s BYOND packages), --byond PATH,',",
+        "  'ECHO or the registry and Program Files. Compile with #define DEBUG for line breakpoints.',",
+        "  'ECHO Run auxtools --help for every command.',",
+        "  'ECHO.',",
+        "  'PAUSE',",
+        "  ''",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\auxtools.cmd\", ($lines -join \"`r`n\"))"
+    ],
+    "pre_uninstall": [
+        "# 'scoop update' and 'scoop uninstall' stop here, before anything is removed, if auxtools is running",
+        "# (scripts/common/Test-AppBusy.ps1).",
+        "$busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "if (!(Test-Path -LiteralPath $busyCheck)) { warn \"Cannot check whether auxtools is running: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; return }",
+        "$busy = @(& $busyCheck -ProcessName 'auxtools')",
+        "if ($busy) { error \"auxtools is running. Close it and try again:`n  $($busy -join \"`n  \")\"; break }"
+    ],
+    "bin": "auxtools.exe",
+    "shortcuts": [
+        [
+            "auxtools.cmd",
+            "auxtools"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/auxtools/auxtools",
+        "regex": "/releases/tag/v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": [
+            "https://github.com/auxtools/auxtools/releases/download/v$version/auxtools.exe",
+            "https://github.com/auxtools/auxtools/releases/download/v$version/debug_server.dll"
+        ]
+    }
+}
