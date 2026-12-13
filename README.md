@@ -716,12 +716,14 @@ scoop install gesu/gsudo                 # conflicts with main/gsudo; command gs
 | [`Samsung-Magician`](docs/packages/samsung-magician.md) | [Samsung Semiconductor](https://semiconductor.samsung.com/consumer-storage/magician/) (freeware) | Management tool for Samsung SSDs |
 | [`OCCT`](docs/packages/occt.md) | [ocbase.com](https://www.ocbase.com/occt-personal-use) (OCBASE, Personal edition) | Stability check and stress test tool |
 | [`Ventoy`](docs/packages/ventoy.md) | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) (GPL-3.0-or-later) | Multiboot USB stick: copy ISO, WIM, IMG and VHD files, pick one at boot; native x64/ARM64 build |
+| [`SenseCAP-One-Configuration-Tool`](docs/packages/sensecap-one-configuration-tool.md) | [Seeed-Solution/SenseCAP-One-Configuration-Tool](https://github.com/Seeed-Solution/SenseCAP-One-Configuration-Tool) (MIT) | Configuration and firmware update utility for SenseCAP One weather sensors; portable x64 and x86, scheduled application updater patched |
 
 ```powershell
 scoop install gesu/Victoria   # runs elevated (UAC prompt)
 scoop install gesu/Samsung-Magician
 scoop install gesu/OCCT       # runs elevated (UAC prompt)
 scoop install gesu/Ventoy     # conflicts with extras/ventoy; Ventoy2Disk runs elevated (UAC prompt)
+scoop install gesu/SenseCAP-One-Configuration-Tool
 ```
 
 ### Radio
