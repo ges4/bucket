@@ -842,6 +842,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`TortoiseSVN`](docs/packages/tortoisesvn.md) | [tortoisesvn.net](https://tortoisesvn.net) (GPL-2.0-only) | Subversion client in Explorer's menu, with TortoiseMerge and the svn command line; official MSI unpacked |
 | [`RenderDoc`](docs/packages/renderdoc.md) | [baldurk/renderdoc](https://github.com/baldurk/renderdoc) ([renderdoc.org](https://renderdoc.org), MIT) | Graphics debugger: frame capture for Vulkan, D3D11/12 and OpenGL; Vulkan capture layer registered |
 | [`aria2`](docs/packages/aria2.md) | [aria2/aria2](https://github.com/aria2/aria2) (GPL-2.0-or-later) | Multi-connection downloader; Scoop's download helper |
+| [`Craft-Anything`](docs/packages/craft-anything.md) | [storytold/craft-anything](https://github.com/storytold/craft-anything) | AI-assisted engine for studying and recreating applications, websites and games; portable x64 and ARM64, settings in persist |
 
 ```powershell
 scoop install gesu/STM32CubeIDE   # download STM32CubeIDE-Win from st.com into Downloads first
@@ -886,6 +887,7 @@ scoop install gesu/OpenCode-Desktop  # conflicts with extras/opencode-desktop
 scoop install gesu/Zed             # conflicts with extras/zed
 scoop install -g gesu/WSL          # global, elevated; or gesu/WSL-pre for pre-releases
 scoop install gesu/RenderDoc      # conflicts with extras/renderdoc
+scoop install gesu/Craft-Anything # conflicts with extras/craft-anything
 ```
 
 ### Reverse engineering
