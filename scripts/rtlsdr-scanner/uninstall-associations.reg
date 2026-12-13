@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.rfs\OpenWithProgIDs]
+"RTLSDR-Scanner.Scoop.rfs"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\RTLSDR-Scanner.Scoop.rfs]

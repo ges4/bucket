@@ -724,9 +724,11 @@ scoop install gesu/Ventoy     # conflicts with extras/ventoy; Ventoy2Disk runs e
 | Package | Upstream | About |
 |---|---|---|
 | [`RTL-SDR-Blog`](docs/packages/rtl-sdr-blog.md) | [rtlsdrblog/rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog) (GPL-2.0-or-later) | RTL-SDR command-line tools and library, with Blog V3, V4 and V4L support |
+| [`RTLSDR-Scanner`](docs/packages/rtlsdr-scanner.md) | [EarToEarOak/RTLSDR-Scanner](https://github.com/EarToEarOak/RTLSDR-Scanner) (GPL-3.0-or-later) | RTL-SDR spectrum analyser, legacy standalone Windows build |
 
 ```powershell
 scoop install gesu/RTL-SDR-Blog
+scoop install gesu/RTLSDR-Scanner
 ```
 
 ### 3D printing

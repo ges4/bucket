@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Register Open with without changing the existing default.
+[HKEY_CURRENT_USER\Software\Classes\.rfs\OpenWithProgIDs]
+"RTLSDR-Scanner.Scoop.rfs"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\RTLSDR-Scanner.Scoop.rfs]
+@="RTLSDR Scan"
+
+[HKEY_CURRENT_USER\Software\Classes\RTLSDR-Scanner.Scoop.rfs\DefaultIcon]
+@="\"{{app_dir}}\\rtlsdr_scan-windows-64bit.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\RTLSDR-Scanner.Scoop.rfs\shell\open\command]
+@="\"{{app_dir}}\\rtlsdr_scan-windows-64bit.exe\" \"%1\""
