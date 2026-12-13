@@ -142,6 +142,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`x64dbg`](packages/x64dbg.md) | `extras/x64dbg` | Same snapshots, from GitHub with SHA-256; version is the release tag | Downloads from SourceForge with a SHA-1 hash |
 | [`yt-dlp`](packages/yt-dlp.md) | `main/yt-dlp` | Unpacked zip instead of the single exe; installs Deno, which YouTube needs; suggests ffmpeg; checks for other `yt-dlp` copies | 32-bit; persists `ytdlp_plugins` too |
 | [`yt-dlp-nightly`](packages/yt-dlp-nightly.md) | `versions/yt-dlp-nightly` | Unpacked zip; installs Deno; license Unlicense | Single exe; 32-bit; says `Freeware` |
+| [`EffectCraft`](packages/effectcraft.md) | `extras/effectcraft` | Standalone, running-process and CLI shim conflict checks; tagged license and profile documentation | Global install without the per-user guard |
 
 Packages with no counterpart in these buckets: every package here not in the table above.
 

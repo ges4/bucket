@@ -1,0 +1,80 @@
+{
+    "version": "0.26.0",
+    "description": "Motion graphics and visual effects compositor.",
+    "homepage": "https://github.com/storytold/effectcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/effectcraft/blob/v0.26.0/LICENSE-MIT"
+    },
+    "notes": [
+        "Use Scoop to update this package instead of the application's own updater.",
+        "Pre-release builds are not tracked. A numbered release does not imply production readiness.",
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\EffectCraft\\EffectCraftData. Install without -g.",
+        "No file associations are registered; upstream command-line opening support needs further verification.",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
+            "hash": "f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d",
+            "extract_dir": "effectcraft-0.26.0-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-arm64-portable.zip",
+            "hash": "16518d05ecd741c55ff09460e1837c660609457135b989b7a4abf98db1e7498c",
+            "extract_dir": "effectcraft-0.26.0-windows-arm64-portable"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'This portable profile writes beside the executable. Install without -g. Use scoop uninstall -g EffectCraft to remove leftovers from a failed global install.'; break }",
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^EffectCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing EffectCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'EffectCraft') 'effectcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\effectcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "if (!(Test-Path -LiteralPath \"$dir\\portable.txt\" -PathType Leaf)) { Set-Content -LiteralPath \"$dir\\portable.txt\" -Value '' -Encoding ascii }",
+        "$conflictHelper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "if (!(Test-Path -LiteralPath $conflictHelper)) { error 'The bucket command-conflict helper is missing. Update the bucket and retry.'; break }",
+        "$conflicts = @(& $conflictHelper -App $app -Command 'effectcraft-cli' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
+        "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name @('effectcraft', 'effectcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
+    ],
+    "bin": "effectcraft-cli.exe",
+    "shortcuts": [
+        [
+            "effectcraft.exe",
+            "EffectCraft"
+        ]
+    ],
+    "persist": "EffectCraftData",
+    "checkver": {
+        "github": "https://github.com/storytold/effectcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/effectcraft/releases/download/v$version/effectcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "effectcraft-$version-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/storytold/effectcraft/releases/download/v$version/effectcraft-$version-windows-arm64-portable.zip",
+                "extract_dir": "effectcraft-$version-windows-arm64-portable"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
