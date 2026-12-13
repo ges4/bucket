@@ -59,9 +59,7 @@
         "    $content.Replace('{{app_dir}}', $appDir) | Set-Content -LiteralPath (Join-Path $dir $file) -Encoding unicode",
         "}"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name @('wordcraft', 'wordcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name @('wordcraft', 'wordcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }",
     "uninstaller": {
         "script": [
             "if ($cmd -ne 'uninstall') { return }",
