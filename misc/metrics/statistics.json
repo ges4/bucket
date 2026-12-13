@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "9690196d6918cb0593fb3e6907fa209af832e7388268077794d9fd2565e72ec7",
-  "manifests": 417,
-  "applications": 352,
+  "snapshot_sha256": "067ab1d262395327efea24a2cde65ba15d7b5ce376620548db1372eaa259a238",
+  "manifests": 418,
+  "applications": 353,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 352,
+  "eligible": 353,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 393,
-      "applications": 328,
+      "manifests": 394,
+      "applications": 329,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -300,6 +300,7 @@
         "Windows-Character-Map",
         "Windows-Terminal",
         "Wireshark",
+        "WordCraft",
         "XNA-3.0",
         "XNA-3.1",
         "XNA-4",
@@ -461,7 +462,7 @@
     "x86": {
       "declared": 112,
       "unknown": 123,
-      "not_declared": 117,
+      "not_declared": 118,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -803,6 +804,7 @@
         "WSL-pre",
         "WinDivert-hide",
         "Wireshark",
+        "WordCraft",
         "XiaoMiTool-V2",
         "YubiKey-Manager",
         "Zed",
@@ -822,7 +824,7 @@
       ]
     },
     "x64": {
-      "declared": 231,
+      "declared": 232,
       "unknown": 121,
       "not_declared": 0,
       "declared_names": [
@@ -1024,6 +1026,7 @@
         "WinDivert-hide",
         "Windows-Terminal",
         "Wireshark",
+        "WordCraft",
         "XiaoMiTool-V2",
         "Xray-core",
         "YubiKey-Manager",
@@ -1184,7 +1187,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 135,
+      "declared": 136,
       "unknown": 131,
       "not_declared": 86,
       "declared_names": [
@@ -1307,6 +1310,7 @@
         "WinDirStat",
         "Windows-Terminal",
         "Wireshark",
+        "WordCraft",
         "Xray-core",
         "Zed",
         "gitoxide",
@@ -1550,7 +1554,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 237,
+    "floss": 238,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1756,6 +1760,7 @@
       "Windows-Calculator",
       "Windows-Terminal",
       "Wireshark",
+      "WordCraft",
       "XiaoMiTool-V2",
       "Xray-core",
       "YubiKey-Manager",
@@ -1915,7 +1920,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.3,
+    "floss_percent": 67.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2222,6 +2227,7 @@
       "Windows-Character-Map": "Freeware",
       "Windows-Terminal": "MIT",
       "Wireshark": "GPL-2.0-or-later",
+      "WordCraft": "MIT OR Apache-2.0",
       "XNA-3.0": "Proprietary",
       "XNA-3.1": "Proprietary",
       "XNA-4": "Proprietary",
@@ -2271,9 +2277,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 294,
-  "autoupdate": 291,
-  "checkver_percent": 83.5,
+  "checkver": 295,
+  "autoupdate": 292,
+  "checkver_percent": 83.6,
   "autoupdate_percent": 82.7,
   "alias_names": [
     "Android-Drivers-All",
