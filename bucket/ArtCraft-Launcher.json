@@ -44,9 +44,7 @@
         "if (!(Test-Path -LiteralPath \"$dir\\artcraft-launcher.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
         "if (!(Test-Path -LiteralPath \"$dir\\portable.txt\" -PathType Leaf)) { Set-Content -LiteralPath \"$dir\\portable.txt\" -Value '' -Encoding ascii }"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name @('artcraft-launcher', 'craft-ai-mcp') -ErrorAction SilentlyContinue) { error 'Close the launcher and its MCP process before updating or uninstalling.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name @('artcraft-launcher', 'craft-ai-mcp') -ErrorAction SilentlyContinue) { error 'Close the launcher and its MCP process before updating or uninstalling.'; break }",
     "shortcuts": [
         [
             "artcraft-launcher.exe",
