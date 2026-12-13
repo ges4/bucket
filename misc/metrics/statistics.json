@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "a5a48369ee92479ed2f7bcd6e8f36faee4368b18c7c96d585c8c25a00fe9cc77",
-  "manifests": 391,
-  "applications": 326,
+  "snapshot_sha256": "3979556d7f039b33049bb43ff3ae9c7d019e2f2bda9954b6df61956d3b619672",
+  "manifests": 392,
+  "applications": 327,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 326,
+  "eligible": 327,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -389,7 +389,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.6
+      "application_percent": 93.3
     },
     "daily": {
       "manifests": 16,
@@ -417,25 +417,26 @@
       "application_percent": 4.9
     },
     "eol": {
-      "manifests": 5,
-      "applications": 5,
+      "manifests": 6,
+      "applications": 6,
       "aliases": 0,
       "application_names": [
         "Impactor",
         "KSP-Mod-Admin",
         "NetFx-4",
+        "RTLSDR-Scanner",
         "Regshot",
         "XiaoMiTool-V2"
       ],
       "alias_names": [],
-      "application_percent": 1.5
+      "application_percent": 1.8
     }
   },
   "architectures": {
     "x86": {
       "declared": 109,
       "unknown": 120,
-      "not_declared": 97,
+      "not_declared": 98,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -729,6 +730,7 @@
         "PrusaSlicer",
         "Pumpkin",
         "QDL",
+        "RTLSDR-Scanner",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "Reset-Windows-Update-Tool-11",
@@ -770,7 +772,7 @@
       ]
     },
     "x64": {
-      "declared": 208,
+      "declared": 209,
       "unknown": 118,
       "not_declared": 0,
       "declared_names": [
@@ -884,6 +886,7 @@
         "QDL",
         "Qualcomm-QDLoader-Driver",
         "RTL-SDR-Blog",
+        "RTLSDR-Scanner",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "Regshot",
@@ -1108,7 +1111,7 @@
     "arm64": {
       "declared": 118,
       "unknown": 128,
-      "not_declared": 80,
+      "not_declared": 81,
       "declared_names": [
         "7zip",
         "Bulk-Crap-Uninstaller",
@@ -1399,6 +1402,7 @@
         "QDL",
         "Qualcomm-QDLoader-Driver",
         "RTL-SDR-Blog",
+        "RTLSDR-Scanner",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "RenderDoc",
@@ -1446,7 +1450,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 211,
+    "floss": 212,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1579,6 +1583,7 @@
       "Python-3",
       "QDL",
       "RTL-SDR-Blog",
+      "RTLSDR-Scanner",
       "RealiTLScanner",
       "RealiTLScanner-GUI",
       "Regshot",
@@ -1785,7 +1790,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.7,
+    "floss_percent": 64.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1980,6 +1985,7 @@
       "QDL": "BSD-3-Clause",
       "Qualcomm-QDLoader-Driver": "Proprietary",
       "RTL-SDR-Blog": "GPL-2.0-or-later",
+      "RTLSDR-Scanner": "GPL-3.0-or-later",
       "Radmin-VPN": "Freeware",
       "RealiTLScanner": "MPL-2.0",
       "RealiTLScanner-GUI": "MPL-2.0",
@@ -2115,10 +2121,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 272,
-  "autoupdate": 269,
-  "checkver_percent": 83.4,
-  "autoupdate_percent": 82.5,
+  "checkver": 273,
+  "autoupdate": 270,
+  "checkver_percent": 83.5,
+  "autoupdate_percent": 82.6,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
