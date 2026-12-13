@@ -147,6 +147,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`LightCraft`](packages/lightcraft.md) | `extras/lightcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence | Global installation without per-user guard |
 | [`VectorCraft`](packages/vectorcraft.md) | `extras/vectorcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence | Global installation without per-user guard |
 | [`SoundCraft`](packages/soundcraft.md) | `extras/soundcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence; optional Open with entries | Global installation without per-user guard |
+| [`FilmCraft`](packages/filmcraft.md) | `extras/filmcraft` | Standalone, running-process and CLI conflict checks; tagged license/profile evidence | Global installation without per-user guard |
 
 Packages with no counterpart in these buckets: every package here not in the table above.
 

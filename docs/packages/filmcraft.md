@@ -1,0 +1,32 @@
+# FilmCraft
+
+| | |
+|---|---|
+| Manifest | [`bucket/FilmCraft.json`](../../bucket/FilmCraft.json) |
+| Upstream | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
+| License | [MIT](https://github.com/storytold/filmcraft/blob/v0.21.1/LICENSE-MIT) OR [Apache-2.0](https://github.com/storytold/filmcraft/blob/v0.21.1/LICENSE-APACHE) |
+| Install | `scoop install gesu/FilmCraft` |
+| UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=FilmCraft) (`unigetui://package?manager=scoop&source=gesu&id=FilmCraft`) |
+
+Non-linear video editor. Follows non-prerelease releases. The maintainer's downloads on 13 December 2026 matched GitHub SHA-256 digests and both archive listings. No alternate mirror verified.
+
+## Installation and data
+
+- Use Scoop for updates.
+- Numbered releases may still be early development builds.
+- Portable data is documented in %USERPROFILE%\scoop\persist\FilmCraft\data. Install without -g.
+- Windows runtime behavior and VirusTotal status have not been verified.
+
+[Tagged profile evidence](https://github.com/storytold/filmcraft/blob/v0.21.1/apps/filmcraft/src/profile_root.rs). Scoop does not migrate standalone settings; back them up before switching. Fresh installs check for known standalone or launcher-managed copies and conflicting CLI shims. Close the app before update or uninstall. Normal uninstall preserves persist; use -p only when data is no longer needed.
+
+## File associations
+
+No associations are registered; the upstream MSI does not register them. Command-line opening of project files has not been verified.
+
+## Other buckets
+
+[Extras manifest](https://github.com/ScoopInstaller/Extras/blob/HEAD/bucket/filmcraft.json). Adds standalone, running-process and CLI conflict checks, a per-user guard and tagged license/profile evidence. Extras permits global installation. Uninstall the other manifest before switching; retain backups.
+
+## Verification status
+
+Windows runtime, Scoop update/uninstall, PowerShell lint, TLS, live autoupdate, VirusTotal and bundled third-party notices have not been verified. Icons and screenshots are not included.

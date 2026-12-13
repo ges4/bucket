@@ -1,0 +1,79 @@
+{
+    "version": "0.21.1",
+    "description": "Non-linear video editor.",
+    "homepage": "https://github.com/storytold/filmcraft",
+    "license": {
+        "identifier": "MIT OR Apache-2.0",
+        "url": "https://github.com/storytold/filmcraft/blob/v0.21.1/LICENSE-MIT"
+    },
+    "notes": [
+        "Use Scoop for updates.",
+        "Numbered releases may still be early development builds.",
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\FilmCraft\\data. Install without -g.",
+        "Windows runtime behavior and VirusTotal status have not been verified."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip",
+            "hash": "f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890",
+            "extract_dir": "filmcraft-0.21.1-windows-x64-portable"
+        },
+        "arm64": {
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip",
+            "hash": "2b9a8466bf4b1710b3a3729a2426036050f550fac41f2a0481790a37a314484d",
+            "extract_dir": "filmcraft-0.21.1-windows-arm64-portable"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'This portable profile writes beside the executable. Install without -g. Use scoop uninstall -g FilmCraft to remove leftovers from a failed global install.'; break }",
+        "if ($cmd -eq 'install') {",
+        "    $roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "    $other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^FilmCraft(?:\\s+v?[\\d.]+)?$' } | Select-Object -First 1",
+        "    if ($other) { error 'An existing FilmCraft installation was found. Back up your data and uninstall the standalone copy before installing. The next scoop install or scoop uninstall removes leftovers from a failed install.'; break }",
+        "    $parents = @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)}) | Where-Object { $_ }",
+        "    $locations = foreach ($parent in $parents) {",
+        "        foreach ($base in @($parent, (Join-Path $parent 'Programs'), (Join-Path $parent 'ArtCraft'), (Join-Path $parent 'Programs\\ArtCraft'))) {",
+        "            Join-Path (Join-Path $base 'FilmCraft') 'filmcraft.exe'",
+        "        }",
+        "    }",
+        "    $found = $locations | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1",
+        "    if ($found) { error \"A standalone or launcher-managed copy was found at '$($found -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'. Back up your data and remove that copy first. A new scoop install or scoop uninstall removes leftovers.\"; break }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\filmcraft.exe\" -PathType Leaf)) { error 'The expected GUI executable is missing; check the upstream archive layout.'; break }",
+        "if (!(Test-Path -LiteralPath \"$dir\\portable.txt\" -PathType Leaf)) { Set-Content -LiteralPath \"$dir\\portable.txt\" -Value '' -Encoding ascii }",
+        "$conflictHelper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "if (!(Test-Path -LiteralPath $conflictHelper)) { error 'The bucket command-conflict helper is missing. Update the bucket and retry.'; break }",
+        "$conflicts = @(& $conflictHelper -App $app -Command 'filmcraft-cli' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "if ($conflicts | Where-Object Kind -eq 'Scoop') { error 'Another Scoop package owns the CLI shim. Remove that package before retrying. The next scoop install or scoop uninstall cleans up this failed install.'; break }",
+        "foreach ($conflict in ($conflicts | Where-Object Kind -eq 'Outside')) { warn \"An external CLI is on PATH at '$($conflict.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')'; the first copy on PATH wins.\" }"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name @('filmcraft', 'filmcraft-cli') -ErrorAction SilentlyContinue) { error 'Close the running application and CLI before updating or uninstalling.'; break }"
+    ],
+    "bin": "filmcraft-cli.exe",
+    "shortcuts": [
+        [
+            "filmcraft.exe",
+            "FilmCraft"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/storytold/filmcraft"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/storytold/filmcraft/releases/download/v$version/filmcraft-$version-windows-x64-portable.zip",
+                "extract_dir": "filmcraft-$version-windows-x64-portable"
+            },
+            "arm64": {
+                "url": "https://github.com/storytold/filmcraft/releases/download/v$version/filmcraft-$version-windows-arm64-portable.zip",
+                "extract_dir": "filmcraft-$version-windows-arm64-portable"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
