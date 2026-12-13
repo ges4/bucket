@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "bfe9ce28e69c84b60f873e95e3fce8cd8fa62dde0ceda400c4543e5689429f8d",
-  "manifests": 392,
-  "applications": 327,
+  "snapshot_sha256": "f174f5b9ea966604b4d6c759635755285d6d3802d84c28b267edaf8ccac4ebdb",
+  "manifests": 394,
+  "applications": 329,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 327,
+  "eligible": 329,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 369,
-      "applications": 304,
+      "manifests": 371,
+      "applications": 306,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -103,6 +103,8 @@
         "Firefox-ESR",
         "Firefox-Nightly",
         "Fort-Firewall",
+        "FreeCAD",
+        "FreeCAD-Weekly",
         "Freesm-Launcher",
         "Gale",
         "Git",
@@ -436,7 +438,7 @@
     "x86": {
       "declared": 109,
       "unknown": 120,
-      "not_declared": 98,
+      "not_declared": 100,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -693,6 +695,8 @@
         "Enjoy-Block",
         "FerrumC",
         "Fort-Firewall",
+        "FreeCAD",
+        "FreeCAD-Weekly",
         "Freesm-Launcher",
         "Gale",
         "Ghidra",
@@ -772,7 +776,7 @@
       ]
     },
     "x64": {
-      "declared": 209,
+      "declared": 211,
       "unknown": 118,
       "not_declared": 0,
       "declared_names": [
@@ -827,6 +831,8 @@
         "Firefox-Nightly",
         "Fopnu",
         "Fort-Firewall",
+        "FreeCAD",
+        "FreeCAD-Weekly",
         "Freesm-Launcher",
         "Gale",
         "Ghidra",
@@ -1109,7 +1115,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 118,
+      "declared": 120,
       "unknown": 128,
       "not_declared": 81,
       "declared_names": [
@@ -1145,6 +1151,8 @@
         "Firefox-ESR",
         "Firefox-Nightly",
         "Fort-Firewall",
+        "FreeCAD",
+        "FreeCAD-Weekly",
         "Freesm-Launcher",
         "Git",
         "Google-Chrome",
@@ -1450,7 +1458,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 212,
+    "floss": 214,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1521,6 +1529,8 @@
       "Firefox-ESR",
       "Firefox-Nightly",
       "Fort-Firewall",
+      "FreeCAD",
+      "FreeCAD-Weekly",
       "Freesm-Launcher",
       "Gale",
       "Ghidra",
@@ -1790,7 +1800,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.8,
+    "floss_percent": 65.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1884,6 +1894,8 @@
       "Firefox-Nightly": "MPL-2.0",
       "Fopnu": "Freeware",
       "Fort-Firewall": "GPL-3.0-only",
+      "FreeCAD": "LGPL-2.1-or-later",
+      "FreeCAD-Weekly": "LGPL-2.1-or-later",
       "Freesm-Launcher": "GPL-3.0-only",
       "Gale": "GPL-3.0-only",
       "Ghidra": "Apache-2.0",
@@ -2121,10 +2133,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 273,
-  "autoupdate": 270,
-  "checkver_percent": 83.5,
-  "autoupdate_percent": 82.6,
+  "checkver": 275,
+  "autoupdate": 272,
+  "checkver_percent": 83.6,
+  "autoupdate_percent": 82.7,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
