@@ -91,6 +91,15 @@ class CacheTests(unittest.TestCase):
     self.assertIn('A%25', log)
     self.assertEqual(vt.exit_code(rows), 0)
 
+  def test_explicit_public_hashes(self):
+    self.assertEqual(vt.explicit_hashes(f'{A.upper()}, {B},{A}'),
+                     {A: [A], B: [B]})
+    for invalid in ('', A + ',', 'not-a-hash', A + '/file'):
+      with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+        vt.explicit_hashes(invalid)
+    with self.assertRaises(ValueError):
+      vt.explicit_hashes(','.join(f'{i:064x}' for i in range(101)))
+
   def test_hash_selection_deduplicates_architectures(self):
     sums = Path(self.directory.name) / 'SHA256SUMS'
     sums.write_text(f'{A}  MTKClient@1/64bit/a.zip\n{A}  MTKClient@1/arm64/a.zip\n{B}  Other@1/a.zip\n')

@@ -128,6 +128,24 @@ The effective budget is the smallest available daily, monthly or hourly allowanc
 
 If the quota endpoint is inaccessible or its response is invalid, no new file lookups are allowed; fresh cache hits still work. Deferred files stay `NOT_CHECKED` and fail the run rather than being presented as clean. The summary and JSON artifact include the number of quota checks, numeric allowance and usage snapshots, reserve and conservative remaining budget; they do not include account IDs or credentials. The account ID can optionally be supplied in the repository secret `VIRUSTOTAL_USER_ID`; otherwise the documented endpoint uses the existing API key as the ID. The URL and raw quota response are never logged. Quota checks are independent of the report cache, including after eviction.
 
+### Public hash research
+
+For a public upstream file that is not yet a package, use an explicit SHA-256
+list instead of the manifest index. No manifest or SHA256SUMS entry is created.
+The same compact cache, freshness policy, API budget and concurrency group apply.
+Coverage remains restricted to indexed package hashes.
+
+```powershell
+gh workflow run vt-get.yml -R ges4/bucket --ref main -f sha256=<SHA256> -f public_hashes=true -f max_requests=10
+```
+
+Separate multiple hashes with commas (up to 100 unique hashes). Use the default
+app and tier, and leave index validation disabled. The optional request_id
+input is for client correlation; do not put private information in it.
+The workflow, hashes, log and result artifact are public. Use only hashes of
+public files that may be disclosed. This mode retrieves compact analysis
+statistics, not full raw VirusTotal reports, and never submits a sample.
+
 ### Report cache
 
 On `main`, the workflow restores the latest GitHub Actions cache for `.cache/virustotal/reports.json` and saves a new snapshot after the lookup step, including when a check fails. No credentials or downloaded packages are stored in the cache. Other branches do not restore or save this shared cache. GitHub may evict caches (by default after seven days of inactivity), so the first run after eviction is cold. See [Dependency caching](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching).

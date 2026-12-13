@@ -89,6 +89,19 @@ def select_hashes(path, patterns, *, tiers=None, tier='all'):
   return groups
 
 
+def explicit_hashes(value):
+  """Select public hashes without modifying or consulting the manifest index."""
+  groups = {}
+  for digest in value.split(','):
+    digest = digest.strip().lower()
+    if not re.fullmatch(r'[0-9a-f]{64}', digest):
+      raise ValueError('Expected comma-separated SHA-256 hashes')
+    groups.setdefault(digest, [digest])
+  if len(groups) > 100:
+    raise ValueError('At most 100 unique public hashes per run')
+  return groups
+
+
 def current_hashes(path, bucket, patterns, tiers, tier):
   """Skip stale or missing index entries without downloading any files."""
   indexed = select_hashes(path, patterns)
@@ -364,6 +377,8 @@ def exit_code(results):
 def main():
   parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
   parser.add_argument('--app', default='*', help='Comma-separated manifest names or wildcards')
+  parser.add_argument('--sha256', help='Comma-separated public SHA-256 hashes instead of manifests')
+  parser.add_argument('--public-hashes', action='store_true', help='Confirm hashes may appear in public Actions logs and artifacts')
   parser.add_argument('--tier', choices=('all', *TIER_RANK), help='Use Excavator tiers (requires pwsh and full git history)')
   parser.add_argument('--max-requests', type=int, default=480)
   parser.add_argument('--output', type=Path, default=Path('virustotal-results.json'))
@@ -376,6 +391,10 @@ def main():
   patterns = [p.strip() for p in args.app.split(',') if p.strip()]
   if not patterns:
     parser.error('--app must select at least one package')
+  if args.sha256 and (not args.public_hashes or args.app != '*' or args.tier not in (None, 'all') or args.validate_index):
+    parser.error('--sha256 requires --public-hashes and cannot be combined with app/tier/index filters')
+  if args.public_hashes and not args.sha256:
+    parser.error('--public-hashes requires --sha256')
   if args.validate_index and args.tier is None:
     parser.error('--validate-index requires --tier')
   key = os.environ.get('VIRUSTOTAL_API_KEY', '').strip()
@@ -384,8 +403,10 @@ def main():
     return 2
   issues = {}
   try:
-    tiers = get_tiers() if args.tier is not None else None
-    if args.validate_index:
+    tiers = get_tiers() if args.tier is not None and not args.sha256 else None
+    if args.sha256:
+      groups = explicit_hashes(args.sha256)
+    elif args.validate_index:
       groups, issues = current_hashes(ROOT / 'SHA256SUMS', ROOT / 'bucket', patterns, tiers, args.tier)
     else:
       groups = select_hashes(ROOT / 'SHA256SUMS', patterns, tiers=tiers, tier=args.tier or 'all')
@@ -402,7 +423,7 @@ def main():
                 quota=quota, user_id=os.environ.get('VIRUSTOTAL_USER_ID', '').strip() or None)
   sources = Counter(row['source'] for row in results)
   counts = Counter(row['status'] for row in results)
-  args.output.write_text(json.dumps({'source': 'SHA256SUMS', 'tier': args.tier, 'results': results, 'counts': counts, 'sources': sources, 'quota': quota.report(), 'index_issues': issues}, indent=2) + '\n', encoding='utf-8')
+  args.output.write_text(json.dumps({'source': 'public_sha256' if args.sha256 else 'SHA256SUMS', 'tier': None if args.sha256 else args.tier, 'results': results, 'counts': counts, 'sources': sources, 'quota': quota.report(), 'index_issues': issues}, indent=2) + '\n', encoding='utf-8')
   summary = ['## VirusTotal report lookup', '', f"Tier: {args.tier or 'unclassified'}", f'Unique hashes: {len(results)}',
              f"API requests: {sources['api']}", f"Cache hits: {sources['cache']}",
              f"Not queried: {sources['none']}", '']

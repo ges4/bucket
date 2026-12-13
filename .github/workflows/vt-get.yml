@@ -1,4 +1,5 @@
 name: vt-get
+run-name: vt-get ${{ inputs.request_id || inputs.app || github.event_name }}
 
 # Offset from Excavator so that its separate SHA256SUMS commit usually lands first.
 # Scheduled budgets are intentionally smaller than the manual cap.
@@ -13,6 +14,19 @@ on:
         description: 'Manifest names, comma-separated, wildcards allowed. Use * for all.'
         required: true
         default: '*'
+        type: string
+      sha256:
+        description: 'Optional comma-separated public SHA-256 hashes (instead of app/tier).'
+        required: false
+        type: string
+      public_hashes:
+        description: 'Confirm hashes may be visible in public Actions logs and artifacts.'
+        required: false
+        default: false
+        type: boolean
+      request_id:
+        description: 'Optional client correlation ID.'
+        required: false
         type: string
       tier:
         description: 'Select the Excavator update tier.'
@@ -74,6 +88,8 @@ jobs:
           VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
           VIRUSTOTAL_USER_ID: ${{ secrets.VIRUSTOTAL_USER_ID }}
           APPS: ${{ inputs.app }}
+          SHA256: ${{ inputs.sha256 }}
+          PUBLIC_HASHES: ${{ inputs.public_hashes }}
           TIER: ${{ inputs.tier }}
           MAX_REQUESTS: ${{ inputs.max_requests }}
           REFRESH: ${{ inputs.refresh }}
@@ -98,6 +114,12 @@ jobs:
             extra+=(--validate-index)
           fi
           args=(--app="$APPS" --tier="$TIER" --max-requests="$MAX_REQUESTS" --cache=.cache/virustotal/reports.json "${extra[@]}")
+          if [[ -n "$SHA256" ]]; then
+            if [[ "$EVENT" != workflow_dispatch || "$GITHUB_REF" != refs/heads/main || "$PUBLIC_HASHES" != true ]]; then
+              echo '::error::Public hash lookups require explicit confirmation on main'; exit 2
+            fi
+            args+=(--sha256="$SHA256" --public-hashes)
+          fi
           if [[ "$REFRESH" == true ]]; then
             args+=(--refresh)
           fi
