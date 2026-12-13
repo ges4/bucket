@@ -9,6 +9,13 @@
 #                with the manifest's version and '$tag' with the release tag from the manifest's GitHub URL
 #                (keep such URLs in single quotes).
 @{
+  innoextract = @(
+    @{
+      name        = 'constexpr.org'
+      description = 'Official upstream download server; release 1.9 matches upstream SHA-256'
+      url         = 'https://constexpr.org/innoextract/files/innoextract-$version/innoextract-$version-windows.zip'
+    }
+  )
   SignTool = @(
     @{
       name        = 'nuget-cdn'

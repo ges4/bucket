@@ -1,0 +1,58 @@
+{
+    "version": "1.9",
+    "description": "Extract Inno Setup installers without executing them (original stable release).",
+    "homepage": "https://constexpr.org/innoextract/",
+    "license": {
+        "identifier": "Zlib",
+        "url": "https://github.com/dscharrer/innoextract/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Command: innoextract. The Scoop Apps shortcut shows help and waits for a key.",
+        "No persistent settings are required. Extraction writes to the selected output directory.",
+        "This executable is unsigned; the download hash is pinned.",
+        "The original release dates to August 2020 and has preliminary support for Inno Setup 6.1.0. For newer installers, try gesu/innoextract-crazy-max.",
+        "Main and gesu use the same app name; uninstall main/innoextract before switching."
+    ],
+    "url": "https://github.com/dscharrer/innoextract/releases/download/1.9/innoextract-1.9-windows.zip",
+    "hash": "6989342c9b026a00a72a38f23b62a8e6a22cc5de69805cf47d68ac2fec993065",
+    "pre_install": [
+        "# Other copies of innoextract (scripts/common/Find-CommandConflict.ps1): another Scoop app with the same shims",
+        "# stops a fresh install, since installing or removing either one breaks the other; a copy installed without",
+        "# Scoop only gets a warning: both work, and whichever comes first on the PATH answers.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'innoextract' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which is installed and owns the same commands (innoextract). Run 'scoop uninstall $list' first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another $($copy.Command) is on the PATH, installed without Scoop: $where. Both work; whichever comes first on the PATH answers '$($copy.Command)'. Remove that copy if you want this one to answer.\"",
+        "    }",
+        "  }",
+        "}",
+        "$lines = @('@ECHO OFF', ':: innoextract command-line help.', 'ECHO Run from any console as innoextract.', 'CALL \"%~dp0innoextract.exe\" --help', 'PAUSE')",
+        "[IO.File]::WriteAllText(\"$dir\\innoextract.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "bin": "innoextract.exe",
+    "shortcuts": [
+        [
+            "innoextract.cmd",
+            "innoextract"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/dscharrer/innoextract"
+    },
+    "autoupdate": {
+        "url": "https://github.com/dscharrer/innoextract/releases/download/$version/innoextract-$version-windows.zip",
+        "hash": {
+            "url": "https://constexpr.org/innoextract/files/innoextract-$version/SHA256SUMS"
+        }
+    }
+}

@@ -109,6 +109,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`IIS`](iis.md)
 - [`iloader`](iloader.md)
 - [`Impactor`](impactor.md)
+- [`innoextract`](innoextract.md)
 - [`jEveAssets`](jeveassets.md)
 - [`JkDefrag`](jkdefrag.md)
 - [`KeePass`](keepass.md)

@@ -626,6 +626,7 @@ scoop install gesu/yt-dlp-nightly   # nightly; install one of the two; installs 
 | [`Win11-Toggle-Rounded-Corners`](docs/packages/win11-toggle-rounded-corners.md) | [rich-ayr/win11-toggle-rounded-corners](https://github.com/rich-ayr/win11-toggle-rounded-corners) (MIT) | Square (or smaller) window corners on Windows 11, re-applied at every logon by a scheduled task |
 | [`7zip`](docs/packages/7zip.md) | [ip7z/7zip](https://github.com/ip7z/7zip) (LGPL-2.1-or-later, BSD, unRAR) | 7-Zip archiver, File Manager and Explorer menu; the name Scoop uses for its helper |
 | [`lessmsi`](docs/packages/lessmsi.md) | [activescott/lessmsi](https://github.com/activescott/lessmsi) (MIT) | MSI file viewer and extractor, GUI and CLI; optional Explorer menu |
+| [`innoextract`](docs/packages/innoextract.md) | [dscharrer/innoextract](https://github.com/dscharrer/innoextract) (Zlib) | Inno Setup extractor, original stable release; legacy installers |
 | [`DesktopOK`](docs/packages/desktopok.md) | [softwareok.com](https://www.softwareok.com/?seite=Freeware/DesktopOK) (freeware) | Saves and restores desktop icon positions per resolution; portable, layouts in persist |
 | [`Everything`](docs/packages/everything.md) | [voidtools.com](https://www.voidtools.com) (freeware) | Instant file and folder name search; settings in %APPDATA%\Everything like the installer |
 | 📌 [`Everything-beta`](docs/packages/everything-beta.md) | [voidtools.com](https://www.voidtools.com/everything-1.5/) (freeware) | Everything 1.5 beta: dark mode, preview, filters sidebar |
@@ -639,6 +640,7 @@ scoop install gesu/ShareX   # conflicts with extras/sharex; per user only
 scoop install gesu/CopyQ    # conflicts with extras/copyq
 scoop install gesu/7zip           # conflicts with main/7zip
 scoop install gesu/lessmsi        # conflicts with main/lessmsi
+scoop install gesu/innoextract # conflicts with main/innoextract
 scoop install gesu/DesktopOK
 scoop install gesu/Win11-Toggle-Rounded-Corners   # UAC prompt for the logon task
 scoop install gesu/Everything       # stable; install one of the two
