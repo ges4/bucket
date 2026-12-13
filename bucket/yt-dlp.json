@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.06",
+    "version": "2026.12.12",
     "description": "yt-dlp: command-line downloader of video and audio from YouTube and thousands of other sites, a youtube-dl fork. Stable releases, unpacked Windows build: starts faster than the single-file exe and does not update itself behind Scoop.",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "license": {
@@ -23,12 +23,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win.zip",
-            "hash": "f5b1b60670e58b85079603c2c86e4a55ca71f50247061322ed7eec193dd65ea5"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip",
+            "hash": "838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7"
         },
         "arm64": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_win_arm64.zip",
-            "hash": "ff524d2f4765d60ad5c34b09516bbfcd33a9870b698649c12b22af56e2fbc117"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win_arm64.zip",
+            "hash": "90c1380673d50cf1e5d864328e04036c2199d08ea4205a165ddb386fa9364e1f"
         }
     },
     "pre_install": [
