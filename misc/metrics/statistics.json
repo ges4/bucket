@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "50dc2ec5a23b72eda3ce5f737980b37dab5095d4db172186a93206c5425e045e",
-  "manifests": 384,
-  "applications": 320,
-  "aliases": 64,
+  "snapshot_sha256": "2747ef223cddb773b55e0744a057979b44eb4cc7b5072b83a2d7b6fb3ba12d91",
+  "manifests": 387,
+  "applications": 322,
+  "aliases": 65,
   "deprecated": 2,
-  "eligible": 320,
+  "eligible": 322,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 364,
-      "applications": 300,
-      "aliases": 64,
+      "manifests": 367,
+      "applications": 302,
+      "aliases": 65,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -207,6 +207,8 @@
         "RustDesk-Server-Service",
         "RustDesk-Service",
         "Rustup",
+        "SP-Flash-Tool-5",
+        "SP-Flash-Tool-6",
         "STM32CubeIDE",
         "Samsung-Magician",
         "Samsung-USB-Driver",
@@ -359,6 +361,7 @@
         "Reset-Windows-Update-Tool",
         "Runtimes-All",
         "Runtimes-Current",
+        "SP-Flash-Tool",
         "Steamworks-Common-Redistributables",
         "Twine",
         "VCRedist",
@@ -427,7 +430,7 @@
   "architectures": {
     "x86": {
       "declared": 107,
-      "unknown": 117,
+      "unknown": 119,
       "not_declared": 96,
       "declared_names": [
         "7zip",
@@ -627,6 +630,8 @@
         "Reset-Windows-Update-Tool-10",
         "Reset-Windows-Update-Tool-Lite",
         "Rodina-Demo",
+        "SP-Flash-Tool-5",
+        "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
         "Spacewar",
@@ -758,7 +763,7 @@
     },
     "x64": {
       "declared": 205,
-      "unknown": 115,
+      "unknown": 117,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1055,6 +1060,8 @@
         "Reset-Windows-Update-Tool-10",
         "Reset-Windows-Update-Tool-Lite",
         "Rodina-Demo",
+        "SP-Flash-Tool-5",
+        "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
         "Spacewar",
@@ -1088,7 +1095,7 @@
     },
     "arm64": {
       "declared": 117,
-      "unknown": 125,
+      "unknown": 127,
       "not_declared": 78,
       "declared_names": [
         "7zip",
@@ -1302,6 +1309,8 @@
         "Reset-Windows-Update-Tool-10",
         "Reset-Windows-Update-Tool-Lite",
         "Rodina-Demo",
+        "SP-Flash-Tool-5",
+        "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
         "Spacewar",
@@ -1425,7 +1434,7 @@
     "proprietary": 87,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 25,
+    "unknown": 27,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -1743,6 +1752,8 @@
       "Npcap",
       "OpenSSH",
       "Rustup",
+      "SP-Flash-Tool-5",
+      "SP-Flash-Tool-6",
       "SumatraPDF",
       "Vulkan-SDK",
       "WinDivert",
@@ -1754,7 +1765,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.0,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1963,6 +1974,8 @@
       "RustDesk-Server-Service": "AGPL-3.0-only",
       "RustDesk-Service": "AGPL-3.0-only",
       "Rustup": "MIT|Apache-2.0",
+      "SP-Flash-Tool-5": "Unknown",
+      "SP-Flash-Tool-6": "Unknown",
       "STM32CubeIDE": "Freeware",
       "Samsung-Magician": "Freeware",
       "Samsung-USB-Driver": "Proprietary",
@@ -2080,8 +2093,8 @@
   },
   "checkver": 268,
   "autoupdate": 265,
-  "checkver_percent": 83.8,
-  "autoupdate_percent": 82.8,
+  "checkver_percent": 83.2,
+  "autoupdate_percent": 82.3,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2124,6 +2137,7 @@
     "Reset-Windows-Update-Tool",
     "Runtimes-All",
     "Runtimes-Current",
+    "SP-Flash-Tool",
     "Steamworks-Common-Redistributables",
     "Twine",
     "VCRedist-2005",
@@ -2181,6 +2195,8 @@
     "PlanetSide-2",
     "Python-2",
     "Qualcomm-QDLoader-Driver",
+    "SP-Flash-Tool-5",
+    "SP-Flash-Tool-6",
     "Samsung-USB-Driver",
     "SiLabs-CP210x-Driver",
     "Spacewar",
@@ -2238,6 +2254,8 @@
     "Python-2",
     "Qualcomm-QDLoader-Driver",
     "Rodina-Demo",
+    "SP-Flash-Tool-5",
+    "SP-Flash-Tool-6",
     "Samsung-USB-Driver",
     "SiLabs-CP210x-Driver",
     "Spacewar",
