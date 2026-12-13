@@ -275,6 +275,7 @@ scoop install gesu/Impactor
 | 📌 [`platform-tools`](docs/packages/platform-tools.md) | [developer.android.com](https://developer.android.com/tools/releases/platform-tools) (Google, proprietary) | Android SDK Platform-Tools: adb and fastboot |
 | [`QDL`](docs/packages/qdl.md) | [qualcomm/qdl](https://github.com/qualcomm/qdl) (Qualcomm, BSD-3-Clause) | Qualcomm EDL flasher (Sahara/Firehose), FLOSS alternative to QFIL |
 | [`SP-Flash-Tool-5`](docs/packages/sp-flash-tool-5.md) | MediaTek, [third-party mirror](https://spflashtools.com/windows/sp-flash-tool-v5-2404/) (licence unknown) | Portable x86 scatter flasher; unsigned main executable, pinned for manual review |
+| [`SP-Flash-Tool-6`](docs/packages/sp-flash-tool-6.md) | MediaTek, [third-party mirror](https://spflashtools.com/windows/sp-flash-tool-v6-2404/) (licence unknown) | Portable x86 XML flasher; unsigned main executable, pinned for manual review |
 | [`UAD-ng`](docs/packages/uad-ng.md) | [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | Removes preinstalled apps without root over adb, GUI and CLI |
 | [`XiaoMiTool-V2`](docs/packages/xiaomitool-v2.md) | [francescotescari/XiaoMiToolV2](https://github.com/francescotescari/XiaoMiToolV2) (Francesco Tescari) | Xiaomi modding tool: unlock, ROMs, TWRP, root; abandoned upstream |
 
@@ -300,6 +301,7 @@ scoop install gesu/Penumbra              # antumbra, MediaTek; USB through Media
 scoop install gesu/platform-tools      # adb and fastboot; conflicts with main/adb
 scoop install gesu/QDL                 # EDL; USB through the Qualcomm driver or Zadig
 scoop install gesu/SP-Flash-Tool-5        # scatter firmware; unofficial mirror
+scoop install gesu/SP-Flash-Tool-6        # XML firmware; unofficial mirror
 scoop install gesu/UAD-ng              # installs gesu/platform-tools for adb
 scoop install gesu/XiaoMiTool-V2       # abandoned upstream, last release 2020
 ```
