@@ -1,0 +1,164 @@
+{
+    "version": "1.4.4",
+    "description": "Free and open-source vector graphics editor with native SVG support.",
+    "homepage": "https://inkscape.org/",
+    "license": {
+        "identifier": "GPL-3.0-or-later",
+        "url": "https://inkscape.org/about/license/"
+    },
+    "notes": [
+        "Separate portable profile: %USERPROFILE%\\scoop\\persist\\Inkscape\\profile.",
+        "Use the Scoop Apps shortcut or the inkscape and inkview commands. Raw executables bypass portable mode.",
+        "Existing settings are not copied from %APPDATA%\\inkscape. The GUI launcher uses Windows Script Host.",
+        "The ARM64 archive in version 1.4.4 is named x64 upstream; PE headers are checked at install.",
+        "Optional SVG and SVGZ Open with registration (does not change defaults):",
+        "In cmd:",
+        "  reg import \"%USERPROFILE%\\scoop\\apps\\Inkscape\\current\\install-associations.reg\"",
+        "In PowerShell:",
+        "  reg import \"$env:USERPROFILE\\scoop\\apps\\Inkscape\\current\\install-associations.reg\""
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64_mHK170m.7z",
+            "hash": "c4dbd64a92628abe7d7316c43f9325396e4d48417866027ee3d993d4f5b54c6a"
+        },
+        "arm64": {
+            "url": "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.7z",
+            "hash": "75caaaca116c59aa933b562aa895a29dd5ac2961f6b5223bb88fccc87a63c532"
+        }
+    },
+    "pre_install": [
+        "# Normalize the archive root; its name differs across architectures.",
+        "if (!(Test-Path -LiteralPath \"$dir\\bin\\inkscape.exe\" -PathType Leaf)) {",
+        "  $roots = @(Get-ChildItem -LiteralPath $dir -Directory | Where-Object { Test-Path -LiteralPath (Join-Path $_.FullName 'bin\\inkscape.exe') -PathType Leaf })",
+        "  if ($roots.Count -ne 1) { error 'Unexpected Inkscape archive layout; refusing to install.'; break }",
+        "  Get-ChildItem -LiteralPath $roots[0].FullName -Force | Move-Item -Destination $dir -ErrorAction Stop",
+        "  Remove-Item -LiteralPath $roots[0].FullName -ErrorAction Stop",
+        "}",
+        "# Upstream's ARM64 archive may have x64 in its filename. Check PE machine, not the name.",
+        "$expected = @{ '64bit' = 0x8664; 'arm64' = 0xAA64 }[$architecture]",
+        "foreach ($name in 'inkscape.exe', 'inkscape.com', 'inkview.exe', 'inkview.com') {",
+        "  $bytes = [IO.File]::ReadAllBytes((Join-Path $dir \"bin\\$name\"))",
+        "  $offset = [BitConverter]::ToInt32($bytes, 0x3C)",
+        "  if ($offset -lt 0 -or $offset -gt ($bytes.Length - 6) -or [BitConverter]::ToUInt32($bytes, $offset) -ne 0x4550 -or [BitConverter]::ToUInt16($bytes, $offset + 4) -ne $expected) { throw \"Wrong PE architecture or invalid header in $name; refusing to install.\" }",
+        "}",
+        "if ($cmd -eq 'install') {",
+        "  $registry = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*'",
+        "  if (Get-ItemProperty $registry -ErrorAction SilentlyContinue | Where-Object DisplayName -Match '^Inkscape(?:\\s|$)') { warn 'Inkscape is also installed outside Scoop. Both copies use separate profiles; no existing settings are copied.' }",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'inkscape', 'inkview' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) { error \"Conflicting Scoop commands owned by $($owners -join ', '). Uninstall the conflicting package, then reinstall Inkscape (which cleans the failed install), or run 'scoop uninstall Inkscape'.\"; break }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) { warn \"Another $($copy.Command) is on PATH: $($copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'). The first copy on PATH wins.\" }",
+        "  }",
+        "}",
+        "New-Item -ItemType Directory -Force -Path \"$dir\\profile\" | Out-Null",
+        "foreach ($name in 'inkscape', 'inkview') {",
+        "  @(",
+        "    '@ECHO OFF'",
+        "    'SETLOCAL'",
+        "    'SET \"INKSCAPE_PROFILE_DIR=%~dp0profile\"'",
+        "    ('\"%~dp0bin\\{0}.com\" %*' -f $name)",
+        "    'EXIT /B %ERRORLEVEL%'",
+        "  ) | Set-Content -LiteralPath \"$dir\\Launch-$name.cmd\" -Encoding ascii",
+        "}",
+        "@(",
+        "    'Option Explicit'",
+        "    'Dim shell, fso, appDir, env, command, argument'",
+        "    'Set shell = CreateObject(\"WScript.Shell\")'",
+        "    'Set fso = CreateObject(\"Scripting.FileSystemObject\")'",
+        "    'appDir = fso.GetParentFolderName(WScript.ScriptFullName)'",
+        "    'Set env = shell.Environment(\"PROCESS\")'",
+        "    'env(\"INKSCAPE_PROFILE_DIR\") = appDir & \"\\profile\"'",
+        "    'command = QuoteArgument(appDir & \"\\bin\\inkscape.exe\")'",
+        "    'For Each argument In WScript.Arguments'",
+        "    '  command = command & \" \" & QuoteArgument(CStr(argument))'",
+        "    'Next'",
+        "    'shell.Run command, 1, False'",
+        "    ''",
+        "    'Function QuoteArgument(value)'",
+        "    '  Dim i, ch, slashes, result'",
+        "    '  result = Chr(34)'",
+        "    '  slashes = 0'",
+        "    '  For i = 1 To Len(value)'",
+        "    '    ch = Mid(value, i, 1)'",
+        "    '    If ch = \"\\\" Then'",
+        "    '      slashes = slashes + 1'",
+        "    '    ElseIf ch = Chr(34) Then'",
+        "    '      result = result & String(slashes * 2 + 1, \"\\\") & ch'",
+        "    '      slashes = 0'",
+        "    '    Else'",
+        "    '      result = result & String(slashes, \"\\\") & ch'",
+        "    '      slashes = 0'",
+        "    '    End If'",
+        "    '  Next'",
+        "    '  QuoteArgument = result & String(slashes * 2, \"\\\") & Chr(34)'",
+        "    'End Function'",
+        ") | Set-Content -LiteralPath \"$dir\\Launch-Inkscape.vbs\" -Encoding ascii"
+    ],
+    "post_install": [
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\inkscape'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) { warn 'Registry templates are missing; file associations are unavailable.'; return }",
+        "$appDir = (Join-Path (Split-Path $dir) 'current') -replace '\\\\', '\\\\'",
+        "Get-ChildItem -LiteralPath $templates -Filter '*.reg' -File | ForEach-Object {",
+        "  $content = Get-Content -LiteralPath $_.FullName -Encoding utf8",
+        "  if ($global) { $content = $content -replace 'HKEY_CURRENT_USER', 'HKEY_LOCAL_MACHINE' }",
+        "  $content -replace '\\{\\{app_dir\\}\\}', $appDir | Set-Content -LiteralPath \"$dir\\$($_.Name)\" -Encoding unicode",
+        "}"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "if (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\") { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
+        ]
+    },
+    "bin": [
+        [
+            "Launch-inkscape.cmd",
+            "inkscape"
+        ],
+        [
+            "Launch-inkview.cmd",
+            "inkview"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Launch-Inkscape.vbs",
+            "Inkscape",
+            "",
+            "bin\\inkscape.exe"
+        ]
+    ],
+    "persist": "profile",
+    "checkver": {
+        "script": [
+            "$ErrorActionPreference = 'Stop'",
+            "$release = [System.Net.HttpWebRequest]::Create('https://inkscape.org/release/').GetResponse()",
+            "try { $releaseUrl = $release.ResponseUri.AbsoluteUri.TrimEnd('/') } finally { $release.Dispose() }",
+            "if ($releaseUrl -notmatch '^https://inkscape\\.org/(?:[^/]+/)?release/(?:inkscape-)?(?<version>\\d+(?:\\.\\d+)+)$') { throw 'Unexpected stable release URL' }",
+            "$stable = $Matches.version",
+            "$files = foreach ($platform in '64-bit', 'arm64') {",
+            "  $page = Invoke-WebRequest \"$releaseUrl/windows/$platform/compressed-7z/dl/\" -UseBasicParsing -ErrorAction Stop",
+            "  $names = @($page.Links | ForEach-Object href | Where-Object { $_ -match '\\.7z$' } | ForEach-Object { ($_ -split '/')[-1] } | Where-Object { $_ -match ('^inkscape-' + [regex]::Escape($stable) + '_[A-Za-z0-9._-]+\\.7z$') } | Sort-Object -Unique)",
+            "  if ($names.Count -ne 1) { throw \"Expected one archive on the $platform release page\" }",
+            "  $names[0]",
+            "}",
+            "if ($files[0] -eq $files[1]) { throw 'Both architecture pages returned the same archive' }",
+            "Write-Output \"$stable|$($files[0])|$($files[1])\""
+        ],
+        "regex": "(?m)^(?<version>\\d+(?:\\.\\d+)+)\\|(?<x64>[A-Za-z0-9._-]+\\.7z)\\|(?<arm>[A-Za-z0-9._-]+\\.7z)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://media.inkscape.org/dl/resources/file/$matchX64"
+            },
+            "arm64": {
+                "url": "https://media.inkscape.org/dl/resources/file/$matchArm"
+            }
+        }
+    }
+}

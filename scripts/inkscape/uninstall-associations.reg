@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.svg\OpenWithProgIDs]
+"Inkscape.Scoop.svg"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svg]
+
+[HKEY_CURRENT_USER\Software\Classes\.svgz\OpenWithProgIDs]
+"Inkscape.Scoop.svgz"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svgz]
+

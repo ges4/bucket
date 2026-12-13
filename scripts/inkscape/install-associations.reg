@@ -1,0 +1,26 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.svg\OpenWithProgIDs]
+"Inkscape.Scoop.svg"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svg]
+@="Scalable Vector Graphics (Inkscape Scoop)"
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svg\DefaultIcon]
+@="{{app_dir}}\\bin\\inkscape.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svg\shell\open\command]
+@="wscript.exe \"{{app_dir}}\\Launch-Inkscape.vbs\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\.svgz\OpenWithProgIDs]
+"Inkscape.Scoop.svgz"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svgz]
+@="Compressed Scalable Vector Graphics (Inkscape Scoop)"
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svgz\DefaultIcon]
+@="{{app_dir}}\\bin\\inkscape.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\Inkscape.Scoop.svgz\shell\open\command]
+@="wscript.exe \"{{app_dir}}\\Launch-Inkscape.vbs\" \"%1\""
+
