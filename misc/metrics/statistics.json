@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "d91bba1b626dc9d2669051e1d044a2b85ebf2ad0e78104cbc2b6689983f4bd9b",
-  "manifests": 399,
-  "applications": 334,
+  "snapshot_sha256": "7f1a454c71191d288f780d77350cb72b17cfc5b65c1af7552afbf02d6daaf1e0",
+  "manifests": 400,
+  "applications": 335,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 334,
+  "eligible": 335,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 375,
-      "applications": 310,
+      "manifests": 376,
+      "applications": 311,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -118,6 +118,7 @@
         "IIS",
         "ILSpy",
         "ILSpyCmd",
+        "Inkscape",
         "KML",
         "KSP-Retooled-Launcher",
         "KeePass",
@@ -443,7 +444,7 @@
     "x86": {
       "declared": 111,
       "unknown": 121,
-      "not_declared": 102,
+      "not_declared": 103,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -714,6 +715,7 @@
         "Horizon-Launcher",
         "ILSpy",
         "ILSpyCmd",
+        "Inkscape",
         "KSP-Retooled-Launcher",
         "KeePassXC",
         "KeePassXC-Beta",
@@ -786,7 +788,7 @@
       ]
     },
     "x64": {
-      "declared": 215,
+      "declared": 216,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -856,6 +858,7 @@
         "ILSpy",
         "ILSpyCmd",
         "Impactor",
+        "Inkscape",
         "JkDefrag",
         "KSP-Retooled-Launcher",
         "KeePassXC",
@@ -1130,7 +1133,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 120,
+      "declared": 121,
       "unknown": 129,
       "not_declared": 85,
       "declared_names": [
@@ -1176,6 +1179,7 @@
         "ILSpy",
         "ILSpyCmd",
         "Impactor",
+        "Inkscape",
         "KeePassXC",
         "KeePassXC-Beta",
         "Kilo-Code",
@@ -1478,7 +1482,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 219,
+    "floss": 220,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1560,6 +1564,7 @@
       "ILSpy",
       "ILSpyCmd",
       "Impactor",
+      "Inkscape",
       "JkDefrag",
       "KML",
       "KSP-Retooled-Launcher",
@@ -1825,7 +1830,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.6,
+    "floss_percent": 65.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1936,6 +1941,7 @@
       "ILSpy": "MIT",
       "ILSpyCmd": "MIT",
       "Impactor": "MIT",
+      "Inkscape": "GPL-3.0-or-later",
       "JkDefrag": "GPL-2.0-or-later",
       "KML": "GPL-3.0-only",
       "KSP-Mod-Admin": "CC-BY-NC-SA-3.0-DE",
@@ -2163,10 +2169,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 277,
-  "autoupdate": 274,
-  "checkver_percent": 82.9,
-  "autoupdate_percent": 82.0,
+  "checkver": 278,
+  "autoupdate": 275,
+  "checkver_percent": 83.0,
+  "autoupdate_percent": 82.1,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
