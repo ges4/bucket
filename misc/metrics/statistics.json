@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "03eb64013ef2ae60c786a04bfc4bdfed640f6234ed2781221c017437e95250bb",
-  "manifests": 413,
-  "applications": 348,
+  "snapshot_sha256": "9690196d6918cb0593fb3e6907fa209af832e7388268077794d9fd2565e72ec7",
+  "manifests": 417,
+  "applications": 352,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 348,
+  "eligible": 352,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 389,
-      "applications": 324,
+      "manifests": 393,
+      "applications": 328,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -55,6 +55,7 @@
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
+        "DeckCraft",
         "Deno",
         "Dependencies",
         "Dependency-Walker",
@@ -120,6 +121,7 @@
         "Google-Chrome-Canary",
         "Google-Chrome-Dev",
         "Google-USB-Driver",
+        "GridCraft",
         "Halloy",
         "Horizon-Launcher",
         "IIS",
@@ -333,6 +335,8 @@
         "runetfreedom-russia-v2ray-rules-dat",
         "simplewall",
         "simplewall-beta",
+        "v2fly-GeoIP",
+        "v2fly-domain-list-community",
         "vcpkg",
         "yt-dlp",
         "yt-dlp-nightly",
@@ -408,7 +412,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.1
+      "application_percent": 93.2
     },
     "daily": {
       "manifests": 16,
@@ -433,7 +437,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.6
+      "application_percent": 4.5
     },
     "eol": {
       "manifests": 8,
@@ -456,8 +460,8 @@
   "architectures": {
     "x86": {
       "declared": 112,
-      "unknown": 121,
-      "not_declared": 115,
+      "unknown": 123,
+      "not_declared": 117,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -693,6 +697,8 @@
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
         "simplewall-beta",
+        "v2fly-GeoIP",
+        "v2fly-domain-list-community",
         "vcpkg"
       ],
       "not_declared_names": [
@@ -716,6 +722,7 @@
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
+        "DeckCraft",
         "Deno",
         "DesignCraft",
         "EDLClient",
@@ -732,6 +739,7 @@
         "Ghidra",
         "Git",
         "Google-Chrome-Canary",
+        "GridCraft",
         "Halloy",
         "Horizon-Launcher",
         "ILSpy",
@@ -814,8 +822,8 @@
       ]
     },
     "x64": {
-      "declared": 229,
-      "unknown": 119,
+      "declared": 231,
+      "unknown": 121,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -840,6 +848,7 @@
         "Cursor",
         "Cygwin-Runtime",
         "DarkMX",
+        "DeckCraft",
         "Deno",
         "Dependencies",
         "Dependency-Walker",
@@ -886,6 +895,7 @@
         "Google-Chrome-Beta",
         "Google-Chrome-Canary",
         "Google-Chrome-Dev",
+        "GridCraft",
         "Halloy",
         "Horizon-Launcher",
         "ILSpy",
@@ -1167,13 +1177,15 @@
         "mpv-chapterskip",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
+        "v2fly-GeoIP",
+        "v2fly-domain-list-community",
         "vcpkg"
       ],
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 133,
-      "unknown": 129,
+      "declared": 135,
+      "unknown": 131,
       "not_declared": 86,
       "declared_names": [
         "7zip",
@@ -1187,6 +1199,7 @@
         "Codex",
         "Craft-Anything",
         "Cursor",
+        "DeckCraft",
         "Deno",
         "DesignCraft",
         "DotNet-Desktop-10",
@@ -1221,6 +1234,7 @@
         "Git",
         "Google-Chrome",
         "Google-Chrome-Canary",
+        "GridCraft",
         "Horizon-Launcher",
         "ILSpy",
         "ILSpyCmd",
@@ -1438,6 +1452,8 @@
         "mpv-chapterskip",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
+        "v2fly-GeoIP",
+        "v2fly-domain-list-community",
         "vcpkg",
         "x64dbg"
       ],
@@ -1534,7 +1550,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 233,
+    "floss": 237,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1565,6 +1581,7 @@
       "Craft-Anything",
       "Cromite",
       "Cygwin-Runtime",
+      "DeckCraft",
       "Deno",
       "Dependencies",
       "DesignCraft",
@@ -1618,6 +1635,7 @@
       "Gale",
       "Ghidra",
       "Git",
+      "GridCraft",
       "Halloy",
       "Horizon-Launcher",
       "ILSpy",
@@ -1765,6 +1783,8 @@
       "runetfreedom-russia-v2ray-rules-dat",
       "simplewall",
       "simplewall-beta",
+      "v2fly-GeoIP",
+      "v2fly-domain-list-community",
       "vcpkg",
       "x64dbg",
       "yt-dlp",
@@ -1895,7 +1915,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.0,
+    "floss_percent": 67.3,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1939,6 +1959,7 @@
       "Cursor": "Proprietary",
       "Cygwin-Runtime": "LGPL-3.0-or-later",
       "DarkMX": "Freeware",
+      "DeckCraft": "MIT OR Apache-2.0",
       "Deno": "MIT",
       "Dependencies": "MIT",
       "Dependency-Walker": "Freeware",
@@ -2007,6 +2028,7 @@
       "Google-Chrome-Canary": "Freeware",
       "Google-Chrome-Dev": "Freeware",
       "Google-USB-Driver": "Proprietary",
+      "GridCraft": "MIT OR Apache-2.0",
       "Halloy": "GPL-3.0-only",
       "Horizon-Launcher": "LGPL-3.0-or-later",
       "IIS": "Proprietary",
@@ -2237,6 +2259,8 @@
       "runetfreedom-russia-v2ray-rules-dat": "GPL-3.0-only",
       "simplewall": "GPL-3.0-only",
       "simplewall-beta": "GPL-3.0-only",
+      "v2fly-GeoIP": "CC-BY-SA-4.0",
+      "v2fly-domain-list-community": "MIT",
       "vcpkg": "MIT",
       "x64dbg": "GPL-3.0-only",
       "yt-dlp": "Unlicense",
@@ -2247,10 +2271,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 290,
-  "autoupdate": 287,
-  "checkver_percent": 83.3,
-  "autoupdate_percent": 82.5,
+  "checkver": 294,
+  "autoupdate": 291,
+  "checkver_percent": 83.5,
+  "autoupdate_percent": 82.7,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
