@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <title>v2fly-GeoIP</title>
+  <rect x="20" y="24" width="152" height="144" fill="#20364d"/>
+  <rect x="28" y="32" width="136" height="128" fill="#267da5"/>
+  <rect x="36" y="40" width="120" height="112" fill="#dcecf2"/>
+  <rect x="36" y="112" width="120" height="40" fill="#267da5"/>
+  <rect x="44" y="120" width="104" height="8" fill="#20364d"/>
+  <rect x="44" y="136" width="104" height="8" fill="#20364d"/>
+  <rect x="48" y="48" width="96" height="56" fill="#20364d"/>
+  <rect x="56" y="56" width="80" height="40" fill="#9acbdd"/>
+  <rect x="88" y="56" width="8" height="40" fill="#20364d"/>
+  <rect x="56" y="72" width="80" height="8" fill="#20364d"/>
+  <rect x="64" y="56" width="16" height="16" fill="#267da5"/>
+  <rect x="104" y="80" width="24" height="16" fill="#267da5"/>
+</svg>

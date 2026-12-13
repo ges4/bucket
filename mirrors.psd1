@@ -151,6 +151,19 @@
       arm64       = 'https://downloads.sourceforge.net/project/xray-core.mirror/$tag/Xray-windows-arm64-v8a.zip'
     }
   )
+  'v2fly-GeoIP' = @(
+    @{
+      name        = 'raw'
+      description = "Upstream release branch; mutable latest build. Published checksum files match 202612050636; download bytes not independently checked. Use only with matching manifest hashes."
+      url         = @(
+        'https://raw.githubusercontent.com/v2fly/geoip/release/geoip.dat'
+        'https://raw.githubusercontent.com/v2fly/geoip/release/geoip-only-cn-private.dat'
+        'https://raw.githubusercontent.com/v2fly/geoip/release/cn.dat'
+        'https://raw.githubusercontent.com/v2fly/geoip/release/private.dat'
+      )
+    }
+  )
+
   'Loyalsoldier-v2ray-rules-dat' = @(
     @{
       name        = 'raw'
