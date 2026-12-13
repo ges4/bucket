@@ -1,7 +1,7 @@
 {
   "source": "SHA256SUMS",
-  "snapshot_sha256": "ef472050b3c99ef12af58ea770467bca73f6e2afabecab3b0e9723c8de4ee3d1",
-  "total": 507,
+  "snapshot_sha256": "33d21f9b7a6043eda1e3ffe7c96d8c3758c033b7abd1fe82c1a6e894f6c8a480",
+  "total": 510,
   "covered": 35,
   "coverage_percent": 6.9,
   "fresh_reports": 35,
@@ -10,7 +10,7 @@
   "detected": 5,
   "no_report": 14,
   "stale_no_report": 0,
-  "not_cached": 458,
+  "not_cached": 461,
   "last_lookup": "2026-12-13T00:40:25+00:00",
   "oldest_analysis_date": "2026-04-01T22:14:28+00:00",
   "newest_analysis_date": "2026-12-12T23:03:39+00:00"
