@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "5d8c77314e4df4bd7efe70bbb174846c47bafc173dec09ccf6c7e9b077bd7930",
-  "manifests": 382,
-  "applications": 318,
+  "snapshot_sha256": "aa3eb8278371d1f394ee0c7f462d8aa44c7777596f3f5a827ecf7d4fd765b57d",
+  "manifests": 383,
+  "applications": 319,
   "aliases": 64,
   "deprecated": 2,
-  "eligible": 318,
+  "eligible": 319,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 362,
-      "applications": 298,
+      "manifests": 363,
+      "applications": 299,
       "aliases": 64,
       "application_names": [
         "3X-UI",
@@ -296,6 +296,7 @@
         "gsudo",
         "iloader",
         "jEveAssets",
+        "lessmsi",
         "libusb",
         "mpv",
         "mpv-chapterskip",
@@ -425,7 +426,7 @@
   "architectures": {
     "x86": {
       "declared": 107,
-      "unknown": 116,
+      "unknown": 117,
       "not_declared": 95,
       "declared_names": [
         "7zip",
@@ -648,6 +649,7 @@
         "Zadig",
         "auxtools",
         "jEveAssets",
+        "lessmsi",
         "mpv-chapterskip",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
@@ -754,7 +756,7 @@
     },
     "x64": {
       "declared": 204,
-      "unknown": 114,
+      "unknown": 115,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1073,6 +1075,7 @@
         "Zadig",
         "auxtools",
         "jEveAssets",
+        "lessmsi",
         "mpv-chapterskip",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
@@ -1082,7 +1085,7 @@
     },
     "arm64": {
       "declared": 117,
-      "unknown": 124,
+      "unknown": 125,
       "not_declared": 77,
       "declared_names": [
         "7zip",
@@ -1323,6 +1326,7 @@
         "Zadig",
         "auxtools",
         "jEveAssets",
+        "lessmsi",
         "mpv-chapterskip",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
@@ -1413,7 +1417,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 206,
+    "floss": 207,
     "proprietary": 87,
     "source_available": 0,
     "mixed": 0,
@@ -1608,6 +1612,7 @@
       "gsudo",
       "iloader",
       "jEveAssets",
+      "lessmsi",
       "libusb",
       "mpv",
       "mtg-multi",
@@ -1744,7 +1749,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.8,
+    "floss_percent": 64.9,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2045,6 +2050,7 @@
       "gsudo": "MIT",
       "iloader": "MIT",
       "jEveAssets": "GPL-2.0-or-later",
+      "lessmsi": "MIT",
       "libusb": "LGPL-2.1-or-later",
       "mpv": "GPL-2.0-or-later",
       "mpv-chapterskip": "Unknown",
@@ -2066,10 +2072,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 266,
-  "autoupdate": 263,
-  "checkver_percent": 83.6,
-  "autoupdate_percent": 82.7,
+  "checkver": 267,
+  "autoupdate": 264,
+  "checkver_percent": 83.7,
+  "autoupdate_percent": 82.8,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
