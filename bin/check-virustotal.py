@@ -391,10 +391,10 @@ def main():
   patterns = [p.strip() for p in args.app.split(',') if p.strip()]
   if not patterns:
     parser.error('--app must select at least one package')
-  if args.sha256 and (not args.public_hashes or args.app != '*' or args.tier not in (None, 'all') or args.validate_index):
+  if args.sha256 is not None and (not args.public_hashes or args.app != '*' or args.tier not in (None, 'all') or args.validate_index):
     parser.error('--sha256 requires --public-hashes and cannot be combined with app/tier/index filters')
-  if args.public_hashes and not args.sha256:
-    parser.error('--public-hashes requires --sha256')
+  if args.public_hashes and (args.sha256 is None or not args.sha256.strip()):
+    parser.error('--public-hashes requires a nonempty --sha256 list')
   if args.validate_index and args.tier is None:
     parser.error('--validate-index requires --tier')
   key = os.environ.get('VIRUSTOTAL_API_KEY', '').strip()

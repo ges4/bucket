@@ -114,6 +114,9 @@ jobs:
             extra+=(--validate-index)
           fi
           args=(--app="$APPS" --tier="$TIER" --max-requests="$MAX_REQUESTS" --cache=.cache/virustotal/reports.json "${extra[@]}")
+          if [[ "$PUBLIC_HASHES" == true && -z "$SHA256" ]]; then
+            echo '::error::Public hash mode requires a nonempty SHA256 list'; exit 2
+          fi
           if [[ -n "$SHA256" ]]; then
             if [[ "$EVENT" != workflow_dispatch || "$GITHUB_REF" != refs/heads/main || "$PUBLIC_HASHES" != true ]]; then
               echo '::error::Public hash lookups require explicit confirmation on main'; exit 2
