@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "ddd0fbfeda9df9baf8e1fc8f9acdc5abdab4ac9e71418a6a324583aed3d376e0",
-  "manifests": 401,
-  "applications": 336,
+  "snapshot_sha256": "ed895b60ae89c8ca0b2b345b7d0f697a4d3d071dd95e39b8bf2f6ebfeb40901f",
+  "manifests": 402,
+  "applications": 337,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 336,
+  "eligible": 337,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 377,
-      "applications": 312,
+      "manifests": 378,
+      "applications": 313,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -90,6 +90,7 @@
         "EVE-IPH",
         "EVEMon",
         "EditiX",
+        "EffectCraft",
         "Enjoy-Block",
         "Everything",
         "Everything-beta",
@@ -421,7 +422,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.8
+      "application_percent": 4.7
     },
     "eol": {
       "manifests": 8,
@@ -445,7 +446,7 @@
     "x86": {
       "declared": 111,
       "unknown": 121,
-      "not_declared": 104,
+      "not_declared": 105,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -703,6 +704,7 @@
         "Cygwin-Runtime",
         "Deno",
         "EDLClient",
+        "EffectCraft",
         "Enjoy-Block",
         "FerrumC",
         "Fort-Firewall",
@@ -790,7 +792,7 @@
       ]
     },
     "x64": {
-      "declared": 217,
+      "declared": 218,
       "unknown": 119,
       "not_declared": 0,
       "declared_names": [
@@ -833,6 +835,7 @@
         "DotNet-SDK-10",
         "DotNet-SDK-11",
         "EDLClient",
+        "EffectCraft",
         "Enjoy-Block",
         "Everything",
         "Everything-beta",
@@ -1136,7 +1139,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 122,
+      "declared": 123,
       "unknown": 129,
       "not_declared": 85,
       "declared_names": [
@@ -1165,6 +1168,7 @@
         "DotNet-SDK-10",
         "DotNet-SDK-11",
         "EDLClient",
+        "EffectCraft",
         "Everything",
         "Everything-beta",
         "FFmpeg-yt-dlp",
@@ -1486,7 +1490,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 221,
+    "floss": 222,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1548,6 +1552,7 @@
       "EDLClient",
       "EVEMon",
       "EditiX",
+      "EffectCraft",
       "Enjoy-Block",
       "Extwee",
       "FFmpeg-yt-dlp",
@@ -1835,7 +1840,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 65.8,
+    "floss_percent": 65.9,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1915,6 +1920,7 @@
       "EVE-IPH": "Unknown",
       "EVEMon": "GPL-2.0-only",
       "EditiX": "GPL-3.0-or-later",
+      "EffectCraft": "MIT OR Apache-2.0",
       "Enjoy-Block": "GPL-2.0-only",
       "Everything": "LicenseRef-Everything",
       "Everything-beta": "LicenseRef-Everything",
@@ -2175,10 +2181,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 279,
-  "autoupdate": 276,
-  "checkver_percent": 83.0,
-  "autoupdate_percent": 82.1,
+  "checkver": 280,
+  "autoupdate": 277,
+  "checkver_percent": 83.1,
+  "autoupdate_percent": 82.2,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
