@@ -4,6 +4,9 @@
     "homepage": "https://github.com/claration/impactor",
     "license": "MIT",
     "notes": [
+        "Upstream is archived and no longer maintained. Apple API changes may break sideloading.",
+        "For a maintained alternative, install 'gesu/iloader'.",
+        "",
         "Impactor talks to the device through Apple Mobile Device Support (usbmuxd). Upstream asks for iTunes;",
         "any of these provides it:",
         "  AMDS alone, from an elevated shell:",

@@ -245,7 +245,7 @@ scoop install gesu/Steam-Link      # Windows 10+; Valve's installed copy can sta
 | Package | Upstream | About |
 |---|---|---|
 | [`iloader`](docs/packages/iloader.md) | [nab138/iloader](https://github.com/nab138/iloader) | Sideloads SideStore, LiveContainer or any IPA to iOS |
-| [`Impactor`](docs/packages/impactor.md) | [claration/impactor](https://github.com/claration/impactor) | iOS, iPadOS and tvOS sideloading tool |
+| [`Impactor`](docs/packages/impactor.md) | [claration/impactor](https://github.com/claration/impactor) | iOS, iPadOS and tvOS sideloading tool (EOL; use [`iloader`](docs/packages/iloader.md) instead) |
 
 ```powershell
 scoop install gesu/iloader
