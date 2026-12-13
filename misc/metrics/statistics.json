@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "0104c508c9049d2b4f3c0e00ead2a826e425e79bdcd211773672e8b987441f73",
-  "manifests": 389,
-  "applications": 324,
+  "snapshot_sha256": "ab53896427b7b8632e3cec7ed7aab1a82a7feb75009578364010219b00cf6428",
+  "manifests": 390,
+  "applications": 325,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 324,
+  "eligible": 325,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 368,
-      "applications": 303,
+      "manifests": 369,
+      "applications": 304,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -23,6 +23,7 @@
         "Android-CLI",
         "Apple-Mobile-Device-Support",
         "AspNet-4",
+        "BOSSA-Seeeduino",
         "BYOND-512",
         "BYOND-513",
         "BYOND-514",
@@ -432,7 +433,7 @@
   "architectures": {
     "x86": {
       "declared": 109,
-      "unknown": 119,
+      "unknown": 120,
       "not_declared": 96,
       "declared_names": [
         "7zip",
@@ -550,6 +551,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "AspNet-4",
+        "BOSSA-Seeeduino",
         "BYOND-512",
         "BYOND-513",
         "BYOND-514",
@@ -767,7 +769,7 @@
     },
     "x64": {
       "declared": 207,
-      "unknown": 117,
+      "unknown": 118,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -983,6 +985,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "AspNet-4",
+        "BOSSA-Seeeduino",
         "BYOND-512",
         "BYOND-513",
         "BYOND-514",
@@ -1101,7 +1104,7 @@
     },
     "arm64": {
       "declared": 118,
-      "unknown": 127,
+      "unknown": 128,
       "not_declared": 79,
       "declared_names": [
         "7zip",
@@ -1228,6 +1231,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "AspNet-4",
+        "BOSSA-Seeeduino",
         "BYOND-512",
         "BYOND-513",
         "BYOND-514",
@@ -1438,7 +1442,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 209,
+    "floss": 210,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1447,6 +1451,7 @@
       "3X-UI",
       "Americas-Launcher",
       "Apple-Mobile-Drivers-Installer",
+      "BOSSA-Seeeduino",
       "Bambu-Studio",
       "Borderless-Gaming",
       "Bulk-Crap-Uninstaller",
@@ -1775,7 +1780,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.5,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -1785,6 +1790,7 @@
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
       "AspNet-4": "Proprietary",
+      "BOSSA-Seeeduino": "BSD-3-Clause",
       "BYOND-512": "Freeware",
       "BYOND-513": "Freeware",
       "BYOND-514": "Freeware",
@@ -2103,10 +2109,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 270,
-  "autoupdate": 267,
-  "checkver_percent": 83.3,
-  "autoupdate_percent": 82.4,
+  "checkver": 271,
+  "autoupdate": 268,
+  "checkver_percent": 83.4,
+  "autoupdate_percent": 82.5,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
