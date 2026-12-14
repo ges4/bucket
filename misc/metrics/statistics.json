@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "3ef169a805904f6925f35da572a18190057e7ba9811459bc64d7bc6f3a4491f8",
+  "snapshot_sha256": "beb2c39a2db61fcfbeb01b417b9b8d0ae0620b941bd055718718802b58c0e3d3",
   "manifests": 431,
   "applications": 362,
   "aliases": 69,
@@ -473,8 +473,8 @@
   },
   "architectures": {
     "x86": {
-      "declared": 114,
-      "unknown": 124,
+      "declared": 113,
+      "unknown": 125,
       "not_declared": 124,
       "declared_names": [
         "7zip",
@@ -537,7 +537,6 @@
         "SenseCAP-One-Configuration-Tool",
         "Sensor-Hub-Configuration-Tool-NG",
         "Shawl",
-        "SiLabs-CP210x-Driver",
         "SignTool",
         "SumatraPDF",
         "SunVox",
@@ -687,6 +686,7 @@
         "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
+        "SiLabs-CP210x-Driver",
         "Spacewar",
         "Steam",
         "Steam-Link",
@@ -846,8 +846,8 @@
       ]
     },
     "x64": {
-      "declared": 240,
-      "unknown": 122,
+      "declared": 239,
+      "unknown": 123,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1000,7 +1000,6 @@
         "Sensor-Hub-Configuration-Tool-NG",
         "ShareX",
         "Shawl",
-        "SiLabs-CP210x-Driver",
         "SignTool",
         "Soulshale",
         "SoundCraft",
@@ -1185,6 +1184,7 @@
         "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
+        "SiLabs-CP210x-Driver",
         "Spacewar",
         "Steam",
         "Steam-Link",
@@ -1218,8 +1218,8 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 142,
-      "unknown": 132,
+      "declared": 141,
+      "unknown": 133,
       "not_declared": 88,
       "declared_names": [
         "7zip",
@@ -1312,7 +1312,6 @@
         "RustDesk-Service",
         "Rustup",
         "Samsung-USB-Driver",
-        "SiLabs-CP210x-Driver",
         "SignTool",
         "SoundCraft",
         "SumatraPDF",
@@ -1464,6 +1463,7 @@
         "SP-Flash-Tool-6",
         "Samsung-Magician",
         "Scratch",
+        "SiLabs-CP210x-Driver",
         "Spacewar",
         "Steam",
         "Steam-Link",
