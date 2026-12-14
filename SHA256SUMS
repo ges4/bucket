@@ -12,10 +12,14 @@ e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc  7zip@26.06/arm
 f9c511eea4843f8cf02f4d65b59181d5bb4df925477d75f94fb4b6409550ae1e  AniCraft@0.3.0/arm64/anicraft-0.3.0-windows-arm64-portable.zip
 221a24203f6182b7dc0e18055b1e9338a0c3c992c7fefe6b3be0460caf29db4d  Apple-Mobile-Device-Support@20.0.1.47/iTunes64Setup.exe
 7635503069e3510af357aac804b522c1b3ec486126d4e06764b24e3bc3e3a0a3  Apple-Mobile-Drivers-Installer@2024.03.29/AppleDrivInstaller.ps1
+ce3681599b02a2c917a44a9a7caf2e4e87919ba38438b3c46ee1499f6771468a  arduino-cli@1.6.0/32bit/arduino-cli_1.6.0_Windows_32bit.zip
+2769b9b282ce597db9679d8ec14d726d57004ca4205ef4d7a795bf36b6cdc9d8  arduino-cli@1.6.0/64bit/arduino-cli_1.6.0_Windows_64bit.zip
+ac31be09fcb5ca34af5450ba5a3106ea23394561d6a187cb9f4074756d18b0c6  arduino-cli@1.6.0/arm64/arduino-cli_1.6.0_Windows_ARM64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Arduino-Drivers-All@1.0/LICENSE
 c704a821089eab2588f1deae775916219b1517febd1dd574ff29958dca873945  Arduino-IDE-1@1.8.19/arduino-1.8.19-windows.zip
 c52f6bb6ae8ca511875d28b76d552c835a2f8c4dc0ef823614e0a107021a0544  Arduino-IDE-2@2.3.11/64bit/arduino-ide_2.3.11_Windows_64bit.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Arduino-IDE@1.0/LICENSE
+34d66b9b5e46f6932ce6579419a1a6ae3bd7fea35c010a5d3badaad4c2dcd350  Arduino-Lab-for-MicroPython@0.31.1/64bit/Arduino.Lab.for.MicroPython-win_x64.zip
 35f6514cc5dd7e98a87b3c4c2d25a0754b9b063dbe59bc0f22d483464f61e5b6  aria2@1.37.0-1/32bit/aria2-1.37.0-win-32bit-build1.zip
 67d015301eef0b612191212d564c5bb0a14b5b9c4796b76454276a4d28d9b288  aria2@1.37.0-1/64bit/aria2-1.37.0-win-64bit-build1.zip
 fa067aa0fd3231e31db0f084086d270a776cff569eb6cc04afcef329ca241680  ArtCraft-Launcher@0.20.9/64bit/artcraft-launcher-0.20.9-windows-x64-portable.zip
@@ -63,6 +67,8 @@ d2aca3e92cd1e4b741cb1bc093a4ba164a24a750cf6e8176ae5f78de35b5e772  Chocolate4U-Ir
 d4e7014a4cc18d9c2af310308c63b9fb5311ab2d96400ed47cb22424c9c91e94  Chocolate4U-Iran-v2ray-rules@202612131928/security.dat
 041f87e3175761866b05d670db68e562736bfd7fd70897c6000929e8d27c6b1e  Chocolate4U-Iran-v2ray-rules@202612131928/security-ip.dat
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
+4fe3ab818eaffc3857f488458159d8607730c08707684d080a90893af6b5dd9d  CircuitPython-Community-Bundle@20261213/circuitpython-community-bundle-11.x-mpy-20261213.zip
+6bfbe86b7ef1f7a59a05c6d6257e1c1a60f30e93ffebc21eda9062615c3e7a7c  CircuitPython-Library-Bundle@20261212/adafruit-circuitpython-bundle-11.x-mpy-20261212.zip
 7748082cdfcf2dbb5f502261b18afc85003193894c60427d04b0ac7a8dfef7de  CKAN-NetFx@1.36.4/ckan.exe
 2b5ae365540766cd338e1b55bc82b696f7186d93a8bef647fa6825eaefa84656  CKAN@1.36.4/64bit/ckan-windows.exe
 6a5881ba943d23a2c77fa43eae037eb74853c0f8fc3d08311886eb9a60a4b48c  Claude-Code-Usage-Monitor@2.27.1/64bit/claude-code-usage-monitor.exe
@@ -641,6 +647,7 @@ e5309884f753a1bd39bed6060692f2cb560bf4afd91cc26760f287077dfba7d8  TeamViewer@15.
 8b48206b9276e0ad1611300a05de09c034bd1c8be81f8408b8bef3b50e48bf38  TG-WS-Proxy@1.12.0/32bit/TgWsProxy_windows_7_32bit.exe
 859575ced24c65fadfa189bef8c75611f3f0a149633e553320434625fa84d67a  TG-WS-Proxy@1.12.0/64bit/TgWsProxy_windows.exe
 45f9641694572463f4d399e8080b31b9a0f6c2e5927a8cc54eef4eeae2cb8101  TG-WS-Proxy@1.12.0/arm64/TgWsProxy_windows_arm64.exe
+031f2df02ca1e849cb677f5f2597e23e5826e8aab9bcaa96e05170667155ae9f  Thonny@5.0.1/64bit/thonny-5.0.1-windows-portable-x64.zip
 8591f2f2baa9631036df0d7b019bca18b7c32b33ad9e761be1915ea1dafe7444  TigerVNC-Viewer@1.16.2/32bit/vncviewer-1.16.2.exe
 58396d99556026da6b906c9ed51ad6cb5c840cc3fb65e53653c52ca5a80bfad9  TigerVNC-Viewer@1.16.2/64bit/vncviewer64-1.16.2.exe
 3f3bbdf2aef4cda3f18bd1ee7f4357a96b995fd78d98e8fd0889fd3bb592b453  TinyWall@3.6.1/32bit/TinyWall_x86.msi
