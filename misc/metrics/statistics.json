@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "ef3123353d9a169bfc4172c3fef049132e5d647b3d3681df9ac0329ef9ba3cc7",
+  "snapshot_sha256": "9ae2853421ac51395f85339ccf62664c10fa4cebaec565c823d65c28aeab804d",
   "manifests": 422,
   "applications": 357,
   "aliases": 65,
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 398,
-      "applications": 333,
+      "manifests": 397,
+      "applications": 332,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -93,7 +93,6 @@
         "DotNet-SDK-11",
         "EDLClient",
         "EDLClient-Loaders",
-        "EVE-IPH",
         "EVEMon",
         "EditiX",
         "EffectCraft",
@@ -417,17 +416,18 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.3
+      "application_percent": 93.0
     },
     "daily": {
-      "manifests": 16,
-      "applications": 16,
+      "manifests": 17,
+      "applications": 17,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
         "Bulk-Crap-Uninstaller",
         "DarkMX",
         "DriverStore-Explorer",
+        "EVE-IPH",
         "Fopnu",
         "Ghidra",
         "JkDefrag",
@@ -442,7 +442,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.5
+      "application_percent": 4.8
     },
     "eol": {
       "manifests": 8,
