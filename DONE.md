@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **USB-Serial-Drivers-All-With-FTDI**: added as [`USB-Serial-Drivers-All-With-FTDI`](docs/packages/usb-serial-drivers-all-with-ftdi.md) 1.0; initial coverage, remaining validation in TODO.
+
 - [x] **Adafruit-Drivers-All**: added as [`Adafruit-Drivers-All`](docs/packages/adafruit-drivers-all.md) 1.0, explicit opt-in USB-serial bundle with genuine FTDI warning; debug and DFU remain optional. Windows runtime validation remains in TODO.
 
 - [x] **DFRobot-Drivers-All**: added as [`DFRobot-Drivers-All`](docs/packages/dfrobot-drivers-all.md) 1.0, explicit opt-in USB-serial bundle with genuine FTDI warning; debug and DFU remain optional. Windows runtime validation remains in TODO.

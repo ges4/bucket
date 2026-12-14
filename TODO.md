@@ -343,6 +343,8 @@ Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clon
 
 ### Embedded boards and USB bridges
 
+- [ ] **USB-Serial-Drivers-All-With-FTDI — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Verify genuine FTDI and all supported architectures. See [board driver matrix](docs/research/board-driver-bundles.md).
+
 - [ ] **IAR Embedded Workbench STM8 (official only)**: Research licensed vendor installer/trial. Supplied torrent references crack files and is rejected; no peer download. See [ST tools research](docs/research/st-development-tools.md).
 
 - [ ] **STLINK-V3-BRIDGE**: Supplied API SDK 1.2.0, C++ source, CHM and x64 DLL; verify licence/current release and DLL signature; data/SDK package, not driver. See [ST tools research](docs/research/st-development-tools.md).
