@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 14 Dec 2026
+
+- [x] **Meshtastic-CLI**: added as [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) 2.7.11, official PyPI wheel with SHA-256 verified against upstream by the maintainer; private uv-managed Python with CLI extra. Windows and VirusTotal validation remain in TODO.
+
 ## 13 Dec 2026
 
 - [x] **SP Flash Tool**: added as [`SP-Flash-Tool-5`](docs/packages/sp-flash-tool-5.md) 5.2404, [`SP-Flash-Tool-6`](docs/packages/sp-flash-tool-6.md) 6.2404 and [alias](docs/packages/sp-flash-tool.md); supplied x86 ZIPs checked offline, unofficial mirror and unsigned main EXEs disclosed. Security provenance and Windows validation remain in TODO.

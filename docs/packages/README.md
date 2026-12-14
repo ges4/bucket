@@ -129,6 +129,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Lua`](lua.md)
 - [`MCHPRS`](mchprs.md)
 - [`MediaTek-VCOM-Driver`](mediatek-vcom-driver.md)
+- [`Meshtastic-CLI`](meshtastic-cli.md)
 - [`Mi-Unlock`](mi-unlock.md)
 - [`Microsoft-Teams`](microsoft-teams.md)
 - [`Microsoft-Teams-Provisioned`](microsoft-teams-provisioned.md)
