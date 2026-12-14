@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "9ae2853421ac51395f85339ccf62664c10fa4cebaec565c823d65c28aeab804d",
-  "manifests": 422,
-  "applications": 357,
+  "snapshot_sha256": "4e69799a13770a9a71f6fee5ab1fefe137c315aa22dc315988cd85fe8389e76f",
+  "manifests": 423,
+  "applications": 358,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 357,
+  "eligible": 358,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 397,
-      "applications": 332,
+      "manifests": 398,
+      "applications": 333,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -97,6 +97,7 @@
         "EditiX",
         "EffectCraft",
         "Enjoy-Block",
+        "Espressif-USB-JTAG-Driver",
         "Everything",
         "Everything-beta",
         "Explorer-Suite",
@@ -442,7 +443,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.8
+      "application_percent": 4.7
     },
     "eol": {
       "manifests": 8,
@@ -464,7 +465,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 112,
+      "declared": 113,
       "unknown": 123,
       "not_declared": 122,
       "declared_names": [
@@ -487,6 +488,7 @@
         "DotNet-Runtime-2.2",
         "DotNet-SDK-10",
         "DotNet-SDK-11",
+        "Espressif-USB-JTAG-Driver",
         "Everything",
         "Everything-beta",
         "Explorer-Suite",
@@ -832,7 +834,7 @@
       ]
     },
     "x64": {
-      "declared": 236,
+      "declared": 237,
       "unknown": 121,
       "not_declared": 0,
       "declared_names": [
@@ -883,6 +885,7 @@
         "EDLClient",
         "EffectCraft",
         "Enjoy-Block",
+        "Espressif-USB-JTAG-Driver",
         "Everything",
         "Everything-beta",
         "Explorer-Suite",
@@ -1201,7 +1204,7 @@
     "arm64": {
       "declared": 139,
       "unknown": 131,
-      "not_declared": 87,
+      "not_declared": 88,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1493,6 +1496,7 @@
         "Dependency-Walker",
         "DesktopOK",
         "Enjoy-Block",
+        "Espressif-USB-JTAG-Driver",
         "FerrumC",
         "Fopnu",
         "Gale",
@@ -1574,7 +1578,7 @@
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 27,
+    "unknown": 28,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -1915,6 +1919,7 @@
       "7zip",
       "EDLClient-Loaders",
       "EVE-IPH",
+      "Espressif-USB-JTAG-Driver",
       "Everything",
       "Everything-beta",
       "FastStone-Image-Viewer",
@@ -1940,7 +1945,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.8,
+    "floss_percent": 67.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2028,6 +2033,7 @@
       "EditiX": "GPL-3.0-or-later",
       "EffectCraft": "MIT OR Apache-2.0",
       "Enjoy-Block": "GPL-2.0-only",
+      "Espressif-USB-JTAG-Driver": "Unknown",
       "Everything": "LicenseRef-Everything",
       "Everything-beta": "LicenseRef-Everything",
       "Explorer-Suite": "Freeware",
@@ -2301,10 +2307,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 299,
-  "autoupdate": 296,
+  "checkver": 300,
+  "autoupdate": 297,
   "checkver_percent": 83.8,
-  "autoupdate_percent": 82.9,
+  "autoupdate_percent": 83.0,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
