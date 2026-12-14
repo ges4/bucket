@@ -775,6 +775,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 | Package | Upstream | About |
 |---|---|---|
 | [`MeshApp`](docs/packages/meshapp.md) | [MeshApp](https://meshapp.ru/) (AGPL-3.0-only) | Meshtastic / MeshCore desktop client; maps, telemetry, BLE and RPC |
+| [`MeshApp-Unstable`](docs/packages/meshapp-unstable.md) | [MeshApp](https://meshapp.ru/) (AGPL-3.0-only) | Unstable Meshtastic / MeshCore desktop client |
 | [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) | [meshtastic/python](https://github.com/meshtastic/python) (GPL-3.0-only) | Official mesh-radio CLI; serial, TCP and BLE; private Python with uv |
 | [`Meshtastic-Network-Management-Client`](docs/packages/meshtastic-network-management-client.md) | [meshtastic/network-management-client](https://github.com/meshtastic/network-management-client) (GPL-3.0-only) | Official mesh network management GUI; serial and TCP; alias [`MNMC`](docs/packages/mnmc.md) |
 | [`Meshtastic-Network-Management-Client-Pre`](docs/packages/meshtastic-network-management-client-pre.md) | [meshtastic/network-management-client](https://github.com/meshtastic/network-management-client) (GPL-3.0-only) | Pre-release desktop client; experimental BLE |
@@ -784,6 +785,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 
 ```powershell
 scoop install gesu/MeshApp
+scoop install gesu/MeshApp-Unstable
 scoop install gesu/Meshtastic-CLI
 scoop install gesu/Meshtastic-Network-Management-Client
 scoop install gesu/Meshtastic-Network-Management-Client-Pre
