@@ -860,6 +860,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`TortoiseSVN`](docs/packages/tortoisesvn.md) | [tortoisesvn.net](https://tortoisesvn.net) (GPL-2.0-only) | Subversion client in Explorer's menu, with TortoiseMerge and the svn command line; official MSI unpacked |
 | [`RenderDoc`](docs/packages/renderdoc.md) | [baldurk/renderdoc](https://github.com/baldurk/renderdoc) ([renderdoc.org](https://renderdoc.org), MIT) | Graphics debugger: frame capture for Vulkan, D3D11/12 and OpenGL; Vulkan capture layer registered |
 | [`aria2`](docs/packages/aria2.md) | [aria2/aria2](https://github.com/aria2/aria2) (GPL-2.0-or-later) | Multi-connection downloader; Scoop's download helper |
+| [`curl`](docs/packages/curl.md) | [curl.se](https://curl.se/) (curl license) | Official Windows curl CLI; separate optional curl-impersonate package |
 | [`curl-impersonate`](docs/packages/curl-impersonate.md) | [lexiforest/curl-impersonate](https://github.com/lexiforest/curl-impersonate) (MIT) | Native curl with browser-compatible HTTP and TLS profiles; separate command, no replacement of curl.exe |
 | [`Craft-Anything`](docs/packages/craft-anything.md) | [storytold/craft-anything](https://github.com/storytold/craft-anything) | AI-assisted engine for studying and recreating applications, websites and games; portable x64 and ARM64, settings in persist |
 
@@ -892,6 +893,7 @@ scoop install gesu/Git            # conflicts with main/git
 scoop install gesu/gitoxide       # conflicts with main/gitoxide; or -max-pure, -lean, -small (one of the four)
 scoop install gesu/TortoiseSVN    # conflicts with extras/tortoisesvn; -g for overlays
 scoop install gesu/aria2           # conflicts with main/aria2; Scoop then downloads with it
+scoop install gesu/curl
 scoop install gesu/curl-impersonate
 scoop install gesu/Claude-Code     # conflicts with main/claude-code
 scoop install gesu/Claude-Code-Usage-Monitor

@@ -1,0 +1,91 @@
+{
+    "version": "8.24.0_1",
+    "description": "Official curl command-line URL transfer tool for Windows. Separate from curl-impersonate and the Windows system curl.",
+    "homepage": "https://curl.se/",
+    "license": {
+        "identifier": "curl",
+        "url": "https://curl.se/docs/copyright.html"
+    },
+    "notes": [
+        "Command: curl.exe. PowerShell's curl alias, where present, is not changed.",
+        "Windows' built-in curl.exe is not modified; PATH order determines which executable runs.",
+        "For browser-compatible HTTP and TLS profiles, install the separate optional package:",
+        "scoop install gesu/curl-impersonate",
+        "The bundled trurl and wcurl files remain in the release directory and are not exposed as Scoop commands."
+    ],
+    "suggest": {
+        "Browser-compatible HTTP and TLS profiles": "gesu/curl-impersonate"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64-mingw.zip",
+            "hash": "12ebcfb9d525207a0857bebbaa06e7d5864cce0c862ea8b26aaa58ee70698d4a",
+            "extract_dir": "curl-8.24.0_1-win64-mingw"
+        },
+        "arm64": {
+            "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64a-mingw.zip",
+            "hash": "92f4639b44687f58b60bcb19ab5d96b2464becf765db1fa13c63354e47b9e1fa",
+            "extract_dir": "curl-8.24.0_1-win64a-mingw"
+        }
+    },
+    "pre_install": [
+        "# Other copies of the same commands (scripts/common/Find-CommandConflict.ps1): another Scoop app with the same shims",
+        "# stops a fresh install, since installing or removing either one breaks the other; a copy installed without",
+        "# Scoop only gets a warning: both work, and whichever comes first on the PATH answers.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'curl' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which is installed and owns the same commands (curl). Run 'scoop uninstall $list' first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another $($copy.Command) is on the PATH, installed without Scoop: $where. Both work; whichever comes first on the PATH answers '$($copy.Command)'. Remove that copy if you want this one to answer.\"",
+        "    }",
+        "  }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\bin\\curl.exe\" -PathType Leaf)) { abort 'bin\\curl.exe is missing from the release archive.' }",
+        "$lines = @(",
+        "  '@ECHO OFF'",
+        "  'ECHO curl - command-line URL transfer tool'",
+        "  'ECHO Command: curl.exe URL'",
+        "  'ECHO.'",
+        "  '\"%~dp0bin\\curl.exe\" --version'",
+        "  '\"%~dp0bin\\curl.exe\" --help'",
+        "  'PAUSE'",
+        ")",
+        "Set-Content -LiteralPath \"$dir\\curl-help.cmd\" -Value $lines -Encoding ASCII"
+    ],
+    "bin": "bin\\curl.exe",
+    "shortcuts": [
+        [
+            "curl-help.cmd",
+            "curl"
+        ]
+    ],
+    "checkver": {
+        "url": "https://curl.se/windows/",
+        "regex": "Build<\\/b>:\\s+([\\d._]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://curl.se/windows/dl-$version/curl-$version-win64-mingw.zip",
+                "extract_dir": "curl-$version-win64-mingw"
+            },
+            "arm64": {
+                "url": "https://curl.se/windows/dl-$version/curl-$version-win64a-mingw.zip",
+                "extract_dir": "curl-$version-win64a-mingw"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/hashes.txt",
+            "regex": "SHA2-256\\($basename\\)=\\s+$sha256"
+        }
+    }
+}
