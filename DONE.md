@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **MeshApp**: added as [`MeshApp`](docs/packages/meshapp.md) 2.4.1+build.25; verified x64 MSI digest and lessmsi layout, bundled Java and managed-payload bypass. Runtime validation remains in TODO.
+
 - [x] **Arduino-IDE**: added as [`Arduino-IDE`](docs/packages/arduino-ide.md) 1.0, an alias of Arduino-IDE-2.
 
 - [x] **Arduino-IDE-2**: added as [`Arduino-IDE-2`](docs/packages/arduino-ide-2.md) 2.3.11; validation remains in TODO.

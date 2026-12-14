@@ -129,6 +129,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Lua`](lua.md)
 - [`MCHPRS`](mchprs.md)
 - [`MediaTek-VCOM-Driver`](mediatek-vcom-driver.md)
+- [`MeshApp`](meshapp.md)
 - [`Meshtastic-CLI`](meshtastic-cli.md)
 - [`Meshtastic-Network-Management-Client`](meshtastic-network-management-client.md)
 - [`Meshtastic-Network-Management-Client-Pre`](meshtastic-network-management-client-pre.md)
