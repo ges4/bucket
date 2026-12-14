@@ -953,6 +953,7 @@ scoop install gesu/dnSpyEx
 | [`Heltec-Drivers-All`](docs/packages/heltec-drivers-all.md) | Silicon Labs and Espressif | CP210x VCP and native ESP32 JTAG drivers for Heltec ESP32 boards; alias [`Heltec-USB-Driver`](docs/packages/heltec-usb-driver.md) |
 | [`SiLabs-CP210x-Driver`](docs/packages/silabs-cp210x-driver.md) | Silicon Labs (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=Silicon%20Laboratories%20Inc.%20Ports%20Driver%20Update%2011.5.0.417) | CP210x USB-serial (VCP) driver: ESP32 DevKits, NodeMCU, USB-UART adapters; WHQL |
 | [`Espressif-USB-JTAG-Driver`](docs/packages/espressif-usb-jtag-driver.md) | [espressif/esp-win-usb-drivers](https://github.com/espressif/esp-win-usb-drivers) | WinUSB driver for the built-in ESP32 USB JTAG interface, separate from the serial port; alias [`ESP32-USB-JTAG-Driver`](docs/packages/esp32-usb-jtag-driver.md); alias [`Heltec-V4-USB-JTAG-Driver`](docs/packages/heltec-v4-usb-jtag-driver.md) |
+| [`Espressif-ESP32-S2-Driver`](docs/packages/espressif-esp32-s2-driver.md) | [Espressif](https://github.com/espressif/esp-win-usb-drivers) | ESP32-S2 native USB DFU WinUSB (x64) |
 | [`UsbDk`](docs/packages/usbdk.md) | [daynix/UsbDk](https://github.com/daynix/UsbDk) (Daynix / Red Hat, Apache-2.0) | USB filter driver, a libusb backend |
 | [`Zadig`](docs/packages/zadig.md) | [zadig.akeo.ie](https://zadig.akeo.ie) ([pbatard/libwdi](https://github.com/pbatard/libwdi), Pete Batard) | Installs generic USB drivers (WinUSB, libusb) |
 | [`DriverStore-Explorer`](docs/packages/driverstore-explorer.md) | [lostindark/DriverStoreExplorer](https://github.com/lostindark/DriverStoreExplorer) | Manages driver packages in the Windows driver store |
@@ -974,6 +975,7 @@ scoop install -g gesu/Heltec-Drivers-All           # global, elevated shell; CP2
 # scoop install -g gesu/Heltec-USB-Driver  # alias
 scoop install -g gesu/SiLabs-CP210x-Driver     # driver, global, elevated shell
 scoop install -g gesu/Espressif-USB-JTAG-Driver  # driver, global, elevated shell
+scoop install -g gesu/Espressif-ESP32-S2-Driver  # x64 DFU; elevated shell
 # scoop install -g gesu/Heltec-V4-USB-JTAG-Driver  # alias
 # scoop install -g gesu/ESP32-USB-JTAG-Driver  # alias
 scoop install gesu/UsbDk                            # driver, elevated shell
