@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **Counter-Strike: Source**: added as [`Counter-Strike-Source`](docs/packages/counter-strike-source.md), Steam app 240; requires ownership. Windows validation and icon remain in TODO.
+
 - [x] **PixelFlasher**: added as [`PixelFlasher`](docs/packages/pixelflasher.md) 12.3.0.0, official x64 and ARM64 portable EXEs verified by the maintainer against upstream hashes; requires Platform Tools. Private CA, VirusTotal detections and unresolved licence disclosed; remaining validation in TODO.
 
 - [x] **Meshtastic-CLI**: added as [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) 2.7.11, official PyPI wheel with SHA-256 verified against upstream by the maintainer; private uv-managed Python with CLI extra. Windows and VirusTotal validation remain in TODO.

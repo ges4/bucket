@@ -15,7 +15,6 @@ Steam-launcher packages like [`PlanetSide-2`](docs/packages/planetside-2.md) and
 - [ ] **Alien Swarm**: [Steam app 630](https://steamdb.info/app/630/).
 - [ ] **Alien Swarm: Reactive Drop**: [Steam app 563560](https://steamdb.info/app/563560/).
 - [ ] **Braid, Anniversary Edition**: [Steam app 499180](https://steamdb.info/app/499180/).
-- [ ] **Counter-Strike: Source**: [Steam app 240](https://steamdb.info/app/240/).
 - [ ] **DARK SOULS: REMASTERED**: [Steam app 570940](https://steamdb.info/app/570940/).
 - [ ] **Darwinia**: [Steam app 1500](https://steamdb.info/app/1500/); also GOG: *Darwinia - 10000th Anniversary Edition*.
 - [ ] **Deep Rock Galactic**: [Steam app 548430](https://steamdb.info/app/548430/).
@@ -596,3 +595,5 @@ Reuse verified downloads and results across Hashes, Authenticode, VirusTotal, Cl
 - [ ] **Repository metadata**: consider dynamic Shields.io badges for License (Unlicense, bucket-owned files only), Stars, Forks, Contributors, Last commit, Issues, Pull requests, Repo size and Created. Verify that each endpoint works and links to the relevant repository page; use a static creation date only if verified and no suitable dynamic endpoint exists.
 - [ ] **README layout**: keep the existing Scoop and UniGetUI install badges and workflow badges, group new badges by automation, security, quality and statistics/architectures/licence. Link each check to its report or workflow. Prefer a compact header and put detailed or less useful metrics in a dedicated section or documentation. Do not use mock scores, coverage percentages or passing badges as real results; pending, stale, skipped and failed checks must remain distinguishable.
 - [ ] **Shared workflow design**: choose event triggers and cadences by cost and risk, reuse verified downloads and hash-keyed results, use least-privilege permissions and isolated runners, publish actionable summaries and bounded-retention artifacts. Separate infrastructure failures from package findings, document exceptions and review findings before changing manifests. Check any new badge image URLs with the existing Adblock checker; document the workflows and badge semantics in [Automation](docs/automation.md). No individual check or aggregate badge is a guarantee of software safety.
+
+- [ ] **Counter-Strike-Source validation**: verify Steam install, launch and uninstall on Windows with a licensed account; obtain original icon, check VirusTotal and submit UniGetUI icon PR.

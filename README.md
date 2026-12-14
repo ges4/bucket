@@ -195,6 +195,7 @@ scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; need
 
 | Package | Upstream | About |
 |---|---|---|
+| [`Counter-Strike-Source`](docs/packages/counter-strike-source.md) | [Steam app 240](https://store.steampowered.com/app/240/CounterStrike_Source/) | Counter-Strike: Source through Steam (paid) |
 | [`PlanetSide-2`](docs/packages/planetside-2.md) | [Steam app 218230](https://store.steampowered.com/app/218230/PlanetSide_2/) | PlanetSide 2 through Steam |
 | [`Spacewar`](docs/packages/spacewar.md) | [Steam app 480](https://steamdb.info/app/480/) | Spacewar, Valve's free Steamworks example game, through Steam |
 | [`Rodina-Demo`](docs/packages/rodina-demo.md) | [raptormeat.itch.io/rodina](https://raptormeat.itch.io/rodina) (demo free) | Rodina 1.4 demo: seamless solar system, ship and on-foot combat; downloaded from itch.io with a pinned hash |
@@ -202,6 +203,7 @@ scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; need
 | [`King-Arthurs-Gold`](docs/packages/king-arthurs-gold.md) | [kag2d.com](https://kag2d.com) (Transhuman Design, free to play; [Steam app 219830](https://store.steampowered.com/app/219830/King_Arthurs_Gold/)) | King Arthur's Gold, through Steam or standalone |
 
 ```powershell
+scoop install gesu/Counter-Strike-Source   # through Steam (paid)
 scoop install gesu/PlanetSide-2             # through Steam
 scoop install gesu/Spacewar                 # through Steam (app 480)
 scoop install gesu/Rodina-Demo              # needs DirectX June 2010 and VC++ 2013
