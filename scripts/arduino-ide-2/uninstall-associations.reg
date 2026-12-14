@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Remove only the Scoop-specific Open with entry and ProgID.
+[HKEY_CURRENT_USER\Software\Classes\.ino\OpenWithProgIDs]
+"Arduino-IDE-2.Scoop.ino"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\Arduino-IDE-2.Scoop.ino]
