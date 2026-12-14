@@ -1,0 +1,62 @@
+# Heltec WiFi LoRa 32 V3: USB serial and firmware flashing
+
+Research date: 14 December 2026. Trigger: a Heltec V3 was not visible in Meshtastic during a firmware-flashing attempt. It was not established whether the missing device was in the browser's serial-port chooser, the flasher's model list or the Meshtastic client. No physical board or Windows installation was tested during this research.
+
+## Hardware and boot mode
+
+Heltec's [V3 product page](https://heltec.org/project/wifi-lora-32-v3) identifies the ESP32-S3 MCU, SX1262 radio and CP2102 USB-to-UART bridge. The USB-C connector is used for power, programming and serial communication. The bridge is a separate chip, so resetting the ESP32-S3 into its ROM serial bootloader does not normally change the Windows COM port. This is not USB DFU. Do not select firmware for V4, Mesh Node T1 or another board.
+
+To enter the ROM download mode manually:
+
+1. Connect the board to the computer with a data-capable USB cable.
+2. Hold PRG (BOOT/GPIO0).
+3. Press and release RST while holding PRG.
+4. Release PRG.
+
+See [Heltec's ESP32 quick start](https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/esp32-quick-start) and [Espressif's ESP32-S3 boot mode selection](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html). The OLED may be blank while normal firmware is not running. A blank display alone does not establish that the ROM loader is active. Press RST without holding PRG to attempt a normal boot.
+
+## Windows drivers in this bucket
+
+| Package | Version in the bucket | Relevance |
+|---|---|---|
+| [`SiLabs-CP210x-Driver`](../packages/silabs-cp210x-driver.md) | 11.5.0.417 | Correct driver for the documented CP2102 bridge |
+| [`WCH-CH341SER-Driver`](../packages/wch-ch341ser-driver.md) | 3.9.2024.9 | CH340/CH341 bridges; not the documented Heltec V3 interface |
+
+The CP210x manifest uses a Microsoft Update Catalog CAB, with `silabser.inf`, for x86, x64 and ARM64. It installs globally with `pnputil /add-driver ... /install` and tracks newly added OEM INF entries for uninstall. Windows may already have a compatible driver; installing another one is not necessary if the device works.
+
+From an elevated PowerShell session:
+
+```powershell
+scoop update
+scoop install -g gesu/SiLabs-CP210x-Driver
+```
+
+Reconnect the board and inspect its presence in Windows:
+
+```powershell
+Get-PnpDevice -PresentOnly -Class Ports
+Get-PnpDevice -PresentOnly | Where-Object InstanceId -Like 'USB\VID_10C4*'
+```
+
+The standard CP2102 USB ID is `USB\VID_10C4&PID_EA60`. A working port normally appears as a Silicon Labs CP210x USB-to-UART bridge with a COM number. The second command also helps identify a device without a working COM-port driver. Custom USB IDs can require a different INF.
+
+## Diagnose the missing device
+
+| Observation | Next check |
+|---|---|
+| No USB device appears in Windows | Try a known data cable and another USB port, without a hub. Compare the present-device list before and after plugging in. Boot mode alone does not fix a missing USB bridge. |
+| CP210x is present but no COM port is available | Check Device Manager for an error and install the VCP driver if needed. |
+| COM port exists but the web flasher does not list it | Use Chrome or Edge, check Web Serial permission, and close other serial clients. |
+| COM port opens but firmware flashing fails to connect | Enter ROM download mode manually; reselect the port and consult the esptool troubleshooting guide. |
+| V3 is absent from the model list | Select the Heltec manufacturer and look for Heltec V3. Model selection is separate from Windows port enumeration. |
+| Meshtastic mobile app cannot find the board by Bluetooth during download mode | The ROM loader does not run Meshtastic or advertise its Bluetooth service. Exit download mode with RST and ensure Meshtastic firmware boots. |
+
+Use the [Meshtastic Web Flasher](https://flasher.meshtastic.org/) with the [official ESP32 flashing guide](https://meshtastic.org/docs/getting-started/flashing-firmware/esp32/web-flasher/). Choose the exact board and avoid an erase/full-install operation unless a clean install is intended and existing settings and keys have been backed up. See [esptool troubleshooting](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/troubleshooting.html) for connection errors.
+
+## Driver update candidate
+
+The bucket's version 11.5.0.417 is still listed in the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=cp210x), dated 9 December 2025 there. Silicon Labs' [CP2102 software and tools page](https://www.silabs.com/interface/usb-bridges/classic/device.cp2102?tab=softwareandtools) lists version 11.6.0 of the Universal Windows Driver; its [technical resource search](https://www.silabs.com/support/resources.ct-software.p-wireless_proprietary_si10xx.page%3D10) lists 2 October 2026 as the added date.
+
+The vendor's release number is not necessarily the INF's full four-part `DriverVer` value. Before changing the manifest, obtain the [official driver archive](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) or a corresponding Microsoft Update Catalog package, inspect the archive and INF, verify hardware IDs, architectures, catalog signature and SHA-256, check VirusTotal and test install/update/uninstall on Windows. The direct archive download failed with a DNS resolution error for silabs.com on 14 December 2026; the 11.6.0 archive, INF version, signing, hash, and compatibility have not been independently checked. Keep the existing manifest and its hash until those checks are complete.
+
+[Back to research](README.md)
