@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **Counter-Strike: Source**: added as [`Counter-Strike-Source`](docs/packages/counter-strike-source.md), Steam app 240; requires ownership. Windows validation and icon remain in TODO.
+
 - [x] **WCH-CH343SER-Driver**: added as [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) 2.2.2026.05; verified vendor ZIP, x86/x64/ARM64. Runtime, trust and URL validation remain in TODO.
 
 - [x] **Espressif-ESP-Prog-Driver**: added as [`Espressif-ESP-Prog-Driver`](docs/packages/espressif-esp-prog-driver.md) 1.0.0.0, official x64 archive verified; stage-only for generic FT2232 ID. Windows and VirusTotal validation remain in TODO.
