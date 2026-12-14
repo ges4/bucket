@@ -74,6 +74,9 @@ a452a98100902479a8f36eda9c2b5f99556784127799609b01bb4cffc345efe0  cosmocc@5.0.0/
 f42ee5bd9b52049579d666de43592305c8a1978a7155a8ea653c0d745f038bf8  Craft-Anything@0.7.0/64bit/craft-anything-0.7.0-windows-x64-portable.zip
 4920fdcacfb1fa3a1ec7ab88a1604616f808fc3ee1c818f148bf9b2db7e45a77  Craft-Anything@0.7.0/arm64/craft-anything-0.7.0-windows-arm64-portable.zip
 c95d1c679142a421df7de2cab090539ccb4158f69410dc1878735fb8f60e0fab  Cromite@153.0.8010.37/64bit/chrome-win.zip
+b977420f0006304e054efa2391f6adc4567f859fd6462b50633c67567483e5f2  curl-impersonate@2.4.2/32bit/curl-impersonate-v2.4.2.i686-win32.tar.gz
+298626c1a8658012e3c33941dca5602a2ea544677f505e349c5777693ea8425c  curl-impersonate@2.4.2/64bit/curl-impersonate-v2.4.2.x86_64-win32.tar.gz
+4eb0af3ae2dcfe3cc524f10f9534355a6990e3c9208078cebdcaa8cb10ab7374  curl-impersonate@2.4.2/arm64/curl-impersonate-v2.4.2.arm64-win32.tar.gz
 7f19e1554931e2c5b3a1d33b7e0ab8a3a5e3fc4691b351022e83cb2bf3fcbf1c  Cursor@3.34.14/64bit/CursorUserSetup-x64-3.34.14.exe
 c6bda273c9353b52758a4502ace7e6c5a3d2aa99de43273a8c9b0131662cee2b  Cursor@3.34.14/arm64/CursorUserSetup-arm64-3.34.14.exe
 b5115799f46d4b10864aaff7a8a1b5e3e7b1bce03727c774f94d678c8dd69275  Cygwin-Runtime@3.6.12-1/64bit/cygwin-3.6.12-1-x86_64.tar.xz

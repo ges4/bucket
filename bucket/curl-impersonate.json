@@ -1,0 +1,86 @@
+{
+    "version": "2.4.2",
+    "description": "curl with browser-compatible HTTP and TLS profiles for interoperability testing and downloads; native command-line Windows builds.",
+    "homepage": "https://github.com/lexiforest/curl-impersonate",
+    "license": {
+        "identifier": "MIT",
+        "url": "https://github.com/lexiforest/curl-impersonate/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Command: curl-impersonate. This package does not replace Windows curl.exe or change Scoop's default downloader.",
+        "Use an explicit browser profile when a site requires browser-compatible HTTP behavior:",
+        "curl-impersonate --compressed --impersonate firefox160 --help",
+        "The upstream browser wrapper files stay in the app folder; only curl-impersonate.exe gets a shim.",
+        "The native Windows x64 build was checked against the GitHub release digest and tested with Silicon Labs' driver ZIP."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.x86_64-win32.tar.gz",
+            "hash": "298626c1a8658012e3c33941dca5602a2ea544677f505e349c5777693ea8425c"
+        },
+        "32bit": {
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.i686-win32.tar.gz",
+            "hash": "b977420f0006304e054efa2391f6adc4567f859fd6462b50633c67567483e5f2"
+        },
+        "arm64": {
+            "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v2.4.2/curl-impersonate-v2.4.2.arm64-win32.tar.gz",
+            "hash": "4eb0af3ae2dcfe3cc524f10f9534355a6990e3c9208078cebdcaa8cb10ab7374"
+        }
+    },
+    "pre_install": [
+        "# Other copies of the same commands (scripts/common/Find-CommandConflict.ps1): another Scoop app with the same shims",
+        "# stops a fresh install, since installing or removing either one breaks the other; a copy installed without",
+        "# Scoop only gets a warning: both work, and whichever comes first on the PATH answers.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'curl-impersonate' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which is installed and owns the same commands (curl-impersonate). Run 'scoop uninstall $list' first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or simply install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another $($copy.Command) is on the PATH, installed without Scoop: $where. Both work; whichever comes first on the PATH answers '$($copy.Command)'. Remove that copy if you want this one to answer.\"",
+        "    }",
+        "  }",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\curl-impersonate.exe\" -PathType Leaf)) { abort 'curl-impersonate.exe is missing from the release archive.' }",
+        "$lines = @(",
+        "  '@ECHO OFF'",
+        "  'ECHO curl-impersonate - browser-compatible HTTP client'",
+        "  'ECHO Command: curl-impersonate --compressed --impersonate firefox160 URL'",
+        "  'ECHO.'",
+        "  '\"%~dp0curl-impersonate.exe\" --version'",
+        "  '\"%~dp0curl-impersonate.exe\" --help'",
+        "  'PAUSE'",
+        ")",
+        "Set-Content -LiteralPath \"$dir\\curl-impersonate-help.cmd\" -Value $lines -Encoding ASCII"
+    ],
+    "bin": "curl-impersonate.exe",
+    "shortcuts": [
+        [
+            "curl-impersonate-help.cmd",
+            "curl-impersonate"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/lexiforest/curl-impersonate"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.x86_64-win32.tar.gz"
+            },
+            "32bit": {
+                "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.i686-win32.tar.gz"
+            },
+            "arm64": {
+                "url": "https://github.com/lexiforest/curl-impersonate/releases/download/v$version/curl-impersonate-v$version.arm64-win32.tar.gz"
+            }
+        }
+    }
+}
