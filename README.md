@@ -954,6 +954,7 @@ scoop install gesu/dnSpyEx
 | [`WCH-CH341SER-Driver`](docs/packages/wch-ch341ser-driver.md) | WCH (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=wch.cn%20Ports%203.9.2024.9) | CH340/CH341 USB-serial driver: Arduino clones, ESP8266/ESP32 boards, USB-UART adapters; WHQL |
 | [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) | [WCH](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) | Enhanced USB serial: CH343, CH9102, CH343C and matching newer bridges; alias [`CH343-Driver`](docs/packages/ch343-driver.md); alias [`CH9102-Driver`](docs/packages/ch9102-driver.md) |
 | [`Heltec-Drivers-All`](docs/packages/heltec-drivers-all.md) | Silicon Labs and Espressif | CP210x VCP and native ESP32 JTAG drivers for Heltec ESP32 boards; alias [`Heltec-USB-Driver`](docs/packages/heltec-usb-driver.md) |
+| [`Espressif-Drivers-All`](docs/packages/espressif-drivers-all.md) | Espressif | Espressif native USB JTAG and ESP32-S2 DFU WinUSB drivers. |
 | [`USB-Serial-Drivers-All`](docs/packages/usb-serial-drivers-all.md) | Silicon Labs and WCH | Silicon Labs CP210x and WCH CH341SER/CH343SER USB-to-serial drivers in the bucket. |
 | [`WCH-Drivers-All`](docs/packages/wch-drivers-all.md) | WCH | WCH CH341SER and CH343SER USB serial drivers in the bucket. |
 | [`ESP32-Drivers-All`](docs/packages/esp32-drivers-all.md) | several vendors | Common ESP32 USB serial bridges, native USB JTAG and ESP32-S2 USB DFU (x64). |
@@ -984,6 +985,7 @@ scoop install -g gesu/WCH-CH343SER-Driver  # driver, global, elevated shell
 # scoop install -g gesu/CH9102-Driver  # alias
 # scoop install -g gesu/CH343-Driver  # alias
 scoop install -g gesu/Heltec-Drivers-All           # global, elevated shell; CP210x and ESP32 JTAG
+scoop install -g gesu/Espressif-Drivers-All  # global, elevated shell
 scoop install -g gesu/USB-Serial-Drivers-All  # global, elevated shell
 scoop install -g gesu/WCH-Drivers-All  # global, elevated shell
 scoop install -g gesu/ESP32-Drivers-All  # global, elevated shell
