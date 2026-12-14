@@ -61,10 +61,10 @@ The supplied INF headers contain the proprietary FTDI licence. Clauses 1.2–1.5
 
 ## Packaging decision and next tests
 
-- Prefer a verified FTDI original or an exact appropriately matched Microsoft Update Catalog distribution. If unavailable, request explicit maintainer approval for ATAC as the primary source; do not describe it as a verified byte-identical mirror.
+- Prefer a verified FTDI original or an exact appropriately matched Microsoft Update Catalog distribution. The maintainer approved ATAC as the primary hash-pinned source on 14 December 2026 after Windows reported Valid for all four catalogs. Do not describe it as a verified byte-identical mirror.
 - Before any installation, validate the four CATs on Windows with Get-AuthenticodeSignature, and where the Windows SDK is available use SignTool with kernel policy and catalog membership checks for the INF and referenced binaries. Do not import the included CER files or disable signature enforcement.
 - Candidate FTDI-CDM-Driver should be global-only, preserve both signed INFs, record only newly published matching INF names and hashes, avoid forced device binding, and remove only owned packages. Prefer explicit selection for genuine FTDI hardware; warn about generic FT2232 overlap and the licence's counterfeit-device warning.
 - Do not silently add FTDI as an automatic dependency of existing installed broad bundles; decide on a separately selected FTDI-inclusive variant or another explicit opt-in after source, trust and runtime checks.
-- A candidate [FTDI-CDM-Driver](../packages/ftdi-cdm-driver.md) now uses the two hash-pinned ATAC sources, stages the bus and port INFs without /install, rejects competing FT2232 WinUSB INFs and preserves the ownership ledger. Official byte equivalence and runtime validation remain pending. FTDI-dependent vendor bundles remain pending.
+- The [FTDI-CDM-Driver](../packages/ftdi-cdm-driver.md) now uses the two hash-pinned ATAC sources, stages the bus and port INFs without /install, rejects competing FT2232 WinUSB INFs and preserves the ownership ledger. Official byte equivalence and runtime validation remain pending. FTDI-dependent vendor bundles remain pending.
 
 [Board coverage](embedded-board-coverage.md) · [Research index](README.md)

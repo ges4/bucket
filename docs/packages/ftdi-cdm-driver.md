@@ -7,7 +7,7 @@
 | Install | `scoop install -g gesu/FTDI-CDM-Driver` |
 | UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=FTDI-CDM-Driver) (`unigetui://package?manager=scoop&source=gesu&id=FTDI-CDM-Driver`) |
 
-FTDI CDM desktop 2.12.36.20 includes both D2XX and VCP driver components. The x86/x64 ZIP and separate ARM64 ZIP are from [ATAC](https://atac.com.tw/de/5203/ftdi-vcp-driver/), an adapter vendor, not a byte-verified official mirror. Both are pinned to the hashes of the maintainer-supplied archives. The official FTDI site was inaccessible for direct archive comparison. Upstream INF licence is proprietary and remains unmodified.
+FTDI CDM desktop 2.12.36.20 includes both D2XX and VCP driver components. The x86/x64 ZIP and separate ARM64 ZIP are from [ATAC](https://atac.com.tw/de/5203/ftdi-vcp-driver/), an adapter vendor, not a byte-verified official mirror. Both are pinned to the hashes of the maintainer-supplied archives. The maintainer approved ATAC as the download source on 14 December 2026. The official FTDI site was inaccessible for direct archive comparison. Upstream INF licence is proprietary and remains unmodified.
 
 **For genuine FTDI components only.** The upstream licence warns that non-genuine components may be irretrievably damaged. The warning is not proof of deliberate damage by this release. USB IDs alone do not authenticate a chip. Install only after verifying the intended hardware. Do not install on unknown clones. No automatic dependency is added to existing bundles.
 
