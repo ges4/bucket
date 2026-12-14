@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "e5f337347200c43578c8c0404dff66b59fca30bdf087050cc320f24e815ff88d",
-  "manifests": 430,
-  "applications": 361,
+  "snapshot_sha256": "3ef169a805904f6925f35da572a18190057e7ba9811459bc64d7bc6f3a4491f8",
+  "manifests": 431,
+  "applications": 362,
   "aliases": 69,
   "deprecated": 2,
-  "eligible": 361,
+  "eligible": 362,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 405,
-      "applications": 336,
+      "manifests": 406,
+      "applications": 337,
       "aliases": 69,
       "application_names": [
         "3X-UI",
@@ -318,6 +318,7 @@
         "auxtools",
         "bareiron",
         "cosmocc",
+        "curl",
         "curl-impersonate",
         "dnSpyEx",
         "dnslookup",
@@ -474,7 +475,7 @@
     "x86": {
       "declared": 114,
       "unknown": 124,
-      "not_declared": 123,
+      "not_declared": 124,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -830,6 +831,7 @@
         "Zed",
         "bareiron",
         "cosmocc",
+        "curl",
         "iloader",
         "innoextract-crazy-max",
         "mtk_uartboot",
@@ -844,7 +846,7 @@
       ]
     },
     "x64": {
-      "declared": 239,
+      "declared": 240,
       "unknown": 122,
       "not_declared": 0,
       "declared_names": [
@@ -1060,6 +1062,7 @@
         "aria2",
         "bareiron",
         "cosmocc",
+        "curl",
         "curl-impersonate",
         "dnSpyEx",
         "dnslookup",
@@ -1215,7 +1218,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 141,
+      "declared": 142,
       "unknown": 132,
       "not_declared": 88,
       "declared_names": [
@@ -1345,6 +1348,7 @@
         "WordCraft",
         "Xray-core",
         "Zed",
+        "curl",
         "curl-impersonate",
         "gitoxide",
         "gitoxide-lean",
@@ -1590,7 +1594,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 244,
+    "floss": 245,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1810,6 +1814,7 @@
       "auxtools",
       "bareiron",
       "cosmocc",
+      "curl",
       "curl-impersonate",
       "dnSpyEx",
       "dnslookup",
@@ -1964,7 +1969,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.6,
+    "floss_percent": 67.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2291,6 +2296,7 @@
       "auxtools": "GPL-3.0-only",
       "bareiron": "GPL-3.0",
       "cosmocc": "ISC",
+      "curl": "curl",
       "curl-impersonate": "MIT",
       "dnSpyEx": "GPL-3.0-or-later",
       "dnslookup": "MIT",
@@ -2329,9 +2335,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 303,
-  "autoupdate": 300,
-  "checkver_percent": 83.9,
+  "checkver": 304,
+  "autoupdate": 301,
+  "checkver_percent": 84.0,
   "autoupdate_percent": 83.1,
   "alias_names": [
     "Android-Drivers-All",
