@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "8d8171a86e9d5f572258cedef1c98c91653fbe8037ceae4065c55f3c348a4e39",
-  "manifests": 448,
-  "applications": 374,
-  "aliases": 74,
+  "snapshot_sha256": "012db69d916b6274b59371aed371939bd08359a5285ac4b4fef3911a28d96a36",
+  "manifests": 451,
+  "applications": 375,
+  "aliases": 76,
   "deprecated": 2,
-  "eligible": 374,
+  "eligible": 375,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 423,
-      "applications": 349,
-      "aliases": 74,
+      "manifests": 426,
+      "applications": 350,
+      "aliases": 76,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -110,6 +110,7 @@
         "Explorer-Suite",
         "Extwee",
         "FFmpeg-yt-dlp",
+        "FTDI-CDM-Driver",
         "FastStone-Image-Viewer",
         "FerrumC",
         "FigCraft",
@@ -386,6 +387,8 @@
         "DotNet-Runtime-2",
         "DotNet-SDK",
         "ESP32-USB-JTAG-Driver",
+        "FTDI-D2XX-Driver",
+        "FTDI-VCP-Driver",
         "Heltec-Drivers-All",
         "Heltec-USB-Driver",
         "Heltec-V4-USB-JTAG-Driver",
@@ -490,7 +493,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 117,
+      "declared": 118,
       "unknown": 126,
       "not_declared": 131,
       "declared_names": [
@@ -518,6 +521,7 @@
         "Everything-beta",
         "Explorer-Suite",
         "FFmpeg-yt-dlp",
+        "FTDI-CDM-Driver",
         "FileZilla",
         "Firefox",
         "Firefox-Developer",
@@ -875,7 +879,7 @@
       ]
     },
     "x64": {
-      "declared": 250,
+      "declared": 251,
       "unknown": 124,
       "not_declared": 0,
       "declared_names": [
@@ -937,6 +941,7 @@
         "Everything-beta",
         "Explorer-Suite",
         "FFmpeg-yt-dlp",
+        "FTDI-CDM-Driver",
         "FerrumC",
         "FigCraft",
         "FileZilla",
@@ -1259,7 +1264,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 142,
+      "declared": 143,
       "unknown": 134,
       "not_declared": 98,
       "declared_names": [
@@ -1297,6 +1302,7 @@
         "Everything",
         "Everything-beta",
         "FFmpeg-yt-dlp",
+        "FTDI-CDM-Driver",
         "FigCraft",
         "FilmCraft",
         "Firefox",
@@ -1648,7 +1654,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 249,
-    "proprietary": 90,
+    "proprietary": 91,
     "source_available": 0,
     "mixed": 0,
     "unknown": 35,
@@ -1925,6 +1931,7 @@
       "DesktopOK",
       "DirectX-June2010",
       "Explorer-Suite",
+      "FTDI-CDM-Driver",
       "Fopnu",
       "Google-Chrome",
       "Google-Chrome-Beta",
@@ -2034,7 +2041,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.6,
+    "floss_percent": 66.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2135,6 +2142,7 @@
       "Explorer-Suite": "Freeware",
       "Extwee": "MIT",
       "FFmpeg-yt-dlp": "GPL-3.0-or-later",
+      "FTDI-CDM-Driver": "Proprietary",
       "FastStone-Image-Viewer": "LicenseRef-FastStone",
       "FerrumC": "MIT",
       "FigCraft": "MIT OR Apache-2.0",
@@ -2414,8 +2422,8 @@
   },
   "checkver": 307,
   "autoupdate": 303,
-  "checkver_percent": 82.1,
-  "autoupdate_percent": 81.0,
+  "checkver_percent": 81.9,
+  "autoupdate_percent": 80.8,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2436,6 +2444,8 @@
     "DotNet-SDK",
     "DotNet",
     "ESP32-USB-JTAG-Driver",
+    "FTDI-D2XX-Driver",
+    "FTDI-VCP-Driver",
     "Heltec-Drivers-All",
     "Heltec-USB-Driver",
     "Heltec-V4-USB-JTAG-Driver",
@@ -2511,6 +2521,7 @@
     "ESP32-Drivers-All",
     "ESP32-S2-DFU-Driver",
     "Espressif-Drivers-All",
+    "FTDI-CDM-Driver",
     "IIS",
     "JkDefrag",
     "LILYGO-Drivers-All",
@@ -2581,6 +2592,7 @@
     "ESP32-S2-DFU-Driver",
     "EVE-IPH",
     "Espressif-Drivers-All",
+    "FTDI-CDM-Driver",
     "IIS",
     "JkDefrag",
     "LILYGO-Drivers-All",
