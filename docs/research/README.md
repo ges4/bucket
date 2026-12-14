@@ -16,4 +16,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`heltec-v3-usb.md`](heltec-v3-usb.md): Heltec WiFi LoRa 32 V3 ROM download mode, CP210x USB serial driver, Meshtastic port diagnostics and the 11.6.0 driver update candidate.
 
+- [`heltec-t1-buzzer.md`](heltec-t1-buzzer.md): integrated buzzer, firmware-specific mute controls and diagnostics for unexpected beeping.
+
 [Back to the main README](../../README.md)
