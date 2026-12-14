@@ -102,6 +102,22 @@ Steam-launcher packages like [`PlanetSide-2`](docs/packages/planetside-2.md) and
 - [ ] **HonorSuite**: Honor phone manager (backup, updates, USB drivers; proprietary; asked for on 12 Dec 2026), installed by the user outside Scoop. To check: official download on honor.com, installer type, the USB driver it bundles (maybe a separate `Honor-USB-Driver` in Drivers), its own updater, settings and backups location.
 - [ ] **Umbrage**: GUI on Penumbra's core for MediaTek devices ([progzone122/umbrage](https://github.com/progzone122/umbrage), AGPL-3.0). Its CI now builds `Umbrage-<version>-windows-x86_64.zip` and `-setup.exe`, but release 0.1.4 has no Windows files, and its README advises against Windows. Wait for a release with the Windows zip; next to [`Penumbra`](docs/packages/penumbra.md).
 
+### Android flashing and ADB GUI candidates
+
+Requested on 14 Dec 2026 after reviewing [Android-Repair-Tool](https://github.com/Android-Repair-Tool) (identity unconfirmed, GitHub search API 422) and [Android Flash Tool](https://flash.android.com/welcome) (Google WebUSB website, not a native Windows distribution). Reuse existing Platform Tools and drivers where supported.
+
+- [ ] **PixelFlasher**: [badabing2005/PixelFlasher](https://github.com/badabing2005/PixelFlasher), GPL-3.0, v12.3.0.0 (13 Dec 2026), standalone x64 and ARM64 EXEs with upstream checksums. Extras has `pixelflasher` (x64 only, suggests `main/adb`). Prioritize both architectures, `gesu/platform-tools`, suggested `gesu/Google-USB-Driver`, document SDK folder selection and roaming configuration. Verify local EXE hashes against API and checksum files, signatures, VirusTotal, settings, updater and conflicts.
+- [ ] **ATA-GUI**: [msartore/ATA-GUI](https://github.com/msartore/ATA-GUI), stable v3.15.0 ZIP; v4.0.2 prerelease has portable Windows x64 ZIP, installer EXE and MSI. Inspect stable archive, licence and bundled tools; keep prerelease separate if packaged.
+- [ ] **ADBKit**: [Drenzzz/ADBKit](https://github.com/Drenzzz/ADBKit), v2.2.1, standalone Windows x64 EXE and installer. Verify licence, portable behaviour, WebView2, bundled or downloaded ADB and settings.
+- [ ] **OPxFlasher**: [ox1d3x3/OPxFlasher](https://github.com/ox1d3x3/OPxFlasher), v0.7.0-rc.98, x64 Windows ZIP and EXE with SHA256SUMS; no stable release. Verify licence, archive and config; separate RC channel or wait for stable.
+- [ ] **Heimdall**: [Benjamin-Dobell/Heimdall](https://github.com/Benjamin-Dobell/Heimdall), original repository has no GitHub releases. Identify maintained upstream and official Windows build, licence and driver requirements.
+- [ ] **QuickADB**: [codefl0w/QuickADB](https://github.com/codefl0w/QuickADB), V5.3.6, Windows x64 and ARM64 EXEs. Verify licence, bundled tools, settings and updater.
+- [ ] **Universal Android Debloater Next Generation**: [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation), v1.3.1, GUI and CLI Windows EXEs with checksum files. Extras has `uad-ng` and older `universal-android-debloater`. Verify licence, architectures, shared settings, updater and dependency on `gesu/platform-tools`.
+- [ ] **UniFlashTool**: [CyberCitizens/UniFlashTool](https://github.com/CyberCitizens/UniFlashTool), v0.67.422 Windows ZIP. Inspect archive without executing, licence, bundled tools and provenance.
+- [ ] **Zdartix Flash Tool**: [Zdartix/Zdartix-Flash-Tool](https://github.com/Zdartix/Zdartix-Flash-Tool), v1.0.2 installer EXE. Verify licence, installer type, maintenance, bundled tools, signature and VirusTotal.
+
+Research limits: GitHub API release metadata obtained; local DNS failed for github.com and scoop.sh. No independent binary downloads, hashes, VirusTotal or Windows tests completed. Main/Extras tree comparison found PixelFlasher and UAD counterparts in Extras; all-bucket search and mirrors remain pending.
+
 ### Qin F22 flashing tools
 
 Requested on 13 Dec 2026 from the *Flashing tools* section of the [Qin F22 4PDA thread](https://4pda.to/forum/index.php?showtopic=1069454). Scope includes every link in that section, not the adjacent phone apps. Existing packages: [MTKClient](docs/packages/mtkclient.md) (including upstream GUI), [MTKClient-Git](docs/packages/mtkclient-git.md), [platform-tools](docs/packages/platform-tools.md) (ADB and fastboot), [MediaTek-VCOM-Driver](docs/packages/mediatek-vcom-driver.md) and [Android-Drivers-All](docs/packages/android-drivers-all.md). Do not duplicate them.
