@@ -35,6 +35,8 @@ The WCH current vendor URL, archive hash, manifest Authenticode gate and x64 dri
 | USB-Debug-Drivers-All | Native Espressif JTAG/S2 DFU, future ST-LINK and J-Link | Defer until ST and SEGGER verified; never include generic FT2232 WinUSB by default |
 | Embedded-Drivers-All | Serial and debug umbrella | Defer until both sub-bundles complete; explicitly document architecture intersection |
 
+The four ready bundles above are now implemented: [Espressif](../packages/espressif-drivers-all.md), [NodeMCU](../packages/nodemcu-drivers-all.md), [WEMOS](../packages/wemos-drivers-all.md) and [M5Stack](../packages/m5stack-drivers-all.md). Their manifests and direct dependency names were statically checked; these four new bundles have not yet been installed. See the [updated bundle matrix](board-driver-bundles.md).
+
 ## Remaining upstream driver research
 
 | Candidate | Official source / findings | Next action |

@@ -39,6 +39,10 @@ The architectures below describe the common supported subset of all dependencies
 | [ESP32-Drivers-All](../packages/esp32-drivers-all.md) | Yes | Yes | Yes | Yes | Yes | x64 |
 | [WCH-Drivers-All](../packages/wch-drivers-all.md) | — | Yes | Yes | — | — | x86/x64/ARM64 |
 | [USB-Serial-Drivers-All](../packages/usb-serial-drivers-all.md) | Yes | Yes | Yes | — | — | x86/x64/ARM64 |
+| [Espressif-Drivers-All](../packages/espressif-drivers-all.md) | — | — | — | Yes | Yes | x64 |
+| [NodeMCU-Drivers-All](../packages/nodemcu-drivers-all.md) | Yes | Yes | — | — | — | x86/x64/ARM64 |
+| [WEMOS-Drivers-All](../packages/wemos-drivers-all.md) | Yes | Yes | Yes | Yes | Yes | x64 |
+| [M5Stack-Drivers-All](../packages/m5stack-drivers-all.md) | Yes | — | Yes | Yes | — | x86/x64 |
 
 No bundle includes ESP-Prog/FT2232 WinUSB. FTDI CDM is not yet packaged. WCH-Drivers-All covers the two packaged serial driver families, not every WCH product. The LILYGO and Seeed bundles have the same dependencies intentionally; they are independent search-friendly metapackages for different audiences.
 
