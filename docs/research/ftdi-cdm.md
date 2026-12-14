@@ -22,7 +22,7 @@ Both ZIP CRC checks passed. Both contain the combined D2XX/VCP driver, without a
 | ARM64 | ARM64/Release/ftdibus.cat | `b0d8aff4a3f819c5ed61445574e551af6dc73168db8e31560e03a8d975316c50` |
 | ARM64 | ARM64/Release/ftdiport.cat | `75e2b30688028ceb285363252c46ebf4e3dc92c46bdf29ca62aa17bcb6983216` |
 
-All four catalogs passed OpenSSL PKCS#7 content verification (smime -verify -noverify). Embedded certificates identify Microsoft Windows Hardware Compatibility Publisher, issued by Microsoft Windows Third Party Component CA 2012. Each matching raw INF SHA-256 occurs in the verified catalog content. This is not a trusted Windows chain check, revocation check, or comprehensive catalog membership/kernel-policy audit. No Windows driver installation was attempted, no certificates were imported, and no VirusTotal result is asserted.
+All four catalogs passed OpenSSL PKCS#7 content verification (smime -verify -noverify). Embedded certificates identify Microsoft Windows Hardware Compatibility Publisher, issued by Microsoft Windows Third Party Component CA 2012. Each matching raw INF SHA-256 occurs in the verified catalog content. This is not a trusted Windows chain check, revocation check, or comprehensive catalog membership/kernel-policy audit. The maintainer subsequently ran Get-AuthenticodeSignature on all four CAT files on Windows: every status was Valid, with Microsoft Windows Hardware Compatibility Publisher as signer. No Windows driver installation was attempted, no certificates were imported, and no VirusTotal result is asserted.
 
 ## Hardware coverage and conflict
 
@@ -65,6 +65,6 @@ The supplied INF headers contain the proprietary FTDI licence. Clauses 1.2–1.5
 - Before any installation, validate the four CATs on Windows with Get-AuthenticodeSignature, and where the Windows SDK is available use SignTool with kernel policy and catalog membership checks for the INF and referenced binaries. Do not import the included CER files or disable signature enforcement.
 - Candidate FTDI-CDM-Driver should be global-only, preserve both signed INFs, record only newly published matching INF names and hashes, avoid forced device binding, and remove only owned packages. Prefer explicit selection for genuine FTDI hardware; warn about generic FT2232 overlap and the licence's counterfeit-device warning.
 - Do not silently add FTDI as an automatic dependency of existing installed broad bundles; decide on a separately selected FTDI-inclusive variant or another explicit opt-in after source, trust and runtime checks.
-- No production manifest or archive mirror is added in this review. FTDI-dependent vendor bundles remain pending.
+- A candidate [FTDI-CDM-Driver](../packages/ftdi-cdm-driver.md) now uses the two hash-pinned ATAC sources, stages the bus and port INFs without /install, rejects competing FT2232 WinUSB INFs and preserves the ownership ledger. Official byte equivalence and runtime validation remain pending. FTDI-dependent vendor bundles remain pending.
 
 [Board coverage](embedded-board-coverage.md) · [Research index](README.md)

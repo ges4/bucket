@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **FTDI-CDM-Driver**: added as [`FTDI-CDM-Driver`](docs/packages/ftdi-cdm-driver.md) 2.12.36.20, x86/x64/ARM64 ATAC archives with pinned hashes; explicit stage-only install and genuine-component warning. Source equivalence and runtime checks remain in TODO.
+
 - [x] **Counter-Strike: Source**: added as [`Counter-Strike-Source`](docs/packages/counter-strike-source.md), Steam app 240; requires ownership. Windows validation and icon remain in TODO.
 
 - [x] **WCH-CH343SER-Driver**: added as [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) 2.2.2026.05; verified vendor ZIP, x86/x64/ARM64. Runtime, trust and URL validation remain in TODO.
