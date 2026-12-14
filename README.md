@@ -954,6 +954,7 @@ scoop install gesu/dnSpyEx
 | [`WCH-CH341SER-Driver`](docs/packages/wch-ch341ser-driver.md) | WCH (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=wch.cn%20Ports%203.9.2024.9) | CH340/CH341 USB-serial driver: Arduino clones, ESP8266/ESP32 boards, USB-UART adapters; WHQL |
 | [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) | [WCH](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) | Enhanced USB serial: CH343, CH9102, CH343C and matching newer bridges; alias [`CH343-Driver`](docs/packages/ch343-driver.md); alias [`CH9102-Driver`](docs/packages/ch9102-driver.md) |
 | [`FTDI-CDM-Driver`](docs/packages/ftdi-cdm-driver.md) | [FTDI](https://ftdichip.com/drivers/vcp-drivers/), ATAC archive copies | Genuine FTDI D2XX/VCP, stage only; FT2232 conflict warning; alias [`FTDI-VCP-Driver`](docs/packages/ftdi-vcp-driver.md); alias [`FTDI-D2XX-Driver`](docs/packages/ftdi-d2xx-driver.md) |
+| [`Arduino-Drivers-All`](docs/packages/arduino-drivers-all.md) | Silicon Labs, WCH and FTDI | Common USB-to-serial bridge drivers for Arduino and compatible boards, including genuine FTDI. Genuine FTDI only; optional debug/DFU. |
 | [`Heltec-Drivers-All`](docs/packages/heltec-drivers-all.md) | Silicon Labs and Espressif | CP210x VCP and native ESP32 JTAG drivers for Heltec ESP32 boards; alias [`Heltec-USB-Driver`](docs/packages/heltec-usb-driver.md) |
 | [`M5Stack-Drivers-All`](docs/packages/m5stack-drivers-all.md) | Silicon Labs, WCH and Espressif | CP210x, CH9102/CH343SER and native ESP32 JTAG for supported M5Stack devices. |
 | [`WEMOS-Drivers-All`](docs/packages/wemos-drivers-all.md) | Silicon Labs, WCH and Espressif | Common LOLIN/WEMOS USB serial bridges, native ESP32 JTAG and S2 DFU. |
@@ -987,6 +988,7 @@ scoop install -g gesu/MediaTek-VCOM-Driver     # driver, global, elevated shell
 scoop install -g gesu/WCH-CH341SER-Driver      # driver, global, elevated shell
 scoop install -g gesu/WCH-CH343SER-Driver  # driver, global, elevated shell
 # scoop install -g gesu/FTDI-CDM-Driver  # optional, genuine FTDI only; stage only
+# scoop install -g gesu/Arduino-Drivers-All  # opt-in bundle; genuine FTDI only
 # scoop install -g gesu/FTDI-D2XX-Driver  # alias; genuine FTDI only
 # scoop install -g gesu/FTDI-VCP-Driver  # alias; genuine FTDI only
 # scoop install -g gesu/CH9102-Driver  # alias
