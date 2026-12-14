@@ -337,7 +337,7 @@ Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clon
 
 ## Drivers
 
-- [ ] **SiLabs-CP210x-Driver custom downloader validation**: Windows x64 Scoop update and active INF verified (11.6.0.420, COM11); confirm reboot, serial I/O, fresh installation/uninstall, ARM64/x86 dependencies, native candidate check on the runner, shared Hashes/VT integration and the explicit approval updater. The real ZIP is indexed; standard unattended autoupdate remains disabled pending trusted upstream hashes or a complete signed-payload verification policy. See [research](docs/research/heltec-v3-usb.md).
+- [ ] **SiLabs-CP210x-Driver custom downloader validation**: Windows x64 Scoop update and active INF verified (11.6.0.420, COM11); shared Hashes/VT integration, both PowerShell CI environments, live local checkver and the unchanged-digest approval path verified. Remaining: reboot, serial I/O, fresh installation/uninstall with the shared hook, ARM64/x86 downloader builds, scheduled Excavator check, changed-candidate approval and rollback tests. Standard unattended autoupdate remains disabled pending trusted upstream hashes or a complete signed-payload verification policy. See [research](docs/research/heltec-v3-usb.md).
 
 - [ ] **NVIDIA App** and the **NVIDIA graphics driver**: (proprietary) To check: driver from NVIDIA's servers unpacked and installed with `pnputil` (like the catalog drivers), or NVIDIA's installer with `-s`; NVIDIA App's installer.
 

@@ -93,4 +93,18 @@ The maintainer's Windows x64 console confirmed that the native curl-impersonate 
 
 The shared custom payload record now indexes the actual ZIP rather than LICENSE. Version discovery and candidate approval remain separate; no automatic acceptance of a changed unversioned driver ZIP is enabled.
 
+### Follow-up: shared downloader and version checks verified (14 December 2026)
+
+The [CI run 49309696928](https://github.com/ges4/bucket/actions/runs/49309696928) passed 14 tests in each of Windows PowerShell 5.1 and PowerShell 7. The [Hashes run 49309971024](https://github.com/ges4/bucket/actions/runs/49309971024) reported OK for the actual CP210x custom payload, not the LICENSE placeholder. The [vt-get run 49309986766](https://github.com/ges4/bucket/actions/runs/49309986766) passed 24 offline regression tests and returned NO_DETECTIONS from the API for the [actual ZIP SHA-256](https://www.virustotal.com/gui/file/6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98), with index validation enabled. This is not a guarantee of safety; no sample was submitted.
+
+The maintainer then ran the following commands in PowerShell 7.7.1 from the Scoop bucket checkout:
+
+```powershell
+.\bin\checkver.ps1 SiLabs-CP210x-Driver
+.\bin\Update-CustomDownload.ps1 -App SiLabs-CP210x-Driver -ApproveSha256 '6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98'
+git status --short
+```
+
+Checkver reported 11.6.0.420. The approval updater reported Already current. The git status output was empty, confirming that re-approving the current digest leaves the checkout unchanged. These tests establish live version discovery and the no-change approval path. The scheduled Excavator check, changed-candidate approval path, rollback path, revised Scoop install hook, fresh install/uninstall, reboot and serial I/O, and non-x64 downloader builds still need separate validation. Automatic acceptance of new hashes remains disabled.
+
 [Back to research](README.md)

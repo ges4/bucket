@@ -312,14 +312,14 @@ After reviewing the upstream release, actual archive and complete driver signatu
 .\bin\Update-CustomDownload.ps1 -App SiLabs-CP210x-Driver -ApproveSha256 '<reviewed SHA-256>'
 ```
 
-The updater requires Windows PowerShell 7 or later (pwsh), re-fetches the candidate, refuses downgrades and requires `-AllowSameVersion` for a changed hash under the same version. It updates the local manifest and both checksum files together, restoring the original files if the index update fails. Review the diff, run the usual checks and commit separately; the script never pushes or installs a driver. Unattended acceptance of a new custom digest is deliberately disabled.
+The updater requires PowerShell 7 or later (pwsh), re-fetches the candidate, refuses downgrades and requires `-AllowSameVersion` for a changed hash under the same version. It updates the local manifest and both checksum files together, restoring the original files if the index update fails. Review the diff, run the usual checks and commit separately; the script never pushes or installs a driver. Unattended acceptance of a new custom digest is deliberately disabled.
 
 ```powershell
 .\bin\Test-Hashes.ps1 -App SiLabs-CP210x-Driver -Source All -FailOnMismatch
 gh workflow run vt-get.yml -R ges4/bucket -f app=SiLabs-CP210x-Driver -f validate_index=true -f max_requests=1
 ```
 
-Version 1 is limited to one SHA-256-pinned, public HTTPS payload (no query or credentials), Firefox profiles and lookup-only policy. A new provider requires a reviewed candidate validator and an explicit registration; other architecture layouts and downloader methods need a new format version. Standard Scoop checkurls/checkhashes still see the bootstrap file; use this bucket's Hashes command for the real payload. The current implementation has not yet been exercised on an Actions runner.
+Version 1 is limited to one SHA-256-pinned, public HTTPS payload (no query or credentials), Firefox profiles and lookup-only policy. A new provider requires a reviewed candidate validator and an explicit registration; other architecture layouts and downloader methods need a new format version. Standard Scoop checkurls/checkhashes still see the bootstrap file; use this bucket's Hashes command for the real payload. The initial provider passed the live [Hashes](https://github.com/ges4/bucket/actions/runs/49309971024), [vt-get](https://github.com/ges4/bucket/actions/runs/49309986766) and [CI](https://github.com/ges4/bucket/actions/runs/49309696928) checks on 14 December 2026. A local PowerShell 7.7.1 checkver returned the pinned INF version, and re-approving the current digest left the checkout clean. The scheduled Excavator path and actual changed-candidate approval and rollback paths still need validation.
 
 ## Issue handler
 

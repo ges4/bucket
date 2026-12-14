@@ -44,6 +44,8 @@ Review the actual archive, complete driver package signature/catalogue membershi
 
 A same-version replacement additionally needs `-AllowSameVersion`. The updater does not commit, push or install a driver. Scoop's built-in autoupdate schema cannot update the custom metadata and does not provide a trusted upstream checksum for this mutable ZIP. Do not force standard autoupdate. See the [automation documentation](../automation.md#custom-downloads).
 
+**Validation (14 December 2026).** The maintainer's PowerShell 7.7.1 checkver returned 11.6.0.420. Re-approving the existing SHA-256 returned `Already current.` and left `git status --short` empty. [Hashes](https://github.com/ges4/bucket/actions/runs/49309971024) checked the actual ZIP successfully; [vt-get](https://github.com/ges4/bucket/actions/runs/49309986766) returned NO_DETECTIONS for its real digest. [CI](https://github.com/ges4/bucket/actions/runs/49309696928) passed both PowerShell environments. A changed candidate and the scheduled Excavator path have not yet been exercised. See the [research log](../research/heltec-v3-usb.md#follow-up-shared-downloader-and-version-checks-verified-14-december-2026).
+
 ## Checking COM ports
 
 After connecting the device, list the present serial ports in PowerShell:
