@@ -1,0 +1,73 @@
+{
+    "version": "12.3.0.0",
+    "description": "GUI for flashing and managing Google Pixel phones: factory images, OTA updates, boot images, adb and fastboot.",
+    "homepage": "https://github.com/badabing2005/PixelFlasher",
+    "license": {
+        "identifier": "Unknown",
+        "url": "https://github.com/badabing2005/PixelFlasher/blob/v12.3.0.0/LICENSE"
+    },
+    "notes": [
+        "Select the Android Platform-Tools folder containing adb.exe and fastboot.exe in PixelFlasher.",
+        "The required gesu/platform-tools package supplies them; run 'scoop prefix platform-tools' to locate it.",
+        "Google's USB driver is suggested, not installed automatically.",
+        "",
+        "Settings, database and logs default to %APPDATA%\\PixelFlasher, outside Scoop's persist.",
+        "Existing standalone settings are reused; uninstalling the Scoop package leaves them.",
+        "Close other running copies before using the shared configuration.",
+        "",
+        "Use 'scoop update PixelFlasher', not PixelFlasher's 'Download Update & Restart' button.",
+        "The built-in updater can replace the managed EXE without updating Scoop's metadata.",
+        "",
+        "Security review (12.3.0.0, 14 Dec 2026): both EXE hashes match the official release.",
+        "Windows cannot build the signer's certificate chain to a trusted root; no CA is installed by Scoop.",
+        "VirusTotal reported x64 SecureAge: Malicious (1/67), ARM64 Zillya: Trojan.Pytr.Script.344 (1/67).",
+        "Possible false positives; incomplete sandbox analysis, not a guarantee of safety. See the package page.",
+        "The upstream LICENSE says GPL-3.0 but Python source headers specify AGPL-3.0-or-later; licence unresolved.",
+        "",
+        "Flashing or unlocking a phone can erase data or brick the device; back up first.",
+        "Scoop treats gesu/PixelFlasher and extras/pixelflasher as one app. Uninstall before switching buckets."
+    ],
+    "depends": "gesu/platform-tools",
+    "suggest": {
+        "Google USB Driver": "gesu/Google-USB-Driver"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.0.0/PixelFlasher.exe",
+            "hash": "626ee3f1d71e85ddacd1ef027d4b888a95b12b94390e6b3bb24682d00d4752e5",
+            "shortcuts": [
+                [
+                    "PixelFlasher.exe",
+                    "PixelFlasher"
+                ]
+            ]
+        },
+        "arm64": {
+            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.0.0/PixelFlasher-arm64.exe",
+            "hash": "dfd01393b7058683089821ae515efefb4fab828a4e86448b42787e5e00743fa2",
+            "shortcuts": [
+                [
+                    "PixelFlasher-arm64.exe",
+                    "PixelFlasher"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "github": "https://github.com/badabing2005/PixelFlasher"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v$version/PixelFlasher.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v$version/PixelFlasher-arm64.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256",
+            "find": "$sha256"
+        }
+    }
+}

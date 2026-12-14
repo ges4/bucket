@@ -274,6 +274,7 @@ scoop install gesu/Impactor
 | [`MTKClient-Git`](docs/packages/mtkclient-git.md) | [bkerler/mtkclient](https://github.com/bkerler/mtkclient) | MediaTek flash tool, tracks upstream main (was `MTKClient` until 2026-12-01, see [CHANGELOG](CHANGELOG.md)) |
 | [`mtk_uartboot`](docs/packages/mtk-uartboot.md) | [981213/mtk_uartboot](https://github.com/981213/mtk_uartboot) (Chuanhong Guo) | Boots MediaTek router SoCs over UART |
 | [`Penumbra`](docs/packages/penumbra.md) | [shomykohai/penumbra](https://github.com/shomykohai/penumbra) (AGPL-3.0) | `antumbra`: MediaTek download-mode tool; unlocks some MediaTek phones without the vendor's permission |
+| [`PixelFlasher`](docs/packages/pixelflasher.md) | [badabing2005/PixelFlasher](https://github.com/badabing2005/PixelFlasher) | Google Pixel flashing GUI, native x64 and ARM64; requires Platform Tools; security and licence caveats in package page |
 | 📌 [`platform-tools`](docs/packages/platform-tools.md) | [developer.android.com](https://developer.android.com/tools/releases/platform-tools) (Google, proprietary) | Android SDK Platform-Tools: adb and fastboot |
 | [`QDL`](docs/packages/qdl.md) | [qualcomm/qdl](https://github.com/qualcomm/qdl) (Qualcomm, BSD-3-Clause) | Qualcomm EDL flasher (Sahara/Firehose), FLOSS alternative to QFIL |
 | [`SP-Flash-Tool-5`](docs/packages/sp-flash-tool-5.md) | MediaTek, [third-party mirror](https://spflashtools.com/windows/sp-flash-tool-v5-2404/) (licence unknown) | Portable x86 scatter flasher; unsigned main executable, pinned for manual review |
@@ -300,6 +301,7 @@ scoop install gesu/MTKClient           # latest release; builds with uv, needs i
 scoop install gesu/MTKClient-Git       # upstream main; install one of the two
 scoop install gesu/mtk_uartboot
 scoop install gesu/Penumbra              # antumbra, MediaTek; USB through MediaTek VCOM or Zadig
+scoop install gesu/PixelFlasher          # native x64/ARM64; requires platform-tools
 scoop install gesu/platform-tools      # adb and fastboot; conflicts with main/adb
 scoop install gesu/QDL                 # EDL; USB through the Qualcomm driver or Zadig
 scoop install gesu/SP-Flash-Tool-5        # scatter firmware; unofficial mirror
