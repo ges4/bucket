@@ -950,7 +950,7 @@ scoop install gesu/dnSpyEx
 | [`Samsung-USB-Driver`](docs/packages/samsung-usb-driver.md) | Samsung (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=SAMSUNG%20Electronics%20Co.,%20Ltd.%20USB%20Driver%20Update) | Samsung phones: ADB, Odin download mode, modem, MTP; WHQL |
 | [`MediaTek-VCOM-Driver`](docs/packages/mediatek-vcom-driver.md) | MediaTek (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=MediaTek%20PreLoader%20USB%20VCOM) | MediaTek BootROM, preloader and DA COM ports for SP Flash Tool; WHQL |
 | [`WCH-CH341SER-Driver`](docs/packages/wch-ch341ser-driver.md) | WCH (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=wch.cn%20Ports%203.9.2024.9) | CH340/CH341 USB-serial driver: Arduino clones, ESP8266/ESP32 boards, USB-UART adapters; WHQL |
-| [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) | [WCH](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) | Enhanced USB serial: CH343, CH9102, CH343C and matching newer bridges |
+| [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) | [WCH](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) | Enhanced USB serial: CH343, CH9102, CH343C and matching newer bridges; alias [`CH343-Driver`](docs/packages/ch343-driver.md) |
 | [`Heltec-Drivers-All`](docs/packages/heltec-drivers-all.md) | Silicon Labs and Espressif | CP210x VCP and native ESP32 JTAG drivers for Heltec ESP32 boards; alias [`Heltec-USB-Driver`](docs/packages/heltec-usb-driver.md) |
 | [`SiLabs-CP210x-Driver`](docs/packages/silabs-cp210x-driver.md) | Silicon Labs (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=Silicon%20Laboratories%20Inc.%20Ports%20Driver%20Update%2011.5.0.417) | CP210x USB-serial (VCP) driver: ESP32 DevKits, NodeMCU, USB-UART adapters; WHQL |
 | [`Espressif-USB-JTAG-Driver`](docs/packages/espressif-usb-jtag-driver.md) | [espressif/esp-win-usb-drivers](https://github.com/espressif/esp-win-usb-drivers) | WinUSB driver for the built-in ESP32 USB JTAG interface, separate from the serial port; alias [`ESP32-USB-JTAG-Driver`](docs/packages/esp32-usb-jtag-driver.md); alias [`Heltec-V4-USB-JTAG-Driver`](docs/packages/heltec-v4-usb-jtag-driver.md) |
@@ -974,6 +974,7 @@ scoop install -g gesu/Samsung-USB-Driver       # driver, global, elevated shell
 scoop install -g gesu/MediaTek-VCOM-Driver     # driver, global, elevated shell
 scoop install -g gesu/WCH-CH341SER-Driver      # driver, global, elevated shell
 scoop install -g gesu/WCH-CH343SER-Driver  # driver, global, elevated shell
+# scoop install -g gesu/CH343-Driver  # alias
 scoop install -g gesu/Heltec-Drivers-All           # global, elevated shell; CP210x and ESP32 JTAG
 # scoop install -g gesu/Heltec-USB-Driver  # alias
 scoop install -g gesu/SiLabs-CP210x-Driver     # driver, global, elevated shell
