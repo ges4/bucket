@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "3310e748f9901b5bdc63c07e0753342463e8874b10c2b99dfd517675bae2cfb4",
-  "manifests": 428,
-  "applications": 359,
+  "snapshot_sha256": "daa6c69158820251314e62217655ae3e403a5031dc2702a1346f55f216dea829",
+  "manifests": 429,
+  "applications": 360,
   "aliases": 69,
   "deprecated": 2,
-  "eligible": 359,
+  "eligible": 360,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 403,
-      "applications": 334,
+      "manifests": 404,
+      "applications": 335,
       "aliases": 69,
       "application_names": [
         "3X-UI",
@@ -317,6 +317,7 @@
         "auxtools",
         "bareiron",
         "cosmocc",
+        "curl-impersonate",
         "dnSpyEx",
         "dnslookup",
         "doggo",
@@ -422,7 +423,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.0
+      "application_percent": 93.1
     },
     "daily": {
       "manifests": 17,
@@ -470,7 +471,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 113,
+      "declared": 114,
       "unknown": 124,
       "not_declared": 122,
       "declared_names": [
@@ -573,6 +574,7 @@
         "Windows-Terminal",
         "Xray-core",
         "aria2",
+        "curl-impersonate",
         "dnSpyEx",
         "dnslookup",
         "doggo",
@@ -840,7 +842,7 @@
       ]
     },
     "x64": {
-      "declared": 237,
+      "declared": 238,
       "unknown": 122,
       "not_declared": 0,
       "declared_names": [
@@ -1055,6 +1057,7 @@
         "aria2",
         "bareiron",
         "cosmocc",
+        "curl-impersonate",
         "dnSpyEx",
         "dnslookup",
         "doggo",
@@ -1209,7 +1212,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 139,
+      "declared": 140,
       "unknown": 132,
       "not_declared": 88,
       "declared_names": [
@@ -1338,6 +1341,7 @@
         "WordCraft",
         "Xray-core",
         "Zed",
+        "curl-impersonate",
         "gitoxide",
         "gitoxide-lean",
         "gitoxide-max-pure",
@@ -1582,7 +1586,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 243,
+    "floss": 244,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1802,6 +1806,7 @@
       "auxtools",
       "bareiron",
       "cosmocc",
+      "curl-impersonate",
       "dnSpyEx",
       "dnslookup",
       "doggo",
@@ -1954,7 +1959,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.7,
+    "floss_percent": 67.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2280,6 +2285,7 @@
       "auxtools": "GPL-3.0-only",
       "bareiron": "GPL-3.0",
       "cosmocc": "ISC",
+      "curl-impersonate": "MIT",
       "dnSpyEx": "GPL-3.0-or-later",
       "dnslookup": "MIT",
       "doggo": "GPL-3.0-only",
@@ -2317,10 +2323,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 301,
-  "autoupdate": 298,
-  "checkver_percent": 83.8,
-  "autoupdate_percent": 83.0,
+  "checkver": 302,
+  "autoupdate": 299,
+  "checkver_percent": 83.9,
+  "autoupdate_percent": 83.1,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
