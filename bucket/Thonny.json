@@ -1,0 +1,51 @@
+{
+    "version": "5.0.1",
+    "description": "Python IDE for beginners, with MicroPython and CircuitPython support. Official portable x64 release.",
+    "homepage": "https://thonny.org",
+    "license": "MIT",
+    "notes": [
+        "User-only installation; no -g.",
+        "Portable settings and plugins: %USERPROFILE%\\scoop\\persist\\Thonny\\user_data.",
+        "The upstream portable marker selects user_data; no global THONNY_USER_DIR is set.",
+        "An existing THONNY_USER_DIR overrides the default; check it if settings are elsewhere.",
+        "Bundled Python is not exposed as a Python shim. Third-party packages installed into bundled Python may need reinstalling after update.",
+        "Saved scripts outside user_data are not managed by Scoop. No automatic board changes."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/thonny/thonny/releases/download/v5.0.1/thonny-5.0.1-windows-portable-x64.zip",
+            "hash": "031f2df02ca1e849cb677f5f2597e23e5826e8aab9bcaa96e05170667155ae9f"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'Thonny uses writable per-install data. Install without -g.'; break }",
+        "if (Get-Process -Name 'thonny' -ErrorAction SilentlyContinue) { error 'Close the application before continuing.'; break }",
+        "$roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "$other = @(Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like 'Thonny*' })",
+        "if ($other) { warn 'A standalone installation also exists. Scoop does not take it over or uninstall it.' }",
+        "New-Item -ItemType Directory -Force -Path \"$dir\\user_data\" | Out-Null",
+        "if ($env:THONNY_USER_DIR) { warn 'An existing THONNY_USER_DIR overrides portable settings. Review it before starting Thonny.' }"
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name 'thonny' -ErrorAction SilentlyContinue) { error 'Close the application before continuing.'; break }"
+    ],
+    "shortcuts": [
+        [
+            "thonny.exe",
+            "Thonny"
+        ]
+    ],
+    "persist": "user_data",
+    "checkver": {
+        "url": "https://api.github.com/repos/thonny/thonny/releases/latest",
+        "jsonpath": "$.assets[*].browser_download_url",
+        "regex": "thonny-([\\d.]+)-windows-portable-x64\\.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/thonny/thonny/releases/download/v$version/thonny-$version-windows-portable-x64.zip"
+            }
+        }
+    }
+}

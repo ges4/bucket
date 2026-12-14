@@ -11,6 +11,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
 | [`arduino-cli`](packages/arduino-cli.md) | `main/arduino-cli` | Adds native ARM64, isolated portable configuration and a shortcut | Direct executable shim; shares default Arduino paths |
+| [`Thonny`](packages/thonny.md) | `extras/thonny` | Same ZIP, portable marker and user_data; no global environment override; standalone warning | Sets THONNY_USER_DIR explicitly |
 | [`FreeCAD-Weekly`](packages/freecad-weekly.md) | `versions/freecad-weekly` | Experimental ARM64 build; isolated profile through launchers; optional .FCStd associations; separate CLI shim; GitHub digest rather than missing checksum sidecar | Direct executable shim without a launcher |
 | [`FreeCAD`](packages/freecad.md) | `extras/freecad` | Experimental ARM64 build; isolated profile through launchers; optional .FCStd associations | Direct executable shim without a launcher |
 | [`7zip`](packages/7zip.md) | `main/7zip` | Same files and hashes. ARM64: `7zr.exe` downloaded with the package and hash-checked, instead of fetched at install time; `.reg` templates in this bucket; checks for other `7z` | |
