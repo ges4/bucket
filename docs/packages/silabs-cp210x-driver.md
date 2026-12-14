@@ -15,4 +15,14 @@ Silicon Labs' **CP210x Universal Windows Driver** (`silabser.inf`, 11.5.0.417 of
 
 **Global install only** (`scoop install -g`, elevated shell): drivers are for the whole machine. The package adds its INF file to the Windows driver store with `pnputil /add-driver … /install`, which also installs it on connected devices that match. It remembers which `oem<N>.inf` packages appeared, with their catalog names, in `persist\published-inf.txt`; `scoop uninstall -g` removes exactly those (`pnputil /delete-driver … /uninstall`), and never a copy that was in the driver store before. An update adds the new version and keeps the old package, as Windows does. [`DriverStore-Explorer`](driverstore-explorer.md) shows and removes old copies.
 
+## Checking COM ports
+
+After connecting the device, list the present serial ports in PowerShell:
+
+```powershell
+Get-PnpDevice -PresentOnly -Class Ports
+```
+
+Look for the Silicon Labs CP210x USB-to-UART bridge and its COM port.
+
 [All packages](../../README.md#packages)

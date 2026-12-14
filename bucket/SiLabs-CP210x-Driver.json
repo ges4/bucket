@@ -12,7 +12,10 @@
         "Adds Silicon Labs' silabser.inf (CP210x Universal Windows Driver 11.5.0.417, December 2025, signed through WHQL) to the Windows",
         "driver store with pnputil: USB\\VID_10C4&PID_EA60 (CP2102, CP2104 and others), EA63, EA70 (CP2105), EA71 (CP2108), EA7A and EA7B.",
         "Windows 10 1803 or later; x86, x64, ARM and ARM64.",
-        "'scoop uninstall -g' removes only the driver packages this install added, also from the devices that use them."
+        "'scoop uninstall -g' removes only the driver packages this install added, also from the devices that use them.",
+        "",
+        "After connecting the device, list available COM ports in PowerShell:",
+        "Get-PnpDevice -PresentOnly -Class Ports"
     ],
     "architecture": {
         "64bit": {
