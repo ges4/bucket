@@ -967,7 +967,7 @@ scoop install gesu/dnSpyEx
 | [`ESP32-Drivers-All`](docs/packages/esp32-drivers-all.md) | several vendors | Common ESP32 USB serial bridges, native USB JTAG and ESP32-S2 USB DFU (x64). |
 | [`Seeed-Drivers-All`](docs/packages/seeed-drivers-all.md) | several vendors | USB serial bridges and native ESP32 JTAG for supported Seeed Studio boards. |
 | [`LILYGO-Drivers-All`](docs/packages/lilygo-drivers-all.md) | several vendors | USB serial bridges and native ESP32 JTAG for supported LILYGO ESP32 boards. |
-| [`SiLabs-CP210x-Driver`](docs/packages/silabs-cp210x-driver.md) | [Silicon Labs](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers) (proprietary) | CP210x USB-serial VCP driver, official ZIP via curl-impersonate; ESP32, Heltec, USB-UART adapters; global; alias [`Heltec-V3-USB-Driver`](docs/packages/heltec-v3-usb-driver.md); alias [`CP210x-Driver`](docs/packages/cp210x-driver.md); alias [`Heltec-V1-USB-Driver`](docs/packages/heltec-v1-usb-driver.md); alias [`Heltec-V2-USB-Driver`](docs/packages/heltec-v2-usb-driver.md) |
+| [`SiLabs-CP210x-Driver`](docs/packages/silabs-cp210x-driver.md) | [Silicon Labs](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers) (proprietary) | CP210x USB-serial VCP driver, official ZIP via curl-impersonate; ESP32, Heltec, USB-UART adapters; global; alias [`Heltec-V3-USB-Driver`](docs/packages/heltec-v3-usb-driver.md); alias [`CP210x-Driver`](docs/packages/cp210x-driver.md); alias [`Heltec-V1-USB-Driver`](docs/packages/heltec-v1-usb-driver.md); alias [`Heltec-V2-USB-Driver`](docs/packages/heltec-v2-usb-driver.md); alias [`Heltec-WiFi-Kit-32-V3-USB-Driver`](docs/packages/heltec-wifi-kit-32-v3-usb-driver.md) |
 | [`Espressif-USB-JTAG-Driver`](docs/packages/espressif-usb-jtag-driver.md) | [espressif/esp-win-usb-drivers](https://github.com/espressif/esp-win-usb-drivers) | WinUSB driver for the built-in ESP32 USB JTAG interface, separate from the serial port; alias [`ESP32-USB-JTAG-Driver`](docs/packages/esp32-usb-jtag-driver.md); alias [`Heltec-V4-USB-JTAG-Driver`](docs/packages/heltec-v4-usb-jtag-driver.md) |
 | [`Espressif-ESP32-S2-Driver`](docs/packages/espressif-esp32-s2-driver.md) | [Espressif](https://github.com/espressif/esp-win-usb-drivers) | ESP32-S2 native USB DFU WinUSB (x64); alias [`ESP32-S2-DFU-Driver`](docs/packages/esp32-s2-dfu-driver.md) |
 | [`Espressif-ESP-Prog-Driver`](docs/packages/espressif-esp-prog-driver.md) | [Espressif](https://github.com/espressif/esp-win-usb-drivers) | FT2232 channel A JTAG WinUSB; stage only, generic-ID warning (x64); alias [`ESP-Prog-Driver`](docs/packages/esp-prog-driver.md) |
@@ -1011,6 +1011,7 @@ scoop install -g gesu/Seeed-Drivers-All  # global, elevated shell
 scoop install -g gesu/LILYGO-Drivers-All  # global, elevated shell
 # scoop install -g gesu/Heltec-USB-Driver  # alias
 scoop install -g gesu/SiLabs-CP210x-Driver     # driver, global, elevated shell
+# scoop install -g gesu/Heltec-WiFi-Kit-32-V3-USB-Driver  # board alias
 # scoop install -g gesu/Heltec-V2-USB-Driver  # board alias
 # scoop install -g gesu/Heltec-V1-USB-Driver  # board alias
 # scoop install -g gesu/CP210x-Driver  # alias
