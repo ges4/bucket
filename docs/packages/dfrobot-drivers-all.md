@@ -22,6 +22,6 @@ Windows 10 1803 or later, x86/x64/ARM64. Install globally from an elevated shell
 
 Optional only when the hardware ID and debug/DFU mode match: [native ESP32 JTAG](espressif-usb-jtag-driver.md) (x86/x64), [ESP32-S2 DFU](espressif-esp32-s2-driver.md) (x64). Native USB CDC/UF2 often uses inbox Windows support. This is not an exhaustive driver set for every board.
 
-The bundle downloads only the pinned bucket LICENSE. It does not merge or modify signed INFs. Removing it leaves dependencies installed. No independent settings, data, shortcuts or associations. No Windows install/uninstall test of this bundle yet.
+The bundle downloads only the pinned bucket LICENSE. It does not merge or modify signed INFs. Removing it leaves dependencies installed. No independent settings, data, shortcuts or associations. Maintainer Windows x64 bundle install confirmed (1.0, hash and fallback OK). Fresh dependency installation, FTDI staging, physical binding, uninstall and other architectures remain untested.
 
 [Board coverage research](../research/embedded-board-coverage.md) · [FTDI research](../research/ftdi-cdm.md) · [All packages](../../README.md#packages)

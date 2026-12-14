@@ -32,4 +32,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`ftdi-cdm.md`](ftdi-cdm.md): supplied 2.12.36.20 desktop and ARM64 archive hashes, catalog signatures, hardware IDs, licence warning and FT2232 overlap.
 
+- [`st-link-usb.md`](st-link-usb.md): STSW-LINK009 2.0.2 scope, gated source, CubeIDE overlap and standalone packaging plan.
+
 [Back to the main README](../../README.md)
