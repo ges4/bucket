@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "a99db6546da1744814aa8e8e0e961f599175e1751d8c5b2581e97ba55e91fc44",
-  "manifests": 474,
-  "applications": 396,
+  "snapshot_sha256": "64076021790b79d21cfa671ac21d499fd599573f640fb7aa7be350f667aa98c5",
+  "manifests": 476,
+  "applications": 398,
   "aliases": 78,
   "deprecated": 2,
-  "eligible": 396,
+  "eligible": 398,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 448,
-      "applications": 370,
+      "manifests": 450,
+      "applications": 372,
       "aliases": 78,
       "application_names": [
         "3X-UI",
@@ -177,6 +177,8 @@
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
+        "MeshApp",
+        "MeshApp-Unstable",
         "Meshtastic-CLI",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
@@ -467,7 +469,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.4
+      "application_percent": 93.5
     },
     "daily": {
       "manifests": 18,
@@ -518,7 +520,7 @@
     "x86": {
       "declared": 118,
       "unknown": 142,
-      "not_declared": 136,
+      "not_declared": 138,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -850,6 +852,8 @@
         "MTKClient",
         "MTKClient-Git",
         "MaterialCraft",
+        "MeshApp",
+        "MeshApp-Unstable",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -923,7 +927,7 @@
       ]
     },
     "x64": {
-      "declared": 256,
+      "declared": 258,
       "unknown": 140,
       "not_declared": 0,
       "declared_names": [
@@ -1033,6 +1037,8 @@
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
+        "MeshApp",
+        "MeshApp-Unstable",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "Microsoft-Teams",
@@ -1331,7 +1337,7 @@
     "arm64": {
       "declared": 143,
       "unknown": 150,
-      "not_declared": 103,
+      "not_declared": 105,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1667,6 +1673,8 @@
         "Lua",
         "M5Stack-Drivers-All",
         "MediaTek-VCOM-Driver",
+        "MeshApp",
+        "MeshApp-Unstable",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -1739,7 +1747,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 254,
+    "floss": 256,
     "proprietary": 101,
     "source_available": 0,
     "mixed": 0,
@@ -1857,6 +1865,8 @@
       "MTKClient",
       "MTKClient-Git",
       "MaterialCraft",
+      "MeshApp",
+      "MeshApp-Unstable",
       "Meshtastic-CLI",
       "Meshtastic-Network-Management-Client",
       "Meshtastic-Network-Management-Client-Pre",
@@ -2148,7 +2158,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.1,
+    "floss_percent": 64.3,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2321,6 +2331,8 @@
       "MTKClient-Git": "GPL-3.0-only",
       "MaterialCraft": "MIT OR Apache-2.0",
       "MediaTek-VCOM-Driver": "Proprietary",
+      "MeshApp": "AGPL-3.0-only",
+      "MeshApp-Unstable": "AGPL-3.0-only",
       "Meshtastic-CLI": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client-Pre": "GPL-3.0-only",
@@ -2548,10 +2560,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 311,
-  "autoupdate": 307,
-  "checkver_percent": 78.5,
-  "autoupdate_percent": 77.5,
+  "checkver": 313,
+  "autoupdate": 309,
+  "checkver_percent": 78.6,
+  "autoupdate_percent": 77.6,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
