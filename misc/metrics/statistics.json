@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "012db69d916b6274b59371aed371939bd08359a5285ac4b4fef3911a28d96a36",
-  "manifests": 451,
-  "applications": 375,
+  "snapshot_sha256": "3b2b2ca68dbe3748abea6342fbbabc8c3c27420e2a8a403dfe5b8b5d32b8d676",
+  "manifests": 452,
+  "applications": 376,
   "aliases": 76,
   "deprecated": 2,
-  "eligible": 375,
+  "eligible": 376,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 426,
-      "applications": 350,
+      "manifests": 427,
+      "applications": 351,
       "aliases": 76,
       "application_names": [
         "3X-UI",
@@ -125,6 +125,7 @@
         "FreeCAD-Weekly",
         "Freesm-Launcher",
         "Gale",
+        "Geo-Aggregator",
         "Git",
         "Google-Chrome",
         "Google-Chrome-Beta",
@@ -445,7 +446,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.3
+      "application_percent": 93.4
     },
     "daily": {
       "manifests": 17,
@@ -494,7 +495,7 @@
   "architectures": {
     "x86": {
       "declared": 118,
-      "unknown": 126,
+      "unknown": 127,
       "not_declared": 131,
       "declared_names": [
         "7zip",
@@ -659,6 +660,7 @@
         "EditiX",
         "Extwee",
         "FastStone-Image-Viewer",
+        "Geo-Aggregator",
         "Google-USB-Driver",
         "IIS",
         "KML",
@@ -880,7 +882,7 @@
     },
     "x64": {
       "declared": 251,
-      "unknown": 124,
+      "unknown": 125,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1178,6 +1180,7 @@
         "EditiX",
         "Extwee",
         "FastStone-Image-Viewer",
+        "Geo-Aggregator",
         "Google-USB-Driver",
         "IIS",
         "KML",
@@ -1265,7 +1268,7 @@
     },
     "arm64": {
       "declared": 143,
-      "unknown": 134,
+      "unknown": 135,
       "not_declared": 98,
       "declared_names": [
         "7zip",
@@ -1457,6 +1460,7 @@
         "Extwee",
         "FastStone-Image-Viewer",
         "FileZilla",
+        "Geo-Aggregator",
         "Google-USB-Driver",
         "IIS",
         "JkDefrag",
@@ -1653,7 +1657,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 249,
+    "floss": 250,
     "proprietary": 91,
     "source_available": 0,
     "mixed": 0,
@@ -1742,6 +1746,7 @@
       "FreeCAD-Weekly",
       "Freesm-Launcher",
       "Gale",
+      "Geo-Aggregator",
       "Ghidra",
       "Git",
       "GridCraft",
@@ -2041,7 +2046,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.4,
+    "floss_percent": 66.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2158,6 +2163,7 @@
       "FreeCAD-Weekly": "LGPL-2.1-or-later",
       "Freesm-Launcher": "GPL-3.0-only",
       "Gale": "GPL-3.0-only",
+      "Geo-Aggregator": "GPL-3.0-only",
       "Ghidra": "Apache-2.0",
       "Git": "GPL-2.0-only",
       "Google-Chrome": "Freeware",
@@ -2420,10 +2426,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 307,
-  "autoupdate": 303,
+  "checkver": 308,
+  "autoupdate": 304,
   "checkver_percent": 81.9,
-  "autoupdate_percent": 80.8,
+  "autoupdate_percent": 80.9,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
