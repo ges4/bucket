@@ -21,4 +21,16 @@ For a mixed collection of ESP32 boards. The ESP32-S2 DFU dependency is x64-only.
 
 Uninstalling the metapackage leaves all dependency packages installed. No independent settings, data, shortcuts or associations. Windows installation and removal have not been tested for this bundle.
 
-[Research](../research/board-driver-bundles.md) · [All packages](../../README.md#packages)
+[Research](../research/board-driver-bundles.md) · ## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_10C4*' -or $_.DeviceID -like 'USB\VID_1A86*' -or $_.DeviceID -like 'USB\VID_4348&PID_5523*' -or $_.DeviceID -like 'USB\VID_303A&PID_1001&MI_02*' -or $_.DeviceID -like 'USB\VID_303A&PID_0002&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter lists candidate interfaces for the included driver families, including other WCH devices. Board brand and VID alone do not prove compatibility.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
+[All packages](../../README.md#packages)
