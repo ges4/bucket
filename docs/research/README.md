@@ -14,4 +14,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`aegis-claude/`](aegis-claude/README.md): tagged-source security review, network destinations, destructive reset and incomplete rollback, Scoop conflicts and outstanding validation.
 
+- [`heltec-v3-usb.md`](heltec-v3-usb.md): Heltec WiFi LoRa 32 V3 ROM download mode, CP210x USB serial driver, Meshtastic port diagnostics and the 11.6.0 driver update candidate.
+
 [Back to the main README](../../README.md)
