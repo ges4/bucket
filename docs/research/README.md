@@ -44,4 +44,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`hackalice.md`](hackalice.md): eight Windows package candidates, pinned sources, release channels, installer/update boundaries, licence and dependency gates.
 
+- [`virustotal-batch-scanning.md`](virustotal-batch-scanning.md): archive relationship lookups, individual report coverage, quota accounting, opt-in submission boundaries and controlled validation plan.
+
 [Back to the main README](../../README.md)
