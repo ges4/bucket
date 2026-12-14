@@ -12,7 +12,11 @@
         "Windows x86 and x64 only, limited by the native ESP32 JTAG package.",
         "Not every board requires a third-party driver. Native CDC/UF2 may already work with Windows inbox drivers.",
         "ESP-Prog/FT2232 WinUSB is excluded because its generic hardware ID can affect unrelated devices.",
-        "Uninstalling this metapackage leaves all driver dependencies installed. Its only download is the bucket's LICENSE."
+        "Uninstalling this metapackage leaves all driver dependencies installed. Its only download is the bucket's LICENSE.",
+        "",
+        "After connecting the device, check the selected driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_10C4*' -or $_.DeviceID -like 'USB\\VID_1A86*' -or $_.DeviceID -like 'USB\\VID_4348&PID_5523*' -or $_.DeviceID -like 'USB\\VID_303A&PID_1001&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName",
+        "The filter lists candidate interfaces for the included driver families, including other WCH devices. Board brand and VID alone do not prove compatibility."
     ],
     "architecture": {
         "32bit": {
