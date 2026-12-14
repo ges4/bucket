@@ -828,7 +828,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Codecraft-Lite`](docs/packages/codecraft-lite.md) | [Seeed-Studio/CodeCraft](https://github.com/Seeed-Studio/CodeCraft) (Apache-2.0) | Scratch 3-based programming editor for educational microcontrollers; portable x64 |
 | [`BOSSA-Seeeduino`](docs/packages/bossa-seeeduino.md) | [Seeed-Studio/BOSSA](https://github.com/Seeed-Studio/BOSSA) (BSD-3-Clause) | Seeeduino fork of BOSSA, command-line SAM microcontroller flash programmer; portable |
 | [`Arduino-IDE-1`](docs/packages/arduino-ide-1.md) | [arduino/Arduino](https://github.com/arduino/Arduino) (GPL-2.0) | Legacy Arduino IDE 1.8.19 with separate portable data |
-| [`Arduino-IDE-2`](docs/packages/arduino-ide-2.md) | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) (AGPL-3.0) | Arduino IDE 2, official portable x64 ZIP, bundled CLI and debugger |
+| [`Arduino-IDE`](docs/packages/arduino-ide.md)[`-2`](docs/packages/arduino-ide-2.md) | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) (AGPL-3.0) | Arduino IDE 2, official portable x64 ZIP, bundled CLI and debugger |
 | [`Otto-Blockly`](docs/packages/otto-blockly.md) | [OttoDIY/blockly](https://github.com/OttoDIY/blockly) (GPL-2.0) | Block-based Arduino and MicroPython IDE for Otto DIY robots, with its own Arduino CLI; portable |
 | [`Enjoy-Block`](docs/packages/enjoy-block.md) | [enjoy-robotics.ru](https://enjoy-robotics.ru/download) (Enjoy Robotics, a rebrand of [OttoDIY/blockly](https://github.com/OttoDIY/blockly), GPL-2.0) | Block-based Arduino and MicroPython IDE for Enjoy Robotics kits, with its own Arduino CLI; from Yandex Disk |
 | [`libusb`](docs/packages/libusb.md) | [libusb.info](https://libusb.info) ([libusb/libusb](https://github.com/libusb/libusb), LGPL-2.1-or-later) | USB access library (header, DLL, libraries for Visual Studio and MinGW) with its tools listdevs, testlibusb, xusb, hotplugtest and fxload |
@@ -879,6 +879,7 @@ scoop install gesu/TurboWarp
 scoop install gesu/Codecraft-Lite   # not with -g
 scoop install gesu/BOSSA-Seeeduino
 scoop install gesu/Arduino-IDE-1   # not with -g
+scoop install gesu/Arduino-IDE   # alias of Arduino-IDE-2
 scoop install gesu/Arduino-IDE-2
 scoop install gesu/Otto-Blockly   # not with -g
 scoop install gesu/Enjoy-Block    # about 700 MB from Yandex Disk; not with -g

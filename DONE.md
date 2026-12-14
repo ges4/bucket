@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **Arduino-IDE**: added as [`Arduino-IDE`](docs/packages/arduino-ide.md) 1.0, an alias of Arduino-IDE-2.
+
 - [x] **Arduino-IDE-2**: added as [`Arduino-IDE-2`](docs/packages/arduino-ide-2.md) 2.3.11; validation remains in TODO.
 
 - [x] **Arduino-IDE-1**: added as [`Arduino-IDE-1`](docs/packages/arduino-ide-1.md) 1.8.19; portable package, validation remains in TODO.

@@ -7,7 +7,7 @@
 | Install | `scoop install gesu/Arduino-IDE-2` |
 | UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=Arduino-IDE-2) (`unigetui://package?manager=scoop&source=gesu&id=Arduino-IDE-2`) |
 
-Arduino IDE 2 is the Electron/Theia-based development environment for Arduino-compatible boards, with a debugger, serial monitor and board and library managers. The official Windows x64 ZIP extracts directly into the app folder. Arduino CLI and the language server are bundled; no separate CLI or drivers are installed.
+Arduino IDE 2 is the Electron/Theia-based development environment for Arduino-compatible boards, with a debugger, serial monitor and board and library managers. The official Windows x64 ZIP extracts directly into the app folder. Arduino CLI and the language server are bundled; no separate CLI or drivers are installed. The alias [`Arduino-IDE`](arduino-ide.md) selects this line.
 
 **Updates.** Use `scoop update Arduino-IDE-2`; do not install IDE updates through the IDE. In Preferences search for `arduino.checkForUpdates` and disable automatic checks if desired. This also affects automatic board/library and index updates; use the corresponding manual Arduino commands when needed. The package does not edit existing settings or patch upstream JavaScript. The [tagged updater](https://github.com/arduino/arduino-ide/blob/2.3.11/arduino-ide-extension/src/electron-main/ide-updater/ide-updater-impl.ts) sets its feed programmatically, so removing `app-update.yml` is not a reliable solution. Manual IDE updates remain possible; this is not an enforced updater block.
 

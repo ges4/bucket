@@ -7,7 +7,7 @@
 | Install | `scoop install gesu/Arduino-IDE-1` |
 | UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=Arduino-IDE-1) (`unigetui://package?manager=scoop&source=gesu&id=Arduino-IDE-1`) |
 
-Classic Java-based Arduino IDE, final 1.x release (1.8.19, December 2021). The official Windows ZIP includes Java, AVR tools and libraries. It installs alongside Arduino IDE 2 with a separate shortcut. No command shims or drivers are installed. Use current drivers appropriate to the board rather than the old bundled driver installers. This is a legacy release, not a currently maintained IDE; prefer IDE 2 for new work.
+Classic Java-based Arduino IDE, final 1.x release (1.8.19, December 2021). The official Windows ZIP includes Java, AVR tools and libraries. It installs alongside [`Arduino-IDE-2`](arduino-ide-2.md) with a separate shortcut. No command shims or drivers are installed. Use current drivers appropriate to the board rather than the old bundled driver installers. This is a legacy release, not a currently maintained IDE; prefer IDE 2 for new work.
 
 **Portable data.** The package creates the `portable` directory before Scoop persists it. The intended location for settings, downloaded cores and the default sketchbook is `%USERPROFILE%\scoop\persist\Arduino-IDE-1\portable`. Existing standalone settings are not copied. The package is user-only (no `-g`) because the portable data must be writable. Sketches saved outside the portable folder are not managed by Scoop. Validate portable behavior with Scoop's junction on Windows. IDE 2 uses Arduino's normal per-user directories.
 
