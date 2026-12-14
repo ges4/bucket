@@ -343,9 +343,9 @@ Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clon
 
 ### Embedded boards and USB bridges
 
-- [ ] **Arduino-Drivers-All**: FTDI CDM required for original Nano; distinguish CDC and clones. See [vendor coverage research](docs/research/embedded-board-coverage.md).
-- [ ] **DFRobot-Drivers-All**: FTDI CDM required for DFRduino Nano; verify exact native USB revisions. See [vendor coverage research](docs/research/embedded-board-coverage.md).
-- [ ] **Adafruit-Drivers-All**: FTDI CDM required; distinguish legacy Adafruit INFs from inbox CDC. See [vendor coverage research](docs/research/embedded-board-coverage.md).
+- [ ] **Arduino-Drivers-All — validation**: dependency-only bundle; verify fresh Windows installation with genuine FTDI hardware, device binding, removal and architecture coverage. FTDI standalone runtime validation remains pending. See [research](docs/research/embedded-board-coverage.md).
+- [ ] **DFRobot-Drivers-All — validation**: dependency-only bundle; verify fresh Windows installation with genuine FTDI hardware, device binding, removal and architecture coverage. FTDI standalone runtime validation remains pending. See [research](docs/research/embedded-board-coverage.md).
+- [ ] **Adafruit-Drivers-All — validation**: dependency-only bundle; verify fresh Windows installation with genuine FTDI hardware, device binding, removal and architecture coverage. FTDI standalone runtime validation remains pending. See [research](docs/research/embedded-board-coverage.md).
 - [ ] **RAK-Drivers-All**: Identify actual non-inbox USB interfaces across RAK boards; avoid empty bundle. See [vendor coverage research](docs/research/embedded-board-coverage.md).
 - [ ] **STM32-Drivers-All**: Verify STSW-LINK009 signed archive and STM32 DFU scope. See [vendor coverage research](docs/research/embedded-board-coverage.md).
 - [ ] **Nordic-Drivers-All**: Verify SEGGER and Nordic nrf-device-lib driver requirements. See [vendor coverage research](docs/research/embedded-board-coverage.md).
