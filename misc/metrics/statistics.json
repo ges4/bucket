@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "4e69799a13770a9a71f6fee5ab1fefe137c315aa22dc315988cd85fe8389e76f",
-  "manifests": 423,
-  "applications": 358,
+  "snapshot_sha256": "88bff073e5478d0f713e4d132cff0c6a4fcff64d8e9aa95dd054111f65cc664e",
+  "manifests": 424,
+  "applications": 359,
   "aliases": 65,
   "deprecated": 2,
-  "eligible": 358,
+  "eligible": 359,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 398,
-      "applications": 333,
+      "manifests": 399,
+      "applications": 334,
       "aliases": 65,
       "application_names": [
         "3X-UI",
@@ -150,6 +150,7 @@
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
+        "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
         "Mi-Unlock-6.6.510.37-CN",
@@ -466,7 +467,7 @@
   "architectures": {
     "x86": {
       "declared": 113,
-      "unknown": 123,
+      "unknown": 124,
       "not_declared": 122,
       "declared_names": [
         "7zip",
@@ -633,6 +634,7 @@
         "King-Arthurs-Gold",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
         "Mi-Unlock-6.6.510.37-CN",
@@ -835,7 +837,7 @@
     },
     "x64": {
       "declared": 237,
-      "unknown": 121,
+      "unknown": 122,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1126,6 +1128,7 @@
         "King-Arthurs-Gold",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
         "Mi-Unlock-6.6.510.37-CN",
@@ -1203,7 +1206,7 @@
     },
     "arm64": {
       "declared": 139,
-      "unknown": 131,
+      "unknown": 132,
       "not_declared": 88,
       "declared_names": [
         "7zip",
@@ -1399,6 +1402,7 @@
         "King-Arthurs-Gold",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
         "Mi-Unlock-6.6.510.37-CN",
@@ -1574,7 +1578,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 242,
+    "floss": 243,
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
@@ -1685,6 +1689,7 @@
       "MTKClient",
       "MTKClient-Git",
       "MaterialCraft",
+      "Meshtastic-CLI",
       "MiCommunityTool",
       "MiTool",
       "MiUnlockTool",
@@ -1945,7 +1950,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.6,
+    "floss_percent": 67.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2091,6 +2096,7 @@
       "MTKClient-Git": "GPL-3.0-only",
       "MaterialCraft": "MIT OR Apache-2.0",
       "MediaTek-VCOM-Driver": "Proprietary",
+      "Meshtastic-CLI": "GPL-3.0-only",
       "Mi-Unlock-5.5.224.55-EN": "Freeware",
       "Mi-Unlock-6.5.406.31-EN": "Freeware",
       "Mi-Unlock-6.6.510.37-CN": "Freeware",
@@ -2307,8 +2313,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 300,
-  "autoupdate": 297,
+  "checkver": 301,
+  "autoupdate": 298,
   "checkver_percent": 83.8,
   "autoupdate_percent": 83.0,
   "alias_names": [
