@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" role="img" aria-label="x86: 118">
-  <title>x86: 118 (118 explicitly configured; 130 unknown; 131 not declared; excludes aliases and emulation)</title>
+  <title>x86: 118 (118 explicitly configured; 131 unknown; 131 not declared; excludes aliases and emulation)</title>
   <!-- GitHub Octicons mark, MIT; copyright (c) 2026 GitHub Inc. See licenses/octicons.txt. -->
   <clipPath id="r"><rect width="80" height="20" rx="3"/></clipPath>
   <linearGradient id="s" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff" stop-opacity=".18"/><stop offset="100%" stop-color="#000" stop-opacity=".16"/></linearGradient>

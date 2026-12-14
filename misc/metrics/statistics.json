@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "cd2fd5edf2f668da1b751c8cb8c09dfd8195123a3ac67496980762b4ffdb7af2",
-  "manifests": 455,
-  "applications": 379,
+  "snapshot_sha256": "f2bd74ca4526c172613ba08140798de64f9822434721d09fc93e22d5a849684a",
+  "manifests": 456,
+  "applications": 380,
   "aliases": 76,
   "deprecated": 2,
-  "eligible": 379,
+  "eligible": 380,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 430,
-      "applications": 354,
+      "manifests": 431,
+      "applications": 355,
       "aliases": 76,
       "application_names": [
         "3X-UI",
@@ -137,6 +137,7 @@
         "Google-USB-Driver",
         "GridCraft",
         "Halloy",
+        "Heltec-V3-USB-Driver",
         "Horizon-Launcher",
         "IIS",
         "ILSpy",
@@ -498,7 +499,7 @@
   "architectures": {
     "x86": {
       "declared": 118,
-      "unknown": 130,
+      "unknown": 131,
       "not_declared": 131,
       "declared_names": [
         "7zip",
@@ -668,6 +669,7 @@
         "FastStone-Image-Viewer",
         "Geo-Aggregator",
         "Google-USB-Driver",
+        "Heltec-V3-USB-Driver",
         "IIS",
         "KML",
         "KSP-Mod-Admin",
@@ -888,7 +890,7 @@
     },
     "x64": {
       "declared": 251,
-      "unknown": 128,
+      "unknown": 129,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1191,6 +1193,7 @@
         "FastStone-Image-Viewer",
         "Geo-Aggregator",
         "Google-USB-Driver",
+        "Heltec-V3-USB-Driver",
         "IIS",
         "KML",
         "KSP-Mod-Admin",
@@ -1277,7 +1280,7 @@
     },
     "arm64": {
       "declared": 143,
-      "unknown": 138,
+      "unknown": 139,
       "not_declared": 98,
       "declared_names": [
         "7zip",
@@ -1474,6 +1477,7 @@
         "FileZilla",
         "Geo-Aggregator",
         "Google-USB-Driver",
+        "Heltec-V3-USB-Driver",
         "IIS",
         "JkDefrag",
         "KML",
@@ -1670,7 +1674,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 250,
-    "proprietary": 91,
+    "proprietary": 92,
     "source_available": 0,
     "mixed": 0,
     "unknown": 38,
@@ -1955,6 +1959,7 @@
       "Google-Chrome-Canary",
       "Google-Chrome-Dev",
       "Google-USB-Driver",
+      "Heltec-V3-USB-Driver",
       "IIS",
       "King-Arthurs-Gold",
       "Kontur-Talk",
@@ -2061,7 +2066,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.0,
+    "floss_percent": 65.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2191,6 +2196,7 @@
       "Google-USB-Driver": "Proprietary",
       "GridCraft": "MIT OR Apache-2.0",
       "Halloy": "GPL-3.0-only",
+      "Heltec-V3-USB-Driver": "Proprietary",
       "Horizon-Launcher": "LGPL-3.0-or-later",
       "IIS": "Proprietary",
       "ILSpy": "MIT",
@@ -2446,8 +2452,8 @@
   },
   "checkver": 308,
   "autoupdate": 304,
-  "checkver_percent": 81.3,
-  "autoupdate_percent": 80.2,
+  "checkver_percent": 81.1,
+  "autoupdate_percent": 80.0,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2549,6 +2555,7 @@
     "ESP32-S2-DFU-Driver",
     "Espressif-Drivers-All",
     "FTDI-CDM-Driver",
+    "Heltec-V3-USB-Driver",
     "IIS",
     "JkDefrag",
     "LILYGO-Drivers-All",
@@ -2623,6 +2630,7 @@
     "EVE-IPH",
     "Espressif-Drivers-All",
     "FTDI-CDM-Driver",
+    "Heltec-V3-USB-Driver",
     "IIS",
     "JkDefrag",
     "LILYGO-Drivers-All",
