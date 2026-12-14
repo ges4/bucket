@@ -30,4 +30,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`embedded-board-coverage.md`](embedded-board-coverage.md): expanded vendor matrix, remaining driver candidates, Windows x64 installation evidence and aria2 fallback.
 
+- [`ftdi-cdm.md`](ftdi-cdm.md): supplied 2.12.36.20 desktop and ARM64 archive hashes, catalog signatures, hardware IDs, licence warning and FT2232 overlap.
+
 [Back to the main README](../../README.md)

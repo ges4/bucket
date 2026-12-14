@@ -57,7 +57,7 @@ A candidate FTDI desktop archive URL is https://ftdichip.com/wp-content/uploads/
 | x86/x64 | [CDM-v2.12.36.20-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-WHQL-Certified.zip) |
 | ARM64 | [CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip) |
 
-These are linked by an adapter vendor, not established byte-identical FTDI mirrors. Prefer FTDI's official source or appropriately matched Microsoft Catalog packages for the final manifest. Download for inspection only; verify both bus and port INFs/CATs, trust, architecture, licence, hardware IDs and hashes before installation. No new binary hash, VirusTotal result or signature is asserted. Do not publish an unverified binary manifest.
+These are linked by an adapter vendor, not established byte-identical FTDI mirrors. Prefer FTDI's official source or appropriately matched Microsoft Catalog packages for the final manifest. Download for inspection only; verify both bus and port INFs/CATs, trust, architecture, licence, hardware IDs and hashes before installation. Both ATAC archives have subsequently been supplied and inspected offline. See [FTDI CDM archive review](ftdi-cdm.md) for hashes, catalog content signature results, hardware IDs and the genuine-component licence warning. Official byte equivalence, Windows trust, VirusTotal and runtime remain pending; do not publish an unverified binary manifest.
 
 ```mermaid
 flowchart TD
