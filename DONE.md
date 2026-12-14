@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **CircuitPython-Library-Bundle**: added as [CircuitPython-Library-Bundle](docs/packages/circuitpython-library-bundle.md) 20261212; verified archive evidence, runtime validation remains in TODO.
+
 - [x] **arduino-cli**: added as [arduino-cli](docs/packages/arduino-cli.md) 1.6.0; verified archive evidence, runtime validation remains in TODO.
 
 - [x] **MeshApp-Unstable**: added as [`MeshApp-Unstable`](docs/packages/meshapp-unstable.md) 2.4.2-unstable.34; verified x64 MSI digest and lessmsi layout, bundled Java and managed-payload bypass. Runtime validation remains in TODO.
