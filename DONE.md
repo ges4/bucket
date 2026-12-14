@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **arduino-cli**: added as [arduino-cli](docs/packages/arduino-cli.md) 1.6.0; verified archive evidence, runtime validation remains in TODO.
+
 - [x] **MeshApp-Unstable**: added as [`MeshApp-Unstable`](docs/packages/meshapp-unstable.md) 2.4.2-unstable.34; verified x64 MSI digest and lessmsi layout, bundled Java and managed-payload bypass. Runtime validation remains in TODO.
 
 - [x] **MeshApp**: added as [`MeshApp`](docs/packages/meshapp.md) 2.4.1+build.25; verified x64 MSI digest and lessmsi layout, bundled Java and managed-payload bypass. Runtime validation remains in TODO.
