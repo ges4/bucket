@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Add an Open with option without replacing the existing default.
+[HKEY_CURRENT_USER\Software\Classes\.ino\OpenWithProgIDs]
+"Arduino-IDE-2.Scoop.ino"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\Arduino-IDE-2.Scoop.ino]
+@="Arduino sketch (IDE 2, Scoop)"
+
+[HKEY_CURRENT_USER\Software\Classes\Arduino-IDE-2.Scoop.ino\DefaultIcon]
+@="{{app_dir}}\\Arduino IDE.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\Arduino-IDE-2.Scoop.ino\shell\open\command]
+@="\"{{app_dir}}\\Arduino IDE.exe\" \"%1\""
