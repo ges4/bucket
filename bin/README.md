@@ -7,6 +7,9 @@ Maintainer scripts, run from the bucket root.
 | [`Use-Mirror.ps1`](Use-Mirror.ps1) | Puts a download from a mirror into Scoop's cache, see [Installing from a mirror](../docs/mirrors.md) |
 | [`Test-Tls.ps1`](Test-Tls.ps1) | Checks TLS of every host the manifests use, see [Checking TLS](../docs/automation.md#checking-tls) |
 | [`Test-Hashes.ps1`](Test-Hashes.ps1) | Lists the manifests whose hash comes from upstream, downloads the others and compares their hashes, or updates [`SHA256SUMS`](../SHA256SUMS), see [Checking hashes](../docs/automation.md#checking-hashes) |
+| [`Get-CustomDownloadCandidate.ps1`](Get-CustomDownloadCandidate.ps1) | Read-only version and SHA-256 probe for registered custom payloads |
+| [`Update-CustomDownload.ps1`](Update-CustomDownload.ps1) | Apply an explicitly reviewed candidate hash, updating the local manifest and checksum files; see [Custom downloads](../docs/automation.md#custom-downloads) |
+| [`custom_downloads.py`](custom_downloads.py) | Shared offline manifest payload parser for VirusTotal tools |
 | [`Test-NetMetadata.ps1`](Test-NetMetadata.ps1) | Compares .NET assemblies with a snapshot, see [Checking EVE-IPH builds](../docs/automation.md#checking-eve-iph-builds) |
 | [`Repair-BucketHistory.ps1`](Repair-BucketHistory.ps1) | Brings a user's copy of the bucket back in line with GitHub after a history rewrite (backup branch first; Scoop optional, git required), see the [CHANGELOG](../CHANGELOG.md#2026-11-28-history-of-main-rewritten) |
 | [`Watch-Tiers.ps1`](Watch-Tiers.ps1) | Sorts manifests into the 4-hour, daily and monthly (EOL) update schedules, see [Update tiers](../docs/automation.md#update-tiers) |

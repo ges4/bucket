@@ -212,6 +212,10 @@ function Get-ManifestUrl {
     [Parameter(Mandatory = $true)] $Manifest
   )
 
+  . (Join-Path $PSScriptRoot '..\scripts\common\Custom-Download.ps1')
+  $custom = Get-CustomDownload $Manifest
+  if ($custom) { [pscustomobject]@{ Field = 'custom payload'; Url = $custom.Url } }
+
   if ($Manifest.PSObject.Properties['homepage']) {
     [pscustomobject]@{ Field = 'homepage'; Url = $Manifest.homepage }
   }

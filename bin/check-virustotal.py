@@ -19,7 +19,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from custom_downloads import download_nodes
+from custom_downloads import custom_download, download_nodes
 
 ROOT = Path(__file__).resolve().parents[1]
 API = 'https://www.virustotal.com/api/v3/files/'
@@ -139,12 +139,15 @@ def current_hashes(path, bucket, patterns, tiers, tier):
           value = digest.lower().removeprefix('sha256:')
           if re.fullmatch(r'[0-9a-f]{64}', value):
             expected[arch, value] += 1
+      custom = custom_download(manifest)
       actual_counts = Counter()
       actual = Counter()
       for digest, name in entries:
         prefix, _, filename = name.partition('/')
         if prefix.partition('@')[2] != version:
           raise ValueError('Indexed version differs from manifest')
+        if custom and filename != custom['url'].rsplit('/', 1)[-1]:
+          raise ValueError('Indexed custom filename differs from declared payload')
         first, sep, _ = filename.partition('/')
         arch = first if sep and first in ('32bit', '64bit', 'arm64') else ''
         actual_counts[arch] += 1

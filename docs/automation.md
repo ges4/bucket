@@ -69,7 +69,7 @@ gh run list -R ges4/bucket --workflow adblock.yml
 
 The *vt-get* workflow runs [`bin/check-virustotal.py`](../bin/check-virustotal.py) with the [VirusTotal API v3](https://docs.virustotal.com/reference/overview). Create a repository Actions secret named `VIRUSTOTAL_API_KEY` with a [VirusTotal API key](https://www.virustotal.com/gui/my-apikey). Use the public API only for permitted non-commercial use; see its [limits and terms](https://docs.virustotal.com/reference/public-vs-premium-api).
 
-The workflow runs automatically by tier and also supports manual dispatch. The `app` input selects comma-separated manifest names or wildcards, `tier` selects an Excavator tier (`all` by default), and `max_requests` caps API requests, excluding cache hits (480 by default). It checks the committed `SHA256SUMS` snapshot, not fresh downloads or files installed by package hooks. Update the index first if manifests changed. The same hash is looked up once, even if several architectures or aliases share it. There are 16 seconds between API requests; the public API allows four requests per minute and 500 per day. A cold full run may take hours. The cap applies per run and is further restricted by the shared server-side quota budget described below. The workflow never downloads, executes, uploads or requests a new scan of a package.
+The workflow runs automatically by tier and also supports manual dispatch. The `app` input selects comma-separated manifest names or wildcards, `tier` selects an Excavator tier (`all` by default), and `max_requests` caps API requests, excluding cache hits (480 by default). It checks the committed `SHA256SUMS` snapshot, not fresh downloads or installed files. An explicitly declared custom payload is indexed by its own hash instead of the technical placeholder (see [Custom downloads](#custom-downloads)). Other files fetched by hooks are not automatically indexed. Update the index first if manifests changed. The same hash is looked up once, even if several architectures or aliases share it. There are 16 seconds between API requests; the public API allows four requests per minute and 500 per day. A cold full run may take hours. The cap applies per run and is further restricted by the shared server-side quota budget described below. The workflow never downloads, executes, uploads or requests a new scan of a package.
 
 ```powershell
 gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient*
@@ -84,7 +84,7 @@ gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient* -f refresh=true
 
 The separate [vt-add workflow](../.github/workflows/vt-add.yml) is manual only, on main. It uses the same secrets, quota reserve, 16-second request spacing and concurrency group as vt-get. It never submits local files, installed files, private assets, credentials, or files from outside the current committed manifests. The maintainer is responsible for confirming the selected upstream downloads may be publicly shared. VirusTotal adds submissions to its shared dataset; do not submit confidential or personal data.
 
-Select one exact package name, not a wildcard. The default is an offline preview; `submit=true` explicitly authorises public submission. A run selects at most one unique hash by default (raise `max_files` to at most five for packages with more files). It fails rather than silently trimming the selection. Optional `sha256` narrows selection to a specific indexed hash. It validates the complete manifest/index mapping first, including version, architecture, filename and SHA-256; only HTTPS downloads with a SHA-256 in the manifest are supported by this initial implementation. Manifests with missing, non-SHA-256 or ambiguous hashes must be handled manually.
+Select one exact package name, not a wildcard. The default is an offline preview; `submit=true` explicitly authorises public submission. A run selects at most one unique hash by default (raise `max_files` to at most five for packages with more files). It fails rather than silently trimming the selection. Optional `sha256` narrows selection to a specific indexed hash. It validates the complete manifest/index mapping first, including version, architecture, filename and SHA-256; only HTTPS downloads with a SHA-256 in the manifest are supported. Custom payload v1 is lookup-only: offline preview is allowed but public submission is refused before any API request. Manifests with missing, non-SHA-256 or ambiguous hashes must be handled manually.
 
 ```powershell
 gh workflow run vt-add.yml -R ges4/bucket -f app=cosmocc
@@ -287,6 +287,39 @@ It gives one hash format for every package, whatever the manifest stores: Scoop 
 - the *Hashes* workflow, monthly, for all manifests, unless a file failed its check: it catches manifests edited by hand, new packages and removed ones (commit `(chore): Rebuild SHA256SUMS`).
 
 The files have LF line endings (`.gitattributes`), so `sha256sum -c` works on them on Linux. To check one download on Windows, compare `(Get-FileHash <file>).Hash` with its line.
+
+## Custom downloads
+
+Some upstreams reject the HTTP/TLS fingerprint of the standard downloader, even for public files. A manifest can declare one explicitly reviewed, architecture-independent custom payload in the schema-supported `##` comment. Version 1 has this format:
+
+```text
+gesu-download-v1|curl-impersonate|firefox160|https://vendor.example/package.zip|<64 lowercase hex characters>|lookup-only
+```
+
+The `url` and `hash` remain a fixed bucket LICENSE placeholder for Scoop. Only the custom record describes the real archive. The install hook must read it from the actual manifest and pass its URL, profile and pin to a provider-specific validator. Missing or invalid custom metadata must abort installation. Do not fetch a changing payload without a pin or use a user-controlled PATH executable from an elevated hook.
+
+[Custom-Download.ps1](../scripts/common/Custom-Download.ps1) provides the common HTTPS downloader and a temporary, SHA-256-verified Windows build of curl-impersonate for maintenance runs (including sparse checkout). It does not disable certificate checks or load a user's curl configuration. Hashes downloads the actual payload and compares its hash; `-UpdateSums` records the already reviewed pin without a network request. vt-get validates and looks up the actual archive digest, and vt-coverage counts that same digest. vt-add previews the real indexed file but rejects lookup-only submissions. Ordinary packages retain the existing behavior. No workflow is added.
+
+The first registered provider is [SiLabs-CP210x-Driver](packages/silabs-cp210x-driver.md). Its manifest's checkver script runs on the existing Excavator schedules and reports the full INF version and a candidate digest. A new or replaced candidate is recorded in CHECKVER_FAILURES for review, not accepted automatically. Standard Scoop autoupdate cannot edit the custom comment, and a valid catalogue signature by itself does not verify every ZIP member. For a read-only check, use:
+
+```powershell
+.\bin\Get-CustomDownloadCandidate.ps1 -App SiLabs-CP210x-Driver
+```
+
+After reviewing the upstream release, actual archive and complete driver signature/catalogue membership, supply the independently reviewed digest:
+
+```powershell
+.\bin\Update-CustomDownload.ps1 -App SiLabs-CP210x-Driver -ApproveSha256 '<reviewed SHA-256>'
+```
+
+The updater requires Windows PowerShell 7 or later (pwsh), re-fetches the candidate, refuses downgrades and requires `-AllowSameVersion` for a changed hash under the same version. It updates the local manifest and both checksum files together, restoring the original files if the index update fails. Review the diff, run the usual checks and commit separately; the script never pushes or installs a driver. Unattended acceptance of a new custom digest is deliberately disabled.
+
+```powershell
+.\bin\Test-Hashes.ps1 -App SiLabs-CP210x-Driver -Source All -FailOnMismatch
+gh workflow run vt-get.yml -R ges4/bucket -f app=SiLabs-CP210x-Driver -f validate_index=true -f max_requests=1
+```
+
+Version 1 is limited to one SHA-256-pinned, public HTTPS payload (no query or credentials), Firefox profiles and lookup-only policy. A new provider requires a reviewed candidate validator and an explicit registration; other architecture layouts and downloader methods need a new format version. Standard Scoop checkurls/checkhashes still see the bootstrap file; use this bucket's Hashes command for the real payload. The current implementation has not yet been exercised on an Actions runner.
 
 ## Issue handler
 

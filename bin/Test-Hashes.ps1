@@ -370,14 +370,15 @@ function Get-RehashCommand([string] $Name, [string] $Repository) {
 #>
 function Open-HashIssue([string] $Name, [object[]] $Mismatches) {
   $manifest = Get-Content (Join-Path $bucketDir "$Name.json") -Raw -Encoding utf8 | ConvertFrom-Json
-  $title = "${Name}@$($manifest.version): hash mismatch"
+  $custom = Get-CustomDownload $manifest
+  # Custom pins must never be treated as an ordinary Scoop hash-repair issue.
+  $title = if ($custom) { "Custom payload mismatch: $Name@$($manifest.version)" } else { "${Name}@$($manifest.version): hash mismatch" }
   $open = gh issue list --state open --search "`"$title`" in:title" --json title --jq '.[].title'
   if ($open -contains $title) {
     Write-Host "Issue already open: $title"
     return
   }
   $repository = if ($env:GITHUB_REPOSITORY) { $env:GITHUB_REPOSITORY } else { 'ges4/bucket' }
-  $custom = Get-CustomDownload $manifest
   $rehash = if ($custom) {
     [pscustomobject]@{ Note = 'custom payload: review the candidate; do not force a new pin'; Command = ".\bin\checkver.ps1 $Name" }
   } else { Get-RehashCommand $Name $repository }
@@ -391,7 +392,7 @@ function Open-HashIssue([string] $Name, [object[]] $Mismatches) {
     '',
     'Upstream may have replaced the file under the same version (a rebuild, a re-signed binary), or the file may have been tampered with. Upstream publishes no hash for it, so check before accepting it: the release page and its date, the signature of the binaries, VirusTotal.',
     '',
-    "Then re-hash it ($($rehash.Note); see [Checking hashes](https://github.com/$repository/blob/HEAD/docs/automation.md#checking-hashes)):",
+    $(if ($custom) { 'Review the complete candidate and use the explicit approval updater; never force Scoop to accept an unchecked custom hash.' } else { "Then re-hash it ($($rehash.Note); see [Checking hashes](https://github.com/$repository/blob/HEAD/docs/automation.md#checking-hashes)):" }),
     '',
     '```powershell',
     $rehash.Command,
