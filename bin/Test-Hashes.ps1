@@ -110,6 +110,8 @@ $ProgressPreference = 'SilentlyContinue'
 $bucketDir = Join-Path $PSScriptRoot '..\bucket'
 $sumsFile = Join-Path $PSScriptRoot '..\SHA256SUMS'
 $previousFile = Join-Path $PSScriptRoot '..\SHA256SUMS.previous'
+$root = Split-Path $PSScriptRoot -Parent
+. (Join-Path $root 'scripts\common\Custom-Download.ps1')
 # -UpdateSums records every manifest unless -Source says otherwise.
 if ($UpdateSums -and -not $PSBoundParameters.ContainsKey('Source')) { $Source = 'All' }
 
@@ -181,6 +183,11 @@ function Get-SelectedManifest {
   Returns each download URL of a manifest with the hash the manifest gives for it.
 #>
 function Get-HashedUrl($Manifest) {
+  $custom = Get-CustomDownload $Manifest
+  if ($custom) {
+    [pscustomobject]@{ Field = 'custom payload'; Label = ' [custom payload]'; Url = $custom.Url; Hash = $custom.Hash; Custom = $custom }
+    return
+  }
   $nodes = @([pscustomobject]@{ Field = 'url'; Architecture = ''; Node = $Manifest })
   if (Test-Property $Manifest 'architecture') {
     foreach ($arch in $Manifest.architecture.PSObject.Properties) {
@@ -197,7 +204,7 @@ function Get-HashedUrl($Manifest) {
       if ($entry.Architecture) { $parts += $entry.Architecture }
       if ($urls.Count -gt 1) { $parts += "file $($i + 1)/$($urls.Count)" }
       $label = if ($parts.Count) { " [$($parts -join ', ')]" } else { '' }
-      [pscustomobject]@{ Field = $entry.Field; Label = $label; Url = $urls[$i]; Hash = $hash }
+      [pscustomobject]@{ Field = $entry.Field; Label = $label; Url = $urls[$i]; Hash = $hash; Custom = $null }
     }
   }
 }
@@ -221,7 +228,7 @@ function ConvertFrom-ScoopHash([string] $Hash) {
 .SYNOPSIS
   Downloads a URL to a file, with retries. Returns $null on success, the last error otherwise.
 #>
-function Save-Url([string] $Url, [string] $Path) {
+function Save-Url([string] $Url, [string] $Path, $Custom = $null) {
   # Scoop's own User-Agent: some hosts serve other content (or nothing) to unknown clients.
   $userAgent = "Scoop/1.0 (+http://scoop.sh/) PowerShell/$($PSVersionTable.PSVersion.Major).$($PSVersionTable.PSVersion.Minor)"
   # Scoop's '#/name' suffix renames the download; it is not part of the address.
@@ -230,7 +237,14 @@ function Save-Url([string] $Url, [string] $Path) {
   for ($try = 0; $try -le $Retries; $try++) {
     if ($try -gt 0) { Start-Sleep -Seconds $RetryDelaySec }
     try {
-      Invoke-WebRequest -Uri $address -OutFile $Path -UserAgent $userAgent -TimeoutSec $TimeoutSec -UseBasicParsing
+      if ($Custom) {
+        Invoke-WithCustomCurl -Root $root -Action {
+          param($client)
+          Save-CustomUrl -CurlPath $client -Profile $Custom.Profile -Url $address -File $Path -TimeoutSec $TimeoutSec -MaxBytes 650000000
+        }
+      } else {
+        Invoke-WebRequest -Uri $address -OutFile $Path -UserAgent $userAgent -TimeoutSec $TimeoutSec -UseBasicParsing
+      }
       return $null
     } catch {
       $lastError = $_.Exception.Message
@@ -251,7 +265,7 @@ function Test-UrlHash([string] $Name, $Entry) {
   $expected = ConvertFrom-ScoopHash $Entry.Hash
   $file = Join-Path ([IO.Path]::GetTempPath()) ("gesu-hash-" + [guid]::NewGuid().ToString('N'))
   try {
-    $downloadError = Save-Url $Entry.Url $file
+    $downloadError = Save-Url $Entry.Url $file $Entry.Custom
     if ($downloadError) {
       $result.Status = 'ERROR'
       $result.Note = "Download failed: $downloadError"
@@ -363,7 +377,10 @@ function Open-HashIssue([string] $Name, [object[]] $Mismatches) {
     return
   }
   $repository = if ($env:GITHUB_REPOSITORY) { $env:GITHUB_REPOSITORY } else { 'ges4/bucket' }
-  $rehash = Get-RehashCommand $Name $repository
+  $custom = Get-CustomDownload $manifest
+  $rehash = if ($custom) {
+    [pscustomobject]@{ Note = 'custom payload: review the candidate; do not force a new pin'; Command = ".\bin\checkver.ps1 $Name" }
+  } else { Get-RehashCommand $Name $repository }
   $files = foreach ($m in $Mismatches) {
     "- $($m.Field): $($m.Url)`n  - manifest: ``$($m.Expected)```n  - download: ``$($m.Actual)``"
   }
@@ -432,7 +449,7 @@ function Get-Sha256([string] $Name, $Entry) {
   Write-Host "$Name$($Entry.Label): downloading $($Entry.Url) (the manifest has $($expected.Algorithm))"
   $file = Join-Path ([IO.Path]::GetTempPath()) ('gesu-sum-' + [guid]::NewGuid().ToString('N'))
   try {
-    $downloadError = Save-Url $Entry.Url $file
+    $downloadError = Save-Url $Entry.Url $file $Entry.Custom
     if ($downloadError) {
       Write-Warning "${Name}: download failed, line kept as it was: $downloadError"
       return $null

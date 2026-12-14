@@ -16,6 +16,7 @@ import time
 from urllib.parse import unquote, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from urllib.error import HTTPError
+from custom_downloads import custom_download, download_nodes
 
 SPEC = importlib.util.spec_from_file_location('vt_lookup', Path(__file__).with_name('check-virustotal.py'))
 vt = importlib.util.module_from_spec(SPEC)
@@ -53,7 +54,8 @@ def select(root, app, selected_hash=None, max_files=1):
   indexed = vt.select_hashes(root / 'SHA256SUMS', [path.stem])
   expected = Counter()
   groups = {}
-  for arch, node in [('', manifest), *manifest.get('architecture', {}).items()]:
+  custom = custom_download(manifest)
+  for arch, node in download_nodes(manifest):
     if 'url' not in node:
       continue
     if arch not in ('', '32bit', '64bit', 'arm64'):
@@ -79,6 +81,8 @@ def select(root, app, selected_hash=None, max_files=1):
       clean_url = urlunsplit(parsed._replace(fragment=''))
       row = groups.setdefault(digest, {'sha256': digest, 'files': [], 'filename': name,
                                       'download': clean_url, 'url': vt.GUI + digest})
+      if custom:
+        row['lookup_only'] = True
       row['files'].append(indexed_name)
   actual = Counter((digest, name) for digest, names in indexed.items() for name in names)
   if not expected or actual != expected:
@@ -97,6 +101,8 @@ class HttpsRedirect(HTTPRedirectHandler):
 
 
 def download(row, destination, opener=None):
+  if row.get('lookup_only'):
+    raise ValueError('Custom payload is lookup-only; public submission is disabled')
   # Separate opener and request: never attach an API key to the source host.
   opener = opener or build_opener(HttpsRedirect())
   request = Request(row['download'], headers={'User-Agent': 'Scoop/1.0 (+https://scoop.sh/)',
@@ -192,6 +198,8 @@ def submit(session, row, path, size, before_post):
 
 
 def run(rows, session, output, *, fetch=download):
+  if session is not None and any(row.get('lookup_only') for row in rows):
+    raise ValueError('Custom payload is lookup-only; use vt-get')
   def save():
     temporary = output.with_suffix('.tmp')
     temporary.write_text(json.dumps({'results': rows}, indent=2) + '\n', encoding='utf-8')
@@ -254,6 +262,9 @@ def main():
     rows = select(ROOT, args.app, args.sha256, args.max_files)
     session = None
     if args.submit:
+      if any(row.get('lookup_only') for row in rows):
+        print('This custom payload is lookup-only; use vt-get. No submission attempted.', file=sys.stderr)
+        return 2
       key = os.environ.get('VIRUSTOTAL_API_KEY', '').strip()
       if not key:
         raise ValueError('Missing VIRUSTOTAL_API_KEY')

@@ -245,6 +245,31 @@ class CacheTests(unittest.TestCase):
     self.assertEqual(groups[B], ['Foo@1/b.zip'])
     self.assertEqual(vt.current_hashes(sums, bucket, ['*'], tiers, 'eol'), ({}, {}))
 
+  def test_custom_payload_uses_real_hash_not_license(self):
+    bucket = self.path.parent / 'bucket'
+    bucket.mkdir()
+    manifest = {
+      'version': '1.0',
+      'url': 'https://raw.githubusercontent.com/ges4/bucket/' + 'a' * 40 + '/LICENSE',
+      'hash': A,
+      '##': 'gesu-download-v1|curl-impersonate|firefox160|https://example.com/driver.zip|' + B + '|lookup-only',
+    }
+    (bucket / 'Demo.json').write_text(json.dumps(manifest), encoding='utf-8')
+    sums = self.path.parent / 'SHA256SUMS'
+    tiers = {'demo': 'frequent'}
+    sums.write_text(f'{B}  Demo@1.0/driver.zip\n', encoding='utf-8')
+    self.assertEqual(vt.current_hashes(sums, bucket, ['*'], tiers, 'frequent'),
+                     ({B: ['Demo@1.0/driver.zip']}, {}))
+    sums.write_text(f'{A}  Demo@1.0/LICENSE\n', encoding='utf-8')
+    groups, issues = vt.current_hashes(sums, bucket, ['*'], tiers, 'frequent')
+    self.assertFalse(groups)
+    self.assertIn('demo', issues)
+    manifest['##'] = 'gesu-download-v2|unknown'
+    (bucket / 'Demo.json').write_text(json.dumps(manifest), encoding='utf-8')
+    groups, issues = vt.current_hashes(sums, bucket, ['*'], tiers, 'frequent')
+    self.assertFalse(groups)
+    self.assertIn('demo', issues)
+
   def test_exit_codes(self):
     for status in ('NO_DETECTIONS', 'NO_REPORT', 'DETECTED', 'ERROR', 'INCOMPLETE', 'NOT_CHECKED'):
       with self.subTest(status=status):

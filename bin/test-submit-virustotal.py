@@ -38,6 +38,28 @@ class Tests(unittest.TestCase):
     self.assertEqual(row['sha256'], A)
     self.assertEqual(row['filename'], 'a.zip')
 
+  def test_custom_payload_preview_and_submission_block(self):
+    self.manifest = {
+      'version': '1.0',
+      'url': 'https://raw.githubusercontent.com/ges4/bucket/' + 'a' * 40 + '/LICENSE',
+      'hash': A,
+      '##': 'gesu-download-v1|curl-impersonate|firefox160|https://example.com/driver.zip|' + B + '|lookup-only',
+    }
+    self.write(f'{B}  Demo@1.0/driver.zip\n')
+    row, = add.select(self.root, 'Demo')
+    self.assertEqual(row['sha256'], B)
+    self.assertTrue(row['lookup_only'])
+    output = self.root / 'preview.json'
+    result, = add.run([row], None, output)
+    self.assertEqual(result['status'], 'PREVIEW')
+    with self.assertRaises(ValueError):
+      add.run([row], Mock(), output)
+    with self.assertRaises(ValueError):
+      add.download(row, self.root / 'payload.zip')
+    self.write(f'{A}  Demo@1.0/LICENSE\n')
+    with self.assertRaises(ValueError):
+      add.select(self.root, 'Demo')
+
   def test_stale_index_and_no_wildcards(self):
     self.write(f'{B}  Demo@1.0/64bit/a.zip\n')
     for app in ('Demo', '*', '../Demo'):

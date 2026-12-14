@@ -19,6 +19,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+from custom_downloads import download_nodes
 
 ROOT = Path(__file__).resolve().parents[1]
 API = 'https://www.virustotal.com/api/v3/files/'
@@ -124,7 +125,7 @@ def current_hashes(path, bucket, patterns, tiers, tier):
       version = str(manifest['version'])
       counts = Counter()
       expected = Counter()
-      nodes = [('', manifest), *manifest.get('architecture', {}).items()]
+      nodes = download_nodes(manifest)
       for arch, node in nodes:
         if 'url' not in node or 'hash' not in node:
           continue
