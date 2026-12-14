@@ -20,4 +20,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`heltec-v3-stability.md`](heltec-v3-stability.md): historical Meshtastic and MeshCore lockups, evidence of heap fixes, unresolved cases and a long-duration verification plan.
 
+- [`heltec-usb-drivers.md`](heltec-usb-drivers.md): Heltec and other ESP32 board compatibility, native JTAG versus UART bridge, USB IDs, driver aliases and bundle selection diagrams.
+
 [Back to the main README](../../README.md)

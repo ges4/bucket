@@ -19,4 +19,6 @@ Version checking matches the ESP32 USB JTAG release family, not unrelated Espres
 
 **Security check:** [VirusTotal report](https://www.virustotal.com/gui/file/92fe5974e521a94c0ebe4f402aef6866dcef0b69770c93bef90fcee8bcdcee50); The bucket's [vt-get run 49273111162](https://github.com/ges4/bucket/actions/runs/49273111162) returned NO_DETECTIONS on 14 December 2026; no new scan was submitted. No detections does not prove safety. Windows driver installation and removal have not yet been tested.
 
+See [USB driver compatibility research](../research/heltec-usb-drivers.md) for supported board examples, aliases and the Heltec driver bundle.
+
 [All packages](../../README.md#packages)
