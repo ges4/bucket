@@ -293,6 +293,25 @@ For ESP32, Arduino and similar boards (for example ESP32-S3 boards with a touch 
 - [ ] **mpremote**: MicroPython's command-line tool for boards ([micropython/micropython](https://github.com/micropython/micropython/tree/master/tools/mpremote), MIT), from PyPI. To check: a package on `uv tool`/`pipx` like other Python CLIs, or skip in favour of Thonny.
 - [ ] **mBlock**: Makeblock's Scratch 3-based block editor for Arduino, ESP32 and its own robots, with Python mode ([mblock.cc](https://mblock.cc/), proprietary freeware on open-source parts). To check: the Windows installer type (unpack?), whether it needs a sign-in, its device drivers, telemetry, and which boards (ESP32) it really supports.
 
+IAR and ST-LINK ecosystem (14 Dec 2026): see [catalog and packaging research](docs/research/iar-st-link-tools.md). Names below are proposals, not published manifests.
+
+- [ ] **IAR Embedded Workbench editions**: official 14-day non-commercial trials via vendor registration. Separate architecture packages: `IAR-EWARM`, `IAR-EWRISCV`, `IAR-EWAVR`, `IAR-EWAVR32`, `IAR-EW430`, `IAR-EW8051`, `IAR-EWRX`, `IAR-EWRL78`, `IAR-EWRH850`, `IAR-EWV850`, `IAR-EWM16C`, `IAR-EW78K`; STM8 is tracked below. Verify licensed official Windows installers, versions, signatures, side-by-side installation, shared components and conflicting CLI shims.
+- [ ] **IAR legacy Workbench editions**: ColdFire, CR16C, H8, HCS12, M32C, MAXQ, R32C, S08, SAM8 and SH; vendor lists by-request availability. Conditional on legal installer and Windows compatibility.
+- [ ] **IAR Build Tools**: separate Arm, RISC-V, RL78, RH850, RX and AVR packages if official Windows distributions exist; licensed headless builds, no automatic changes to certified toolchains.
+- [ ] **IAR Visual State** and **IAR License Server Tools (LMS2)**: separate official distributions; inspect installer, license, network service and upgrade compatibility. Check License Manager, Light License Manager and dongle driver only if separately distributed.
+- [ ] **IAR integrations**: `iar-vsc-build`, `iar-vsc-debug`, Eclipse plugins, `cspy-mcp`, C-SPY Target Access SDK/demo; document extensions and bundled tools rather than duplicating them. Verify cspy-py and documentation MCP distribution before considering separate packages.
+- [ ] **ST-LINK-Firmware-Upgrade**: STSW-LINK007 3.18.12; inspect official Windows archive/runtime; never flash hardware during installation or update.
+- [ ] **ST-LINK-Server**: 2.1.1; inspect standalone installer, network binding and service behavior. Distinct from **ST-LINK-GDB-Server**, which should be exposed through CubeCLT/IDE unless standalone distribution is permitted.
+- [ ] **STM32CubeCLT**: Windows 1.23.0; inspect bundled programmer, GDB server, GCC/GDB and licensing, overlap with CubeIDE and CubeProgrammer; follow official bundle-manager transition.
+- [ ] **STM32CubeMX**: official configurator; verify installer, Java/runtime, settings and updates.
+- [ ] **STM32CubeMonitor**, **STM32CubeMonPwr**, **STM32CubeMonRF**, **STM32CubeMonUCPD**: separate monitoring tools; catalog evidence and versions in research; check exact Windows assets and runtimes.
+- [ ] **STVD-STM8**, **STVP-STM8**, **STVP-STM32**: ST MCU Toolset may share one distribution; inspect contents before choosing independent manifests or aliases. STM32 STVP superseded by CubeProgrammer.
+- [ ] **STVP-LIB-STM8**, **STVP-LIB-STM32**, **STM-STUDIO-STM32**, **STSW-STM32103**: legacy SDKs/monitor/trace tools; confirm license, release, actual payload and Windows compatibility.
+- [ ] **ST-MCU-FINDER-PC**: supplied 6.1.0 reported; old product page redirects to MCU portfolio. Verify archive hash, support status and lawful local-installer route; archive-only candidate.
+- [ ] **stlink**, **OpenOCD**, **probe-rs**: official Main has 1.9.0, 0.12.0 and 0.32.0 respectively at review time. Research upstream Windows releases, licenses, shims and driver interaction; one stlink package for shipped tools.
+- [ ] **stm8flash**, **pystlink**, **pyOCD**: verify upstream Windows build or isolated Python route, dependencies, licenses and USB backend; no exact-name Main/Extras manifests found.
+- [ ] **Cortex-Debug**: VS Code extension; document extension-manager installation and debugger dependencies, not an independent IDE package.
+
 ### Game development
 
 Native libraries from the [BRUTAL](https://github.com/ahwootech/BRUTAL) framework's bindings (asked for on 8 Dec 2026; BRUTAL itself is in [NOT-PLANNED.md](NOT-PLANNED.md)). Libraries are not programs, so for each: what a package would give (prebuilt DLLs and headers for C/C++ developers, tools or sample executables in `bin`), whether the release has Windows binaries at all, and which buckets already have it.
@@ -361,7 +380,7 @@ Candidates from [meshtastic.ru/cliens/](https://meshtastic.ru/cliens/), checked 
 
 - [ ] **IAR Embedded Workbench STM8 (official only)**: Research licensed vendor installer/trial. Supplied torrent references crack files and is rejected; no peer download. See [ST tools research](docs/research/st-development-tools.md).
 
-- [ ] **STLINK-V3-BRIDGE**: Supplied API SDK 1.2.0, C++ source, CHM and x64 DLL; verify licence/current release and DLL signature; data/SDK package, not driver. See [ST tools research](docs/research/st-development-tools.md).
+- [ ] **STLINK-V3-BRIDGE**: Supplied API SDK 1.2.0, C++ source, CHM and x64 DLL; vendor now lists 1.3.0. Obtain current archive and verify licence and DLL signature; data/SDK package, not driver. See [ST tools research](docs/research/st-development-tools.md).
 
 - [ ] **STM32-ST-LINK-Utility**: STSW-LINK004 4.6.0 supplied; unsigned outer setup; review legacy installer, bundled drivers and conflicts. See [ST tools research](docs/research/st-development-tools.md).
 
