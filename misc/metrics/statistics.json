@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "9082131e170ea333bb3ce23ffc05b065f797e071e921dca651b18017b24a801c",
-  "manifests": 468,
-  "applications": 392,
+  "snapshot_sha256": "cf1fb964bd3e5948a8248f8d67e22292b829739d9245e854dd01fcf03a197b04",
+  "manifests": 470,
+  "applications": 394,
   "aliases": 76,
   "deprecated": 2,
-  "eligible": 392,
+  "eligible": 394,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 443,
-      "applications": 367,
+      "manifests": 444,
+      "applications": 368,
       "aliases": 76,
       "application_names": [
         "3X-UI",
@@ -176,6 +176,8 @@
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
         "Meshtastic-CLI",
+        "Meshtastic-Network-Management-Client",
+        "Meshtastic-Network-Management-Client-Pre",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
         "Mi-Unlock-6.6.510.37-CN",
@@ -360,7 +362,6 @@
         "gsudo",
         "iloader",
         "innoextract-crazy-max",
-        "jEveAssets",
         "lessmsi",
         "libusb",
         "mpv",
@@ -462,11 +463,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.6
+      "application_percent": 93.4
     },
     "daily": {
-      "manifests": 17,
-      "applications": 17,
+      "manifests": 18,
+      "applications": 18,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
@@ -485,10 +486,11 @@
         "Radmin-VPN",
         "UltraDefrag",
         "WinMX",
+        "jEveAssets",
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.3
+      "application_percent": 4.6
     },
     "eol": {
       "manifests": 8,
@@ -512,7 +514,7 @@
     "x86": {
       "declared": 118,
       "unknown": 141,
-      "not_declared": 133,
+      "not_declared": 135,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -842,6 +844,8 @@
         "MTKClient",
         "MTKClient-Git",
         "MaterialCraft",
+        "Meshtastic-Network-Management-Client",
+        "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
         "NodeJS",
         "NodeJS-LTS",
@@ -913,7 +917,7 @@
       ]
     },
     "x64": {
-      "declared": 253,
+      "declared": 255,
       "unknown": 139,
       "not_declared": 0,
       "declared_names": [
@@ -1022,6 +1026,8 @@
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
+        "Meshtastic-Network-Management-Client",
+        "Meshtastic-Network-Management-Client-Pre",
         "Microsoft-Teams",
         "Microsoft-Teams-Provisioned",
         "NBT-Studio",
@@ -1317,7 +1323,7 @@
     "arm64": {
       "declared": 143,
       "unknown": 149,
-      "not_declared": 100,
+      "not_declared": 102,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1651,6 +1657,8 @@
         "Lua",
         "M5Stack-Drivers-All",
         "MediaTek-VCOM-Driver",
+        "Meshtastic-Network-Management-Client",
+        "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
         "Netinstall",
         "Notepad3",
@@ -1721,7 +1729,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 250,
+    "floss": 252,
     "proprietary": 101,
     "source_available": 0,
     "mixed": 0,
@@ -1838,6 +1846,8 @@
       "MTKClient-Git",
       "MaterialCraft",
       "Meshtastic-CLI",
+      "Meshtastic-Network-Management-Client",
+      "Meshtastic-Network-Management-Client-Pre",
       "MiCommunityTool",
       "MiTool",
       "MiUnlockTool",
@@ -2126,7 +2136,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 63.8,
+    "floss_percent": 64.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2298,6 +2308,8 @@
       "MaterialCraft": "MIT OR Apache-2.0",
       "MediaTek-VCOM-Driver": "Proprietary",
       "Meshtastic-CLI": "GPL-3.0-only",
+      "Meshtastic-Network-Management-Client": "GPL-3.0-only",
+      "Meshtastic-Network-Management-Client-Pre": "GPL-3.0-only",
       "Mi-Unlock-5.5.224.55-EN": "Freeware",
       "Mi-Unlock-6.5.406.31-EN": "Freeware",
       "Mi-Unlock-6.6.510.37-CN": "Freeware",
@@ -2522,10 +2534,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 308,
-  "autoupdate": 304,
-  "checkver_percent": 78.6,
-  "autoupdate_percent": 77.6,
+  "checkver": 310,
+  "autoupdate": 306,
+  "checkver_percent": 78.7,
+  "autoupdate_percent": 77.7,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
