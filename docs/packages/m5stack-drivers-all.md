@@ -17,6 +17,6 @@
 
 **Architecture:** Windows x86 and x64 only, limited by native ESP32 JTAG. Install globally from an elevated shell. Windows chooses matching drivers; do not force a binding. Native CDC/UF2, FTDI VCP, ST-LINK and J-Link are outside this bundle. No generic FT2232 WinUSB dependency.
 
-Uninstalling this metapackage leaves its dependencies installed. No independent settings, data, shortcuts or associations. This new bundle itself has not been installed on Windows yet; see [x64 test evidence for the earlier bundles and expanded board research](../research/embedded-board-coverage.md).
+Uninstalling this metapackage leaves its dependencies installed. No independent settings, data, shortcuts or associations. Maintainer Windows x64 installation confirmed on 14 December 2026: LICENSE hash and Scoop install succeeded after aria2 fallback. Device binding, upgrade, removal and other architectures remain untested; see [test evidence](../research/embedded-board-coverage.md).
 
 [All packages](../../README.md#packages)

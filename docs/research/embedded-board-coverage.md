@@ -18,6 +18,10 @@ Six aria2 downloads returned error 1: the five pinned LICENSE files from raw.git
 
 The WCH current vendor URL, archive hash, manifest Authenticode gate and x64 driver-store installation are now confirmed by the maintainer's log. This is not a separate full catalog membership audit or proof of hardware operation. ARM64/x86 and removal remain untested.
 
+## Second Windows x64 test
+
+The second maintainer log confirms successful installation of Espressif-Drivers-All, NodeMCU-Drivers-All, WEMOS-Drivers-All and M5Stack-Drivers-All (all 1.0). Each pinned LICENSE download failed under aria2 with error 1, succeeded via Scoop's default downloader, and passed the hash check. No new dependency installation is shown. Combined with the first run, nine bundles are confirmed installed and ten aria2 attempts failed and recovered (nine LICENSE files and one ESP32-S2 ZIP). No physical device binding, update or uninstall was tested. The raw console log is not published because it contains local user paths.
+
 ## Manufacturer matrix and decisions
 
 | Proposed bundle | Documented devices and paths | Decision |
@@ -35,18 +39,25 @@ The WCH current vendor URL, archive hash, manifest Authenticode gate and x64 dri
 | USB-Debug-Drivers-All | Native Espressif JTAG/S2 DFU, future ST-LINK and J-Link | Defer until ST and SEGGER verified; never include generic FT2232 WinUSB by default |
 | Embedded-Drivers-All | Serial and debug umbrella | Defer until both sub-bundles complete; explicitly document architecture intersection |
 
-The four ready bundles above are now implemented: [Espressif](../packages/espressif-drivers-all.md), [NodeMCU](../packages/nodemcu-drivers-all.md), [WEMOS](../packages/wemos-drivers-all.md) and [M5Stack](../packages/m5stack-drivers-all.md). Their manifests and direct dependency names were statically checked; these four new bundles have not yet been installed. See the [updated bundle matrix](board-driver-bundles.md).
+The four ready bundles above are now implemented: [Espressif](../packages/espressif-drivers-all.md), [NodeMCU](../packages/nodemcu-drivers-all.md), [WEMOS](../packages/wemos-drivers-all.md) and [M5Stack](../packages/m5stack-drivers-all.md). Their manifests and direct dependency names were statically checked, and a second maintainer x64 Windows run on 14 December confirmed successful installation of all four at version 1.0. See the [updated bundle matrix](board-driver-bundles.md).
 
 ## Remaining upstream driver research
 
 | Candidate | Official source / findings | Next action |
 |---|---|---|
-| FTDI-CDM-Driver | [VCP downloads](https://ftdichip.com/drivers/vcp-drivers/) list 2.12.36.4 desktop, ARM64 variant and Universal 2.12.36.4U; D2XX/VCP use bus and port drivers | Obtain official x86/x64 and ARM64 archives, compare newer Microsoft Catalog variants by exact IDs, not just version. Check both INFs/CATs and license. Never force a switch of FT2232 JTAG interfaces |
+| FTDI-CDM-Driver | [VCP downloads](https://ftdichip.com/drivers/vcp-drivers/) have inconsistent indexed snapshots; newer listing gives 2.12.36.20 Desktop and Universal (2025-03-04), including ARM64; D2XX/VCP use bus and port drivers | Obtain official x86/x64 and ARM64 archives, compare newer Microsoft Catalog variants by exact IDs, not just version. Check both INFs/CATs and license. Never force a switch of FT2232 JTAG interfaces |
 | ST-LINK-USB-Driver | [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) currently lists 2.0.2 | Obtain vendor archive under its download terms; inspect driver files, architecture and signed catalogs before packaging |
 | SEGGER-J-Link | [Downloads](https://www.segger.com/downloads/jlink), [installer](https://kb.segger.com/J-Link_Installer), [Windows ARM](https://kb.segger.com/J-Link_on_Windows_ARM) | NSIS installer with optional driver installation; ARM64 requires WinUSB mode. Confirm license, current installer hashes and separate legacy driver vs full tooling before declaring dependencies |
 | WCH-CH347-Driver | [CH347](https://www.wch-ic.com/products/CH347.html) | UART is already covered by CH343SER matching IDs; verify separate SPI/I2C/JTAG interfaces and signed downloads |
 
-A candidate FTDI desktop archive URL is https://ftdichip.com/wp-content/uploads/2023/09/CDM-v2.12.36.4-WHQL-Certified.zip (reported by a third-party link; host is official, live download not verified). Local DNS resolution for ftdichip.com failed. No new binary hash, VirusTotal result, signature, version-specific INF or supported architecture is asserted beyond the cited listings. Do not publish an unverified binary manifest.
+A candidate FTDI desktop archive URL is https://ftdichip.com/wp-content/uploads/2023/09/CDM-v2.12.36.4-WHQL-Certified.zip (reported by a third-party link; host is official, live download not verified). Local DNS resolution for ftdichip.com failed. The maintainer's direct request for that older ZIP returned HTTP 403. Newer indexed [FTDI listing](https://ftdichip.com/drivers/vcp-drivers/?x=6805) gives 2.12.36.20 dated 2025-03-04; direct access could not be verified and older indexed snapshots remain inconsistent. [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=usb+serial+converter+ftdi+10) independently lists USB driver 2.12.36.20 (2024-10-27). [ATAC's FTDI download page](https://atac.com.tw/de/5203/ftdi-vcp-driver/) lists these alternative desktop archive candidates:
+
+| Architecture | Unverified third-party copy |
+|---|---|
+| x86/x64 | [CDM-v2.12.36.20-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-WHQL-Certified.zip) |
+| ARM64 | [CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip) |
+
+These are linked by an adapter vendor, not established byte-identical FTDI mirrors. Prefer FTDI's official source or appropriately matched Microsoft Catalog packages for the final manifest. Download for inspection only; verify both bus and port INFs/CATs, trust, architecture, licence, hardware IDs and hashes before installation. No new binary hash, VirusTotal result or signature is asserted. Do not publish an unverified binary manifest.
 
 ```mermaid
 flowchart TD
