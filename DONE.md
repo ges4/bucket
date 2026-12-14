@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **Arduino-Lab-for-MicroPython**: added as [Arduino-Lab-for-MicroPython](docs/packages/arduino-lab-for-micropython.md) 0.31.1; verified archive evidence, runtime validation remains in TODO.
+
 - [x] **Thonny**: added as [Thonny](docs/packages/thonny.md) 5.0.1; verified archive evidence, runtime validation remains in TODO.
 
 - [x] **CircuitPython-Community-Bundle**: added as [CircuitPython-Community-Bundle](docs/packages/circuitpython-community-bundle.md) 20261213; verified archive evidence, runtime validation remains in TODO.

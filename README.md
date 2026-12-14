@@ -837,6 +837,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
+| [`Arduino-Lab-for-MicroPython`](docs/packages/arduino-lab-for-micropython.md) | [arduino/lab-micropython-editor](https://github.com/arduino/lab-micropython-editor) | Experimental Arduino MicroPython editor; portable x64 ZIP |
 | [`Otto-Blockly`](docs/packages/otto-blockly.md) | [OttoDIY/blockly](https://github.com/OttoDIY/blockly) (GPL-2.0) | Block-based Arduino and MicroPython IDE for Otto DIY robots, with its own Arduino CLI; portable |
 | [`Enjoy-Block`](docs/packages/enjoy-block.md) | [enjoy-robotics.ru](https://enjoy-robotics.ru/download) (Enjoy Robotics, a rebrand of [OttoDIY/blockly](https://github.com/OttoDIY/blockly), GPL-2.0) | Block-based Arduino and MicroPython IDE for Enjoy Robotics kits, with its own Arduino CLI; from Yandex Disk |
 | [`libusb`](docs/packages/libusb.md) | [libusb.info](https://libusb.info) ([libusb/libusb](https://github.com/libusb/libusb), LGPL-2.1-or-later) | USB access library (header, DLL, libraries for Visual Studio and MinGW) with its tools listdevs, testlibusb, xusb, hotplugtest and fxload |
@@ -893,6 +894,7 @@ scoop install gesu/arduino-cli
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
+scoop install gesu/Arduino-Lab-for-MicroPython
 scoop install gesu/Otto-Blockly   # not with -g
 scoop install gesu/Enjoy-Block    # about 700 MB from Yandex Disk; not with -g
 scoop install gesu/libusb
