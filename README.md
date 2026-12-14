@@ -826,6 +826,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 
 | Package | Upstream | About |
 |---|---|---|
+| [`SEGGER-J-Link`](docs/packages/segger-j-link.md) | [SEGGER](https://www.segger.com/downloads/jlink/) | J-Link Software and Documentation Pack, portable extraction from your own licensed installer |
 | [`STM32CubeIDE`](docs/packages/stm32cubeide.md) | [st.com](https://www.st.com/en/development-tools/stm32cubeide.html) (STMicroelectronics, free, myST login to download) | Eclipse-based IDE for STM32 microcontrollers; installs from the zip you download yourself |
 | [`Scratch`](docs/packages/scratch.md) | [scratch.mit.edu](https://scratch.mit.edu/download) (Scratch Foundation, AGPL-3.0) | Scratch 3 offline editor, the official desktop app; portable |
 | [`TurboWarp`](docs/packages/turbowarp.md) | [TurboWarp/desktop](https://github.com/TurboWarp/desktop) (GPL-3.0) | Faster Scratch 3 editor with dark theme, addons and custom extensions; portable |
@@ -878,6 +879,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 
 ```powershell
 scoop install gesu/STM32CubeIDE   # download STM32CubeIDE-Win from st.com into Downloads first
+# scoop install gesu/SEGGER-J-Link  # download the official installer first
 scoop install gesu/Scratch       # conflicts with extras/scratch
 scoop install gesu/TurboWarp
 scoop install gesu/Codecraft-Lite   # not with -g

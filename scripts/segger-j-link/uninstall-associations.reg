@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\.jflash\OpenWithProgIDs]
+"SEGGER-J-Link.Scoop.jflash"=-
+
+[-HKEY_CURRENT_USER\Software\Classes\SEGGER-J-Link.Scoop.jflash]

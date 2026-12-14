@@ -230,6 +230,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Steam-Link`](steam-link.md)
 - [`Steamworks-Common-Redistributables`](steamworks-common-redistributables.md)
 - [`SteelMC`](steelmc.md)
+- [`SEGGER-J-Link`](segger-j-link.md)
 - [`ST-LINK-USB-Driver`](st-link-usb-driver.md)
 - [`STM32CubeIDE`](stm32cubeide.md)
 - [`SumatraPDF`](sumatrapdf.md)

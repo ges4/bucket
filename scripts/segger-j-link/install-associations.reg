@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+; Add an Open with option without modifying the current default program.
+
+[HKEY_CURRENT_USER\Software\Classes\.jflash\OpenWithProgIDs]
+"SEGGER-J-Link.Scoop.jflash"=hex(0):
+
+[HKEY_CURRENT_USER\Software\Classes\SEGGER-J-Link.Scoop.jflash]
+@="SEGGER J-Flash project (Scoop)"
+
+[HKEY_CURRENT_USER\Software\Classes\SEGGER-J-Link.Scoop.jflash\DefaultIcon]
+@="{{app_dir}}\\JFlash.exe,0"
+
+[HKEY_CURRENT_USER\Software\Classes\SEGGER-J-Link.Scoop.jflash\shell\open\command]
+@="\"{{app_dir}}\\JFlash.exe\" \"-openprj%1\""

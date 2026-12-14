@@ -20,6 +20,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **SEGGER-J-Link**: added as [`SEGGER-J-Link`](docs/packages/segger-j-link.md) 10.12; signed local x64/ARM64 installer extraction, CLI/GUI and optional association. ARM64 and Scoop lifecycle validation remain in TODO.
+
 - [x] **ST-LINK-USB-Driver**: added as [`ST-LINK-USB-Driver`](docs/packages/st-link-usb-driver.md) 2.0.2; pinned local archive, stage-only PnPUtil and hash-based ownership. Hardware and Scoop validation remain in TODO.
 
 - [x] **Embedded-Drivers-All**: added as [`Embedded-Drivers-All`](docs/packages/embedded-drivers-all.md) 1.0; initial coverage, remaining validation in TODO.
