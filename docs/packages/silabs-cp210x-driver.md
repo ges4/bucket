@@ -7,7 +7,7 @@
 | Install | `scoop install -g gesu/SiLabs-CP210x-Driver` (elevated shell) |
 | UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=SiLabs-CP210x-Driver) (`unigetui://package?manager=scoop&source=gesu&id=SiLabs-CP210x-Driver`) |
 
-Silicon Labs' **CP210x Universal Windows Driver** (package 11.6.0, INF 11.6.0.420 dated 14 August 2026; release notes dated 15 September 2026). It provides COM ports for CP2102/CP2102N/CP2104, CP2105 and CP2108 and compatible devices, including the Heltec WiFi LoRa 32 V3. Standard hardware IDs: `USB\VID_10C4&PID_EA60`, EA63, EA70, EA71, EA7A and EA7B. Windows 10 1803 or later; x86, x64, ARM and ARM64 driver files are in one ZIP. Custom USB IDs may require a different INF.
+Silicon Labs' **CP210x Universal Windows Driver**. The current INF version is in the manifest; the vendor package version has three parts and the INF version has four. It provides COM ports for CP2102/CP2102N/CP2104, CP2105 and CP2108 and compatible devices, including the Heltec WiFi LoRa 32 V3. Standard hardware IDs: `USB\VID_10C4&PID_EA60`, EA63, EA70, EA71, EA7A and EA7B. Windows 10 1803 or later; x86, x64, ARM and ARM64 driver files are in one ZIP. Custom USB IDs may require a different INF.
 
 ## Automatic download
 
@@ -22,27 +22,27 @@ scoop install -g gesu/SiLabs-CP210x-Driver
 
 The helper disables curl's configuration file, preserves TLS certificate verification, restricts requests and redirects to HTTPS, and aborts unless the real ZIP matches the pinned SHA-256, full INF version and Microsoft Hardware Compatibility Publisher catalogue signature. The ZIP is extracted only after those checks. PnPUtil performs Windows driver-package validation. No optional registry-update batch files are run. Neither the ZIP nor the driver binaries are hosted by this bucket.
 
-Actual ZIP SHA-256:
-
-```text
-6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98
-```
-
-The normal `SHA256SUMS` entry covers the placeholder only, not the actual driver ZIP. Do not interpret that entry's VirusTotal result as a driver verdict. Check [the actual ZIP hash on VirusTotal](https://www.virustotal.com/gui/file/6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98) separately; the result has not been verified here.
+The manifest's schema-compatible `##` record pins the real ZIP's URL, browser profile and SHA-256. [Test-Hashes.ps1](../../bin/Test-Hashes.ps1) downloads and checks that actual archive, and `SHA256SUMS` indexes it instead of the technical LICENSE placeholder. Existing vt-get reports are selected by that real hash. The archive is marked lookup-only: vt-add can preview the hash, but refuses submission. Do not interpret the placeholder or a report with no detections as proof of driver safety.
 
 ## Installing and removing
 
 Global install only: the package adds the INF with `pnputil /add-driver ... /install`. A pre-existing driver is not claimed. New ownership entries in `persist\published-inf.txt` record the published OEM INF name and its content SHA-256 when it matches the supplied INF byte-for-byte. Uninstall checks that identity before removal; old catalogue-only records from the previous CAB-based manifest and mismatches are retained for manual review in [DriverStore-Explorer](driverstore-explorer.md). Updating does not remove older driver packages from the Windows driver store. No file associations.
 
-## Version checks
+## Version checks and reviewed updates
 
-The [vendor JSON API](https://www.silabs.com/sl/search/softwaredocumentsearchquery.json/ct-software/ct-software_cmsis-packs/soft-drivers_vcp-drivers.json) reports the three-part package version. The native downloader can retrieve the ZIP and its INF supplies the actual four-part version. From the repository root, run the read-only candidate check (no driver installation):
+The vendor JSON API reports a three-part version. The native downloader retrieves the ZIP and its INF supplies the four-part version. The existing Excavator runs the manifest's read-only checkver script. A changed candidate is reported with its SHA-256; it is not automatically trusted. From the repository root:
 
 ```powershell
-.\scripts\silabs-cp210x-driver\Get-CP210x.ps1 -CurlPath (Join-Path (scoop prefix curl-impersonate) 'curl-impersonate.exe')
+.\bin\Get-CustomDownloadCandidate.ps1 -App SiLabs-CP210x-Driver
 ```
 
-The script reports the vendor version, INF version, SHA-256, archive size and catalogue signature status. A new hash requires review before it is pinned. Standard Excavator autoupdate and the actual-ZIP hash-index integration are not enabled yet; the URL is unversioned and normal hash downloads fail. The custom script, Scoop install/update/uninstall and all architecture dependency builds still need Windows validation.
+Review the actual archive, complete driver package signature/catalogue membership and upstream release before approving a new hash. The catalogue signature check alone is not a full package membership check. Apply only the reviewed SHA-256 with the custom update command, then review the manifest and checksum diff:
+
+```powershell
+.\bin\Update-CustomDownload.ps1 -App SiLabs-CP210x-Driver -ApproveSha256 '<reviewed SHA-256>'
+```
+
+A same-version replacement additionally needs `-AllowSameVersion`. The updater does not commit, push or install a driver. Scoop's built-in autoupdate schema cannot update the custom metadata and does not provide a trusted upstream checksum for this mutable ZIP. Do not force standard autoupdate. See the [automation documentation](../automation.md#custom-downloads).
 
 ## Checking COM ports
 

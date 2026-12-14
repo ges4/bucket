@@ -16,7 +16,11 @@ param(
   [string] $Destination,
   [string] $Version,
   [ValidatePattern('^[0-9a-fA-F]{64}$')]
-  [string] $Sha256
+  [string] $Sha256,
+  [ValidatePattern('^firefox[0-9]+$')]
+  [string] $Profile = 'firefox160',
+  [ValidateSet('https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip')]
+  [string] $PayloadUrl = 'https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -28,15 +32,12 @@ if ($Action -eq 'Install' -and (-not $Destination -or -not $Version -or -not $Sh
   throw 'Install requires a destination, an exact INF version and a pinned SHA-256.'
 }
 $vendorPath = '/documents/public/software/CP210x_Universal_Windows_Driver.zip'
-$vendorUrl = 'https://www.silabs.com' + $vendorPath
+$vendorUrl = $PayloadUrl
+. (Join-Path $PSScriptRoot '..\common\Custom-Download.ps1')
 $apiUrl = 'https://www.silabs.com/sl/search/softwaredocumentsearchquery.json/ct-software/ct-software_cmsis-packs/soft-drivers_vcp-drivers.json'
 
 function Save-VendorFile([string] $Url, [string] $File) {
-  # -q must be first: never load a user curl config during a driver install.
-  # Keep TLS verification enabled; allow only HTTPS, including redirects.
-  & $CurlPath -q --compressed --impersonate firefox160 --fail --location --silent --show-error --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --max-filesize 10485760 --output $File -- $Url
-  if ($LASTEXITCODE -ne 0) { throw "Silicon Labs download failed (curl exit code $LASTEXITCODE)." }
-  if (-not (Test-Path -LiteralPath $File -PathType Leaf)) { throw 'The downloaded file is missing.' }
+  Save-CustomUrl -CurlPath $CurlPath -Profile $Profile -Url $Url -File $File
 }
 
 $base = if ($Action -eq 'Install') { (Get-Item -LiteralPath $Destination).FullName } else { [IO.Path]::GetTempPath() }

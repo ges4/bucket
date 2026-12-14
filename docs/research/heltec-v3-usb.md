@@ -87,4 +87,10 @@ The result matched the independently inspected 292,464-byte ZIP SHA-256 `6d92594
 
 The Scoop integration uses a global native downloader, a pinned real ZIP hash checked before extraction, the exact four-part INF version, a valid Microsoft catalogue signature and PnPUtil. The native ZIP download is proven; the new Scoop hooks, native API call, automatic publishing, real-ZIP index integration and end-to-end Windows driver install/update/uninstall still require validation. The older CAB version and its restrictions above describe the initial state of this investigation.
 
+### Follow-up: Windows Scoop update and active driver (14 December 2026)
+
+The maintainer's Windows x64 console confirmed that the native curl-impersonate 2.4.2 package installed globally and the Scoop upgrade from CP210x 11.5.0.417 to 11.6.0.420 fetched the 292,464-byte official ZIP, matched the pinned SHA-256 and exact INF version, and reported a Valid Microsoft catalogue signature. PnPUtil added oem63.inf, requested a reboot and completed the Scoop update. COM11 remained present. The old oem61.inf (11.5.0.417) was manually deleted without force, and Win32_PnPSignedDriver then reported the active CP210x device using 11.6.0.420 and oem63.inf. A reboot, serial data transfer and Scoop uninstall were not verified in the supplied output. Aria2 returned error 1 for both ordinary GitHub downloads; Scoop's built-in fallback succeeded, so this is not evidence that the Silicon Labs custom downloader failed.
+
+The shared custom payload record now indexes the actual ZIP rather than LICENSE. Version discovery and candidate approval remain separate; no automatic acceptance of a changed unversioned driver ZIP is enabled.
+
 [Back to research](README.md)

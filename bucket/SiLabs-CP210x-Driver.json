@@ -1,6 +1,7 @@
 {
+    "##": "gesu-download-v1|curl-impersonate|firefox160|https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip|6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98|lookup-only",
     "version": "11.6.0.420",
-    "description": "Silicon Labs CP210x USB-serial VCP driver (Universal Windows Driver 11.6.0, INF 11.6.0.420); official ZIP downloaded with curl-impersonate.",
+    "description": "Silicon Labs CP210x USB-serial VCP driver; official Universal Windows Driver ZIP downloaded with curl-impersonate.",
     "homepage": "https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers",
     "license": {
         "identifier": "Proprietary",
@@ -10,7 +11,8 @@
         "Global install only, from an elevated shell: scoop install -g gesu/SiLabs-CP210x-Driver",
         "The official ZIP is downloaded automatically with the global curl-impersonate dependency.",
         "The standard Scoop download is the bucket's LICENSE placeholder; the real ZIP is independently hash-pinned.",
-        "Driver ZIP SHA-256: 6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98",
+        "The bucket's Hashes and vt-get workflows check the real ZIP, not the placeholder.",
+        "The actual driver ZIP URL, browser profile and pinned SHA-256 are in the manifest's ## record.",
         "The installer verifies the INF version and Microsoft catalogue signature before invoking pnputil.",
         "Windows 10 1803 or later; x86, x64, ARM and ARM64. Supports standard CP210x hardware IDs including EA60.",
         "",
@@ -32,8 +34,14 @@
         "# A global driver must not execute a downloader from a per-user Scoop folder or the PATH.",
         "$client = Join-Path (currentdir 'curl-impersonate' $true) 'curl-impersonate.exe'",
         "if (!(Test-Path -LiteralPath $client -PathType Leaf)) { abort 'Install the global dependency first: scoop install -g gesu/curl-impersonate' }",
-        "$helper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\silabs-cp210x-driver\\Get-CP210x.ps1'",
-        "try { & $helper -Action Install -CurlPath $client -Destination $dir -Version $version -Sha256 '6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98' | Out-Host } catch { abort ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%') }"
+        "$bucketRoot = Find-BucketDirectory -Name $bucket -Root",
+        "$helper = Join-Path $bucketRoot 'scripts\\silabs-cp210x-driver\\Get-CP210x.ps1'",
+        "try {",
+        "  . (Join-Path $bucketRoot 'scripts\\common\\Custom-Download.ps1')",
+        "  $payload = Get-CustomDownload $manifest",
+        "  if (!$payload) { throw 'The required custom driver payload record is missing.' }",
+        "  & $helper -Action Install -CurlPath $client -Destination $dir -Version $version -Sha256 $payload.Hash -Profile $payload.Profile -PayloadUrl $payload.Url | Out-Host",
+        "} catch { abort ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%') }"
     ],
     "installer": {
         "script": [
@@ -80,5 +88,29 @@
             "}",
             "if ($keep.Count) { Set-Content -LiteralPath $list -Value $keep } else { Remove-Item -LiteralPath $list -Force }"
         ]
+    },
+    "checkver": {
+        "url": "https://raw.githubusercontent.com/ges4/bucket/7459aa8a609a302bb7bfbade260a5a944af78d1f/LICENSE",
+        "script": [
+            "try {",
+            "  $bucketRoot = Split-Path (Split-Path $file -Parent) -Parent",
+            "  . (Join-Path $bucketRoot 'scripts\\common\\Custom-Download.ps1')",
+            "  $payload = Get-CustomDownload $json",
+            "  if (!$payload) { throw 'The custom driver payload record is missing.' }",
+            "  $candidate = & (Join-Path $bucketRoot 'bin\\Get-CustomDownloadCandidate.ps1') -App $app",
+            "  if ([version]$candidate.DriverVersion -lt [version]$json.version) { throw 'The upstream INF version is older than the pinned version.' }",
+            "  if ($candidate.SHA256 -ne $payload.Hash -or $candidate.DriverVersion -ne $json.version) {",
+            "    $message = \"$app candidate $($candidate.DriverVersion), SHA-256 $($candidate.SHA256): review before approval.\"",
+            "    Write-Warning $message",
+            "    if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value $message }",
+            "  }",
+            "  $candidate.DriverVersion",
+            "} catch {",
+            "  $message = \"$app custom version check failed: $($_.Exception.Message)\"",
+            "  Write-Warning $message",
+            "  if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value $message }",
+            "}"
+        ],
+        "regex": "(?m)^([0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+)$"
     }
 }
