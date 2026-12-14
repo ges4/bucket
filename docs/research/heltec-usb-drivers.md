@@ -42,18 +42,18 @@ Status describes the normal onboard USB path, not whether a separate external de
 
 | Board | MCU | Normal USB path / evidence | JTAG INF relevance |
 |---|---|---|---|
-| WiFi LoRa 32 V1 | ESP32 | Legacy UART bridge; check revision | No native Serial/JTAG |
+| [WiFi LoRa 32 V1](https://docs.heltec.org/en/node/esp32/hardware_update_log.html) | ESP32 | CP2102 on documented revision; [independent board description](https://www.espboards.dev/esp32/heltec-wifi-lora-32/) and [published board photos](https://pmc.ncbi.nlm.nih.gov/articles/PMC7730861/) corroborate; confirm clones | No native Serial/JTAG |
 | [WiFi LoRa 32 V2](https://heltec.org/project/wifi-lora-32v2) | ESP32 | CP2102 documented | No |
 | [WiFi LoRa 32 V3](https://heltec.org/project/wifi-lora-32-v3) | ESP32-S3 | CP2102 documented | No through the onboard bridge; use CP210x |
 | [WiFi LoRa 32 V4](https://docs.heltec.org/en/node/esp32/wifi_lora_32/index.html) | ESP32-S3 | CP2102 removed in the revision log | Expected on native MI_02; confirm ID on the actual device |
-| [Wireless Tracker V1.1](https://heltec.org/project/wireless-tracker) | ESP32-S3 | USB wiring/revision not established here | Conditional; inspect hardware ID |
+| [Wireless Tracker V1.1](https://heltec.org/project/wireless-tracker) | ESP32-S3 | [Vendor FAQ](https://docs.heltec.org/en/node/esp32/wireless_tracker/frequently_asked_questions.html) confirms internal USB rather than a UART bridge | Conditional; inspect hardware ID |
 | [Wireless Tracker V2](https://heltec.org/project/wireless-tracker-v2) | ESP32-S3FN8 | Vendor references ESP32 USB-Serial-JTAG driver | Expected if native MI_02 enumerates; not physically tested |
 | [WiFi Kit 32 V3](https://docs.heltec.org/en/node/esp32/wifi_kit_32/index.html) | ESP32-S3 | Manufacturer documents CP2102 | No through the onboard bridge |
 | [Mesh Node T1](https://heltec.org/project/mesh-node-t1) | nRF52840 | Nordic USB / UF2 | No |
 | [Mesh Node T114](https://docs.heltec.org/en/node/nrf/mesh_node_t114/index.html) | nRF52840 | Nordic USB / UF2 | No |
 | [Mesh Node T096](https://heltec.org/project/t096) | nRF52840 | Nordic USB / UF2 | No |
 
-Board photographs, pinouts and schematics are available at the linked manufacturer pages and the [Meshtastic Heltec LoRa 32 guide](https://meshtastic.org/docs/hardware/devices/heltec-automation/lora32/) and [Mesh Node guide](https://meshtastic.org/docs/hardware/devices/heltec-automation/mesh-node/). These links intentionally do not redistribute manufacturer's photographs. The V1.1 Tracker connector routing remains unresolved; its MCU capabilities alone are insufficient.
+Board photographs, pinouts and schematics are available at the linked manufacturer pages and the [Meshtastic Heltec LoRa 32 guide](https://meshtastic.org/docs/hardware/devices/heltec-automation/lora32/) and [Mesh Node guide](https://meshtastic.org/docs/hardware/devices/heltec-automation/mesh-node/). These links intentionally do not redistribute manufacturer's photographs. The vendor FAQ confirms the original Tracker uses native USB, but its exact JTAG interface ID must still be confirmed on the connected board. The V1 schematic was indexed but could not be opened directly in the research environment.
 
 ## Espressif and other manufacturers
 
@@ -102,6 +102,12 @@ flowchart TD
 | Scoop package | Dependencies |
 |---|---|
 | [ESP32-USB-JTAG-Driver](../packages/esp32-usb-jtag-driver.md) | Alias of Espressif-USB-JTAG-Driver |
+| [Heltec-V1-USB-Driver](../packages/heltec-v1-usb-driver.md) | Alias of SiLabs-CP210x-Driver |
+| [Heltec-V2-USB-Driver](../packages/heltec-v2-usb-driver.md) | Alias of SiLabs-CP210x-Driver |
+| [Heltec-WiFi-Kit-32-V3-USB-Driver](../packages/heltec-wifi-kit-32-v3-usb-driver.md) | Alias of SiLabs-CP210x-Driver |
+| [Heltec-V4-USB-Driver](../packages/heltec-v4-usb-driver.md) | Alias of Espressif-USB-JTAG-Driver |
+| [Heltec-Wireless-Tracker-V1.1-USB-Driver](../packages/heltec-wireless-tracker-v1.1-usb-driver.md) | Alias of Espressif-USB-JTAG-Driver |
+| [Heltec-Wireless-Tracker-V2-USB-Driver](../packages/heltec-wireless-tracker-v2-usb-driver.md) | Alias of Espressif-USB-JTAG-Driver |
 | [Heltec-V3-USB-Driver](../packages/heltec-v3-usb-driver.md) | Alias of SiLabs-CP210x-Driver |
 | [Heltec-V4-USB-JTAG-Driver](../packages/heltec-v4-usb-jtag-driver.md) | Alias of Espressif-USB-JTAG-Driver |
 | [Heltec-Drivers-All](../packages/heltec-drivers-all.md) | CP210x + Espressif JTAG |
@@ -123,10 +129,10 @@ Get-PnpDevice -PresentOnly |
 scoop install -g gesu/Heltec-Drivers-All
 ```
 
-Use the [V3 USB research](heltec-v3-usb.md) for missing serial ports and ROM download mode. For Nordic boards, follow the device-specific UF2 instructions rather than installing ESP32 drivers.
+Use the [V3 USB research](heltec-v3-usb.md) for missing serial ports and ROM download mode. For Nordic boards (Mesh Node T1, T114 and T096), follow device-specific UF2 instructions and use native Windows CDC/USB storage as appropriate. No third-party driver alias is made solely to install an inbox driver; optional Nordic debug or dongle drivers require separate hardware evidence. The new aliases were not runtime-tested.
 
 ## Verification limits
 
-The board descriptions above are based on vendor documentation and are not physical tests. Record actual board revision, hardware IDs, driver provider and version, and success of serial flashing or an OpenOCD session separately. The prior VirusTotal result applies to the Espressif archive only, not a fresh scan or the CP210x archive. The four metapackages reuse the bucket's existing pinned LICENSE hash and introduce no additional executable downloads. Scoop Main and Extras contained no matching names at the time of this review; wider bucket search was inconclusive. The two illustrations are GitHub-rendered Mermaid diagrams, not photographs or external image embeds.
+The board descriptions above are based on vendor documentation and are not physical tests. Record actual board revision, hardware IDs, driver provider and version, and success of serial flashing or an OpenOCD session separately. The prior VirusTotal result applies to the Espressif archive only, not a fresh scan or the CP210x archive. The metapackages and aliases reuse the bucket's existing pinned LICENSE hash and introduce no additional executable downloads. Scoop Main and Extras contained no matching names at the time of this review; wider bucket search was inconclusive. The two illustrations are GitHub-rendered Mermaid diagrams, not photographs or external image embeds.
 
 [Other board driver bundles and aliases](board-driver-bundles.md) · [Research index](README.md) · [All packages](../../README.md#packages)

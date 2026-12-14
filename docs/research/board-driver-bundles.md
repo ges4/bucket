@@ -20,6 +20,15 @@ See [embedded driver archives](embedded-usb-drivers.md) for the four Espressif r
 
 | Alias | Target | Scope |
 |---|---|---|
+| [CP210x-Driver](../packages/cp210x-driver.md) | SiLabs-CP210x-Driver | CP210x VCP |
+| [CH341SER-Driver](../packages/ch341ser-driver.md) | WCH-CH341SER-Driver | CH340/CH341 VCP |
+| [CH343SER-Driver](../packages/ch343ser-driver.md) | WCH-CH343SER-Driver | Enhanced WCH VCP |
+| [Heltec-V1-USB-Driver](../packages/heltec-v1-usb-driver.md) | SiLabs-CP210x-Driver | V1 documented CP2102 bridge |
+| [Heltec-V2-USB-Driver](../packages/heltec-v2-usb-driver.md) | SiLabs-CP210x-Driver | V2 CP2102 bridge |
+| [Heltec-WiFi-Kit-32-V3-USB-Driver](../packages/heltec-wifi-kit-32-v3-usb-driver.md) | SiLabs-CP210x-Driver | WiFi Kit 32 V3 CP2102 bridge |
+| [Heltec-V4-USB-Driver](../packages/heltec-v4-usb-driver.md) | Espressif-USB-JTAG-Driver | Native V4 JTAG only |
+| [Heltec-Wireless-Tracker-V1.1-USB-Driver](../packages/heltec-wireless-tracker-v1.1-usb-driver.md) | Espressif-USB-JTAG-Driver | Native Tracker JTAG only; verify ID |
+| [Heltec-Wireless-Tracker-V2-USB-Driver](../packages/heltec-wireless-tracker-v2-usb-driver.md) | Espressif-USB-JTAG-Driver | Native Tracker V2 JTAG only; verify ID |
 | [FTDI-VCP-Driver](../packages/ftdi-vcp-driver.md) | FTDI-CDM-Driver | Both CDM components |
 | [FTDI-D2XX-Driver](../packages/ftdi-d2xx-driver.md) | FTDI-CDM-Driver | Both CDM components |
 | [CH343-Driver](../packages/ch343-driver.md) | WCH-CH343SER-Driver | CH343 VCP |
@@ -50,8 +59,11 @@ The architectures below describe the common supported subset of all dependencies
 | [Arduino-Drivers-All](../packages/arduino-drivers-all.md) | Yes | Yes | Yes | Yes* | Optional | Optional | x86/x64/ARM64 |
 | [DFRobot-Drivers-All](../packages/dfrobot-drivers-all.md) | Yes | Yes | Yes | Yes* | Optional | Optional | x86/x64/ARM64 |
 | [Adafruit-Drivers-All](../packages/adafruit-drivers-all.md) | Yes | Yes | Yes | Yes* | Optional | Optional | x86/x64/ARM64 |
+| [USB-Serial-Drivers-All-With-FTDI](../packages/usb-serial-drivers-all-with-ftdi.md) | Yes | Yes | Yes | Yes* | — | — | x86/x64/ARM64 |
+| [USB-Debug-Drivers-All](../packages/usb-debug-drivers-all.md) | — | — | — | — | Yes | Yes | x64 |
+| [Embedded-Drivers-All](../packages/embedded-drivers-all.md) | Yes | Yes | Yes | Yes* | Yes | Yes | x64 |
 
-No bundle includes ESP-Prog/FT2232 WinUSB. FTDI CDM is available separately and in the three new opt-in vendor bundles only. **Yes*** means genuine FTDI components only: the upstream licence warns of irreversible damage to non-genuine components. Optional JTAG/DFU are suggestions, not dependencies. Existing USB-Serial-Drivers-All is unchanged. WCH-Drivers-All covers the two packaged serial driver families, not every WCH product. The LILYGO and Seeed bundles have the same dependencies intentionally; they are independent search-friendly metapackages for different audiences.
+No bundle includes ESP-Prog/FT2232 WinUSB. FTDI CDM is available separately, in three opt-in vendor bundles and the two new opt-in serial/embedded bundles. **Yes*** means genuine FTDI components only: the upstream licence warns of irreversible damage to non-genuine components. Optional JTAG/DFU are suggestions, not dependencies. Existing USB-Serial-Drivers-All dependencies are unchanged; its documentation and suggestion now point to the optional FTDI path. WCH-Drivers-All covers the two packaged serial driver families, not every WCH product. The LILYGO and Seeed bundles have the same dependencies intentionally; they are independent search-friendly metapackages for different audiences.
 
 ```mermaid
 flowchart LR
@@ -73,6 +85,22 @@ flowchart LR
 ```
 
 *Figure 1. Original dependency diagram; the real drivers retain their upstream signed files.*
+
+## Umbrella bundles: actual dependency graph
+
+```mermaid
+flowchart TD
+    E["Embedded-Drivers-All (x64; genuine FTDI only)"] --> S["USB-Serial-Drivers-All-With-FTDI"]
+    E --> D["USB-Debug-Drivers-All (initial coverage)"]
+    S --> B["USB-Serial-Drivers-All"]
+    S --> F["FTDI-CDM-Driver"]
+    B --> C["CP210x / CH341SER / CH343SER"]
+    D --> P["Espressif-Drivers-All"]
+    P --> J["Native ESP32 JTAG / ESP32-S2 DFU"]
+    D -. pending .-> T["ST-LINK / J-Link"]
+```
+
+Dotted dependencies are not installed. ST-LINK and J-Link require standalone packages first. The new aliases and three umbrella bundles have only static validation; no Windows test has been recorded.
 
 ## Examples and exclusions
 

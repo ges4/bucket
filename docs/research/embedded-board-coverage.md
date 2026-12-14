@@ -40,8 +40,8 @@ The maintainer's third log confirms Arduino-Drivers-All, DFRobot-Drivers-All and
 | RAK-Drivers-All | [RAK4631 UF2 bootloader](https://docs.rakwireless.com/product-categories/wisblock/rak4631/bootloader-update/) | No blanket vendor package yet; native UF2/CDC generally inbox on Windows 10/11. Identify other RAK board/adapter IDs before adding dependencies |
 | STM32-Drivers-All | [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) ST-LINK/V2/V2-1/V3, Nucleo/Discovery | Wait for signed ST package, review other STM32 DFU/CDC paths |
 | Nordic-Drivers-All | [nRF Util prerequisites](https://docs.nordicsemi.com/r/bundle/nrfutil/page/guides/installing.html/prerequisites) legacy J-Link probe driver and separate nrf-device-lib driver for dongle | Wait for verified driver archives; do not confuse SWD probes with nRF52840 UF2/CDC |
-| USB-Debug-Drivers-All | Native Espressif JTAG/S2 DFU, future ST-LINK and J-Link | Defer until ST and SEGGER verified; never include generic FT2232 WinUSB by default |
-| Embedded-Drivers-All | Serial and debug umbrella | Defer until both sub-bundles complete; explicitly document architecture intersection |
+| USB-Debug-Drivers-All | Native Espressif JTAG/S2 DFU, future ST-LINK and J-Link | Initial bundle implemented with Espressif native drivers; ST and SEGGER remain pending; generic FT2232 excluded |
+| Embedded-Drivers-All | Serial and debug umbrella | Initial x64 umbrella implemented with the opt-in FTDI serial bundle and native debug bundle; ST and SEGGER remain pending |
 
 The four ready bundles above are now implemented: [Espressif](../packages/espressif-drivers-all.md), [NodeMCU](../packages/nodemcu-drivers-all.md), [WEMOS](../packages/wemos-drivers-all.md) and [M5Stack](../packages/m5stack-drivers-all.md). Their manifests and direct dependency names were statically checked, and a second maintainer x64 Windows run on 14 December confirmed successful installation of all four at version 1.0. See the [updated bundle matrix](board-driver-bundles.md).
 
@@ -61,19 +61,20 @@ A candidate FTDI desktop archive URL is https://ftdichip.com/wp-content/uploads/
 | x86/x64 | [CDM-v2.12.36.20-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-WHQL-Certified.zip) |
 | ARM64 | [CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip](https://www.atac.com.tw/wp-content/uploads/CDM-v2.12.36.20-for-ARM64-WHQL-Certified.zip) |
 
-These are linked by an adapter vendor, not established byte-identical FTDI mirrors. Prefer FTDI's official source or appropriately matched Microsoft Catalog packages for the final manifest. Download for inspection only; verify both bus and port INFs/CATs, trust, architecture, licence, hardware IDs and hashes before installation. Both ATAC archives have subsequently been supplied and inspected offline. See [FTDI CDM archive review](ftdi-cdm.md) for hashes, catalog content signature results, hardware IDs and the genuine-component licence warning. The maintainer subsequently reported Valid Windows Authenticode status for all four catalogs. Official byte equivalence, full catalog membership, VirusTotal and runtime remain pending. The separate FTDI package uses maintainer-approved, hash-pinned ATAC archives. Arduino, DFRobot and Adafruit are now explicit opt-in bundles with FTDI CDM, CP210x, CH341SER and CH343SER. They require genuine FTDI components; debug/DFU suggestions are not automatic dependencies. Existing USB-Serial-Drivers-All and other previously installed bundles are unchanged. The third x64 test confirms the three metapackages installed, but not a fresh FTDI installation. See [bundle matrix](board-driver-bundles.md).
+These are linked by an adapter vendor, not established byte-identical FTDI mirrors. Prefer FTDI's official source or appropriately matched Microsoft Catalog packages for the final manifest. Download for inspection only; verify both bus and port INFs/CATs, trust, architecture, licence, hardware IDs and hashes before installation. Both ATAC archives have subsequently been supplied and inspected offline. See [FTDI CDM archive review](ftdi-cdm.md) for hashes, catalog content signature results, hardware IDs and the genuine-component licence warning. The maintainer subsequently reported Valid Windows Authenticode status for all four catalogs. Official byte equivalence, full catalog membership, VirusTotal and runtime remain pending. The separate FTDI package uses maintainer-approved, hash-pinned ATAC archives. Arduino, DFRobot and Adafruit are now explicit opt-in bundles with FTDI CDM, CP210x, CH341SER and CH343SER. They require genuine FTDI components; debug/DFU suggestions are not automatic dependencies. Existing USB-Serial-Drivers-All and other previously installed bundle dependencies are unchanged. The new opt-in serial variant and Embedded-Drivers-All explicitly include FTDI; both remain untested. The third x64 test confirms the three metapackages installed, but not a fresh FTDI installation. See [bundle matrix](board-driver-bundles.md).
 
 ```mermaid
 flowchart TD
-    A["Embedded-Drivers-All (planned)"] --> B["USB-Serial-Drivers-All"]
-    A --> C["USB-Debug-Drivers-All (planned)"]
-    B --> D["CP210x / CH341SER / CH343SER"]
-    B -. pending .-> E["FTDI CDM"]
+    A["Embedded-Drivers-All (x64; opt-in)"] --> B["USB-Serial-Drivers-All-With-FTDI"]
+    A --> C["USB-Debug-Drivers-All"]
+    B --> U["USB-Serial-Drivers-All"]
+    U --> D["CP210x / CH341SER / CH343SER"]
+    B --> E["FTDI CDM (genuine only)"]
     C --> F["Native JTAG / S2 DFU"]
     C -. pending .-> G["ST-LINK / J-Link"]
     H["ESP-Prog (separate)"] --> I["Generic FT2232 MI_00"]
 ```
 
-*Original conceptual dependency plan; dotted edges are not installed dependencies. Product photos and diagrams are available in linked manufacturer pages.*
+*Current initial dependency graph; dotted edges are not installed dependencies. Product photos and diagrams are available in linked manufacturer pages.*
 
 [Existing bundle matrix](board-driver-bundles.md) · [Research index](README.md)
