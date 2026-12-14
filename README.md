@@ -967,6 +967,7 @@ scoop install gesu/dnSpyEx
 | [`WCH-CH341SER-Driver`](docs/packages/wch-ch341ser-driver.md) | WCH (proprietary), from the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/Search.aspx?q=wch.cn%20Ports%203.9.2024.9) | CH340/CH341 USB-serial driver: Arduino clones, ESP8266/ESP32 boards, USB-UART adapters; WHQL; alias [`CH341SER-Driver`](docs/packages/ch341ser-driver.md) |
 | [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) | [WCH](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) | Enhanced USB serial: CH343, CH9102, CH343C and matching newer bridges; alias [`CH343-Driver`](docs/packages/ch343-driver.md); alias [`CH9102-Driver`](docs/packages/ch9102-driver.md); alias [`CH343SER-Driver`](docs/packages/ch343ser-driver.md) |
 | [`FTDI-CDM-Driver`](docs/packages/ftdi-cdm-driver.md) | [FTDI](https://ftdichip.com/drivers/vcp-drivers/), ATAC archive copies | Genuine FTDI D2XX/VCP, stage only; FT2232 conflict warning; alias [`FTDI-VCP-Driver`](docs/packages/ftdi-vcp-driver.md); alias [`FTDI-D2XX-Driver`](docs/packages/ftdi-d2xx-driver.md) |
+| [`ST-LINK-USB-Driver`](docs/packages/st-link-usb-driver.md) | [STMicroelectronics](https://www.st.com/en/development-tools/stsw-link009.html) | STSW-LINK009 debug, bridge and VCP drivers; stage only from your own ZIP |
 | [`Adafruit-Drivers-All`](docs/packages/adafruit-drivers-all.md) | Silicon Labs, WCH and FTDI | Common USB-to-serial bridge drivers for Adafruit boards and adapters, including genuine FTDI. Genuine FTDI only; optional debug/DFU. |
 | [`DFRobot-Drivers-All`](docs/packages/dfrobot-drivers-all.md) | Silicon Labs, WCH and FTDI | Common USB-to-serial bridge drivers for DFRobot development boards and adapters, including genuine FTDI. Genuine FTDI only; optional debug/DFU. |
 | [`Arduino-Drivers-All`](docs/packages/arduino-drivers-all.md) | Silicon Labs, WCH and FTDI | Common USB-to-serial bridge drivers for Arduino and compatible boards, including genuine FTDI. Genuine FTDI only; optional debug/DFU. |
@@ -1008,6 +1009,7 @@ scoop install -g gesu/WCH-CH341SER-Driver      # driver, global, elevated shell
 scoop install -g gesu/WCH-CH343SER-Driver  # driver, global, elevated shell
 # scoop install -g gesu/CH343SER-Driver  # alias
 # scoop install -g gesu/FTDI-CDM-Driver  # optional, genuine FTDI only; stage only
+# scoop install -g gesu/ST-LINK-USB-Driver  # optional, download official ZIP first
 # scoop install -g gesu/Adafruit-Drivers-All  # opt-in bundle; genuine FTDI only
 # scoop install -g gesu/DFRobot-Drivers-All  # opt-in bundle; genuine FTDI only
 # scoop install -g gesu/Arduino-Drivers-All  # opt-in bundle; genuine FTDI only

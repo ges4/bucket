@@ -20,6 +20,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **ST-LINK-USB-Driver**: added as [`ST-LINK-USB-Driver`](docs/packages/st-link-usb-driver.md) 2.0.2; pinned local archive, stage-only PnPUtil and hash-based ownership. Hardware and Scoop validation remain in TODO.
+
 - [x] **Embedded-Drivers-All**: added as [`Embedded-Drivers-All`](docs/packages/embedded-drivers-all.md) 1.0; initial coverage, remaining validation in TODO.
 
 - [x] **USB-Debug-Drivers-All**: added as [`USB-Debug-Drivers-All`](docs/packages/usb-debug-drivers-all.md) 1.0; initial coverage, remaining validation in TODO.
