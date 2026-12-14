@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`update-coverage.md`](update-coverage.md): complete checkver/autoupdate gap audit, 24 misclassified driver metapackages, intentional exceptions and reviewed update strategies.
+
 - [`brand.md`](brand.md): centralized brand metadata, fork identity, existing integration surfaces and migration safety.
 
 - [`tixati-software/`](tixati-software/README.md): hosts, redirects and checked release files of Tixati Software (`Tixati`, `Fopnu`, `DarkMX`, Super Simple Server) and of the WinMX community (`WinMX`). [`bin/update-host-notes.py`](../../bin/update-host-notes.py) refreshes it from the live servers. [`family-tree.md`](tixati-software/family-tree.md) traces where these programs come from.
