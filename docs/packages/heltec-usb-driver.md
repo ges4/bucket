@@ -13,4 +13,16 @@ The only download is the bucket's pinned LICENSE; no duplicate driver or install
 
 See the [USB driver compatibility research](../research/heltec-usb-drivers.md) for board-specific details and hardware IDs.
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_10C4*' -or $_.DeviceID -like 'USB\VID_303A&PID_1001&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter lists Silicon Labs USB devices and the Espressif USB JTAG interface supported by the bundle, not unrelated native CDC/UF2 interfaces.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)
