@@ -10,12 +10,13 @@ Packages planned for the bucket, not added yet, by category as in the [README](R
 
 ### Steam games
 
+- [ ] **Counter-Strike-Source validation**: verify Steam install, launch and uninstall on Windows with a licensed account; obtain original icon, check VirusTotal and submit UniGetUI icon PR.
+
 Steam-launcher packages like [`PlanetSide-2`](docs/packages/planetside-2.md) and [`Spacewar`](docs/packages/spacewar.md): Steam installs and updates the game, the package gives a Scoop Apps shortcut. For each: SteamDB and PCGamingWiki (launch options, where settings and saves live), whether it is free, and whether a package is worth it. Where a game is also sold elsewhere, the entry says so (checked on 6 Dec 2026 in GOG's catalog and on itch.io): a GOG copy could become a package built from the installer the user downloads from their GOG account (GOG offline installers need a sign-in), like `STM32CubeIDE`; a free itch.io build could be downloaded directly.
 
 - [ ] **Alien Swarm**: [Steam app 630](https://steamdb.info/app/630/).
 - [ ] **Alien Swarm: Reactive Drop**: [Steam app 563560](https://steamdb.info/app/563560/).
 - [ ] **Braid, Anniversary Edition**: [Steam app 499180](https://steamdb.info/app/499180/).
-- [ ] **Counter-Strike: Source**: [Steam app 240](https://steamdb.info/app/240/).
 - [ ] **DARK SOULS: REMASTERED**: [Steam app 570940](https://steamdb.info/app/570940/).
 - [ ] **Darwinia**: [Steam app 1500](https://steamdb.info/app/1500/); also GOG: *Darwinia - 10000th Anniversary Edition*.
 - [ ] **Deep Rock Galactic**: [Steam app 548430](https://steamdb.info/app/548430/).
