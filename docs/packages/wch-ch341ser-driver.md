@@ -15,4 +15,16 @@ WCH's **CH341SER** driver (`CH341SER.INF`, 3.9.2024.9 of September 2024): it tur
 
 **Global install only** (`scoop install -g`, elevated shell): drivers are for the whole machine. The package adds its INF file to the Windows driver store with `pnputil /add-driver … /install`, which also installs it on connected devices that match. It remembers which `oem<N>.inf` packages appeared, with their catalog names, in `persist\published-inf.txt`; `scoop uninstall -g` removes exactly those (`pnputil /delete-driver … /uninstall`), and never a copy that was in the driver store before. An update adds the new version and keeps the old package, as Windows does. [`DriverStore-Explorer`](driverstore-explorer.md) shows and removes old copies.
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -match '^USB\\(?:VID_1A86&PID_(?:7523|5523|7522|E523)|VID_4348&PID_5523)(?:&|\\|$)' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter uses the hardware IDs supported by CH341SER, including the legacy VID 4348. It excludes unrelated WCH chip families such as CH343 and CH9102.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)
