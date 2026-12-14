@@ -42,4 +42,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`iar-st-link-tools.md`](iar-st-link-tools.md): IAR toolchain editions, licensing, ST-LINK software, STM8/STM32 tools, open-source alternatives and packaging decisions.
 
+- [`hackalice.md`](hackalice.md): eight Windows package candidates, pinned sources, release channels, installer/update boundaries, licence and dependency gates.
+
 [Back to the main README](../../README.md)
