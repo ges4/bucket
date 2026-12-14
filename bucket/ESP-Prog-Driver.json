@@ -10,7 +10,11 @@
         "Global install only, from an elevated x64 Windows shell: scoop install -g gesu/ESP-Prog-Driver",
         "An alias: the work is done by gesu/Espressif-ESP-Prog-Driver. Its only download is the bucket's LICENSE.",
         "'scoop uninstall -g ESP-Prog-Driver' leaves Espressif-ESP-Prog-Driver installed.",
-        "WARNING: the generic FT2232 ID can match unrelated hardware. Staging does not prevent later PnP selection. Do not install as a general FTDI driver."
+        "WARNING: the generic FT2232 ID can match unrelated hardware. Staging does not prevent later PnP selection. Do not install as a general FTDI driver.",
+        "",
+        "After connecting the device, check the selected driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_0403&PID_6010&MI_00*' } | Format-Table DeviceName, DriverVersion, InfName",
+        "The filter targets the generic FT2232 channel A ID, which can match unrelated hardware. Staging does not imply that this driver is selected."
     ],
     "architecture": {
         "64bit": {
