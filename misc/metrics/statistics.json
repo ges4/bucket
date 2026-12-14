@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "daa6c69158820251314e62217655ae3e403a5031dc2702a1346f55f216dea829",
-  "manifests": 429,
-  "applications": 360,
+  "snapshot_sha256": "e5f337347200c43578c8c0404dff66b59fca30bdf087050cc320f24e815ff88d",
+  "manifests": 430,
+  "applications": 361,
   "aliases": 69,
   "deprecated": 2,
-  "eligible": 360,
+  "eligible": 361,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 404,
-      "applications": 335,
+      "manifests": 405,
+      "applications": 336,
       "aliases": 69,
       "application_names": [
         "3X-UI",
@@ -201,6 +201,7 @@
         "PhotoCraft",
         "PhysX",
         "PhysX-Legacy",
+        "PixelFlasher",
         "PlanetSide-2-LaunchPad",
         "Pomme",
         "Portmaster",
@@ -473,7 +474,7 @@
     "x86": {
       "declared": 114,
       "unknown": 124,
-      "not_declared": 122,
+      "not_declared": 123,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -789,6 +790,7 @@
         "PdfCraft",
         "Penumbra",
         "PhotoCraft",
+        "PixelFlasher",
         "Pomme",
         "Portmaster",
         "PrusaSlicer",
@@ -842,7 +844,7 @@
       ]
     },
     "x64": {
-      "declared": 238,
+      "declared": 239,
       "unknown": 122,
       "not_declared": 0,
       "declared_names": [
@@ -964,6 +966,7 @@
         "PdfCraft",
         "Penumbra",
         "PhotoCraft",
+        "PixelFlasher",
         "Pomme",
         "Portmaster",
         "PowerShell",
@@ -1212,7 +1215,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 140,
+      "declared": 141,
       "unknown": 132,
       "not_declared": 88,
       "declared_names": [
@@ -1296,6 +1299,7 @@
         "Paint.NET-5",
         "PdfCraft",
         "PhotoCraft",
+        "PixelFlasher",
         "PowerShell",
         "PuTTY",
         "Pumpkin",
@@ -1590,7 +1594,7 @@
     "proprietary": 88,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 28,
+    "unknown": 29,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -1945,6 +1949,7 @@
       "Nmap",
       "Npcap",
       "OpenSSH",
+      "PixelFlasher",
       "Rustup",
       "SP-Flash-Tool-5",
       "SP-Flash-Tool-6",
@@ -1959,7 +1964,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.8,
+    "floss_percent": 67.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2160,6 +2165,7 @@
       "PhotoCraft": "MIT OR Apache-2.0",
       "PhysX": "Proprietary",
       "PhysX-Legacy": "Proprietary",
+      "PixelFlasher": "Unknown",
       "PlanetSide-2": "Freeware",
       "PlanetSide-2-LaunchPad": "Freeware",
       "Pomme": "GPL-3.0-or-later",
@@ -2323,8 +2329,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 302,
-  "autoupdate": 299,
+  "checkver": 303,
+  "autoupdate": 300,
   "checkver_percent": 83.9,
   "autoupdate_percent": 83.1,
   "alias_names": [
