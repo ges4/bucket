@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **Embedded-Drivers-All**: added as [`Embedded-Drivers-All`](docs/packages/embedded-drivers-all.md) 1.0; initial coverage, remaining validation in TODO.
+
 - [x] **USB-Debug-Drivers-All**: added as [`USB-Debug-Drivers-All`](docs/packages/usb-debug-drivers-all.md) 1.0; initial coverage, remaining validation in TODO.
 
 - [x] **USB-Serial-Drivers-All-With-FTDI**: added as [`USB-Serial-Drivers-All-With-FTDI`](docs/packages/usb-serial-drivers-all-with-ftdi.md) 1.0; initial coverage, remaining validation in TODO.

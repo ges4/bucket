@@ -963,6 +963,7 @@ scoop install gesu/dnSpyEx
 | [`NodeMCU-Drivers-All`](docs/packages/nodemcu-drivers-all.md) | Silicon Labs and WCH | CP210x and CH340/CH341 USB serial drivers for common NodeMCU ESP8266 board variants. |
 | [`Espressif-Drivers-All`](docs/packages/espressif-drivers-all.md) | Espressif | Espressif native USB JTAG and ESP32-S2 DFU WinUSB drivers. |
 | [`USB-Serial-Drivers-All`](docs/packages/usb-serial-drivers-all.md) | Silicon Labs and WCH | Silicon Labs CP210x and WCH CH341SER/CH343SER USB-to-serial drivers in the bucket. |
+| [`Embedded-Drivers-All`](docs/packages/embedded-drivers-all.md) | Existing driver packages | Explicit opt-in embedded USB driver umbrella with genuine FTDI and available native debug drivers; ST-LINK and J-Link pending. |
 | [`USB-Debug-Drivers-All`](docs/packages/usb-debug-drivers-all.md) | Existing driver packages | Available native USB debug and DFU drivers: ESP32 JTAG and ESP32-S2 DFU; ST-LINK and J-Link pending. |
 | [`USB-Serial-Drivers-All-With-FTDI`](docs/packages/usb-serial-drivers-all-with-ftdi.md) | Existing driver packages | Explicit opt-in USB serial bundle: CP210x, CH341SER, CH343SER and genuine FTDI CDM. |
 | [`WCH-Drivers-All`](docs/packages/wch-drivers-all.md) | WCH | WCH CH341SER and CH343SER USB serial drivers in the bucket. |
@@ -1007,6 +1008,7 @@ scoop install -g gesu/WEMOS-Drivers-All  # global, elevated shell
 scoop install -g gesu/NodeMCU-Drivers-All  # global, elevated shell
 scoop install -g gesu/Espressif-Drivers-All  # global, elevated shell
 scoop install -g gesu/USB-Serial-Drivers-All  # global, elevated shell
+# scoop install -g gesu/Embedded-Drivers-All  # opt-in; genuine FTDI only
 # scoop install -g gesu/USB-Debug-Drivers-All  # initial debug coverage; x64
 # scoop install -g gesu/USB-Serial-Drivers-All-With-FTDI  # opt-in; genuine FTDI only
 scoop install -g gesu/WCH-Drivers-All  # global, elevated shell

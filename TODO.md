@@ -364,7 +364,7 @@ Software for SDR receivers (RTL-SDR, Airspy, SDRplay and its MSi2500/MSi001 clon
 - [ ] **STM32-Drivers-All**: Verify STSW-LINK009 signed archive and STM32 DFU scope. See [vendor coverage research](docs/research/embedded-board-coverage.md).
 - [ ] **Nordic-Drivers-All**: Verify SEGGER and Nordic nrf-device-lib driver requirements. See [vendor coverage research](docs/research/embedded-board-coverage.md).
 - [ ] **USB-Debug-Drivers-All — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Add ST-LINK and J-Link only after standalone signed-driver packages and architecture checks are complete. See [board driver matrix](docs/research/board-driver-bundles.md).
-- [ ] **Embedded-Drivers-All**: Wait for complete serial/debug bundles and architecture intersection. See [vendor coverage research](docs/research/embedded-board-coverage.md).
+- [ ] **Embedded-Drivers-All — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Add ST-LINK and J-Link only after standalone signed-driver packages and architecture checks are complete. See [board driver matrix](docs/research/board-driver-bundles.md).
 - [ ] **Board driver bundles — validation**: twelve bundles installed successfully on maintainer x64 Windows across three test runs; thirteen aria2 failures recovered via Scoop fallback (twelve pinned LICENSE downloads and one S2 ZIP). Test physical board binding, upgrades and removal, and diagnose aria2 separately. See [test evidence](docs/research/embedded-board-coverage.md).
 
 
