@@ -1,8 +1,8 @@
 {
-  "snapshot_sha256": "88bff073e5478d0f713e4d132cff0c6a4fcff64d8e9aa95dd054111f65cc664e",
-  "manifests": 424,
+  "snapshot_sha256": "3310e748f9901b5bdc63c07e0753342463e8874b10c2b99dfd517675bae2cfb4",
+  "manifests": 428,
   "applications": 359,
-  "aliases": 65,
+  "aliases": 69,
   "deprecated": 2,
   "eligible": 359,
   "deprecated_names": [
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 399,
+      "manifests": 403,
       "applications": 334,
-      "aliases": 65,
+      "aliases": 69,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -368,6 +368,10 @@
         "DotNet-Runtime",
         "DotNet-Runtime-2",
         "DotNet-SDK",
+        "ESP32-USB-JTAG-Driver",
+        "Heltec-Drivers-All",
+        "Heltec-USB-Driver",
+        "Heltec-V4-USB-JTAG-Driver",
         "Mi-Unlock",
         "Mi-Unlock-5.5",
         "Mi-Unlock-5.5-EN",
@@ -2334,6 +2338,10 @@
     "DotNet-Runtime",
     "DotNet-SDK",
     "DotNet",
+    "ESP32-USB-JTAG-Driver",
+    "Heltec-Drivers-All",
+    "Heltec-USB-Driver",
+    "Heltec-V4-USB-JTAG-Driver",
     "Mi-Unlock-5.5-EN",
     "Mi-Unlock-5.5",
     "Mi-Unlock-6-CN",
