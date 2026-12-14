@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "e65a535d8fe1582be1b3a4c7bce10f6a49b7c444b5444b9764464cacfcc098db",
-  "manifests": 471,
-  "applications": 394,
-  "aliases": 77,
+  "snapshot_sha256": "a99db6546da1744814aa8e8e0e961f599175e1751d8c5b2581e97ba55e91fc44",
+  "manifests": 474,
+  "applications": 396,
+  "aliases": 78,
   "deprecated": 2,
-  "eligible": 394,
+  "eligible": 396,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 445,
-      "applications": 368,
-      "aliases": 77,
+      "manifests": 448,
+      "applications": 370,
+      "aliases": 78,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -25,6 +25,8 @@
         "AniCraft",
         "Apple-Mobile-Device-Support",
         "Arduino-Drivers-All",
+        "Arduino-IDE-1",
+        "Arduino-IDE-2",
         "ArtCraft",
         "ArtCraft-Launcher",
         "AspNet-4",
@@ -387,6 +389,7 @@
       ],
       "alias_names": [
         "Android-Drivers-All",
+        "Arduino-IDE",
         "AspNet",
         "AspNet-4.8",
         "BYOND",
@@ -491,7 +494,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.6
+      "application_percent": 4.5
     },
     "eol": {
       "manifests": 8,
@@ -514,8 +517,8 @@
   "architectures": {
     "x86": {
       "declared": 118,
-      "unknown": 141,
-      "not_declared": 135,
+      "unknown": 142,
+      "not_declared": 136,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -642,6 +645,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "Arduino-Drivers-All",
+        "Arduino-IDE-1",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -784,6 +788,7 @@
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
+        "Arduino-IDE-2",
         "ArtCraft",
         "ArtCraft-Launcher",
         "Bambu-Studio",
@@ -918,8 +923,8 @@
       ]
     },
     "x64": {
-      "declared": 255,
-      "unknown": 139,
+      "declared": 256,
+      "unknown": 140,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -927,6 +932,7 @@
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
+        "Arduino-IDE-2",
         "ArtCraft",
         "ArtCraft-Launcher",
         "Bambu-Studio",
@@ -1184,6 +1190,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "Arduino-Drivers-All",
+        "Arduino-IDE-1",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -1323,8 +1330,8 @@
     },
     "arm64": {
       "declared": 143,
-      "unknown": 149,
-      "not_declared": 102,
+      "unknown": 150,
+      "not_declared": 103,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1476,6 +1483,7 @@
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "Arduino-Drivers-All",
+        "Arduino-IDE-1",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -1625,6 +1633,7 @@
         "3X-UI",
         "Americas-Launcher",
         "Android-CLI",
+        "Arduino-IDE-2",
         "ArtCraft",
         "Bambu-Studio",
         "CKAN",
@@ -1730,7 +1739,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 252,
+    "floss": 254,
     "proprietary": 101,
     "source_available": 0,
     "mixed": 0,
@@ -1740,6 +1749,8 @@
       "Americas-Launcher",
       "AniCraft",
       "Apple-Mobile-Drivers-Installer",
+      "Arduino-IDE-1",
+      "Arduino-IDE-2",
       "ArtCraft",
       "ArtCraft-Launcher",
       "BOSSA-Seeeduino",
@@ -2137,7 +2148,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.0,
+    "floss_percent": 64.1,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2149,6 +2160,8 @@
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
       "Arduino-Drivers-All": "Unknown",
+      "Arduino-IDE-1": "GPL-2.0-or-later",
+      "Arduino-IDE-2": "AGPL-3.0-or-later",
       "ArtCraft": "MIT OR Apache-2.0",
       "ArtCraft-Launcher": "MIT OR Apache-2.0",
       "AspNet-4": "Proprietary",
@@ -2535,12 +2548,13 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 310,
-  "autoupdate": 306,
-  "checkver_percent": 78.7,
-  "autoupdate_percent": 77.7,
+  "checkver": 311,
+  "autoupdate": 307,
+  "checkver_percent": 78.5,
+  "autoupdate_percent": 77.5,
   "alias_names": [
     "Android-Drivers-All",
+    "Arduino-IDE",
     "AspNet-4.8",
     "AspNet",
     "BYOND",
@@ -2621,6 +2635,7 @@
   "missing_checkver": [
     "Adafruit-Drivers-All",
     "Arduino-Drivers-All",
+    "Arduino-IDE-1",
     "AspNet-4",
     "CH341SER-Driver",
     "CH343SER-Driver",
@@ -2707,6 +2722,7 @@
   "missing_autoupdate": [
     "Adafruit-Drivers-All",
     "Arduino-Drivers-All",
+    "Arduino-IDE-1",
     "AspNet-4",
     "CH341SER-Driver",
     "CH343SER-Driver",
