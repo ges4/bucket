@@ -60,6 +60,6 @@ WCH's [official download page](https://www.wch-ic.com/downloads/CH343SER_ZIP.htm
 - Windows disposable VM: install, upgrade, exact device binding, existing driver ownership and removal; test ESP-PROG generic-ID conflict and FTDI rollback. Check kernel policy and full catalog membership with Windows tools.
 - VirusTotal existing reports for the exact public hashes; no detections is not proof of safety.
 - Main and Extras tree name search returned no matching packages. Broader bucket search, mirror equivalence, live Scoop wrappers and PowerShell lint remain unverified due to environment limits.
-- FTDI CDM, ST-LINK and SEGGER remain in TODO until official downloads can be validated. Current WCH has a package; live URL, Windows trust and runtime checks remain pending.
+- FTDI CDM, ST-LINK and SEGGER remain in TODO until official downloads can be validated. The subsequent x64 Scoop log confirms WCH current URL, signature gate and driver-store addition; S2 DFU was also added. See [test evidence](embedded-board-coverage.md). Physical binding and removal remain pending.
 
 [Board driver bundles and aliases](board-driver-bundles.md) · [Heltec USB research](heltec-usb-drivers.md) · [Research index](README.md)

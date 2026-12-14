@@ -13,7 +13,7 @@ Research date: 14 December 2026. Maintainer supplied CH343SER.ZIP after earlier 
 | Catalog signer | Microsoft Windows Hardware Compatibility Publisher |
 | PKCS#7 content signature | OpenSSL smime -verify -noverify successful; trust chain NOT checked |
 
-The main and WIN 1X layouts have identical corresponding driver files. The archive is not the older GitHub WCH-IC/download CH343 asset (633,384 bytes). The [vendor download page](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) and [independent review](https://techbenchlab.com/ch9102-ch343-driver/) identify package 2.2 and endpoint id=330. Local DNS prevented live URL and mirror tests. No Windows signature trust, full catalog membership, VirusTotal or installation result is claimed.
+The main and WIN 1X layouts have identical corresponding driver files. The archive is not the older GitHub WCH-IC/download CH343 asset (633,384 bytes). The [vendor download page](https://www.wch-ic.com/downloads/CH343SER_ZIP.html) and [independent review](https://techbenchlab.com/ch9102-ch343-driver/) identify package 2.2 and endpoint id=330. Local DNS prevented live URL and mirror tests. The subsequent maintainer x64 Scoop log confirms the live URL, hash, signature gate and driver-store installation (oem64.inf). Full catalog audit, physical binding, removal, other architectures and VirusTotal remain untested; see [test evidence](embedded-board-coverage.md).
 
 ## Active hardware model IDs
 

@@ -28,4 +28,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`board-driver-bundles.md`](board-driver-bundles.md): USB driver aliases, bundle/architecture matrix, examples and dependency diagram.
 
+- [`embedded-board-coverage.md`](embedded-board-coverage.md): expanded vendor matrix, remaining driver candidates, Windows x64 installation evidence and aria2 fallback.
+
 [Back to the main README](../../README.md)

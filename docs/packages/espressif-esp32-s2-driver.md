@@ -17,7 +17,7 @@ Global only, elevated x64 Windows. The installer checks the INF hardware ID and 
 
 ## Validation
 
-Maintainer-supplied official archive checked offline: SHA-256, CRC, INF and CAT hashes match the Windows report; the raw INF SHA-256 is present in the catalog bytes. Windows reported Valid for the Espressif catalog; this is not independent Windows kernel-policy or full catalog membership verification. No Windows driver installation/uninstallation or VirusTotal result yet. No counterpart found in Scoop Main/Extras by matching names; all-bucket search and alternate mirrors remain unverified.
+Maintainer-supplied official archive checked offline: SHA-256, CRC, INF and CAT hashes match the Windows report; the raw INF SHA-256 is present in the catalog bytes. Windows reported Valid for the Espressif catalog; this is not independent Windows kernel-policy or full catalog membership verification. A subsequent maintainer x64 Scoop log confirms the hash, signature gate and PnPUtil addition (oem65.inf). Physical DFU, uninstall and VirusTotal remain untested. See [test evidence](../research/embedded-board-coverage.md). No counterpart found in Scoop Main/Extras by matching names; all-bucket search and alternate mirrors remain unverified.
 
 See [embedded driver research](../research/embedded-usb-drivers.md).
 

@@ -81,6 +81,6 @@ Native CDC/UF2 can work with inbox Windows class drivers. Do not install a third
 
 ## Verification limits
 
-The supplied ZIP hashes and CRC were checked; see the linked archive research for the differing signature verification methods. Windows physical installation, upgrade, removal, kernel-policy verification and live WCH URL confirmation remain pending. The alias and bundle JSON and dependency graph are statically checked; no new driver binaries are introduced by metapackages. No fresh VirusTotal results or all-bucket comparison are claimed. FTDI CDM, ST-LINK, J-Link and WCH CH347 non-UART support remain in TODO.
+The supplied ZIP hashes and CRC were checked; see the linked archive research for the differing signature verification methods. A subsequent maintainer x64 test confirmed installation of five bundles and PnPUtil addition of CH341SER, CH343SER and S2 DFU, including the live WCH URL. Physical binding, upgrade and removal remain pending; see [test evidence and expanded vendor matrix](embedded-board-coverage.md). The alias and bundle JSON and dependency graph are statically checked; no new driver binaries are introduced by metapackages. No fresh VirusTotal results or all-bucket comparison are claimed. FTDI CDM, ST-LINK, J-Link and WCH CH347 non-UART support remain in TODO.
 
 [Research index](README.md) · [All packages](../../README.md#packages)
