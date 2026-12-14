@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "1ca5a518e2d93e550dabc2f64587ef8c992b7bee2fcbf618da81c7531d74e877",
+  "snapshot_sha256": "8d8171a86e9d5f572258cedef1c98c91653fbe8037ceae4065c55f3c348a4e39",
   "manifests": 448,
   "applications": 374,
   "aliases": 74,
@@ -2412,9 +2412,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 306,
+  "checkver": 307,
   "autoupdate": 303,
-  "checkver_percent": 81.8,
+  "checkver_percent": 82.1,
   "autoupdate_percent": 81.0,
   "alias_names": [
     "Android-Drivers-All",
@@ -2539,7 +2539,6 @@
     "SenseCAP-Node-Configuration-Tool",
     "SenseCAP-One-Configuration-Tool",
     "Sensor-Hub-Configuration-Tool-NG",
-    "SiLabs-CP210x-Driver",
     "Spacewar",
     "Steam",
     "Steam-Link",
