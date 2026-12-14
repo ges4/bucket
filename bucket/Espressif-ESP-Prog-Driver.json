@@ -11,7 +11,11 @@
         "Targets USB\\VID_0403&PID_6010&MI_00 only; no separate serial port driver.",
         "WARNING: This is a generic FT2232 interface ID. Windows may select this WinUSB driver on later enumeration of other matching hardware. The package stages the INF only, without /install; do not install unless JTAG is needed.",
         "Do not combine with the WROVER or Kaluga WinUSB alternatives; keep FTDI UART channel B unchanged.",
-        "Uninstall removes only owned matching published INFs, and refuses removal while in use."
+        "Uninstall removes only owned matching published INFs, and refuses removal while in use.",
+        "",
+        "After connecting the device, check the selected driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_0403&PID_6010&MI_00*' } | Format-Table DeviceName, DriverVersion, InfName",
+        "The filter targets the generic FT2232 channel A ID, which can match unrelated hardware. Staging does not imply that this driver is selected."
     ],
     "architecture": {
         "64bit": {
