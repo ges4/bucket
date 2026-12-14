@@ -36,4 +36,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`st-development-tools.md`](st-development-tools.md): STM8/STM32 tool archive inventory, hashes, PE signature triage and packaging decisions.
 
+- [`iar-st-link-tools.md`](iar-st-link-tools.md): IAR toolchain editions, licensing, ST-LINK software, STM8/STM32 tools, open-source alternatives and packaging decisions.
+
 [Back to the main README](../../README.md)
