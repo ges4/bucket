@@ -12,7 +12,11 @@
         "Native CDC may already provide a working COM port. Install this vendor driver for matching hardware when needed.",
         "CH343C uses 1A86:7523 REV_8234; ordinary CH340 uses CH341SER. CH347 support here is UART only.",
         "Uninstall removes only matching INF hashes added by Scoop and refuses removal while in use. Disconnect matching devices first.",
-        "Upstream uses a mutable download URL. No automatic update until the new archive, version and signature are verified."
+        "Upstream uses a mutable download URL. No automatic update until the new archive, version and signature are verified.",
+        "",
+        "After connecting the device, check the selected driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_1A86*' } | Format-Table DeviceName, DriverVersion, InfName",
+        "The filter lists WCH USB devices as candidates. It also includes other WCH families; inspect the selected INF and hardware IDs to distinguish CH343SER, CH341SER and inbox drivers."
     ],
     "architecture": {
         "64bit": {

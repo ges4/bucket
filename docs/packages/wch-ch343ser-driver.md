@@ -21,4 +21,16 @@ Only newly published INF names with the matching source SHA-256 are recorded in 
 
 ZIP CRC, SHA-256, INF, PE machine and PKCS#7 catalog content signature verified offline. OpenSSL verification omitted trust-chain verification; Windows Authenticode, catalog membership/kernel policy, live download, installation, upgrade and removal remain pending. VirusTotal report not checked. Main/Extras name search found no matching manifest; wider bucket search incomplete. See [archive research](../research/wch-ch343ser.md).
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_1A86*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter lists WCH USB devices as candidates. It also includes other WCH families; inspect the selected INF and hardware IDs to distinguish CH343SER, CH341SER and inbox drivers.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)
