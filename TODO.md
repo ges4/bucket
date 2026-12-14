@@ -223,6 +223,9 @@ Research limits: exact 4PDA post URLs and binary downloads were unavailable; san
 
 ## Hardware tools
 
+- [ ] **alice-say**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/alice-say.py), host Python 3.11+ and OpenSSH, station-side socat. No independent releases; clarify licence of adapted code, verify argument handling on Windows and use only on an owned authorized station; no device access in installer.
+- [ ] **smiley-editor**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/smiley_editor.py), Tkinter LED segment editor for Station Mini 2, optional ADB. No independent releases; clarify per-file licence, confirm Windows Python/Tk availability, test GUI/copy without a station and optional ADB separately.
+
 - [ ] **Attack-Shark-Software**: configuration software for Attack Shark mice and keyboards (Guangzhou Junxingcheng Electronic Technology, proprietary), 1.1 (Inno Setup, x86, `%ProgramFiles(x86)%\Attack Shark Software`), publisher site `freewolfgaming.com.cn`. To check: the official download (attackshark.com?) and whether it is one program for every device or one per model, whether the Inno Setup unpacks (`innosetup`), drivers or services it installs, where settings live; VirusTotal, since it is an unsigned vendor tool.
 - [ ] **Hard Disk Sentinel**: HDD/SSD health monitor ([hdsentinel.com](https://www.hdsentinel.com/), proprietary). All editions, one package each: Standard, Pro, Pro Portable and Trial. To decide: names (`Hard-Disk-Sentinel`, `-Pro`, `-Pro-Portable`, `-Trial`?), which editions are installers and which are archives, where the licence key and settings live (`persist`), whether they can be installed side by side.
 - [ ] **HD-Tune**: HD Tune 2.55 ([hdtune.com](https://www.hdtune.com/), EFD Software, freeware; Pro is paid). Inno Setup; *Hardware tools*.
@@ -396,6 +399,8 @@ All candidates still need independent download/hash and archive checks, licence 
 
 ## Reverse engineering
 
+- [ ] **spotter_nnet**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/spotter_nnet.py), read-only Kaldi/Yandex model parser, Python standard library. No independent release; pin a commit and determine per-file licence scope, Python dependency, `--help`/fixture validation and commit tracking.
+
 - [ ] **HxD**: hex editor ([mh-nexus.de](https://mh-nexus.de/en/hxd/), freeware), portable zip. mh-nexus.de answered 502 on 5 Dec 2026: retry.
 - [ ] **IDA Free**: Hex-Rays' free edition ([hex-rays.com/ida-free](https://hex-rays.com/ida-free)). To check: download without sign-in, license terms for repackaging, installer type.
 - [ ] **Java Decompiler GUI** (JD-GUI, GPL-3.0): needs a Java runtime. To check: upstream activity, jar vs exe wrapper.
@@ -509,6 +514,12 @@ More drivers for [`Android-Drivers-All`](docs/packages/android-drivers-all.md), 
 - [ ] **Cascadia Nerd Fonts**: CascadiaCode-NF, CascadiaMono-NF and their `-Mono`/`-Propo` variants ([ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts), OFL-1.1), (nerd-fonts bucket, 3.5.1). To check: how fonts are installed per user without admin (Scoop's nerd-fonts bucket scripts), and whether the bucket wants a *Fonts* category.
 
 ## AI
+
+- [ ] **Alisa-Voice**: [upstream](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant), stable v0.3.12 (3 Dec 2026), official Windows x64 ZIP with bundled Python. No project licence established. Determine Scoop-owned launcher, settings and credential storage, standalone conflict and how to prevent the host self-updater from replacing Scoop files without disabling explicit station-component maintenance. Verify archive, SHA256, VT and Windows install/update/uninstall.
+- [ ] **Alisa-Voice-Dev**: same upstream, v0.4.0-dev7 (3 Dec 2026), official Windows x64 ZIP. Select only real dev-channel releases with the canonical Windows asset, exclude per-issue test builds; settle shared shims/profile conflicts with stable and test update behavior. Same licence and validation gates.
+- [ ] **quasard-git**: [upstream](https://github.com/amirilivice/quasard), Windows/Linux Python 3.12 server, no releases or project licence established. Pin a commit, resolve and lock the floating Git/PyPI requirements, decide CUDA/PyTorch and model installation, document persistent secrets/models, local port and optional online services; test on Windows before adding.
+- [ ] **quasar-server-git**: [upstream](https://github.com/v3rt3p/quasar-server), TypeScript/Node.js backend without releases. GPL-3.0 repository versus MIT package metadata needs clarification; check pnpm lockfile, submodules, native dependencies and Windows startup, data/credentials and services.
+- [ ] **Quasar-Bridge**: [upstream](https://github.com/skrashevich/quasar-bridge), v0.8.2, Apache-2.0; only Linux ARM station builds. Investigate Windows host deployment helper versus a native port; do not package the station ELF as a Windows app. Audit platform and bundled dependency licences first.
 
 - [ ] **Batch asked for on 11 Dec 2026**: all added (Zed, Cline and Kilo-Code with their -Extension packages, OpenCode-Desktop, Codex, Codex-Desktop, WSL and WSL-pre, Cursor, ClawHub, OpenClaw split); to move to DONE.md once checked on Windows.
 - [ ] **From [Lists of open-source artificial intelligence software](https://enwp.org/Lists_of_open-source_artificial_intelligence_software)**:; go through the list and pick the programs that make sense as Windows packages. Libraries, frameworks (PyTorch, TensorFlow, scikit-learn, LangChain…), model weights and hosted services (Colab) are not packages here. Candidates seen on the page:
