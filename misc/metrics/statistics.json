@@ -1,8 +1,8 @@
 {
-  "snapshot_sha256": "cf1fb964bd3e5948a8248f8d67e22292b829739d9245e854dd01fcf03a197b04",
-  "manifests": 470,
+  "snapshot_sha256": "e65a535d8fe1582be1b3a4c7bce10f6a49b7c444b5444b9764464cacfcc098db",
+  "manifests": 471,
   "applications": 394,
-  "aliases": 76,
+  "aliases": 77,
   "deprecated": 2,
   "eligible": 394,
   "deprecated_names": [
@@ -12,9 +12,9 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 444,
+      "manifests": 445,
       "applications": 368,
-      "aliases": 76,
+      "aliases": 77,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -410,6 +410,7 @@
         "Heltec-Drivers-All",
         "Heltec-USB-Driver",
         "Heltec-V4-USB-JTAG-Driver",
+        "MNMC",
         "Mi-Unlock",
         "Mi-Unlock-5.5",
         "Mi-Unlock-5.5-EN",
@@ -2563,6 +2564,7 @@
     "Heltec-Drivers-All",
     "Heltec-USB-Driver",
     "Heltec-V4-USB-JTAG-Driver",
+    "MNMC",
     "Mi-Unlock-5.5-EN",
     "Mi-Unlock-5.5",
     "Mi-Unlock-6-CN",
