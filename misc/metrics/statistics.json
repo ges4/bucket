@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "dff081a2795f0bb8e8acac25a1e4f9df3f0a3a0dfa0866498332147d8ce4099e",
-  "manifests": 443,
-  "applications": 370,
+  "snapshot_sha256": "791aa9898ef3da3d36b243b6208cc183e42e39a3a9aa0e1bee698387684b2e16",
+  "manifests": 444,
+  "applications": 371,
   "aliases": 73,
   "deprecated": 2,
-  "eligible": 370,
+  "eligible": 371,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 418,
-      "applications": 345,
+      "manifests": 419,
+      "applications": 346,
       "aliases": 73,
       "application_names": [
         "3X-UI",
@@ -53,6 +53,7 @@
         "Codex",
         "Codex-Desktop",
         "CopyQ",
+        "Counter-Strike-Source",
         "Craft-Anything",
         "Cromite",
         "Cursor",
@@ -437,7 +438,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.2
+      "application_percent": 93.3
     },
     "daily": {
       "manifests": 17,
@@ -486,7 +487,7 @@
   "architectures": {
     "x86": {
       "declared": 116,
-      "unknown": 125,
+      "unknown": 126,
       "not_declared": 129,
       "declared_names": [
         "7zip",
@@ -627,6 +628,7 @@
         "ClawHub",
         "Cline-Extension",
         "Codex-Desktop",
+        "Counter-Strike-Source",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -867,7 +869,7 @@
     },
     "x64": {
       "declared": 247,
-      "unknown": 123,
+      "unknown": 124,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1139,6 +1141,7 @@
         "ClawHub",
         "Cline-Extension",
         "Codex-Desktop",
+        "Counter-Strike-Source",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -1247,7 +1250,7 @@
     },
     "arm64": {
       "declared": 142,
-      "unknown": 133,
+      "unknown": 134,
       "not_declared": 95,
       "declared_names": [
         "7zip",
@@ -1414,6 +1417,7 @@
         "ClawHub",
         "Cline-Extension",
         "Codex-Desktop",
+        "Counter-Strike-Source",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -1631,7 +1635,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 249,
-    "proprietary": 89,
+    "proprietary": 90,
     "source_available": 0,
     "mixed": 0,
     "unknown": 32,
@@ -1901,6 +1905,7 @@
       "Claude-Code",
       "Claude-Desktop",
       "Codex-Desktop",
+      "Counter-Strike-Source",
       "Cursor",
       "DarkMX",
       "Dependency-Walker",
@@ -2013,7 +2018,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 67.3,
+    "floss_percent": 67.1,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2054,6 +2059,7 @@
       "Codex": "Apache-2.0",
       "Codex-Desktop": "Proprietary",
       "CopyQ": "GPL-3.0-or-later",
+      "Counter-Strike-Source": "Proprietary",
       "Craft-Anything": "MIT OR Apache-2.0",
       "Cromite": "GPL-3.0-only",
       "Cursor": "Proprietary",
@@ -2389,8 +2395,8 @@
   },
   "checkver": 306,
   "autoupdate": 303,
-  "checkver_percent": 82.7,
-  "autoupdate_percent": 81.9,
+  "checkver_percent": 82.5,
+  "autoupdate_percent": 81.7,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2468,6 +2474,7 @@
   ],
   "missing_checkver": [
     "AspNet-4",
+    "Counter-Strike-Source",
     "DirectX-June2010",
     "DotNet-AspNetCore-2.0",
     "DotNet-Desktop-3.0",
@@ -2534,6 +2541,7 @@
   ],
   "missing_autoupdate": [
     "AspNet-4",
+    "Counter-Strike-Source",
     "DirectX-June2010",
     "DotNet-AspNetCore-2.0",
     "DotNet-Desktop-3.0",
