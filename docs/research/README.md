@@ -22,4 +22,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`heltec-usb-drivers.md`](heltec-usb-drivers.md): Heltec and other ESP32 board compatibility, native JTAG versus UART bridge, USB IDs, driver aliases and bundle selection diagrams.
 
+- [`wch-ch343ser.md`](wch-ch343ser.md): current WCH 2.2 archive, catalog signature and USB ID overlap.
+
 [Back to the main README](../../README.md)
