@@ -11,7 +11,10 @@
         "Installs the signed USB_JTAG_debug_unit.inf with pnputil for USB\\VID_303A&PID_1001&MI_02. The serial COM port (MI_00) is not targeted.",
         "Windows x86 and x64 only: the archive does not include ARM driver files.",
         "Windows may already provide WinUSB; this package is for JTAG debugging, not required for serial flashing.",
-        "Close OpenOCD and other JTAG applications before removing the driver. Uninstall removes only matching published INFs recorded as added by Scoop."
+        "Close OpenOCD and other JTAG applications before removing the driver. Uninstall removes only matching published INFs recorded as added by Scoop.",
+        "",
+        "After connecting the device, check the active driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_303A&PID_1001&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName"
     ],
     "architecture": {
         "64bit": {

@@ -21,4 +21,16 @@ Version checking matches the ESP32 USB JTAG release family, not unrelated Espres
 
 See [USB driver compatibility research](../research/heltec-usb-drivers.md) for supported board examples, aliases and the Heltec driver bundle.
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_303A&PID_1001&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter targets the ESP32 USB JTAG interface MI_02 only, not its USB serial interface.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)
