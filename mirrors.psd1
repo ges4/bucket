@@ -213,6 +213,16 @@
       )
     }
   )
+  'Geo-Aggregator' = @(
+    @{
+      name        = 'raw'
+      description = "Upstream's main branch: moving latest data, so it only matches the manifest until the next build. Git blob IDs verified for 20261213-1701."
+      url         = @(
+        'https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/geodat/geoip_GA.dat'
+        'https://raw.githubusercontent.com/Ground-Zerro/Geo-Aggregator/main/geodat/geosite_GA.dat'
+      )
+    }
+  )
   WinDivert = @(
     @{
       name        = 'reqrypt.org'
