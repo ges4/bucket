@@ -776,6 +776,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 |---|---|---|
 | [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) | [meshtastic/python](https://github.com/meshtastic/python) (GPL-3.0-only) | Official mesh-radio CLI; serial, TCP and BLE; private Python with uv |
 | [`Meshtastic-Network-Management-Client`](docs/packages/meshtastic-network-management-client.md) | [meshtastic/network-management-client](https://github.com/meshtastic/network-management-client) (GPL-3.0-only) | Official mesh network management GUI; serial and TCP |
+| [`Meshtastic-Network-Management-Client-Pre`](docs/packages/meshtastic-network-management-client-pre.md) | [meshtastic/network-management-client](https://github.com/meshtastic/network-management-client) (GPL-3.0-only) | Pre-release desktop client; experimental BLE |
 | [`RTL-SDR-Blog`](docs/packages/rtl-sdr-blog.md) | [rtlsdrblog/rtl-sdr-blog](https://github.com/rtlsdrblog/rtl-sdr-blog) (GPL-2.0-or-later) | RTL-SDR command-line tools and library, with Blog V3, V4 and V4L support |
 | [`RTLSDR-Scanner`](docs/packages/rtlsdr-scanner.md) | [EarToEarOak/RTLSDR-Scanner](https://github.com/EarToEarOak/RTLSDR-Scanner) (GPL-3.0-or-later) | RTL-SDR spectrum analyser, legacy standalone Windows build |
 | [`osmo-fl2k`](docs/packages/osmo-fl2k.md) | [osmocom/osmo-fl2k](https://github.com/osmocom/osmo-fl2k) (GPL-2.0-or-later) | FL2000 USB 3.0 VGA adapter DAC tools; fixed Windows archive |
@@ -783,6 +784,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 ```powershell
 scoop install gesu/Meshtastic-CLI
 scoop install gesu/Meshtastic-Network-Management-Client
+scoop install gesu/Meshtastic-Network-Management-Client-Pre
 scoop install gesu/RTL-SDR-Blog
 scoop install gesu/RTLSDR-Scanner
 scoop install gesu/osmo-fl2k

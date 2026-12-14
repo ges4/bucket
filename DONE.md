@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **Meshtastic-Network-Management-Client-Pre**: added as [`Meshtastic-Network-Management-Client-Pre`](docs/packages/meshtastic-network-management-client-pre.md) 0.4.0; verified x64 NSIS digest, extraction-only, unsigned installer. Windows and VirusTotal validation remain in TODO.
+
 - [x] **Meshtastic-Network-Management-Client**: added as [`Meshtastic-Network-Management-Client`](docs/packages/meshtastic-network-management-client.md) 0.3.1; verified x64 NSIS digest, extraction-only, unsigned installer. Windows and VirusTotal validation remain in TODO.
 
 ## 14 Dec 2026

@@ -131,6 +131,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`MediaTek-VCOM-Driver`](mediatek-vcom-driver.md)
 - [`Meshtastic-CLI`](meshtastic-cli.md)
 - [`Meshtastic-Network-Management-Client`](meshtastic-network-management-client.md)
+- [`Meshtastic-Network-Management-Client-Pre`](meshtastic-network-management-client-pre.md)
 - [`Mi-Unlock`](mi-unlock.md)
 - [`Microsoft-Teams`](microsoft-teams.md)
 - [`Microsoft-Teams-Provisioned`](microsoft-teams-provisioned.md)
