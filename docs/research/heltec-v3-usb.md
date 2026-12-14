@@ -17,12 +17,12 @@ See [Heltec's ESP32 quick start](https://wiki.heltec.org/docs/devices/open-sourc
 
 ## Windows drivers in this bucket
 
-| Package | Version in the bucket | Relevance |
+| Package | Version at the start of research | Relevance |
 |---|---|---|
 | [`SiLabs-CP210x-Driver`](../packages/silabs-cp210x-driver.md) | 11.5.0.417 | Correct driver for the documented CP2102 bridge |
 | [`WCH-CH341SER-Driver`](../packages/wch-ch341ser-driver.md) | 3.9.2024.9 | CH340/CH341 bridges; not the documented Heltec V3 interface |
 
-The CP210x manifest uses a Microsoft Update Catalog CAB, with `silabser.inf`, for x86, x64 and ARM64. It installs globally with `pnputil /add-driver ... /install` and tracks newly added OEM INF entries for uninstall. Windows may already have a compatible driver; installing another one is not necessary if the device works.
+At the start of this research the CP210x manifest used a Microsoft Update Catalog CAB, with `silabser.inf`, for x86, x64 and ARM64. It installs globally with `pnputil /add-driver ... /install` and tracks newly added OEM INF entries for uninstall. Windows may already have a compatible driver; installing another one is not necessary if the device works.
 
 From an elevated PowerShell session:
 
@@ -72,5 +72,19 @@ Remaining blocker: a fresh automated download matching the recorded hash, prefer
 The supplied ZIP was independently opened without executing any of its contents. All ZIP member CRC checks passed. Its size (292,464 bytes) and SHA-256 (`6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98`) match the earlier transcript and the third-party archive inspection. The INF confirms `DriverVer = 08/14/2026,11.6.0.420`, `CatalogFile = silabser.cat`, the four architecture-specific model sections (minimum build 17134) and the standard CP2102 hardware ID. The package's own release notes give package version 11.6.0 and release date 15 September 2026; the website's October date is distinct. The release notes list fixes MCUSW-1544 (uninitialized-data exposure) and MCUSW-1543 (out-of-bounds write), plus MCUSW-1549 (WHQL certification). This makes the update worthwhile; no CVE identifier or successful Windows device test has been established.
 
 The maintainer retried the vendor ZIP with a Linux Chrome User-Agent; curl again returned HTTP 403. The available Microsoft Update Catalog search snapshot lists 11.5.0.417 as its newest CP210x entry, but the exact 11.6.0.420 query was inaccessible, so the absence of a newer CAB is not confirmed. No reliable automated official download is known yet. The included `SLAB_License_Agreement_VCP_Windows.txt`, sections 3 and 4, restricts redistribution, including standalone distribution. Do not upload the ZIP to the bucket or its releases as a workaround. Keep the existing manifest until an appropriate download is verified. For a local test, use the unmodified ZIP and `pnputil /add-driver silabser.inf /install` from an elevated shell after extraction and hash validation; do not run the optional registry-update batch file. Windows trust/catalog membership and VirusTotal remain to be verified independently; the earlier Windows transcript reports a valid catalogue signature.
+
+### Follow-up: automatic download solved (14 December 2026)
+
+The maintainer's Windows tests confirmed that ordinary curl still returned 403 after changing User-Agent, checking the vendor root and Chinese domains, and using cookies plus Referer. Firefox downloaded the same ZIP; the HAR contains the official JSON metadata response. The vendor API is `https://www.silabs.com/sl/search/softwaredocumentsearchquery.json/ct-software/ct-software_cmsis-packs/soft-drivers_vcp-drivers.json`; the `content-type:software` array contains a `CP210x Universal Windows Driver` record with `sourceType: DAM`, the ZIP path and version 11.6.0.
+
+The maintainer then ran curl_cffi 0.17.1 with the Firefox profile: the ZIP and JSON API both returned HTTP 200. Native curl-impersonate 2.4.2 was also tested on Windows x64. The release archive matched the GitHub asset digest `298626c1a8658012e3c33941dca5602a2ea544677f505e349c5777693ea8425c`, and the extracted executable downloaded the ZIP with:
+
+```powershell
+curl-impersonate --compressed --impersonate firefox160 -fL -o CP210x-verified.zip "https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip"
+```
+
+The result matched the independently inspected 292,464-byte ZIP SHA-256 `6d9259475219c8c6cc19512053e96d435ebbada3d90457fba7d49ee8d524ba98`. This supports a browser-compatible network-stack explanation; the precise Akamai decision remains unknown. No cookies, credentials, proxy or third-party mirror are required.
+
+The Scoop integration uses a global native downloader, a pinned real ZIP hash checked before extraction, the exact four-part INF version, a valid Microsoft catalogue signature and PnPUtil. The native ZIP download is proven; the new Scoop hooks, native API call, automatic publishing, real-ZIP index integration and end-to-end Windows driver install/update/uninstall still require validation. The older CAB version and its restrictions above describe the initial state of this investigation.
 
 [Back to research](README.md)
