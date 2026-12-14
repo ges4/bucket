@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "3b2b2ca68dbe3748abea6342fbbabc8c3c27420e2a8a403dfe5b8b5d32b8d676",
-  "manifests": 452,
-  "applications": 376,
+  "snapshot_sha256": "446acda0a1b726e11a47cbd4601a1d5069169b2afd79ca2e586fa18ad804f549",
+  "manifests": 455,
+  "applications": 379,
   "aliases": 76,
   "deprecated": 2,
-  "eligible": 376,
+  "eligible": 379,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,17 +12,19 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 427,
-      "applications": 351,
+      "manifests": 430,
+      "applications": 354,
       "aliases": 76,
       "application_names": [
         "3X-UI",
         "7zip",
+        "Adafruit-Drivers-All",
         "Ahwoo",
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
         "Apple-Mobile-Device-Support",
+        "Arduino-Drivers-All",
         "ArtCraft",
         "ArtCraft-Launcher",
         "AspNet-4",
@@ -58,6 +60,7 @@
         "Cromite",
         "Cursor",
         "Cygwin-Runtime",
+        "DFRobot-Drivers-All",
         "DeckCraft",
         "Deno",
         "Dependencies",
@@ -495,7 +498,7 @@
   "architectures": {
     "x86": {
       "declared": 118,
-      "unknown": 127,
+      "unknown": 130,
       "not_declared": 131,
       "declared_names": [
         "7zip",
@@ -618,9 +621,11 @@
         "x64dbg"
       ],
       "unknown_names": [
+        "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
+        "Arduino-Drivers-All",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -639,6 +644,7 @@
         "Cline-Extension",
         "Codex-Desktop",
         "Counter-Strike-Source",
+        "DFRobot-Drivers-All",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -882,7 +888,7 @@
     },
     "x64": {
       "declared": 251,
-      "unknown": 125,
+      "unknown": 128,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1138,9 +1144,11 @@
         "zapret2"
       ],
       "unknown_names": [
+        "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
+        "Arduino-Drivers-All",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -1159,6 +1167,7 @@
         "Cline-Extension",
         "Codex-Desktop",
         "Counter-Strike-Source",
+        "DFRobot-Drivers-All",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -1268,7 +1277,7 @@
     },
     "arm64": {
       "declared": 143,
-      "unknown": 135,
+      "unknown": 138,
       "not_declared": 98,
       "declared_names": [
         "7zip",
@@ -1416,9 +1425,11 @@
         "yt-dlp-nightly"
       ],
       "unknown_names": [
+        "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
+        "Arduino-Drivers-All",
         "AspNet-4",
         "BOSSA-Seeeduino",
         "BYOND-512",
@@ -1437,6 +1448,7 @@
         "Cline-Extension",
         "Codex-Desktop",
         "Counter-Strike-Source",
+        "DFRobot-Drivers-All",
         "DirectX-June2010",
         "DismPP",
         "DotNet-AspNetCore-10",
@@ -1661,7 +1673,7 @@
     "proprietary": 91,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 35,
+    "unknown": 38,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -2011,6 +2023,9 @@
     "mixed_names": [],
     "unknown_names": [
       "7zip",
+      "Adafruit-Drivers-All",
+      "Arduino-Drivers-All",
+      "DFRobot-Drivers-All",
       "EDLClient-Loaders",
       "ESP32-Drivers-All",
       "EVE-IPH",
@@ -2046,16 +2061,18 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 66.5,
+    "floss_percent": 66.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
+      "Adafruit-Drivers-All": "Unknown",
       "Ahwoo": "Proprietary",
       "Americas-Launcher": "GPL-3.0-only",
       "Android-CLI": "Proprietary",
       "AniCraft": "MIT OR Apache-2.0",
       "Apple-Mobile-Device-Support": "Proprietary",
       "Apple-Mobile-Drivers-Installer": "GPL-3.0-only",
+      "Arduino-Drivers-All": "Unknown",
       "ArtCraft": "MIT OR Apache-2.0",
       "ArtCraft-Launcher": "MIT OR Apache-2.0",
       "AspNet-4": "Proprietary",
@@ -2092,6 +2109,7 @@
       "Cromite": "GPL-3.0-only",
       "Cursor": "Proprietary",
       "Cygwin-Runtime": "LGPL-3.0-or-later",
+      "DFRobot-Drivers-All": "Unknown",
       "DarkMX": "Freeware",
       "DeckCraft": "MIT OR Apache-2.0",
       "Deno": "MIT",
@@ -2428,8 +2446,8 @@
   },
   "checkver": 308,
   "autoupdate": 304,
-  "checkver_percent": 81.9,
-  "autoupdate_percent": 80.9,
+  "checkver_percent": 81.3,
+  "autoupdate_percent": 80.2,
   "alias_names": [
     "Android-Drivers-All",
     "AspNet-4.8",
@@ -2509,8 +2527,11 @@
     "zapret-discord-youtube"
   ],
   "missing_checkver": [
+    "Adafruit-Drivers-All",
+    "Arduino-Drivers-All",
     "AspNet-4",
     "Counter-Strike-Source",
+    "DFRobot-Drivers-All",
     "DirectX-June2010",
     "DotNet-AspNetCore-2.0",
     "DotNet-Desktop-3.0",
@@ -2579,8 +2600,11 @@
     "osmo-fl2k"
   ],
   "missing_autoupdate": [
+    "Adafruit-Drivers-All",
+    "Arduino-Drivers-All",
     "AspNet-4",
     "Counter-Strike-Source",
+    "DFRobot-Drivers-All",
     "DirectX-June2010",
     "DotNet-AspNetCore-2.0",
     "DotNet-Desktop-3.0",
