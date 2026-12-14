@@ -54,4 +54,16 @@ Get-PnpDevice -PresentOnly -Class Ports
 
 Look for the Silicon Labs CP210x USB-to-UART bridge and its COM port.
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_10C4*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter covers Silicon Labs USB devices with VID 10C4. Check the matching CP210x bridge's actual driver version and published INF.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)
