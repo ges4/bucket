@@ -128,4 +128,4 @@ Use the [V3 USB research](heltec-v3-usb.md) for missing serial ports and ROM dow
 
 The board descriptions above are based on vendor documentation and are not physical tests. Record actual board revision, hardware IDs, driver provider and version, and success of serial flashing or an OpenOCD session separately. The prior VirusTotal result applies to the Espressif archive only, not a fresh scan or the CP210x archive. The four metapackages reuse the bucket's existing pinned LICENSE hash and introduce no additional executable downloads. Scoop Main and Extras contained no matching names at the time of this review; wider bucket search was inconclusive. The two illustrations are GitHub-rendered Mermaid diagrams, not photographs or external image embeds.
 
-[Research index](README.md) · [All packages](../../README.md#packages)
+[Other board driver bundles and aliases](board-driver-bundles.md) · [Research index](README.md) · [All packages](../../README.md#packages)

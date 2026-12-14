@@ -1,0 +1,86 @@
+# Board USB driver bundles and aliases
+
+Research date: 14 December 2026. This catalog groups the verified and already packaged USB driver families by interface rather than assuming that a board brand determines its driver. Read the actual board revision, USB Hardware ID and selected Windows driver before installing. The bundles are convenience packages, not universal compatibility certifications.
+
+## Real driver packages
+
+| Package | Interface | Hardware ID examples | Architectures |
+|---|---|---|---|
+| [SiLabs-CP210x-Driver](../packages/silabs-cp210x-driver.md) | CP210x UART/VCP | 10C4:EA60 | x86, x64, ARM64 |
+| [WCH-CH341SER-Driver](../packages/wch-ch341ser-driver.md) | CH340/CH341 UART/VCP | 1A86:7523, 5523 | x86, x64, ARM64 |
+| [WCH-CH343SER-Driver](../packages/wch-ch343ser-driver.md) | CH343/CH9102 and other enhanced UART/VCP | 1A86:55D3, 55D4; 7523 REV_8234 for CH343C | x86, x64, ARM64 |
+| [Espressif-USB-JTAG-Driver](../packages/espressif-usb-jtag-driver.md) | Native USB JTAG WinUSB | 303A:1001 MI_02 | x86, x64 |
+| [Espressif-ESP32-S2-Driver](../packages/espressif-esp32-s2-driver.md) | Native ESP32-S2 DFU WinUSB | 303A:0002 MI_02 | x64 |
+| [Espressif-ESP-Prog-Driver](../packages/espressif-esp-prog-driver.md) | FT2232 channel A JTAG WinUSB, stage only | 0403:6010 MI_00 | x64 |
+
+See [embedded driver archives](embedded-usb-drivers.md) for the four Espressif releases and the generic FT2232 ID overlap, and [WCH archive review](wch-ch343ser.md) for the new CH343SER 2.2 package. The board-specific source links and photographs are in [Heltec USB compatibility](heltec-usb-drivers.md).
+
+## Search aliases
+
+| Alias | Target | Scope |
+|---|---|---|
+| [CH343-Driver](../packages/ch343-driver.md) | WCH-CH343SER-Driver | CH343 VCP |
+| [CH9102-Driver](../packages/ch9102-driver.md) | WCH-CH343SER-Driver | CH9102 VCP |
+| [ESP32-S2-DFU-Driver](../packages/esp32-s2-dfu-driver.md) | Espressif-ESP32-S2-Driver | Native S2 DFU, x64 |
+| [ESP-Prog-Driver](../packages/esp-prog-driver.md) | Espressif-ESP-Prog-Driver | Optional FT2232 debug interface, x64 |
+| [ESP32-USB-JTAG-Driver](../packages/esp32-usb-jtag-driver.md) | Espressif-USB-JTAG-Driver | Native JTAG |
+| [Heltec-V4-USB-JTAG-Driver](../packages/heltec-v4-usb-jtag-driver.md) | Espressif-USB-JTAG-Driver | Native V4 JTAG |
+| [Heltec-USB-Driver](../packages/heltec-usb-driver.md) | Heltec-Drivers-All | Existing two-driver Heltec bundle |
+
+## Bundle matrix
+
+The architectures below describe the common supported subset of all dependencies, not every board's MCU. All packages install globally in an elevated shell. They download only the pinned bucket LICENSE themselves.
+
+| Bundle | CP210x | CH341SER | CH343SER | Native JTAG | S2 DFU | Windows |
+|---|---|---|---|---|---|---|
+| [Heltec-Drivers-All](../packages/heltec-drivers-all.md) | Yes | — | — | Yes | — | x86/x64 |
+| [LILYGO-Drivers-All](../packages/lilygo-drivers-all.md) | Yes | Yes | Yes | Yes | — | x86/x64 |
+| [Seeed-Drivers-All](../packages/seeed-drivers-all.md) | Yes | Yes | Yes | Yes | — | x86/x64 |
+| [ESP32-Drivers-All](../packages/esp32-drivers-all.md) | Yes | Yes | Yes | Yes | Yes | x64 |
+| [WCH-Drivers-All](../packages/wch-drivers-all.md) | — | Yes | Yes | — | — | x86/x64/ARM64 |
+| [USB-Serial-Drivers-All](../packages/usb-serial-drivers-all.md) | Yes | Yes | Yes | — | — | x86/x64/ARM64 |
+
+No bundle includes ESP-Prog/FT2232 WinUSB. FTDI CDM is not yet packaged. WCH-Drivers-All covers the two packaged serial driver families, not every WCH product. The LILYGO and Seeed bundles have the same dependencies intentionally; they are independent search-friendly metapackages for different audiences.
+
+```mermaid
+flowchart LR
+    L["LILYGO / Seeed bundles"] --> C["CP210x"]
+    L --> W["CH341SER"]
+    L --> N["CH343SER"]
+    L --> J["Native ESP32 JTAG"]
+    E["ESP32 bundle (x64)"] --> C
+    E --> W
+    E --> N
+    E --> J
+    E --> D["S2 DFU"]
+    U["USB-Serial bundle"] --> C
+    U --> W
+    U --> N
+    H["WCH bundle"] --> W
+    H --> N
+    P["ESP-Prog: optional, separate"] --> F["FT2232 MI_00"]
+```
+
+*Figure 1. Original dependency diagram; the real drivers retain their upstream signed files.*
+
+## Examples and exclusions
+
+| Board or device | Documented or expected interface | Appropriate package or next check |
+|---|---|---|
+| [Heltec WiFi LoRa 32 V3](https://heltec.org/project/wifi-lora-32-v3) | CP2102 bridge | CP210x |
+| [Heltec WiFi LoRa 32 V4](https://docs.heltec.org/en/node/esp32/wifi_lora_32/index.html) | Native Serial/JTAG | Native JTAG only for debug; CDC for normal serial |
+| [LILYGO T3 LoRa32](https://wiki.lilygo.cc/products/t3-series/t3-lora32/) | CH9102 on documented revision | CH343SER; confirm other revisions separately |
+| [Seeed Grove Vision AI V2](https://wiki.seeedstudio.com/grove_vision_ai_v2a/) | Vendor documents CH343SER | CH343SER |
+| [Seeed XIAO ESP32-C6](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/) | Native USB; verify mode | Native JTAG if matching interface enumerates |
+| [Classic Arduino Nano](https://support.arduino.cc/hc/en-us/articles/4405107443986-Classic-Nano-is-detected-as-unknown-FT232R-USB-UART-Windows) | FT232R on original board; clones may differ | FTDI CDM pending; CH341SER only for a matching clone |
+| [RAK4631](https://docs.rakwireless.com/product-categories/wisblock/rak4631/bootloader-update/) | nRF52840 UF2/CDC where supported | Device-specific bootloader and Windows class driver |
+| [ESP32-S2](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/api-guides/dfu.html) | Native DFU | S2 DFU x64 package |
+| ESP-PROG, Kaluga and WROVER kits | Generic FT2232 debug channel A | Select one explicitly; no generic bundle |
+
+Native CDC/UF2 can work with inbox Windows class drivers. Do not install a third-party driver solely because the board brand matches the name of a bundle. Uninstalling an alias or bundle leaves dependencies installed. Remove individual drivers only after checking other matching devices and the driver's ownership record.
+
+## Verification limits
+
+The supplied ZIP hashes and CRC were checked; see the linked archive research for the differing signature verification methods. Windows physical installation, upgrade, removal, kernel-policy verification and live WCH URL confirmation remain pending. The alias and bundle JSON and dependency graph are statically checked; no new driver binaries are introduced by metapackages. No fresh VirusTotal results or all-bucket comparison are claimed. FTDI CDM, ST-LINK, J-Link and WCH CH347 non-UART support remain in TODO.
+
+[Research index](README.md) · [All packages](../../README.md#packages)

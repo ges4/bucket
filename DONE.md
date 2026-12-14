@@ -4,6 +4,12 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 14 Dec 2026
 
+- [x] **WCH-CH343SER-Driver**: added as [`WCH-CH343SER-Driver`](docs/packages/wch-ch343ser-driver.md) 2.2.2026.05; verified vendor ZIP, x86/x64/ARM64. Runtime, trust and URL validation remain in TODO.
+
+- [x] **Espressif-ESP-Prog-Driver**: added as [`Espressif-ESP-Prog-Driver`](docs/packages/espressif-esp-prog-driver.md) 1.0.0.0, official x64 archive verified; stage-only for generic FT2232 ID. Windows and VirusTotal validation remain in TODO.
+
+- [x] **Espressif-ESP32-S2-Driver**: added as [`Espressif-ESP32-S2-Driver`](docs/packages/espressif-esp32-s2-driver.md) 1.0.0.0, official x64 archive verified; native ESP32-S2 DFU. Windows and VirusTotal validation remain in TODO.
+
 - [x] **PixelFlasher**: added as [`PixelFlasher`](docs/packages/pixelflasher.md) 12.3.0.0, official x64 and ARM64 portable EXEs verified by the maintainer against upstream hashes; requires Platform Tools. Private CA, VirusTotal detections and unresolved licence disclosed; remaining validation in TODO.
 
 - [x] **Meshtastic-CLI**: added as [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) 2.7.11, official PyPI wheel with SHA-256 verified against upstream by the maintainer; private uv-managed Python with CLI extra. Windows and VirusTotal validation remain in TODO.
