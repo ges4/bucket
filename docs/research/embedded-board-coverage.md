@@ -50,7 +50,7 @@ The four ready bundles above are now implemented: [Espressif](../packages/espres
 | Candidate | Official source / findings | Next action |
 |---|---|---|
 | FTDI-CDM-Driver | [VCP downloads](https://ftdichip.com/drivers/vcp-drivers/) have inconsistent indexed snapshots; newer listing gives 2.12.36.20 Desktop and Universal (2025-03-04), including ARM64; D2XX/VCP use bus and port drivers | Obtain official x86/x64 and ARM64 archives, compare newer Microsoft Catalog variants by exact IDs, not just version. Check both INFs/CATs and license. Never force a switch of FT2232 JTAG interfaces |
-| ST-LINK-USB-Driver | [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) currently lists 2.0.2 | Windows 10/11 x86/x64 per vendor; original ZIP still needed via myST or email. See [ST-LINK research](st-link-usb.md) |
+| ST-LINK-USB-Driver | [STSW-LINK009](https://www.st.com/en/development-tools/stsw-link009.html) currently lists 2.0.2 | Windows 10/11 x86/x64 per vendor; supplied original candidate ZIP verified offline (3 INFs, 6 ST catalogs); Windows trust, kernel policy and binding pending. See [ST-LINK research](st-link-usb.md) |
 | SEGGER-J-Link | [Downloads](https://www.segger.com/downloads/jlink), [installer](https://kb.segger.com/J-Link_Installer), [Windows ARM](https://kb.segger.com/J-Link_on_Windows_ARM) | NSIS installer with optional driver installation; ARM64 requires WinUSB mode. Confirm license, current installer hashes and separate legacy driver vs full tooling before declaring dependencies |
 | WCH-CH347-Driver | [CH347](https://www.wch-ic.com/products/CH347.html) | UART is already covered by CH343SER matching IDs; verify separate SPI/I2C/JTAG interfaces and signed downloads |
 

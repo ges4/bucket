@@ -34,4 +34,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`st-link-usb.md`](st-link-usb.md): STSW-LINK009 2.0.2 scope, gated source, CubeIDE overlap and standalone packaging plan.
 
+- [`st-development-tools.md`](st-development-tools.md): STM8/STM32 tool archive inventory, hashes, PE signature triage and packaging decisions.
+
 [Back to the main README](../../README.md)
