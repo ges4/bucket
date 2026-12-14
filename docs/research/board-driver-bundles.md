@@ -27,6 +27,7 @@ See [embedded driver archives](embedded-usb-drivers.md) for the four Espressif r
 | [ESP32-S2-DFU-Driver](../packages/esp32-s2-dfu-driver.md) | Espressif-ESP32-S2-Driver | Native S2 DFU, x64 |
 | [ESP-Prog-Driver](../packages/esp-prog-driver.md) | Espressif-ESP-Prog-Driver | Optional FT2232 debug interface, x64 |
 | [ESP32-USB-JTAG-Driver](../packages/esp32-usb-jtag-driver.md) | Espressif-USB-JTAG-Driver | Native JTAG |
+| [Heltec-V3-USB-Driver](../packages/heltec-v3-usb-driver.md) | SiLabs-CP210x-Driver | V3 CP2102 serial bridge |
 | [Heltec-V4-USB-JTAG-Driver](../packages/heltec-v4-usb-jtag-driver.md) | Espressif-USB-JTAG-Driver | Native V4 JTAG |
 | [Heltec-USB-Driver](../packages/heltec-usb-driver.md) | Heltec-Drivers-All | Existing two-driver Heltec bundle |
 

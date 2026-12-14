@@ -40,6 +40,8 @@ Get-PnpDevice -PresentOnly | Where-Object InstanceId -Like 'USB\VID_10C4*'
 
 The standard CP2102 USB ID is `USB\VID_10C4&PID_EA60`. A working port normally appears as a Silicon Labs CP210x USB-to-UART bridge with a COM number. The second command also helps identify a device without a working COM-port driver. Custom USB IDs can require a different INF.
 
+The board-specific alias [Heltec-V3-USB-Driver](../packages/heltec-v3-usb-driver.md) installs the same CP210x package (currently 11.6.0.420), without an independent driver. Alias installation remains untested.
+
 ## Diagnose the missing device
 
 | Observation | Next check |

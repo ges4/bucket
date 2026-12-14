@@ -102,6 +102,7 @@ flowchart TD
 | Scoop package | Dependencies |
 |---|---|
 | [ESP32-USB-JTAG-Driver](../packages/esp32-usb-jtag-driver.md) | Alias of Espressif-USB-JTAG-Driver |
+| [Heltec-V3-USB-Driver](../packages/heltec-v3-usb-driver.md) | Alias of SiLabs-CP210x-Driver |
 | [Heltec-V4-USB-JTAG-Driver](../packages/heltec-v4-usb-jtag-driver.md) | Alias of Espressif-USB-JTAG-Driver |
 | [Heltec-Drivers-All](../packages/heltec-drivers-all.md) | CP210x + Espressif JTAG |
 | [Heltec-USB-Driver](../packages/heltec-usb-driver.md) | Alias of Heltec-Drivers-All |
