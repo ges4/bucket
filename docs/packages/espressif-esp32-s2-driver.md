@@ -21,4 +21,16 @@ Maintainer-supplied official archive checked offline: SHA-256, CRC, INF and CAT 
 
 See [embedded driver research](../research/embedded-usb-drivers.md).
 
+## Checking the active driver
+
+After connecting the device, run in PowerShell:
+
+```powershell
+Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\VID_303A&PID_0002&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName
+```
+
+The filter targets the ESP32-S2 DFU interface MI_02 only. Enter USB download mode if needed.
+
+This reports the driver associated with the matching device, not every package staged in the Windows driver store.
+
 [All packages](../../README.md#packages)

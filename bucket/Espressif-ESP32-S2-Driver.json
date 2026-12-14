@@ -11,7 +11,11 @@
         "Targets USB\\VID_303A&PID_0002&MI_02 only; no separate serial port driver.",
         "For ESP32-S2 DFU; not the ESP32-S3 native USB Serial/JTAG peripheral.",
         "Enter the board's documented USB download mode if needed.",
-        "Uninstall removes only owned matching published INFs."
+        "Uninstall removes only owned matching published INFs.",
+        "",
+        "After connecting the device, check the selected driver version and published INF in PowerShell:",
+        "Get-CimInstance Win32_PnPSignedDriver | Where-Object { $_.DeviceID -like 'USB\\VID_303A&PID_0002&MI_02*' } | Format-Table DeviceName, DriverVersion, InfName",
+        "The filter targets the ESP32-S2 DFU interface MI_02 only. Enter USB download mode if needed."
     ],
     "architecture": {
         "64bit": {
