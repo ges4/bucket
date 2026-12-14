@@ -1,0 +1,11 @@
+{
+    "name": "gesu-esptool-js-server-frontend",
+    "version": "0.7.1",
+    "private": true,
+    "dependencies": {
+        "bootstrap": "3.4.1",
+        "xterm": "4.19.0",
+        "crypto-js": "4.1.1",
+        "web-serial-polyfill": "1.0.15"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "version": "0.7.1",
+    "description": "Espressif JavaScript library for Web Serial firmware flashing (browser bundle, ES modules and TypeScript declarations).",
+    "homepage": "https://github.com/espressif/esptool-js",
+    "license": {
+        "identifier": "Apache-2.0",
+        "url": "https://github.com/espressif/esptool-js/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "This is a library, not a command-line flasher. Use gesu/esptool-js-server for the local web UI.",
+        "The browser bundle is in %USERPROFILE%\\scoop\\apps\\esptool-js\\current\\bundle.js.",
+        "Unbundled modules require npm dependencies. Nothing is added to PATH or installed globally through npm."
+    ],
+    "url": "https://github.com/espressif/esptool-js/releases/download/v0.7.1/esptool-js-0.7.1.tgz",
+    "hash": "@VERIFIED_LIBRARY_SHA256@",
+    "extract_dir": "package",
+    "pre_install": [
+        "$lines = @('@ECHO OFF', 'ECHO Espressif esptool-js JavaScript library.', 'ECHO   %~dp0bundle.js', 'ECHO Install gesu/esptool-js-server for the local web interface.', 'PAUSE', '')",
+        "[IO.File]::WriteAllText(\"$dir\\esptool-js-info.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "shortcuts": [
+        [
+            "esptool-js-info.cmd",
+            "esptool-js (library)"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/espressif/esptool-js"
+    },
+    "autoupdate": {
+        "url": "https://github.com/espressif/esptool-js/releases/download/v$version/esptool-js-$version.tgz"
+    }
+}

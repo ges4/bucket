@@ -1,0 +1,42 @@
+{
+    "version": "0.7.1",
+    "description": "Offline Espressif firmware flasher web interface and loopback HTTP server, built at install time.",
+    "homepage": "https://github.com/espressif/esptool-js",
+    "license": {
+        "identifier": "Apache-2.0",
+        "url": "https://github.com/espressif/esptool-js/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Installation builds the UI using npm; internet access is needed during install and update.",
+        "Run esptool-js-server or open its shortcut. Chrome or Edge is required.",
+        "The server listens only on 127.0.0.1:8765; Ctrl+C stops it. Do not stop it while flashing.",
+        "Update esptool-js and esptool-js-server together. Matching library version required.",
+        "No Windows service, file associations or automatic flashing. Browser permissions are managed by the browser."
+    ],
+    "depends": [
+        "gesu/esptool-js",
+        "gesu/NodeJS-LTS"
+    ],
+    "url": "https://github.com/espressif/esptool-js/archive/refs/tags/v0.7.1.zip",
+    "hash": "@VERIFIED_SOURCE_SHA256@",
+    "extract_dir": "esptool-js-0.7.1",
+    "pre_install": [
+        "$helper = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\esptool-js-server\\Install-UI.ps1'",
+        "if (!(Test-Path -LiteralPath $helper)) { error 'esptool-js-server build helper is missing.'; break }",
+        "try { & $helper -AppDir $dir -Version $version } catch { error ('UI build failed: ' + ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')); break }"
+    ],
+    "bin": "esptool-js-server.cmd",
+    "shortcuts": [
+        [
+            "esptool-js-server-shortcut.cmd",
+            "esptool-js Server"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/espressif/esptool-js"
+    },
+    "autoupdate": {
+        "url": "https://github.com/espressif/esptool-js/archive/refs/tags/v$version.zip",
+        "extract_dir": "esptool-js-$version"
+    }
+}
