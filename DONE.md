@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **CircuitPython-Community-Bundle**: added as [CircuitPython-Community-Bundle](docs/packages/circuitpython-community-bundle.md) 20261213; verified archive evidence, runtime validation remains in TODO.
+
 - [x] **CircuitPython-Library-Bundle**: added as [CircuitPython-Library-Bundle](docs/packages/circuitpython-library-bundle.md) 20261212; verified archive evidence, runtime validation remains in TODO.
 
 - [x] **arduino-cli**: added as [arduino-cli](docs/packages/arduino-cli.md) 1.6.0; verified archive evidence, runtime validation remains in TODO.
