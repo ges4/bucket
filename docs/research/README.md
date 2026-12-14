@@ -18,4 +18,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`heltec-t1-buzzer.md`](heltec-t1-buzzer.md): integrated buzzer, firmware-specific mute controls and diagnostics for unexpected beeping.
 
+- [`heltec-v3-stability.md`](heltec-v3-stability.md): historical Meshtastic and MeshCore lockups, evidence of heap fixes, unresolved cases and a long-duration verification plan.
+
 [Back to the main README](../../README.md)
