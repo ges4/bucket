@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "7ebecc7ce3975cdd9e3d12dc493c00e6bbe491aef744f997d5a2962c55e566a2",
-  "manifests": 521,
-  "applications": 410,
+  "snapshot_sha256": "40563496d78f34b2991c1d5554946447255bed4a12cfc36f9875a1e310fa02a4",
+  "manifests": 522,
+  "applications": 411,
   "aliases": 111,
   "deprecated": 2,
-  "eligible": 410,
+  "eligible": 411,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 494,
-      "applications": 383,
+      "manifests": 495,
+      "applications": 384,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -174,6 +174,7 @@
         "Loyalsoldier-v2ray-rules-dat",
         "Lua",
         "M5Stack-Drivers-All",
+        "MATLAB-Package-Manager",
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
@@ -558,14 +559,14 @@
         "innoextract"
       ],
       "alias_names": [],
-      "application_percent": 2.0
+      "application_percent": 1.9
     }
   },
   "architectures": {
     "x86": {
       "declared": 120,
       "unknown": 149,
-      "not_declared": 141,
+      "not_declared": 142,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -903,6 +904,7 @@
         "LibreWolf",
         "LightCraft",
         "LocalSend",
+        "MATLAB-Package-Manager",
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
@@ -984,7 +986,7 @@
       ]
     },
     "x64": {
-      "declared": 263,
+      "declared": 264,
       "unknown": 147,
       "not_declared": 0,
       "declared_names": [
@@ -1090,6 +1092,7 @@
         "LocalSend",
         "Lua",
         "M5Stack-Drivers-All",
+        "MATLAB-Package-Manager",
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
@@ -1406,7 +1409,7 @@
     "arm64": {
       "declared": 145,
       "unknown": 157,
-      "not_declared": 108,
+      "not_declared": 109,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1751,6 +1754,7 @@
         "LILYGO-Drivers-All",
         "Lua",
         "M5Stack-Drivers-All",
+        "MATLAB-Package-Manager",
         "MediaTek-VCOM-Driver",
         "MeshApp",
         "MeshApp-Unstable",
@@ -1829,7 +1833,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 265,
-    "proprietary": 104,
+    "proprietary": 105,
     "source_available": 0,
     "mixed": 0,
     "unknown": 41,
@@ -2140,6 +2144,7 @@
       "IIS",
       "King-Arthurs-Gold",
       "Kontur-Talk",
+      "MATLAB-Package-Manager",
       "MediaTek-VCOM-Driver",
       "Mi-Unlock-5.5.224.55-EN",
       "Mi-Unlock-6.5.406.31-EN",
@@ -2251,7 +2256,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2422,6 +2427,7 @@
       "Loyalsoldier-v2ray-rules-dat": "GPL-3.0-only",
       "Lua": "MIT",
       "M5Stack-Drivers-All": "Unknown",
+      "MATLAB-Package-Manager": "Proprietary",
       "MCHPRS": "MIT",
       "MTKClient": "GPL-3.0-only",
       "MTKClient-Git": "GPL-3.0-only",
@@ -2665,10 +2671,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 319,
-  "autoupdate": 315,
-  "checkver_percent": 77.8,
-  "autoupdate_percent": 76.8,
+  "checkver": 320,
+  "autoupdate": 316,
+  "checkver_percent": 77.9,
+  "autoupdate_percent": 76.9,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
