@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
+- [x] **SteamCMD**: added as [SteamCMD](docs/packages/steamcmd.md) 1769731548; verified Valve metadata and archive evidence; runtime validation remains in TODO.
+
 - [x] **Arduino-Lab-for-MicroPython**: added as [Arduino-Lab-for-MicroPython](docs/packages/arduino-lab-for-micropython.md) 0.31.1; verified archive evidence, runtime validation remains in TODO.
 
 - [x] **Thonny**: added as [Thonny](docs/packages/thonny.md) 5.0.1; verified archive evidence, runtime validation remains in TODO.

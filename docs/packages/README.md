@@ -233,6 +233,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Spacewar`](spacewar.md)
 - [`Steam`](steam.md)
 - [`Steam-Link`](steam-link.md)
+- [`SteamCMD`](steamcmd.md)
 - [`Steamworks-Common-Redistributables`](steamworks-common-redistributables.md)
 - [`SteelMC`](steelmc.md)
 - [`SEGGER-J-Link`](segger-j-link.md)

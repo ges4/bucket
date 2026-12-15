@@ -227,6 +227,7 @@ scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
 | [`Ahwoo`](docs/packages/ahwoo.md) | [neutrino.ahwoo.com](https://neutrino.ahwoo.com/) (RocketWerkz, proprietary) | Ahwoo client (Neutrino beta), store and launcher for Kitten Space Agency; official installer, updates itself |
 | [`Steam`](docs/packages/steam.md) | [store.steampowered.com](https://store.steampowered.com/about/) (freeware) | Steam client; updates itself, games, logins and user data in persist |
 | [`Steam-Link`](docs/packages/steam-link.md) | [store.steampowered.com/remoteplay](https://store.steampowered.com/remoteplay) (freeware) | Streams games from a PC running Steam over the local network; portable, from Valve's MSI |
+| [`SteamCMD`](docs/packages/steamcmd.md) | [Valve](https://developer.valvesoftware.com/wiki/SteamCMD) (freeware) | Command-line Steam client for applications and dedicated servers; self-updating |
 
 ```powershell
 scoop install gesu/Ahwoo        # beta; runs the official installer for your account
@@ -241,6 +242,7 @@ scoop install gesu/Americas-Launcher       # Xbox GDK runners, needs your own ga
 scoop install gesu/Borderless-Gaming
 scoop install gesu/Steam           # conflicts with games/steam and Valve's installed Steam
 scoop install gesu/Steam-Link      # Windows 10+; Valve's installed copy can stay
+scoop install gesu/SteamCMD        # command-line client and dedicated servers
 ```
 
 ### Apple tools

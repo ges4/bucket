@@ -1,0 +1,86 @@
+{
+    "version": "1769731548",
+    "description": "SteamCMD: Valve's command-line Steam client for downloading and updating applications and dedicated servers.",
+    "homepage": "https://developer.valvesoftware.com/wiki/SteamCMD",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://store.steampowered.com/subscriber_agreement/"
+    },
+    "notes": [
+        "Command: steamcmd. The SteamCMD shortcut in Scoop Apps shows usage examples.",
+        "SteamCMD updates itself on startup; Scoop tracks Valve's published bootstrapper version, not every installed file.",
+        "Use +force_install_dir with an explicit directory before +login to keep dedicated servers outside the app directory.",
+        "appcache, config, steamapps, userdata and logs are kept in %USERPROFILE%\\scoop\\persist\\SteamCMD.",
+        "Stop SteamCMD and any servers using its data before updating or uninstalling. 'scoop uninstall -p SteamCMD' deletes persisted data.",
+        "gesu/SteamCMD and extras/steamcmd are the same app to Scoop; uninstall one before installing the other."
+    ],
+    "url": "https://cdn.steamstatic.com/client/steamcmd_win32.zip.ae4a6f47ec93a6d7c6216d3a0638060ffd31dc62#/dl.7z",
+    "hash": "b7b934ee23952c5ffb5b83451efb3570f4a721c230b3b61e05bbc32b5a89e771",
+    "pre_install": [
+        "# Warn about standalone copies on the PATH; another Scoop app must not own the shim.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'steamcmd' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which owns the steamcmd shim. Uninstall the other package first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another steamcmd is on the PATH: $where. Both copies can remain; the first on the PATH answers.\"",
+        "    }",
+        "  }",
+        "}",
+        "# Create the shortcut target before Scoop creates shortcuts.",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  ':: SteamCMD: command-line Steam client.',",
+        "  'ECHO SteamCMD downloads Steam applications and dedicated servers.',",
+        "  'ECHO Run steamcmd from any console to open its interactive prompt.',",
+        "  'ECHO The first run downloads and updates the client from Valve.',",
+        "  'ECHO.',",
+        "  'ECHO Example: steamcmd +force_install_dir D:\\Servers\\CSS +login anonymous +app_update 232330 validate +quit',",
+        "  'ECHO Use an explicit installation directory for server files.',",
+        "  'ECHO.',",
+        "  'PAUSE',",
+        "  ''",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\SteamCMD.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "pre_uninstall": [
+        "# Do not remove the client while it is running; other copies are also conservatively checked.",
+        "if (Get-Process -Name 'steamcmd' -ErrorAction SilentlyContinue) {",
+        "  error \"Close SteamCMD first, then run 'scoop $cmd $app' again.\"",
+        "  break",
+        "}"
+    ],
+    "bin": "steamcmd.exe",
+    "shortcuts": [
+        [
+            "SteamCMD.cmd",
+            "SteamCMD"
+        ]
+    ],
+    "persist": [
+        "appcache",
+        "config",
+        "steamapps",
+        "userdata",
+        "logs"
+    ],
+    "checkver": {
+        "url": "https://cdn.steamstatic.com/client/steam_cmd_win32",
+        "regex": "\"version\"\\s+\"(\\d+)\"[\\s\\S]*?\"steamcmd_win32\"\\s*\\{\\s*\"file\"\\s+\"steamcmd_win32\\.zip\\.(?<random>[a-f\\d]{40})\""
+    },
+    "autoupdate": {
+        "url": "https://cdn.steamstatic.com/client/steamcmd_win32.zip.$matchRandom#/dl.7z",
+        "hash": {
+            "url": "https://cdn.steamstatic.com/client/steam_cmd_win32",
+            "regex": "(?sm)\"steamcmd_win32\"\\s*\\{\\s*\"file\"\\s+\"$basename\"[^}]*?\"sha2\"\\s+\"$sha256\""
+        }
+    }
+}
