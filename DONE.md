@@ -4,7 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 15 Dec 2026
 
-- [x] **MATLAB**: added as experimental [MATLAB](docs/packages/matlab.md) R2026b via MPM. Manual install, registration, product inventory, launch to licence check, silent uninstall and guarded accelerator cleanup observed; wrapper lifecycle remains untested. Explicit opt-in required; see TODO.
+- [x] **MATLAB**: added as experimental [MATLAB-Experimental](docs/packages/matlab-experimental.md) R2026b via MPM (originally named MATLAB). Manual install, registration, product inventory, launch to licence check, silent uninstall and guarded accelerator cleanup observed; wrapper lifecycle remains untested. Separate experimental package name; see TODO.
 
 - [x] **MATLAB-Package-Manager**: added as [MATLAB-Package-Manager](docs/packages/matlab-package-manager.md) 2026.10; official latest executable hash, signature, version and help verified on Windows; Scoop lifecycle validation remains in TODO.
 

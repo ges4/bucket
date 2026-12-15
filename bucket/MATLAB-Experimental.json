@@ -1,6 +1,6 @@
 {
     "version": "R2026b",
-    "description": "Experimental MathWorks MATLAB numerical computing environment, installed using the official MPM CLI. Requires a valid MATLAB licence.",
+    "description": "Experimental Scoop wrapper for the stable MathWorks MATLAB R2026b release, installed using the official MPM CLI. Requires a valid MATLAB licence.",
     "homepage": "https://www.mathworks.com/products/matlab.html",
     "license": {
         "identifier": "Proprietary",
@@ -8,7 +8,8 @@
     },
     "notes": [
         "Experimental package: Windows Scoop lifecycle has not been validated.",
-        "Global installation only; explicitly opt in with GESU_MATLAB_EXPERIMENTAL=1 in the elevated shell.",
+        "Previously named MATLAB. The plain name is reserved for a future validated package; see CHANGELOG.md.",
+        "Global installation only; install from an elevated 64-bit PowerShell.",
         "Install the global gesu/MATLAB-Package-Manager dependency first.",
         "Installs the latest available update of R2026b, not an immutable build.",
         "Requires a valid MATLAB licence to run. The vendor installer changes registry, PATH, associations and scheduled tasks.",
@@ -27,7 +28,6 @@
     "depends": "gesu/MATLAB-Package-Manager",
     "pre_install": [
         "if (!$global -or !(is_admin)) { error 'MATLAB requires a global install from an elevated shell.'; break }",
-        "if ($env:GESU_MATLAB_EXPERIMENTAL -ne '1') { error 'Experimental package: read docs/packages/matlab.md, then set GESU_MATLAB_EXPERIMENTAL=1 in the elevated shell to opt in. Scoop has already downloaded the placeholder; reinstall or uninstall to clean up.'; break }",
         "$mpm = Join-Path $globaldir 'apps\\MATLAB-Package-Manager\\current\\mpm.exe'",
         "$bucketDir = Find-BucketDirectory -Name $bucket -Root",
         "$tool = Join-Path $bucketDir 'scripts\\matlab\\Manage-MATLAB.ps1'",

@@ -4,6 +4,12 @@ Breaking changes in this bucket: packages renamed, removed or split, settings th
 
 Newest first. Each entry says what changed, whom it affects and what to do.
 
+## 2026-12-15: Separate the experimental MATLAB wrapper
+
+The unvalidated `MATLAB` wrapper is renamed to [`MATLAB-Experimental`](docs/packages/matlab-experimental.md). Selecting this package is sufficient; no additional environment-variable opt-in is required. The plain `MATLAB` name is reserved for a future validated package, not an alias to the experimental wrapper. The old manifest is retired in `deprecated/`. The underlying MathWorks release, installation directory, licence requirements and safeguards are unchanged.
+
+If the former `MATLAB` package is installed, do not install the new package alongside it. Back up your work and licences first. Use an elevated PowerShell and the existing package's guarded `scoop uninstall -g MATLAB` to remove it. This invokes the vendor uninstaller, not just removal of a Scoop alias. If removal fails or leaves files in the dedicated installation root, inspect them manually before attempting a new installation; do not force-delete unknown files. If the previous install failed or was unmanaged, use MathWorks tools and manual review instead. Once the previous installation and conflicts are resolved and disk space is sufficient, run `scoop install -g gesu/MATLAB-Experimental`. There is no automatic ownership-record migration. Existing MPM installations are unaffected. The experimental wrapper is still not lifecycle-tested through Scoop.
+
 ## 2026-12-15: Rename the CDC/MSC validation bundle
 
 `Microsoft-USB-UF2-Drivers` is renamed to [`Microsoft-USB-CDC-MSC-Drivers`](docs/packages/microsoft-usb-cdc-msc-drivers.md). UF2 is a firmware file format, not a separate Windows driver; the new name describes the two checked USB classes. All 30 dependent board and platform aliases now point to the new name. The old manifest is removed, with no compatibility alias or deprecated manifest, as explicitly requested by the maintainer. The driver checks, versions, pinned LICENSE and actual Windows driver state are unchanged.
