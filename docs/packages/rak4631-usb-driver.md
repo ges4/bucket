@@ -1,0 +1,14 @@
+# RAK4631-USB-Driver
+
+| | |
+|---|---|
+| Manifest | [`bucket/RAK4631-USB-Driver.json`](../../bucket/RAK4631-USB-Driver.json) |
+| Upstream | [RAK4631 WisBlock Core](https://docs.rakwireless.com/product-categories/wisblock/rak4631/bootloader-update/) |
+| Install | `scoop install -g gesu/RAK4631-USB-Driver` |
+| UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=RAK4631-USB-Driver) (`unigetui://package?manager=scoop&source=gesu&id=RAK4631-USB-Driver`) |
+
+Alias of [Microsoft-USB-UF2-Drivers](microsoft-usb-uf2-drivers.md), for optional Windows inbox CDC and MSC validation. Native USB on a compatible base; RAK4631-R stock RUI3 is excluded.
+
+Windows 10/11 intended. Native data wiring and the appropriate firmware/bootloader are required; CDC and UF2 need not be active at the same time. No board firmware, driver binaries, settings, associations, shortcut or uninstall hook. The only download is the pinned bucket LICENSE. Version 1.0 is a marker, not a Windows component version. Force-update the individual CDC and MSC checks to rerun them; uninstall leaves dependency markers and Windows drivers unchanged. Existing checker standalone AMD64 test passed, but this alias and actual hardware binding have not been tested.
+
+[Mesh node USB driver research](../research/mesh-node-usb-drivers.md) · [All packages](../../README.md#drivers)
