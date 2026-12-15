@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "eab5f8972946a488b4df1eb13d64e7b05b9121a548b5d4e99b23e2512e1b479f",
-  "manifests": 520,
-  "applications": 409,
+  "snapshot_sha256": "a527354fd2e30fa1952ba33c995b16e226c64908934c07c1ff6ef2f50c63638b",
+  "manifests": 521,
+  "applications": 410,
   "aliases": 111,
   "deprecated": 2,
-  "eligible": 409,
+  "eligible": 410,
   "deprecated_names": [
     "MTKClient-Release",
     "Universal-ADB-Driver"
@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 494,
-      "applications": 383,
+      "manifests": 495,
+      "applications": 384,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -288,6 +288,7 @@
         "Spacewar",
         "Steam",
         "Steam-Link",
+        "SteamCMD",
         "SteelMC",
         "StrongDMM",
         "SumatraPDF",
@@ -513,7 +514,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.6
+      "application_percent": 93.7
     },
     "daily": {
       "manifests": 18,
@@ -563,7 +564,7 @@
   "architectures": {
     "x86": {
       "declared": 120,
-      "unknown": 148,
+      "unknown": 149,
       "not_declared": 141,
       "declared_names": [
         "7zip",
@@ -808,6 +809,7 @@
         "Spacewar",
         "Steam",
         "Steam-Link",
+        "SteamCMD",
         "Total-Registry",
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
@@ -983,7 +985,7 @@
     },
     "x64": {
       "declared": 263,
-      "unknown": 146,
+      "unknown": 147,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1370,6 +1372,7 @@
         "Spacewar",
         "Steam",
         "Steam-Link",
+        "SteamCMD",
         "Total-Registry",
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
@@ -1402,7 +1405,7 @@
     },
     "arm64": {
       "declared": 145,
-      "unknown": 156,
+      "unknown": 157,
       "not_declared": 108,
       "declared_names": [
         "7zip",
@@ -1676,6 +1679,7 @@
         "Spacewar",
         "Steam",
         "Steam-Link",
+        "SteamCMD",
         "SunVox",
         "Total-Registry",
         "Twine-1",
@@ -1825,7 +1829,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 265,
-    "proprietary": 103,
+    "proprietary": 104,
     "source_available": 0,
     "mixed": 0,
     "unknown": 41,
@@ -2171,6 +2175,7 @@
       "Spacewar",
       "Steam",
       "Steam-Link",
+      "SteamCMD",
       "SunVox",
       "Sysinternals",
       "TeamViewer",
@@ -2246,7 +2251,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.8,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2540,6 +2545,7 @@
       "Spacewar": "Freeware",
       "Steam": "Freeware",
       "Steam-Link": "Freeware",
+      "SteamCMD": "Freeware",
       "SteelMC": "AGPL-3.0-or-later",
       "StrongDMM": "GPL-3.0-only",
       "SumatraPDF": "GPL-3.0-only,BSD-2-Clause",
@@ -2659,8 +2665,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 318,
-  "autoupdate": 314,
+  "checkver": 319,
+  "autoupdate": 315,
   "checkver_percent": 77.8,
   "autoupdate_percent": 76.8,
   "alias_names": [
