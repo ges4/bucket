@@ -985,6 +985,7 @@ scoop install gesu/dnSpyEx
 | [`Arduino-Drivers-All`](docs/packages/arduino-drivers-all.md) | Silicon Labs, WCH and FTDI | Common USB-to-serial bridge drivers for Arduino and compatible boards, including genuine FTDI. Genuine FTDI only; optional debug/DFU. |
 | [`Heltec-Drivers-All`](docs/packages/heltec-drivers-all.md) | Silicon Labs and Espressif | CP210x VCP and native ESP32 JTAG drivers for Heltec ESP32 boards; alias [`Heltec-USB-Driver`](docs/packages/heltec-usb-driver.md) |
 | [`Microsoft-USB-CDC-Driver`](docs/packages/microsoft-usb-cdc-driver.md) | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-driver-installation-based-on-compatible-ids) | Inbox validation only: USB CDC/ACM serial ports; no driver installation |
+| [`Microsoft-USB-MSC-Driver`](docs/packages/microsoft-usb-msc-driver.md) | [Microsoft Learn](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/supported-usb-classes) | Inbox validation only: USB Mass Storage (including compatible UF2 bootloaders); no driver installation |
 | [`M5Stack-Drivers-All`](docs/packages/m5stack-drivers-all.md) | Silicon Labs, WCH and Espressif | CP210x, CH9102/CH343SER and native ESP32 JTAG for supported M5Stack devices. |
 | [`WEMOS-Drivers-All`](docs/packages/wemos-drivers-all.md) | Silicon Labs, WCH and Espressif | Common LOLIN/WEMOS USB serial bridges, native ESP32 JTAG and S2 DFU. |
 | [`NodeMCU-Drivers-All`](docs/packages/nodemcu-drivers-all.md) | Silicon Labs and WCH | CP210x and CH340/CH341 USB serial drivers for common NodeMCU ESP8266 board variants. |
@@ -1032,6 +1033,7 @@ scoop install -g gesu/WCH-CH343SER-Driver  # driver, global, elevated shell
 # scoop install -g gesu/CH343-Driver  # alias
 scoop install -g gesu/Heltec-Drivers-All           # global, elevated shell; CP210x and ESP32 JTAG
 # scoop install -g gesu/Microsoft-USB-CDC-Driver  # opt-in, inbox validation only
+# scoop install -g gesu/Microsoft-USB-MSC-Driver  # opt-in, inbox validation only
 scoop install -g gesu/M5Stack-Drivers-All  # global, elevated shell
 scoop install -g gesu/WEMOS-Drivers-All  # global, elevated shell
 scoop install -g gesu/NodeMCU-Drivers-All  # global, elevated shell
