@@ -28,6 +28,8 @@ Research behind some manifests, kept as data where it fits:
 
 - [`windows-inbox-usb-drivers.md`](windows-inbox-usb-drivers.md): Windows-owned CDC, MSC, UASP and WinUSB validation packages, T1 dependencies and test plan.
 
+- [`mesh-node-usb-drivers.md`](mesh-node-usb-drivers.md): documented mesh-board USB/UF2 aliases, firmware-only candidates and interface exclusions.
+
 - [`wch-ch343ser.md`](wch-ch343ser.md): current WCH 2.2 archive, catalog signature and USB ID overlap.
 
 - [`embedded-usb-drivers.md`](embedded-usb-drivers.md): verified Espressif and WCH archives, overlapping FT2232 IDs and native S2 DFU.
