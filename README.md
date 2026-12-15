@@ -829,6 +829,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | Package | Upstream | About |
 |---|---|---|
 | [`MATLAB-Package-Manager`](docs/packages/matlab-package-manager.md) | [MathWorks](https://www.mathworks.com/products/mpm.html) (proprietary) | Official x64 installer CLI for MATLAB and toolboxes; products and licences separate |
+| [`MATLAB`](docs/packages/matlab.md) | [MathWorks](https://www.mathworks.com/products/matlab.html) (proprietary, paid) | Experimental R2026b x64 network installer via MPM; global, opt-in and separate licence required |
 | [`SEGGER-J-Link`](docs/packages/segger-j-link.md) | [SEGGER](https://www.segger.com/downloads/jlink/) | J-Link Software and Documentation Pack, portable extraction from your own licensed installer |
 | [`STM32CubeIDE`](docs/packages/stm32cubeide.md) | [st.com](https://www.st.com/en/development-tools/stm32cubeide.html) (STMicroelectronics, free, myST login to download) | Eclipse-based IDE for STM32 microcontrollers; installs from the zip you download yourself |
 | [`Scratch`](docs/packages/scratch.md) | [scratch.mit.edu](https://scratch.mit.edu/download) (Scratch Foundation, AGPL-3.0) | Scratch 3 offline editor, the official desktop app; portable |
@@ -887,6 +888,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 
 ```powershell
 scoop install gesu/MATLAB-Package-Manager   # installer CLI only
+# scoop install -g gesu/MATLAB  # experimental; read package page and opt in first
 scoop install gesu/STM32CubeIDE   # download STM32CubeIDE-Win from st.com into Downloads first
 # scoop install gesu/SEGGER-J-Link  # download the official installer first
 scoop install gesu/Scratch       # conflicts with extras/scratch
