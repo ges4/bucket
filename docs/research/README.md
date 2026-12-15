@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`steamcmd-console-output.md`](steamcmd-console-output.md): historical buffering and console-capture defects, process lifetime, unverified protection hypothesis and Windows validation plan.
+
 - [`update-coverage.md`](update-coverage.md): complete checkver/autoupdate gap audit, 24 misclassified driver metapackages, intentional exceptions and reviewed update strategies.
 
 - [`brand.md`](brand.md): centralized brand metadata, fork identity, existing integration surfaces and migration safety.
