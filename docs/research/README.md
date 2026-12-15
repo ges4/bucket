@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`anydesk.md`](anydesk.md): Windows release history, free-license session notices, historical binary evidence, security and packaging research.
+
 - [`mesh-radio/`](mesh-radio/README.md): Meshtastic alternatives, firmware and board coverage, Ripple history, development tools, multi-boot, Linux radio stacks and accessible standalone pagers.
 
 - [`steamcmd-console-output.md`](steamcmd-console-output.md): historical buffering and console-capture defects, process lifetime, unverified protection hypothesis and Windows validation plan.
