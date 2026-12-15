@@ -45,6 +45,36 @@ Therefore record September–October 2022 as the likely rollout period for this 
 
 Primary release-date and change source: [AnyDesk Windows changelog](https://anydesk.com/en/changelog/windows). Vendor's earliest explicit banner reference in the search is in the 7.1.3 entry. The first client implementation and activation dates remain different questions.
 
+## Earlier professional-use monitoring: Windows 6.x (2020–2021)
+
+The 2022 red in-session strip is distinct from the earlier professional-use warnings and forced disconnections. A [21 June 2021 Reddit thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/) reports a ten-second commercial-use warning despite no client update; this is evidence consistent with policy activation independently of a new release, not proof of the server implementation. The search-index excerpt was available in this follow-up, but the full thread could not be reopened. The July 2021 disconnection reports already listed above predate the 7.1 series; the full 20 July thread was not accessible on this follow-up either.
+
+On 29 October 2021, [AnyDesk's official Professional Use Monitoring statement](https://www.reddit.com/r/AnyDesk/comments/qiid2u/) acknowledged feedback about incorrect professional-use classifications over the preceding months and described improvements to its whitelisting process. This confirms monitoring and false positives by that date, not the first release carrying the mechanism. The statement was reopened and checked in this follow-up.
+
+On 15 November 2021, 14:28, Alexxx_Sh reported in [Mista forum thread 873729, post 122](https://forum.mista.ru/topic/873729) that warnings and a 15-second countdown had ceased after changing from a client identified only as 6.3 to 6.0.8. The author speculated that checking was introduced above 6.1. This was an uncontrolled observation, with no exact 6.3 patch number, no evidence of the red strip, and no proof of the first implementation. The report also mentions another configuration change, so the client version alone cannot be isolated as the cause. The original post was reopened and checked.
+
+### Windows release and evidence matrix
+
+Dates below are from the [official Windows changelog](https://anydesk.com/en/changelog/windows), rechecked on 15 December 2026. A release current when a report was written is not necessarily the release used by its author.
+
+| Windows version | Release date | Historical evidence of free-license enforcement |
+|---|---|---|
+| 6.0.8 | 1 Sep 2020 | Later reports of absent warnings; not proof of unrestricted operation. |
+| 6.1.0 | 8 Dec 2020 | Custom-client session count and idle-disconnect options documented; no explicit free-license onset. |
+| 6.1.4 | 21 Jan 2021 | Patch-level onset unknown. |
+| 6.1.5 | 27 Jan 2021 | Patch-level onset unknown. |
+| 6.2.1 | 12 Feb 2021 | Patch-level onset unknown. |
+| 6.2.2 | 18 Feb 2021 | Patch-level onset unknown. |
+| 6.2.3 | 8 Mar 2021 | Patch-level onset unknown. |
+| 6.3.0 | 7 May 2021 | Patch-level onset unknown. |
+| 6.3.1 | 18 May 2021 | Patch-level onset unknown. |
+| 6.3.2 | 17 Jun 2021 | Latest listed release at the time of the June and July reports; their actual builds are unverified. |
+| 6.3.3 | 7 Sep 2021 | Latest listed release at the time of the 29 October vendor statement; the statement is not specific to this build. |
+| 6.3.4 | Not listed | The current Windows changelog jumps from 6.3.3 to 6.3.5; existence and behavior of a public 6.3.4 release are not established. |
+| 6.3.5 | 8 Nov 2021 | Latest listed 6.3 release at the time of post 122; the poster did not specify a patch number. |
+
+**Conclusion:** 6.1.0–6.3.2 is a provisional historical investigation range, not a proven introduction interval: even its lower bound is unverified. The June/July 2021 reports, October statement and November 6.3 report establish an earlier enforcement history, not separate confirmation for 6.3.3, 6.3.4 and 6.3.5. Keep the 7.1.x visual-notice timeline separate. Neither an exact first enforcing build nor the last unrestricted build has been demonstrated. Seek dated, versioned screenshots and vendor documentation; do not infer current license behavior from the absence of an old warning. No client execution or new binary analysis was performed for this follow-up.
+
 ## Maintainer-supplied evidence
 
 The screenshot supplied on 15 Dec 2026 displays a red strip with the text `Free license (non-professional use). Start trial license or buy. Session will be closed in 5 min...`. It has no visible client version or date of original capture. The maintainer says they routinely upgraded to the newest version and cannot identify the original appearance date. The screenshot is not published here.
@@ -77,7 +107,7 @@ The bucket already lists AnyDesk in TODO, with a choice between portable mode an
 |---|---|
 | AnyDesk-1 through AnyDesk-4 | Historical archive candidates only; final patch levels not verified. |
 | AnyDesk-5 | Investigate latest 5.x and historical 5.4.2 / 5.5.3. |
-| AnyDesk-6 | Investigate latest 6.x and 6.0.8 / 6.1.0; older restriction reports do not establish patch-level onset. |
+| AnyDesk-6 | Investigate the 6.x release history and early professional-use monitoring; see the Windows release and evidence matrix above. Patch-level onset remains unverified. |
 | AnyDesk-7 | Investigate 7.0 and 7.1 history; prioritize official documentation of UI transition. 7.0.15 remains unverified. |
 | AnyDesk-8 | Investigate latest 8.x, including 8.0.8 as a historical candidate; review security advisories. |
 | AnyDesk-9 | Current major line; historical 9.7.9 is the supplied thread subject. Official versions page listed Windows 9.8.5 at review. |
