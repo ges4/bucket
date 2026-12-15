@@ -12,8 +12,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 495,
-      "applications": 384,
+      "manifests": 494,
+      "applications": 383,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -143,7 +143,6 @@
         "Google-Chrome-Beta",
         "Google-Chrome-Canary",
         "Google-Chrome-Dev",
-        "Google-USB-Driver",
         "GridCraft",
         "Halloy",
         "Heltec-V1-USB-Driver",
@@ -514,11 +513,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.7
+      "application_percent": 93.4
     },
     "daily": {
-      "manifests": 18,
-      "applications": 18,
+      "manifests": 19,
+      "applications": 19,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
@@ -528,6 +527,7 @@
         "EVE-IPH",
         "Fopnu",
         "Ghidra",
+        "Google-USB-Driver",
         "JkDefrag",
         "NBT-Explorer",
         "NBT-Studio",
@@ -541,7 +541,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.4
+      "application_percent": 4.6
     },
     "eol": {
       "manifests": 8,
