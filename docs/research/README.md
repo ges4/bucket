@@ -46,4 +46,6 @@ Research behind some manifests, kept as data where it fits:
 
 - [`virustotal-batch-scanning.md`](virustotal-batch-scanning.md): archive relationship lookups, individual report coverage, quota accounting, opt-in submission boundaries and controlled validation plan.
 
+- [`boorusama.md`](boorusama.md): Windows x64 release metadata, archive packaging, update ownership, user data and outstanding validation.
+
 [Back to the main README](../../README.md)
