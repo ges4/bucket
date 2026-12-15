@@ -129,7 +129,7 @@ Get-PnpDevice -PresentOnly |
 scoop install -g gesu/Heltec-Drivers-All
 ```
 
-Use the [V3 USB research](heltec-v3-usb.md) for missing serial ports and ROM download mode. For Nordic boards (Mesh Node T1, T114 and T096), follow device-specific UF2 instructions and use native Windows CDC/USB storage as appropriate. No third-party driver alias is made solely to install an inbox driver; optional Nordic debug or dongle drivers require separate hardware evidence. The new aliases were not runtime-tested.
+Use the [V3 USB research](heltec-v3-usb.md) for missing serial ports and ROM download mode. For Nordic boards (Mesh Node T1, T114 and T096), follow device-specific UF2 instructions and use native Windows CDC/USB storage as appropriate. The [T1 check bundle](../packages/heltec-mesh-node-t1-usb-driver.md) validates these existing Windows components without installing them; optional Nordic debug or dongle drivers require separate hardware evidence. See [Windows inbox USB research](windows-inbox-usb-drivers.md). The four inbox checks passed a standalone AMD64 Windows smoke test on 15 Dec 2026; actual Scoop installation and physical device binding remain untested.
 
 ## Verification limits
 
