@@ -75,6 +75,32 @@ Dates below are from the [official Windows changelog](https://anydesk.com/en/cha
 
 **Conclusion:** 6.1.0–6.3.2 is a provisional historical investigation range, not a proven introduction interval: even its lower bound is unverified. The June/July 2021 reports, October statement and November 6.3 report establish an earlier enforcement history, not separate confirmation for 6.3.3, 6.3.4 and 6.3.5. Keep the 7.1.x visual-notice timeline separate. Neither an exact first enforcing build nor the last unrestricted build has been demonstrated. Seek dated, versioned screenshots and vendor documentation; do not infer current license behavior from the absence of an old warning. No client execution or new binary analysis was performed for this follow-up.
 
+## Contractual change in June 2021: primary evidence
+
+The [vendor's terms archive](https://anydesk.com/en/terms) provides three historical English PDFs. All three were reopened via the archive links on 15 December 2026; the relevant page images and extracted text were checked, not just search snippets.
+
+| Edition | Location | Scope of section B.2.1 |
+|---|---|---|
+| [2014](https://download.anydesk.com/docs/legal/archive/2014_AGB_EN.pdf) | Printed p. 11/18 | Both consumers under German Civil Code (BGB) section 13 and entrepreneurs under section 14. |
+| [22 February 2021](https://download.anydesk.com/docs/legal/archive/2021-02-22_AGB_EN.pdf) | Printed p. 10/12 | Both groups, for the Essentials and Free offers. |
+| [14 June 2021](https://download.anydesk.com/docs/legal/archive/2021-06-14_AGB_EN.pdf) | Printed p. 10/12 | Free is addressed exclusively to consumers under section 13; entrepreneurs are no longer included in this clause. |
+
+The February and June editions both retain B.2.4, which reserves the ability to change or discontinue the free service and does not guarantee a fixed service scope. The 2014 edition also reserves discontinuation rights. The earlier wording therefore does not establish unlimited commercial-use rights or a permanent entitlement. The June document's edition date is not necessarily the effective date for every existing customer, nor evidence of the date a server rule or client code changed.
+
+The 14 June 2021 revision precedes Windows 6.3.2 (17 June) by three days and the 21 June Reddit report by seven days. The July 20 report describes a change from a ten-second nag to a one-minute disconnect. This temporal association makes June 2021 a particularly important period in the enforcement history, with 6.3.2 the latest listed release at the time, not an established first enforcing build. The number of affected users and exact rollout date remain unquantified.
+
+The preceding search pass retrieved June and July Reddit comments attributed to AnyDesk representatives (22 June: incorrect commercial classification; 22 July: periodic commercial-use screening). On this follow-up direct access to both full threads failed again; the indexed titles and July original post were recovered, but the representative comments were not independently rechecked. Retain the attribution as provisional pending complete captures, not a verbatim vendor quotation. The October 2021 official statement remains separate corroboration.
+
+### Later visual notice evidence
+
+- The [21 October 2022 discussion](https://www.reddit.com/r/AnyDesk/comments/ya12s0/now_anydesk_is_going_to_make_us_suffer_with_this/) contains conflicting reports about 7.0.10, according to the preceding search pass. This does not establish the exact build, rollout conditions or absence of the strip before 7.1.5.
+- [Sparisoma Viridi, 23 August 2025](https://medium.com/@6unpnp/certain-version-of-anydesk-37b04f0532a1), explicitly identifies Windows 9.5.4 and describes a remaining-session-time notice in a section headed as a reproduction of the five-minute notification. The text was reopened on this follow-up; embedded screenshot pixels were not independently inspected. This is a versioned historical report, not proof of first appearance.
+- [4PDA, thread 804625, offset 1340](https://4pda.to/forum/index.php?showtopic=804625&st=1340): indexed snippets around 1 November 2022 mention Windows 7.0.14, Android 6.4.0 and time limits. Full page access failed, so the authors, exact connection direction and whether the statements describe the same installation are unverified. Do not equate Android and Windows builds.
+
+### Outstanding source captures
+
+Request public page captures (HTML or browser SingleFile, including visible dates and comments) of the [21 June thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/), [20 July thread](https://www.reddit.com/r/AnyDesk/comments/oo6ejl/), [linked Screencast](https://www.screencast.com/t/8UoibpEx) and the [4PDA page](https://4pda.to/forum/index.php?showtopic=804625&st=1340). The 4PDA offset is a relevant newly located candidate, not a verified exact URL from the preceding inaccessible-page report. Capture the page, not forum executable attachments; redact personal account data before sharing. All three legal PDFs are accessible via the vendor archive, although two direct URL opens initially failed. No Windows execution, binary inspection or license enforcement test was performed in this follow-up.
+
 ## Maintainer-supplied evidence
 
 The screenshot supplied on 15 Dec 2026 displays a red strip with the text `Free license (non-professional use). Start trial license or buy. Session will be closed in 5 min...`. It has no visible client version or date of original capture. The maintainer says they routinely upgraded to the newest version and cannot identify the original appearance date. The screenshot is not published here.
