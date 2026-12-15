@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`MATLAB-Package-Manager`](packages/matlab-package-manager.md) | `main/matlab-package-manager` | Same official executable; upstream `mpm` command, usage shortcut and conflict checks | Single descriptive shim avoids occupying the generic `mpm` command |
 | [`arduino-cli`](packages/arduino-cli.md) | `main/arduino-cli` | Adds native ARM64, isolated portable configuration and a shortcut | Direct executable shim; shares default Arduino paths |
 | [`Thonny`](packages/thonny.md) | `extras/thonny` | Same ZIP, portable marker and user_data; no global environment override; standalone warning | Sets THONNY_USER_DIR explicitly |
 | [`FreeCAD-Weekly`](packages/freecad-weekly.md) | `versions/freecad-weekly` | Experimental ARM64 build; isolated profile through launchers; optional .FCStd associations; separate CLI shim; GitHub digest rather than missing checksum sidecar | Direct executable shim without a launcher |

@@ -1,0 +1,88 @@
+{
+    "version": "2026.10",
+    "description": "Official MathWorks command-line package manager for installing and downloading MATLAB, Simulink, toolboxes and support packages.",
+    "homepage": "https://www.mathworks.com/products/mpm.html",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://www.mathworks.com/store/terms"
+    },
+    "notes": [
+        "Commands: mpm and matlab-package-manager. The Scoop Apps shortcut shows help and waits for a key.",
+        "This package installs only MPM, not MATLAB, Simulink or their toolboxes.",
+        "Run product installation in an elevated PowerShell as documented by MathWorks; product licences are separate.",
+        "Choose an explicit destination outside the Scoop app folder for products and downloads.",
+        "Scoop updates or removes only MPM; products, downloads and licences outside its app folder remain untouched.",
+        "Only one of gesu/MATLAB-Package-Manager and main/matlab-package-manager can be installed."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://ssd.mathworks.com/supportfiles/downloads/mpm/2026.10/win64/mpm.exe",
+            "hash": "eaa2d392a70c7a53e710edbdab3cdbd252e0e98cc957573357c839589857118f"
+        }
+    },
+    "pre_install": [
+        "# Check both commands before Scoop creates or overwrites their shims.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if (!$finder -or !(Test-Path -LiteralPath $finder)) {",
+        "    error \"Cannot check command conflicts: the shared helper is missing. Update the gesu bucket and try again. Scoop has already downloaded $app; reinstall or run 'scoop uninstall $app' to clean up.\"",
+        "    break",
+        "  }",
+        "  $found = @(& $finder -App $app -Command 'mpm', 'matlab-package-manager' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "  $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "  if ($owners) {",
+        "    $list = $owners -join ', '",
+        "    error \"$app conflicts with $list, which owns one of its commands. Remove the conflicting Scoop app first. Scoop has already downloaded $app; install again or run 'scoop uninstall $app' to clean up.\"",
+        "    break",
+        "  }",
+        "  foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "    $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "    warn \"Another $($copy.Command) is on the PATH: $where. Both copies remain; the first on the PATH wins.\"",
+        "  }",
+        "}",
+        "# Create the usage shortcut before Scoop makes its Start menu entries.",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  ':: MATLAB Package Manager usage launcher.',",
+        "  'ECHO MATLAB Package Manager installs MathWorks products, not their licences.',",
+        "  'ECHO Use mpm or matlab-package-manager from a console.',",
+        "  'CALL \"%~dp0mpm.exe\" --help',",
+        "  'PAUSE'",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\MATLAB-Package-Manager.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "bin": [
+        "mpm.exe",
+        [
+            "mpm.exe",
+            "matlab-package-manager"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "MATLAB-Package-Manager.cmd",
+            "MATLAB Package Manager"
+        ]
+    ],
+    "checkver": {
+        "script": [
+            "$request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
+            "$request.Method = 'HEAD'",
+            "try { $response = $request.GetResponse() } catch {",
+            "  if ($_.Exception.Response) { $_.Exception.Response.Dispose() }",
+            "  $request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
+            "  $response = $request.GetResponse()",
+            "}",
+            "try { Write-Output $response.ResponseUri.AbsoluteUri } finally { $response.Dispose() }"
+        ],
+        "regex": "/downloads/mpm/([\\d.]+)/win64/mpm\\.exe(?:[?#]|$)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://ssd.mathworks.com/supportfiles/downloads/mpm/$version/win64/mpm.exe"
+            }
+        }
+    }
+}
