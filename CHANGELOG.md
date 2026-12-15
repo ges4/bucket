@@ -4,6 +4,22 @@ Breaking changes in this bucket: packages renamed, removed or split, settings th
 
 Newest first. Each entry says what changed, whom it affects and what to do.
 
+## 2026-12-15: Rename the CDC/MSC validation bundle
+
+`Microsoft-USB-UF2-Drivers` is renamed to [`Microsoft-USB-CDC-MSC-Drivers`](docs/packages/microsoft-usb-cdc-msc-drivers.md). UF2 is a firmware file format, not a separate Windows driver; the new name describes the two checked USB classes. All 30 dependent board and platform aliases now point to the new name. The old manifest is removed, with no compatibility alias or deprecated manifest, as explicitly requested by the maintainer. The driver checks, versions, pinned LICENSE and actual Windows driver state are unchanged.
+
+If you installed the former bundle, run in an elevated native PowerShell session:
+
+```powershell
+scoop update
+scoop install -g gesu/Microsoft-USB-CDC-MSC-Drivers
+# Force-update each already installed affected board alias, for example:
+# scoop update -g -f Heltec-Mesh-Node-T114-USB-Driver
+scoop uninstall -g Microsoft-USB-UF2-Drivers
+```
+
+Only run the uninstall if the old package is installed. No persist migration is needed. A version 1.0 board alias may not refresh its locally installed manifest during an ordinary update; use the force-update above for each affected installed alias. The old name may show as Manifest removed until uninstalled. This is a package-name migration, not a Windows driver update.
+
 ## 2026-12-12: Mi-Unlock split by version and language
 
 [`Mi-Unlock`](docs/packages/mi-unlock.md) was the real package (7.6.727.43, English build). Mi Unlock is now one package per build, with the version in its name, and `Mi-Unlock` is an [alias](docs/conventions.md#aliases) of the newest English build:

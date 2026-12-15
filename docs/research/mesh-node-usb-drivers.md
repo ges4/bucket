@@ -15,7 +15,7 @@ Sources: [Microsoft USB classes](https://learn.microsoft.com/en-us/windows-hardw
 
 ## Selected aliases
 
-The new [Microsoft-USB-UF2-Drivers](../packages/microsoft-usb-uf2-drivers.md) bundle depends only on CDC and MSC checks. Existing [Heltec Mesh Node T1](../packages/heltec-mesh-node-t1-usb-driver.md) remains unchanged (direct CDC + MSC dependencies). All names below target the same opt-in checks. They do not download board firmware, install drivers, guarantee a COM port, or assert physical binding. Family aliases are explicitly conditional; board aliases are scoped to documented UF2 variants. Documentation or firmware targets are not hardware tests.
+The [Microsoft-USB-CDC-MSC-Drivers](../packages/microsoft-usb-cdc-msc-drivers.md) bundle depends only on CDC and MSC checks. Existing [Heltec Mesh Node T1](../packages/heltec-mesh-node-t1-usb-driver.md) remains unchanged (direct CDC + MSC dependencies). All names below target the same opt-in checks. They do not download board firmware, install drivers, guarantee a COM port, or assert physical binding. Family aliases are explicitly conditional; board aliases are scoped to documented UF2 variants. Documentation or firmware targets are not hardware tests.
 
 | Alias | Model / scope | Source | Evidence |
 |---|---|---|---|
