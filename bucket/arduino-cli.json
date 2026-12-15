@@ -57,9 +57,7 @@
         ")",
         "[IO.File]::WriteAllText(\"$dir\\Arduino CLI.cmd\", ($lines -join \"`r`n\") + \"`r`n\", [Text.Encoding]::ASCII)"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name 'arduino-cli' -ErrorAction SilentlyContinue) { error 'Close the application before continuing.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name 'arduino-cli' -ErrorAction SilentlyContinue) { error 'Close the application before continuing.'; break }",
     "bin": [
         [
             "arduino-cli-launch.cmd",
