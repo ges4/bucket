@@ -8,7 +8,7 @@ The exact first build displaying the red in-session notice and five-minute remai
 
 - **7.1.0 (5 September 2022)** is the leading candidate for the implementation of the new license UI: the vendor records changes to client-side awareness of license restrictions. It does not explicitly say that this exact strip or countdown was introduced.
 - **7.1.3 (29 September 2022)** is the earliest explicit reference to a new license banner found in the Windows changelog. It adds purchase/upgrade links to an existing banner. The entry does not establish its appearance, placement, exact wording or countdown length.
-- **7.1.5 (7 October 2022)** is the earliest exact build explicitly associated with the red in-session strip AND session duration limits by a contemporary user report located in this search. The report was posted on 19 October. This is strong historical testimony, not a controlled comparison of 7.1.4 and 7.1.5.
+- **7.1.5 (7 October 2022)** is the build explicitly identified as the onset of the red in-session strip and session duration limits in the 19 October contemporary report. A later discussion reports conflicting behavior on 7.0.10; 7.1.5 is not a proven minimum build. The report was posted on 19 October. This is strong historical testimony, not a controlled comparison of 7.1.4 and 7.1.5.
 - **7.1.6 (13 October 2022)** fixes incorrect display of the license banner in licensed sessions. A same-day community report describes the large red strip with a free-license notice and trial/purchase links. A 21 October discussion describes the strip with a countdown and disconnections. Neither report establishes the five-minute warning specifically.
 - **7.1.7 (20 December 2022)** has explicit fixes to free-license banner behavior and session enforcement, including a 30-minute session issue. This does not imply a five-minute total session limit; the screenshot describes remaining time.
 
@@ -47,7 +47,7 @@ Primary release-date and change source: [AnyDesk Windows changelog](https://anyd
 
 ## Earlier professional-use monitoring: Windows 6.x (2020–2021)
 
-The 2022 red in-session strip is distinct from the earlier professional-use warnings and forced disconnections. A [21 June 2021 Reddit thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/) reports a ten-second commercial-use warning despite no client update; this is evidence consistent with policy activation independently of a new release, not proof of the server implementation. The search-index excerpt was available in this follow-up, but the full thread could not be reopened. The July 2021 disconnection reports already listed above predate the 7.1 series; the full 20 July thread was not accessible on this follow-up either.
+The 2022 red in-session strip is distinct from the earlier professional-use warnings and reported forced disconnections. The [21 June 2021 Reddit thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/) and [20 July 2021 thread](https://www.reddit.com/r/AnyDesk/comments/oo6ejl/) were initially only partly accessible. The maintainer subsequently supplied full visible SingleFile captures, resolving the earlier source-access problem. The June author identifies 6.0.8 on the remote server, but later locates the warning on the controlling PC of unspecified version. An undated edit describes a ten-second commercial-use countdown. See the recovered evidence section below; the post creation date cannot independently date every edit.
 
 On 29 October 2021, [AnyDesk's official Professional Use Monitoring statement](https://www.reddit.com/r/AnyDesk/comments/qiid2u/) acknowledged feedback about incorrect professional-use classifications over the preceding months and described improvements to its whitelisting process. This confirms monitoring and false positives by that date, not the first release carrying the mechanism. The statement was reopened and checked in this follow-up.
 
@@ -89,17 +89,62 @@ The February and June editions both retain B.2.4, which reserves the ability to 
 
 The 14 June 2021 revision precedes Windows 6.3.2 (17 June) by three days and the 21 June Reddit report by seven days. The July 20 report describes a change from a ten-second nag to a one-minute disconnect. This temporal association makes June 2021 a particularly important period in the enforcement history, with 6.3.2 the latest listed release at the time, not an established first enforcing build. The number of affected users and exact rollout date remain unquantified.
 
-The preceding search pass retrieved June and July Reddit comments attributed to AnyDesk representatives (22 June: incorrect commercial classification; 22 July: periodic commercial-use screening). On this follow-up direct access to both full threads failed again; the indexed titles and July original post were recovered, but the representative comments were not independently rechecked. Retain the attribution as provisional pending complete captures, not a verbatim vendor quotation. The October 2021 official statement remains separate corroboration.
+The June and July support comments have now been verified in the maintainer's saved HTML, including their timestamps, account name and AnyDesk flair. On 22 June support suggested a false-positive classification; on 22 July it described periodic screening; on 23 July it denied blocking sessions. These are attributed public statements, not independent verification of the technical implementation. The October 2021 official statement remains separate corroboration.
 
 ### Later visual notice evidence
 
 - The [21 October 2022 discussion](https://www.reddit.com/r/AnyDesk/comments/ya12s0/now_anydesk_is_going_to_make_us_suffer_with_this/) contains conflicting reports about 7.0.10, according to the preceding search pass. This does not establish the exact build, rollout conditions or absence of the strip before 7.1.5.
 - [Sparisoma Viridi, 23 August 2025](https://medium.com/@6unpnp/certain-version-of-anydesk-37b04f0532a1), explicitly identifies Windows 9.5.4 and describes a remaining-session-time notice in a section headed as a reproduction of the five-minute notification. The text was reopened on this follow-up; embedded screenshot pixels were not independently inspected. This is a versioned historical report, not proof of first appearance.
-- [4PDA, thread 804625, offset 1340](https://4pda.to/forum/index.php?showtopic=804625&st=1340): indexed snippets around 1 November 2022 mention Windows 7.0.14, Android 6.4.0 and time limits. Full page access failed, so the authors, exact connection direction and whether the statements describe the same installation are unverified. Do not equate Android and Windows builds.
+- [4PDA, thread 804625, offset 1340](https://4pda.to/forum/index.php?showtopic=804625&st=1340): the maintainer's saved page now resolves the authors and post IDs. A user reporting five-second access subsequently identifies file version 7.0.7.0; another reports successful use of Windows 7.0.14 and Android 6.4.0. See the recovered evidence section below. The opposite endpoint and exact UI remain unknown.
 
-### Outstanding source captures
+### Source capture status
 
-Request public page captures (HTML or browser SingleFile, including visible dates and comments) of the [21 June thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/), [20 July thread](https://www.reddit.com/r/AnyDesk/comments/oo6ejl/), [linked Screencast](https://www.screencast.com/t/8UoibpEx) and the [4PDA page](https://4pda.to/forum/index.php?showtopic=804625&st=1340). The 4PDA offset is a relevant newly located candidate, not a verified exact URL from the preceding inaccessible-page report. Capture the page, not forum executable attachments; redact personal account data before sharing. All three legal PDFs are accessible via the vendor archive, although two direct URL opens initially failed. No Windows execution, binary inspection or license enforcement test was performed in this follow-up.
+All four requested sources were supplied by the maintainer and inspected locally. The initial scripted retrieval returned HTTP 200 with a Reddit shell, HTTP 403 for 4PDA and Screencast metadata rather than image pixels. Browser SingleFile captures and the separately downloaded PNG resolved those content gaps. All three legal PDFs were accessible via the vendor archive in the preceding pass. No raw HTML, account data, signed media URL, executable attachment or screenshot is redistributed here.
+
+## Recovered historical sources: June 2021 to November 2022
+
+The maintainer supplied three SingleFile HTML captures saved 16 December 2026 Moscow time (15 December UTC) and the original Screencast PNG. The HTML was parsed locally without executing page scripts; dates, author names, post identifiers and text were checked against the captured markup. Reddit timestamps below are UTC; 4PDA dates/times are displayed forum times, with no independently verified timezone. These are preserved public reports, not controlled client tests.
+
+### June 2021: advertisement, detection and 6.0.8
+
+- [gleep52, 21 June 2021, 19:46 UTC](https://old.reddit.com/r/AnyDesk/comments/o53pkx/): remote Windows Server 2019 instance identified as 6.0.8 with automatic updates disabled. An edit locates the advertisement on the controlling PC instead, with no version given for that PC. A later edit reports a ten-second full-window commercial-use countdown; edit chronology is not established by the original post timestamp. This does not demonstrate that 6.0.8 itself rendered the warning, nor that it was immune.
+- [AnyDeskSupport, 22 June](https://old.reddit.com/r/AnyDesk/comments/o53pkx/_/h2mqwf6/): acknowledges possible incorrect professional-use detection and offers to remove the classification. [24 June follow-up](https://old.reddit.com/r/AnyDesk/comments/o53pkx/_/h2wpjcl/) says the user should have been removed from the detection list; [the user reports another pop-up](https://old.reddit.com/r/AnyDesk/comments/o53pkx/_/h2wsiir/) the same day.
+- [bilago, 14 July](https://old.reddit.com/r/AnyDesk/comments/o53pkx/_/h54hbld/): reports the advertisement covering the session window less than five minutes after connection. This comment belongs to the June thread, not the July 20 thread. Time until an overlay is not a five-minute remaining-session countdown.
+
+The recovered [Screencast image](https://app.screencast.com/EN6zkqN4DN2lc), linked in the June thread via [its old address](https://www.screencast.com/t/8UoibpEx), is a 625 x 500 PNG, 236,501 bytes. Locally recomputed SHA-256: `10ea42e9fac773964238683c5f776c5e400f9af4abb86436703e8a47d89fa9d0`. Size agrees with the previously recovered metadata. That metadata associates the publication with 21 June 2021 and a later upload/migration date; it is not an authenticated original capture timestamp. The image shows a business-license advertisement with a 15% discount and close control. It contains neither the red in-session strip, a countdown, a visible running client version nor proof of a forced disconnection. It documents the earlier advertisement design, not the exact UI under investigation.
+
+### July 2021: enforcement reports and vendor denial
+
+| Date | Captured source | Observation |
+|---|---|---|
+| 20 Jul | [doomandgloom4u, original post](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/) | Reports transition from a ten-second nag to disconnection after one minute. The five-minute comparison in this post refers to TeamViewer, not AnyDesk. |
+| 21 Jul | [Mocji1](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/h5xymnk/) | Reports hours-long sessions on the latest version; no exact build provided. |
+| 22 Jul | [AnyDeskSupport](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/h64k4ep/) | Describes periodic commercial-use screening and possible removal from its detection list. |
+| 23 Jul | [AnyDeskSupport](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/h692cge/) | Explicitly denies blocking sessions and suggests the messages could be closed. |
+| 24 Jul | [doomandgloom4u](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/h6dsvr5/) | Disputes the denial, reports repeated 60-second interruptions, claims video evidence and says the disconnections have now ceased without having supplied an ID. The video itself was not supplied. |
+| 25 Jul | [TX_Byte](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/h6g72m0/) | Reports disappearance of countdowns, nags and disconnections/freezes after contacting support. |
+| 13 Oct | [AnarchicAsylum](https://old.reddit.com/r/AnyDesk/comments/oo6ejl/_/hgh61df/) | Reports a usage notice referring to more than 25 hours. |
+
+The vendor denial and user reports conflict. The comments are consistent with classification-dependent behavior, including changes without a reported client update, but do not prove the implementation or that a disconnect was an intended policy rather than a defect. The accounts' claimed evidence and exact binary versions were not independently verified.
+
+### 1 November 2022: explicit Windows 7.0.7 report
+
+The saved [4PDA discussion](https://4pda.to/forum/index.php?showtopic=804625&st=1340) identifies the following separate observations on the same day.
+
+| Post | Author | Observation |
+|---|---|---|
+| [#1350](https://4pda.to/forum/index.php?act=findpost&pid=118378922) | andy_22 | Reports commercial-use notice and access for five seconds. |
+| [#1351](https://4pda.to/forum/index.php?act=findpost&pid=118379210) | -batonchik- | Reports successful use on five PCs and a smartphone for about four months without paying. |
+| [#1352](https://4pda.to/forum/index.php?act=findpost&pid=118380111) | andy_22 | Says previously successful use has changed and access is now severely limited. |
+| [#1353](https://4pda.to/forum/index.php?act=findpost&pid=118382858) | -batonchik- | Identifies Windows 7.0.14 on PCs and Android 6.4.0 on the phone. |
+| [#1354](https://4pda.to/forum/index.php?act=findpost&pid=118383084) | -batonchik- | Relays complaints about newer versions disconnecting every 15 minutes; not a controlled observation of their own stated 7.0.14 installation. |
+| [#1356](https://4pda.to/forum/index.php?act=findpost&pid=118383518) | andy_22 | Identifies file version 7.0.7.0 and product version 7.0. |
+
+The complainant's reported version 7.0.7.0 is a concrete pre-7.1 Windows build associated with a restriction in November 2022. The other endpoint, exact notice design and whether the installed executable was original remain unknown. The report does not establish that restrictions existed on 7.0.7's original release date or that it contained the specific red strip. The successful 7.0.14 report does not guarantee absence of restrictions for other users.
+
+### Revised interpretation
+
+The June 2021 contractual revision, contemporaneous advertisement, support's classification statements and November 2022 report for 7.0.7 support separating client capabilities from activation and classification policy. A single universally applicable last unrestricted Windows version may not exist. Keep 6.3.2 as the latest listed build at the time of the June 2021 complaints, 7.1.3 as the earliest located explicit changelog reference to the new license banner, 7.1.5 as a reported onset of the red strip, and 9.5.4 as a later versioned report of the five-minute notice. None establishes the exact first build of the five-minute warning. No client execution, binary comparison, or present-day enforcement test was performed.
 
 ## Maintainer-supplied evidence
 
