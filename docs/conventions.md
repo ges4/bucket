@@ -113,6 +113,10 @@ Scoop has no package aliases (`scoop alias` only adds commands to Scoop itself).
 - `notes`: that it is an alias, which package does the work, and that `scoop uninstall <Alias>` leaves the target installed (`scoop uninstall <Target>` removes the program).
 - In the README, the alias has no row of its own: it is folded into its target's row as adjacent links, one per name, so the row reads as the full name and each part opens its package: [`Python`](packages/python.md)[`-3`](packages/python-3.md), [`DotNet-Runtime`](packages/dotnet-runtime.md)[`-2`](packages/dotnet-runtime-2.md)[`.2`](packages/dotnet-runtime-2.2.md). An alias that is not a prefix of its target's name (`DotNet`, an old name such as `VCRedist-2013`) is named in the row's *About*. Every alias still has its own short page in `docs/packages/`.
 
+## Windows inbox driver checks
+
+Windows inbox components are not redistributed as standalone drivers. Explicitly approved validation packages may check their local system binary, inbox INF inventory and signature without changing Windows. Place them in Drivers; their only download is a pinned bucket LICENSE, their package version tracks the check rather than the Windows component, and `checkver` / `autoupdate` are intentionally absent. They must not install, repair, replace, rebind, stop or remove system drivers or automatically rescan hardware. Read-only validation hooks are not dependency-only aliases. Board bundles can depend on the checks but are not proof of device binding. No shortcut is needed for a validation-only marker with no runnable app. See [research](research/windows-inbox-usb-drivers.md).
+
 ## Licenses
 
 Manifests give the license as an [SPDX](https://spdx.org/licenses/) identifier with a link to the license text, which UniGetUI shows next to the name. Links to GitHub use `blob/HEAD/`, so they follow the upstream default branch even if it is renamed. `NBT-Studio` stays `Unknown`: upstream has no license file.
