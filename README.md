@@ -1315,6 +1315,7 @@ scoop install gesu/EDLClient-Loaders                    # Qualcomm Firehose load
 ## Documentation
 
 - [Conventions](docs/conventions.md): programs installed outside Scoop, shortcuts, running programs, shared components, paths in notes and messages, manifest names, licenses, file associations
+- [Environment variables](docs/environment-variables.md): optional package settings, automation parameters and repository secrets
 - [Getting started](docs/getting-started.md) with Scoop and UniGetUI, for those new to package managers ([на русском](docs/getting-started.ru.md))
 - [Moving from a standalone install](docs/migrating.md) to the package from this bucket, with Bulk Crap Uninstaller ([на русском](docs/migrating.ru.md))
 - [Compared with other buckets](docs/compared.md): what each package does differently from the same program in Main, Extras, Games, Versions and Nonportable

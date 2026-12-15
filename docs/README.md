@@ -6,6 +6,7 @@ Documentation of the bucket.
 |---|---|
 | [`packages/`](packages/README.md) | One page per package: requirements, what the manifest does, known issues |
 | [Conventions](conventions.md) | Programs installed outside Scoop, shortcuts, running programs, manifest names, licenses, file associations |
+| [Environment variables](environment-variables.md) | Optional package settings, automation parameters, secrets and their scope |
 | [Getting started](getting-started.md) ([на русском](getting-started.ru.md)) | Scoop and UniGetUI for those who have never used a package manager |
 | [Moving from a standalone install](migrating.md) ([на русском](migrating.ru.md)) | Replacing a copy installed without Scoop with the package, keeping its data, with Bulk Crap Uninstaller |
 | [Development](development.md) | The bucket from a local clone: a manifest file, a second bucket, or a junction as `gesu`; checks before a commit; traps |

@@ -1,5 +1,7 @@
 # Automation
 
+See [Environment variables](environment-variables.md#automation) for workflow settings, generated values and credentials.
+
 GitHub Actions from Scoop's [BucketTemplate](https://github.com/ScoopInstaller/BucketTemplate), using [ScoopInstaller/GithubActions](https://github.com/ScoopInstaller/GithubActions):
 
 | Workflow | Runs | Does |
