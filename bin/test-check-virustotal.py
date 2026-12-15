@@ -55,7 +55,9 @@ class CacheTests(unittest.TestCase):
     self.assertEqual(calls, [B])
     self.assertEqual([row['sha256'] for row in rows], [B, A, C])
     self.assertEqual([row['status'] for row in rows], ['NO_DETECTIONS', 'NOT_CHECKED', 'NO_DETECTIONS'])
+    self.assertEqual(rows[1]['defer_reason'], 'REQUEST_LIMIT')
     self.assertEqual(vt.exit_code(rows), 1)
+    self.assertEqual(vt.exit_code(rows, allow_deferred=True), 0)
 
   def test_oldest_expired_first(self):
     _, calls, _ = self.check({A: ['A'], B: ['B']}, {A: entry(UNKNOWN, 86400), B: entry(DETECTED, 172800)},
@@ -179,7 +181,9 @@ class CacheTests(unittest.TestCase):
     self.assertEqual(lookup.call_count, 1)
     self.assertEqual(delays, [16])
     self.assertEqual([r['source'] for r in rows], ['api', 'none', 'cache'])
+    self.assertEqual(rows[1]['defer_reason'], 'QUOTA_RESERVE')
     self.assertEqual(vt.exit_code(rows), 1)
+    self.assertEqual(vt.exit_code(rows, allow_deferred=True), 0)
 
   def test_quota_failure_stops_network_but_not_cache(self):
     budget = vt.QuotaBudget()
@@ -189,6 +193,8 @@ class CacheTests(unittest.TestCase):
     lookup.assert_not_called()
     self.assertEqual([r['source'] for r in rows], ['none', 'cache'])
     self.assertEqual(budget.error, 'Quota lookup failed')
+    self.assertEqual(rows[0]['defer_reason'], 'QUOTA_ERROR')
+    self.assertEqual(vt.exit_code(rows, allow_deferred=True), 1)
 
   def test_all_cache_needs_no_quota_request(self):
     budget = vt.QuotaBudget()
@@ -275,6 +281,30 @@ class CacheTests(unittest.TestCase):
       with self.subTest(status=status):
         self.assertEqual(vt.exit_code([{'status': status}]), int(status not in ('NO_DETECTIONS', 'NO_REPORT')))
     self.assertEqual(vt.exit_code([]), 1)
+
+  def test_scheduled_deferral_does_not_hide_expired_detection(self):
+    rows, calls, _ = self.check({A: ['A'], B: ['B']}, {B: entry(DETECTED, 86400)},
+                                [(CLEAN, False)], limit=1)
+    self.assertEqual(calls, [A])
+    self.assertEqual(rows[1]['status'], 'NOT_CHECKED')
+    self.assertEqual(rows[1]['previous_status'], 'DETECTED')
+    self.assertEqual(vt.exit_code(rows, allow_deferred=True), 1)
+
+  def test_api_stop_is_not_expected_deferral(self):
+    rows, calls, _ = self.check({A: ['A'], B: ['B']}, {},
+                                [({'status': 'ERROR', 'note': 'HTTP 429'}, True)])
+    self.assertEqual(calls, [A])
+    self.assertEqual(rows[1]['defer_reason'], 'API_STOPPED')
+    self.assertEqual(vt.exit_code(rows, allow_deferred=True), 1)
+
+  def test_allow_deferred_still_fails_on_errors_and_unknown_reasons(self):
+    deferred = {'status': 'NOT_CHECKED', 'defer_reason': 'REQUEST_LIMIT'}
+    for other in (DETECTED, {'status': 'ERROR'}, {'status': 'INCOMPLETE'},
+                  {'status': 'NOT_CHECKED'}, {'status': 'NOT_CHECKED', 'defer_reason': 'unknown'}):
+      with self.subTest(other=other):
+        self.assertEqual(vt.exit_code([deferred, other], allow_deferred=True), 1)
+    self.assertEqual(vt.exit_code([deferred, UNKNOWN], allow_deferred=True), 0)
+    self.assertEqual(vt.exit_code([], allow_deferred=True), 1)
 
   def test_api_404_and_429(self):
     for code, status, stop in ((404, 'NO_REPORT', False), (429, 'ERROR', True)):
