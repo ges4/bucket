@@ -6,6 +6,16 @@ This is a [Scoop](https://scoop.sh) bucket. To add or change a package, follow [
 
 The bucket's primary installation goal is full unattended installation. On a supported, correctly prepared system, selecting the intended package and running a standard `scoop install` command (with `-g` and an already elevated shell where required) should be sufficient. Prefer declarative Scoop fields, named package variants, dependencies and automatic preparation in `pre_install`; use the appropriate installer and other lifecycle hooks for work that belongs there. Never require users to set or change custom environment variables, run preparatory scripts, answer installation questions or perform avoidable manual steps for an ordinary installation. Use safe defaults, supported silent installer switches, and non-interactive checks. Do not silently adopt existing installations, bypass licence or security requirements, force elevation, or make destructive changes to achieve unattended operation. If a necessary prerequisite cannot safely or legitimately be automated, fail clearly, document the limitation and propose an alternative; do not claim full unattended support until verified.
 
+## Public-facing writing
+
+Write public repository content in a neutral, professional, technical style for an independent reader. This applies to documentation, research, TODO entries, code comments, manifest notes, public discussions and commit messages.
+
+- Avoid flattery, personal praise, personal addresses to the maintainer, private conversational context and unnecessary attribution of individual actions. Retain factual source attribution, contributor credits and required co-authorship trailers.
+- Keep requests for the maintainer to provide files, run commands, make decisions or respond, as well as conversational progress updates, in the direct conversation rather than public repository content.
+- Record incomplete research as a factual status: the scope completed, evidence available, verification performed, limitations and unresolved questions. Describe missing evidence or prerequisites impersonally, without assigning personal tasks or implying that a response is awaited.
+- Keep documentation self-contained. Distinguish verified facts from reports and hypotheses. Public instructions intended for package users and reproducible technical procedures remain appropriate; they are not personal requests to the maintainer.
+- Use factual commit messages consistent with the repository's commit conventions. Do not include private discussions or personal motivations.
+
 ## Maintainer approval for instruction changes
 
 Treat agent instructions and repository governance files as read-only by default. This includes `AGENTS.md`, `SKILL.md`, `CLAUDE.md`, `GEMINI.md`, Copilot instructions, agent rules, and documents that define binding repository conventions or workflows for agents, regardless of their location or filename.
