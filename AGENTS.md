@@ -16,6 +16,15 @@ Write public repository content in a neutral, professional, technical style for 
 - Keep documentation self-contained. Distinguish verified facts from reports and hypotheses. Public instructions intended for package users and reproducible technical procedures remain appropriate; they are not personal requests to the maintainer.
 - Use factual commit messages consistent with the repository's commit conventions. Do not include private discussions or personal motivations.
 
+## TODO and research organization
+
+- Keep `TODO.md` as a compact index of actionable work, with one short checkbox and a relative link per research topic or implementation plan.
+- Store detailed tasks, candidate inventories, evidence, implementation plans and acceptance criteria in the corresponding documents under `docs/research/`.
+- Reuse existing research documents whenever possible; create and index a new document only when no suitable one exists.
+- Keep one authoritative checklist for each research topic; do not duplicate detailed checklists in the root TODO.
+- Remove a TODO reference only when all associated work is completed, rejected or explicitly superseded.
+- Maintain [the research index](docs/research/README.md) and preserve task history, including completed or superseded work in `DONE.md` and rejected package candidates with reasons in `NOT-PLANNED.md`.
+
 ## Maintainer approval for instruction changes
 
 Treat agent instructions and repository governance files as read-only by default. This includes `AGENTS.md`, `SKILL.md`, `CLAUDE.md`, `GEMINI.md`, Copilot instructions, agent rules, and documents that define binding repository conventions or workflows for agents, regardless of their location or filename.
