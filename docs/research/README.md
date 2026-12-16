@@ -20,6 +20,8 @@ Research behind some manifests, kept as data where it fits:
 
 - [`bareiron/`](bareiron/README.md): exact Windows release hash, VirusTotal detections, APE structure, sandbox observations, historical CVEs and controlled native-build comparison plan.
 
+- [`cosmocc/`](cosmocc/README.md): exact 5.1.0 archive and child hashes, VirusTotal comparison, common APE loader bytes, AMD64 call-site review and remaining trust checks.
+
 - [`americas-launcher/`](americas-launcher/README.md): archive integrity, VirusTotal reports, the certificate-store Sigma event and the scope of the launcher review.
 
 - [`aegis-claude/`](aegis-claude/README.md): tagged-source security review, network destinations, destructive reset and incomplete rollback, Scoop conflicts and outstanding validation.
