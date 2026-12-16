@@ -58,3 +58,7 @@ A live log is not a completion signal or a guarantee of machine-readable output.
 No Windows execution, API trace, binary modification, new package, or upstream comment publication was performed for this note. Two GitHub issue pages were unavailable through the web reader but their issue bodies were retrieved via the GitHub connector. Historical reports must not be interpreted as current regression tests.
 
 [Research index](README.md) · [TODO](../../TODO.md)
+
+## Remaining tasks
+
+- [ ] **SteamCMD validation**: verify first-run self-update, persisted data, shortcut, update/uninstall and upstream SHA-256 autoupdate on Windows; check VirusTotal and obtain icon approval.

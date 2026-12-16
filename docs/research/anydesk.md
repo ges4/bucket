@@ -254,3 +254,7 @@ Multiple retained minor lines would follow the repository's hierarchical alias c
 Research status (16 December 2026): historical documentation and static inspection of 19 archived executables are complete within the scope described above. The exact introduction of the five-minute notice and the original policy rollout date remain unverified. Packaging feasibility remains unresolved pending source availability, signature and security review, distribution rights, supported platforms, installation and removal behavior, and conflict handling. No Windows sessions, source-code inspection of the proprietary implementation, or live enforcement tests were performed.
 
 [Research index](README.md) · [TODO](../../TODO.md)
+
+## Remaining tasks
+
+- [ ] **AnyDesk**: remote desktop (proprietary). To decide: portable only or also the service for unattended access, like `RustDesk` and `RustDesk-Service`.

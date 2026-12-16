@@ -43,3 +43,7 @@ flowchart TD
 ```
 
 [Package](../packages/wch-ch343ser-driver.md) · [Research index](README.md)
+
+## Remaining tasks
+
+- [ ] **WCH-CH343SER-Driver — validation**: Maintainer x64 log confirms current URL, matching hash, Authenticode gate and PnPUtil addition (oem64.inf). Remaining: device binding, upgrade, removal, x86/ARM64, CH343C selection, full catalog audit and VirusTotal. See [Windows test evidence](embedded-board-coverage.md).

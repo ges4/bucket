@@ -74,3 +74,8 @@ Apart from MTKClient and Penumbra, none of these skip Xiaomi's waiting period of
 - Version lists used to find numbers to try: [miuirom.org](https://miuirom.org/updates/mi-flash-unlock), [awesome-xiaomi-bootloader-unlock](https://github.com/topminipie/awesome-xiaomi-bootloader-unlock), the [4PDA topic](https://4pda.to/forum/index.php?showtopic=721838) (in Russian), and file lists on SourceForge (technobuzznet), HalabTech, the Internet Archive and miservicecentre.com.
 
 [Back to research](README.md)
+
+## Remaining tasks
+
+- [ ] **Mi batch unlock** (`batch_unlock.exe`): Xiaomi's batch bootloader unlock tool, published as `miflash_unlock-en-6.5.810.9.zip` on `miuirom.xiaomi.com` (SHA-256 `5f2ce4f8ffbee06cc7be7aa9082371f6a1bea03f40c0eddbe0407970014f8ee5`) and listed on [4PDA](https://4pda.to/forum/index.php?showtopic=721838&view=findpost&p=122721321) as Mi Unlock 6.5.810.9, but a different program (CEF UI, VMProtect-packed). An older build of the same tool is `miflash_unlock-en-6.5.421.8.zip` (`batch_unlock.exe` dated 2022-04-21; SHA-256 `ebd92fa099a02b4e01a3234d0b588a1bc1c91975a12a5d7c8a10d55d463c0813`), also on `miuirom.xiaomi.com`. Mi Unlock versions read `<major>.<minor>.<MMDD>.<build>`, so 6.5.421.8 and 6.5.810.9 look newer than 6.5.406.31 but are this other tool. To decide: whether it works with an ordinary Mi account at all, and a name (`Mi-Batch-Unlock`).
+- [ ] **Mi Unlock 6.5 and 5.5, Chinese builds**: `miflash_unlock-6.5.406.31.zip` and `miflash_unlock-5.5.224.55.zip` are on `miuirom.xiaomi.com` next to the English ones; only the English builds are packaged so far.

@@ -40,3 +40,15 @@ Static PE header inspection shows three unsigned outer installers (no embedded P
 No fresh VirusTotal reports, installer runtime, upstream byte equivalence or all-bucket comparison established. ST download conditions must be respected; use the existing CubeIDE local-download pattern where no public URL is available. The archive files themselves are not redistributed. The SDK and legacy applications remain separate from driver metapackages.
 
 [ST-LINK driver](st-link-usb.md) · [Research index](README.md)
+
+## Remaining tasks
+
+- [ ] **STLINK-V3-BRIDGE**: Supplied API SDK 1.2.0, C++ source, CHM and x64 DLL; vendor now lists 1.3.0. Obtain current archive and verify licence and DLL signature; data/SDK package, not driver. See [ST tools research](st-development-tools.md).
+
+- [ ] **STM32-ST-LINK-Utility**: STSW-LINK004 4.6.0 supplied; unsigned outer setup; review legacy installer, bundled drivers and conflicts. See [ST tools research](st-development-tools.md).
+
+- [ ] **STM-STUDIO-STM8**: ST lists 3.6.0; supplied unsigned setup requires version/provenance, installer type and removal review. See [ST tools research](st-development-tools.md).
+
+- [ ] **STM32CubeProgrammer**: Supplied Win64 2.20.0 archive inspected; ST currently lists 2.24.0 Win32/Win64. Obtain current official release(s), verify Authenticode and extraction; separate USB drivers from GUI/CLI. See [ST tools research](st-development-tools.md).
+
+- [ ] **STM8CubeMX**: Official 1.5.0 ZIP inspected; unsigned outer installer, Java prerequisite and legacy OS support; inspect installation payload, licence and current Windows compatibility. See [ST tools research](st-development-tools.md).

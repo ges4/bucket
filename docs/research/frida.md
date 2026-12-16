@@ -164,3 +164,21 @@ Source: [release API](https://api.github.com/repos/frida/frida/releases/tags/17.
 | [frida-server-17.32.1-windows-x86_64.exe.xz](https://github.com/frida/frida/releases/download/17.32.1/frida-server-17.32.1-windows-x86_64.exe.xz) | 28427176 | `sha256:e7c87c1eba0d9db45d06bc83f88420f1c4c00042f039a3f740639683f668e905` |
 | [frida-v17.32.1-napi-v8-win32-arm64.tar.gz](https://github.com/frida/frida/releases/download/17.32.1/frida-v17.32.1-napi-v8-win32-arm64.tar.gz) | 73345156 | `sha256:6486a19ff3bf36a90f94680f5646cfd6a2dc25a1f8d55069f145495117a5f670` |
 | [frida-v17.32.1-napi-v8-win32-x64.tar.gz](https://github.com/frida/frida/releases/download/17.32.1/frida-v17.32.1-napi-v8-win32-x64.tar.gz) | 61530464 | `sha256:35167101d538ef70c4fa2658ef0ab93599b28154f1f5faaecf80a67779ce288d` |
+
+## Remaining tasks
+
+### Reverse engineering
+
+- [ ] **Frida / Frida-Tools**: [upstream](https://github.com/frida/frida), [CLI on PyPI](https://pypi.org/project/frida-tools/). Investigate a private uv-managed environment, pinned compatible dependencies, wheel/source distribution and all CLI shims; `Frida` alias. See [research](frida.md).
+
+- [ ] **Frida native Windows components**: `Frida-Server`, `Frida-Inject`, `Frida-Portal`, `Frida-Gadget`; official x86/x64/ARM64 XZ assets. Verify payloads, licences, hashes, signatures and VirusTotal, extraction, command conflicts and update lifecycle; no automatic server exposure or service registration. See [research](frida.md).
+
+- [ ] **Frida SDKs and QML**: `Frida-Core-DevKit`, `Frida-Gum-DevKit`, `Frida-GumJS-DevKit` (x86/x64/ARM64), `Frida-QML` (x64); verify archive layout, toolchain/Qt compatibility and licensing. Prefer TAR.XZ over self-extracting EXE. See [research](frida.md).
+
+- [ ] **Luma / Frida-Luma**: [official GUI](https://github.com/frida/luma), 5.1.0 MSI for x64/ARM64; investigate portable extraction or supported unattended MSI lifecycle, licence, signature and hashes. See [research](frida.md).
+
+- [ ] **Frida Android artifacts**: Server, Gadget, Inject, Portal and Core/Gum/GumJS DevKits for ARM, ARM64, x86 and x86_64; explicit target-ABI packages, not host architecture selection. Install files on PC only. See [research](frida.md).
+
+- [ ] **Frida bindings and ecosystem**: Python, Node.js, .NET, Go, Rust, Pharo, bridges, compiler, instruction tracing, binding generator, web client, Barebone Agent, releng and related projects. Check package-manager-native distribution and standalone usefulness; defer Linux-only releases and forks. See [research](frida.md).
+
+- [ ] **Frida meta-packages**: `Frida-Native-All`, `Frida-DevKit-All`, `Frida-Android-All`, `Frida-All`; settle exact dependency scope, architecture compatibility (including QML), version alignment and aliases after individual packages pass testing. See [research](frida.md).

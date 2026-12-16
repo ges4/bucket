@@ -48,3 +48,7 @@ try {
   $archive.Dispose()
 }
 ```
+
+## Remaining tasks
+
+- [ ] **Boorusama**: cross-platform Flutter imageboard client ([khoadng/Boorusama](https://github.com/khoadng/Boorusama), GPL-3.0). Checked 15 Dec 2026: [v4.6.3](https://github.com/khoadng/Boorusama/releases/tag/v4.6.3), official Windows x64 ZIP (52,731,938 bytes), no Windows x86/ARM64 release asset observed. GitHub reports SHA-256 `30c14743a0656b520ad97d5ea9d09e32f032abe1e5ed5e57e473e36dd686d0f7` (not independently verified). The tagged update dialog opens the release URL rather than replacing the executable itself. Prefer a normal user-level archive package, with GitHub release version tracking and a Scoop Apps shortcut. To check: download, ZIP layout, native DLL dependencies (VC++/WebView2), AppData and portable state, account-secret handling, safe first launch with local/SFW test data, update/uninstall, VirusTotal lookup, upstream icon and other buckets. Main/Extras have no manifest at the expected path; all-bucket search remains unconfirmed.

@@ -85,3 +85,7 @@ Get-PnpDevice -PresentOnly |
 The existing four checker hooks passed the maintainer's AMD64 Windows 26100 standalone test (15 Dec 2026); see [Windows inbox USB checks](windows-inbox-usb-drivers.md). No new alias lifecycle, physical board binding, Pester/schema test or non-x64 test has been performed here. No new executable download or VirusTotal submission; the pinned LICENSE is reused. Indexed all-bucket search not comprehensive. No icons/shortcuts for dependency-only markers.
 
 [Research index](README.md) · [Board USB research](heltec-usb-drivers.md) · [All packages](../../README.md#drivers)
+
+## Remaining tasks
+
+- [ ] **Mesh node USB validation**: Verify remaining model aliases against exact USB data connector, bootloader and firmware revision before adding them. See [mesh node USB research](mesh-node-usb-drivers.md), especially deferred candidates and ESP32 exclusions. Test CDC/MSC bindings and Scoop install/update/uninstall on real boards, including AMD64 and other available architectures. Do not retarget existing V3/V4/T1 aliases or bundle UASP/WinUSB unnecessarily.

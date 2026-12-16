@@ -44,3 +44,17 @@ This is a representative static audit, not a complete occurrence inventory. The 
 ## Validation and limitations
 
 The schema and instance were validated offline using Python jsonschema: meta-schema, original instance, a sample fork, and negative cases. The final validation also checked Git branch names. No scripts or workflows were migrated or executed; no network endpoint or GitHub Pages deployment was tested. Full inventory, Windows checks and CI integration are pending.
+
+## Remaining tasks
+
+### Centralized brand metadata and forkability
+
+Requested on 14 Dec 2026, inspired by [MeshChatX's brand.json](https://github.com/Quad4-Software/MeshChatX/blob/master/brand.json) and [FORKING.md](https://github.com/Quad4-Software/MeshChatX/blob/master/FORKING.md). Root [`brand.json`](../../brand.json) and [`brand.schema.json`](../../brand.schema.json) (JSON Schema Draft 2020-12, schema version 1) are in place. Use a canonical GitHub repository object (host, owner, name, default branch), recommended Scoop bucket name, display name, optional upstream and separate presskit repository. Derive URLs rather than duplicate them; actual checkout/Actions identity is separate.
+
+- [x] **Adopt brand metadata and research**: added both root files and [research](brand.md), linked the research index, and validated the instance, meta-schema, sample fork, negative cases and Git branch names offline. Runtime integration remains pending.
+- [ ] **Inventory and classify**: audit `ges4/bucket`, `gesu/`, `ges4/presskit` and `refs/heads/main` occurrences; distinguish canonical, executing repository, upstream, historical, immutable and security-sensitive values. Review README/docs, skill, scripts and workflows without global replacement.
+- [ ] **Shared loader and read-only integrations**: migrate `bin/add-unigetui-links.py`, `bin/check-adblock.py` and generated README/badge regions. `bin/bucket-statistics.py` recognizes aliases by pinned LICENSE URLs: preserve historical origins and classification. Keep standalone `bin/Export-InstalledApps.ps1` usable without the metadata file.
+- [ ] **Fork-safe automation**: review `bin/auto-pr.ps1`, `statistics.yml`, `vt-get.yml` and other workflow guards. Use GitHub Actions runtime context for actual repository/default branch; do not allow PR-controlled branding to redirect writes, secrets or permissions. Preserve explicit upstream overrides and same-repository checks.
+- [ ] **Drift check, sync and documentation**: add schema validation, `Check-Brand` read-only checker, deterministic dry-run-first `Sync-Brand` for approved generated regions, CI and `FORKING.md`. Test idempotence, sample fork, Git ref validity, custom bucket name, alias statistics, existing Scoop wrappers and Windows behavior. Never change third-party URLs, pinned artifacts/hashes, licenses, authorship, trust policies or dependency prefixes blindly. A Scoop bucket rename needs a separately reviewed migration.
+
+References: [JSON Schema 2020-12](https://json-schema.org/draft/2020-12/), [GitHub Actions contexts](https://docs.github.com/en/actions/reference/workflows-and-actions/contexts), [Scoop buckets](https://github.com/ScoopInstaller/Scoop/wiki/Buckets), [Scoop dependencies](https://github.com/ScoopInstaller/Scoop/wiki/Dependencies). The research is a representative static audit, not a complete repository-wide occurrence inventory or runtime test.

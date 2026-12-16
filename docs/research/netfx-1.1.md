@@ -36,3 +36,7 @@ SP1 was followed by security updates for 1.1 SP1 up to at least MS10-041 ([KB979
 4. Warn in the notes that Microsoft does not support it on Windows 8 and later and that it gets no fixes; point to .NET Framework 3.5 first.
 
 [Back to the README](../../README.md)
+
+## Remaining tasks
+
+- [ ] **`NetFx-1.1`**: .NET Framework 1.1 (1.1.4322). Researched on 5 Dec 2026, see [docs/research/netfx-1.1.md](netfx-1.1.md): Microsoft no longer serves the files (only archive.org copies, signed by Microsoft) and does not support 1.1 on Windows 8 and later. Decided not to make the package for now.

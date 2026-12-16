@@ -78,3 +78,10 @@ flowchart TD
 *Current initial dependency graph; dotted edges are not installed dependencies. Product photos and diagrams are available in linked manufacturer pages.*
 
 [Existing bundle matrix](board-driver-bundles.md) · [Research index](README.md)
+
+## Remaining tasks
+
+- [ ] **RAK-Drivers-All**: Identify actual non-inbox USB interfaces across RAK boards; avoid empty bundle. See [vendor coverage research](embedded-board-coverage.md).
+
+- [ ] **STM32-Drivers-All**: Verify STSW-LINK009 signed archive and STM32 DFU scope. See [vendor coverage research](embedded-board-coverage.md).
+- [ ] **Nordic-Drivers-All**: Verify SEGGER and Nordic nrf-device-lib driver requirements. See [vendor coverage research](embedded-board-coverage.md).

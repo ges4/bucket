@@ -123,3 +123,16 @@ Native CDC/UF2 can work with inbox Windows class drivers. Do not install a third
 The supplied ZIP hashes and CRC were checked; see the linked archive research for the differing signature verification methods. Three subsequent maintainer x64 tests confirmed installation of twelve bundles and PnPUtil addition of CH341SER, CH343SER and S2 DFU, including the live WCH URL. All thirteen aria2 failures recovered through the standard downloader. Physical binding, upgrade and removal remain pending; see [test evidence and expanded vendor matrix](embedded-board-coverage.md). The alias and bundle JSON and dependency graph are statically checked; no new driver binaries are introduced by metapackages. No fresh VirusTotal results or all-bucket comparison are claimed. The three FTDI-inclusive bundles installed on x64, but fresh FTDI CDM staging remains unverified; ST-LINK, J-Link and WCH CH347 non-UART support remain in TODO.
 
 [Research index](README.md) · [All packages](../../README.md#packages)
+
+## Remaining tasks
+
+### Embedded boards and USB bridges
+
+- [ ] **USB-Serial-Drivers-All-With-FTDI — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Verify genuine FTDI and all supported architectures. See [board driver matrix](board-driver-bundles.md).
+
+- [ ] **Arduino-Drivers-All — validation**: maintainer x64 install confirmed (1.0, hash and fallback OK); no new dependency install shown. Verify clean dependency installation with genuine FTDI hardware, binding, removal and other architectures. FTDI standalone runtime validation remains pending. See [research](embedded-board-coverage.md).
+- [ ] **DFRobot-Drivers-All — validation**: maintainer x64 install confirmed (1.0, hash and fallback OK); no new dependency install shown. Verify clean dependency installation with genuine FTDI hardware, binding, removal and other architectures. FTDI standalone runtime validation remains pending. See [research](embedded-board-coverage.md).
+- [ ] **Adafruit-Drivers-All — validation**: maintainer x64 install confirmed (1.0, hash and fallback OK); no new dependency install shown. Verify clean dependency installation with genuine FTDI hardware, binding, removal and other architectures. FTDI standalone runtime validation remains pending. See [research](embedded-board-coverage.md).
+- [ ] **USB-Debug-Drivers-All — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Add ST-LINK and J-Link only after standalone signed-driver packages and architecture checks are complete. See [board driver matrix](board-driver-bundles.md).
+- [ ] **Embedded-Drivers-All — validation**: initial bundle implemented; Windows installation, dependency staging and removal untested. Add ST-LINK and J-Link only after standalone signed-driver packages and architecture checks are complete. See [board driver matrix](board-driver-bundles.md).
+- [ ] **Board driver bundles — validation**: twelve bundles installed successfully on maintainer x64 Windows across three test runs; thirteen aria2 failures recovered via Scoop fallback (twelve pinned LICENSE downloads and one S2 ZIP). Test physical board binding, upgrades and removal, and diagnose aria2 separately. See [test evidence](embedded-board-coverage.md).

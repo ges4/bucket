@@ -68,3 +68,7 @@ The supplied INF headers contain the proprietary FTDI licence. Clauses 1.2–1.5
 - The [FTDI-CDM-Driver](../packages/ftdi-cdm-driver.md) now uses the two hash-pinned ATAC sources, stages the bus and port INFs without /install, rejects competing FT2232 WinUSB INFs and preserves the ownership ledger. Official byte equivalence and runtime validation remain pending. Three explicitly selected vendor bundles now depend on FTDI CDM: [Arduino](../packages/arduino-drivers-all.md), [DFRobot](../packages/dfrobot-drivers-all.md) and [Adafruit](../packages/adafruit-drivers-all.md). The explicit [USB serial with FTDI](../packages/usb-serial-drivers-all-with-ftdi.md) and [Embedded](../packages/embedded-drivers-all.md) bundles now also include FTDI. Existing general bundle dependencies remain unchanged. The new bundles and standalone driver still require Windows runtime tests.
 
 [Board coverage](embedded-board-coverage.md) · [Research index](README.md)
+
+## Remaining tasks
+
+- [ ] **FTDI-CDM-Driver — validation**: both ATAC archive hashes, INF and four Microsoft catalog signatures verified; Windows reported Valid for all four. Maintainer approved ATAC as the hash-pinned source. Confirm official byte equivalence, full catalog membership, live Scoop install/uninstall, FT2232 guard and rollback, all architectures and VirusTotal. No broad automatic dependencies until explicitly opted in. See [research](ftdi-cdm.md).

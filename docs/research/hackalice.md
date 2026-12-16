@@ -63,3 +63,16 @@ For the two Windows ZIPs, download each exact release asset in a Windows environ
 Priority: resolve Alisa Voice licence/portable mode in parallel with spotter_nnet licensing and offline tests; then alice-say and smiley-editor. Dev follows the stable launcher design. Backends and Quasar Bridge remain research candidates until their platform and dependency gates are settled.
 
 [Back to research](README.md)
+
+## Remaining tasks
+
+- [ ] **alice-say**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/alice-say.py), host Python 3.11+ and OpenSSH, station-side socat. No independent releases; clarify licence of adapted code, verify argument handling on Windows and use only on an owned authorized station; no device access in installer.
+- [ ] **smiley-editor**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/smiley_editor.py), Tkinter LED segment editor for Station Mini 2, optional ADB. No independent releases; clarify per-file licence, confirm Windows Python/Tk availability, test GUI/copy without a station and optional ADB separately.
+
+- [ ] **spotter_nnet**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/spotter_nnet.py), read-only Kaldi/Yandex model parser, Python standard library. No independent release; pin a commit and determine per-file licence scope, Python dependency, `--help`/fixture validation and commit tracking.
+
+- [ ] **Alisa-Voice**: [upstream](https://github.com/rison1337/Alisa-ChatGPT-voice-assistant), stable v0.3.12 (3 Dec 2026), official Windows x64 ZIP with bundled Python. No project licence established. Determine Scoop-owned launcher, settings and credential storage, standalone conflict and how to prevent the host self-updater from replacing Scoop files without disabling explicit station-component maintenance. Verify archive, SHA256, VT and Windows install/update/uninstall.
+- [ ] **Alisa-Voice-Dev**: same upstream, v0.4.0-dev7 (3 Dec 2026), official Windows x64 ZIP. Select only real dev-channel releases with the canonical Windows asset, exclude per-issue test builds; settle shared shims/profile conflicts with stable and test update behavior. Same licence and validation gates.
+- [ ] **quasard-git**: [upstream](https://github.com/amirilivice/quasard), Windows/Linux Python 3.12 server, no releases or project licence established. Pin a commit, resolve and lock the floating Git/PyPI requirements, decide CUDA/PyTorch and model installation, document persistent secrets/models, local port and optional online services; test on Windows before adding.
+- [ ] **quasar-server-git**: [upstream](https://github.com/v3rt3p/quasar-server), TypeScript/Node.js backend without releases. GPL-3.0 repository versus MIT package metadata needs clarification; check pnpm lockfile, submodules, native dependencies and Windows startup, data/credentials and services.
+- [ ] **Quasar-Bridge**: [upstream](https://github.com/skrashevich/quasar-bridge), v0.8.2, Apache-2.0; only Linux ARM station builds. Investigate Windows host deployment helper versus a native port; do not package the station ELF as a Windows app. Audit platform and bundled dependency licences first.

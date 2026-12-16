@@ -244,3 +244,7 @@ Either way the heaviest parts (the elevated service, the 15 GB game, the registr
 - Mirrors: none found.
 
 [Back to Research](README.md)
+
+## Remaining tasks
+
+- [ ] **Amazing-Online**: the launcher of [AMAZING RolePlay](https://amazing-rp.ru/), a Russian online role-play game on a *Criminal Russia* client. Researched on 12 Dec 2026, see [docs/research/amazing-online.md](amazing-online.md): the launcher can be packaged from its versioned build zips, but before the game starts it installs, with a UAC prompt, a Windows service (`AmazingService`, effective account unverified) with PowerShell hosting, its own update API and protected code; command origins and purpose remain unverified. Decide after finding out what the service does; name not settled (`Amazing-Online`, `Amazing-RolePlay`, `Amazing-RP`).

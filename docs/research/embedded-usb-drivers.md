@@ -63,3 +63,13 @@ WCH's [official download page](https://www.wch-ic.com/downloads/CH343SER_ZIP.htm
 - FTDI CDM, ST-LINK and SEGGER remain in TODO until official downloads can be validated. The subsequent x64 Scoop log confirms WCH current URL, signature gate and driver-store addition; S2 DFU was also added. See [test evidence](embedded-board-coverage.md). Physical binding and removal remain pending.
 
 [Board driver bundles and aliases](board-driver-bundles.md) · [Heltec USB research](heltec-usb-drivers.md) · [Research index](README.md)
+
+## Remaining tasks
+
+Requested on 14 Dec 2026 after the [Heltec USB driver compatibility research](heltec-usb-drivers.md). Package by exact USB interface, not by board brand; reuse the existing CP210x, CH341SER and ESP32 USB JTAG packages. Native CDC/UF2 on modern Windows generally needs no additional driver (e.g. [RAK4631](https://docs.rakwireless.com/product-categories/wisblock/rak4631/bootloader-update/), [Adafruit nRF52840](https://learn.adafruit.com/adafruit-itsybitsy-nrf52840-express/advanced-serial-console-on-windows)).
+
+- [ ] **Espressif-ESP32-S2-Driver — validation**: Maintainer x64 log confirms hash, signature gate and PnPUtil addition (oem65.inf). Remaining: DFU session, binding, upgrade/removal and VirusTotal. See [Windows test evidence](embedded-board-coverage.md).
+- [ ] **Espressif-ESP-Prog-Driver — validation**: verified supplied ZIP, INF and catalog hashes; Windows catalog signature reported Valid. Test kernel-policy installation, driver binding, upgrade, ownership-based removal and VirusTotal. Check generic FT2232 ID selection, alternative INF conflicts and restoration of FTDI VCP.
+- [ ] **WCH-CH347-Driver**: [CH347 vendor page](https://www.wch-ic.com/products/CH347.html), investigate non-serial interfaces (SPI/I2C/JTAG) separately from CH343SER, exact mode-dependent IDs, signed vendor INF, archive and architecture.
+
+Research limits: exact upstream Espressif releases and tagged source INFs inspected via GitHub API; ZIP asset digests are absent, release archives could not be downloaded in the current environment (DNS/network restrictions on github.com, wch.cn, ftdichip.com, scoop.sh). No new binary hashes or signature results, Windows installation tests or VirusTotal results. Do not create real driver manifests until archives have been verified. Complete Main/Extras and wider bucket comparison for the selected packages.

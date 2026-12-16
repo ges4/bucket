@@ -44,3 +44,9 @@ Add offline fixtures for deterministic archive creation, exact-hash mapping, pag
 ## Status
 
 Pending: account access to the relationship, page limits, extraction coverage, child analysis quality, actual quota cost, service-policy and redistribution review, live tests and implementation decision. No API key was used, no sample uploaded and no CI behavior changed in this research.
+
+## Remaining tasks
+
+- [ ] **VirusTotal archive bundle scanning (research)**: [design and pilot plan](virustotal-batch-scanning.md). First test lookup-only `bundled_files` on existing public archives; verify account access, pagination, exact child SHA-256 reports, completeness, analysis dates and actual charged quota against individual lookups. Review service terms and redistribution rights before any separately approved manual `vt-add` experiment with small deterministic ZIPs of verified public files. Preserve shared quota, cache, rate limits and coverage semantics; missing/incomplete child reports require individual lookups or remain unknown. No automated submissions, no archive verdict inherited by members, no implementation until savings and correctness are demonstrated.
+
+Related reporting and storage work: [VirusTotal reporting](ci/virustotal.md).

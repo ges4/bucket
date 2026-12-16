@@ -97,3 +97,26 @@ Comparison is based on exact manifest paths in Main/Extras for the six CLI proje
 4. Only then create manifests, SHA256SUMS and package pages; run Windows Scoop tests and check existing VirusTotal reports. No downloads, fresh hashes, signatures, VT checks or Windows runtime tests were performed for this catalog pass. GitHub web retrieval for cspy-mcp and cspy-py failed; the former is corroborated by indexed repository documentation, the latter remains a lead.
 
 [Research index](README.md) · [TODO](../../TODO.md)
+
+## Remaining tasks
+
+IAR and ST-LINK ecosystem (14 Dec 2026): see [catalog and packaging research](iar-st-link-tools.md). Names below are proposals, not published manifests.
+
+- [ ] **IAR Embedded Workbench editions**: official 14-day non-commercial trials via vendor registration. Separate architecture packages: `IAR-EWARM`, `IAR-EWRISCV`, `IAR-EWAVR`, `IAR-EWAVR32`, `IAR-EW430`, `IAR-EW8051`, `IAR-EWRX`, `IAR-EWRL78`, `IAR-EWRH850`, `IAR-EWV850`, `IAR-EWM16C`, `IAR-EW78K`; STM8 is tracked below. Verify licensed official Windows installers, versions, signatures, side-by-side installation, shared components and conflicting CLI shims.
+- [ ] **IAR legacy Workbench editions**: ColdFire, CR16C, H8, HCS12, M32C, MAXQ, R32C, S08, SAM8 and SH; vendor lists by-request availability. Conditional on legal installer and Windows compatibility.
+- [ ] **IAR Build Tools**: separate Arm, RISC-V, RL78, RH850, RX and AVR packages if official Windows distributions exist; licensed headless builds, no automatic changes to certified toolchains.
+- [ ] **IAR Visual State** and **IAR License Server Tools (LMS2)**: separate official distributions; inspect installer, license, network service and upgrade compatibility. Check License Manager, Light License Manager and dongle driver only if separately distributed.
+- [ ] **IAR integrations**: `iar-vsc-build`, `iar-vsc-debug`, Eclipse plugins, `cspy-mcp`, C-SPY Target Access SDK/demo; document extensions and bundled tools rather than duplicating them. Verify cspy-py and documentation MCP distribution before considering separate packages.
+- [ ] **ST-LINK-Firmware-Upgrade**: STSW-LINK007 3.18.12; inspect official Windows archive/runtime; never flash hardware during installation or update.
+- [ ] **ST-LINK-Server**: 2.1.1; inspect standalone installer, network binding and service behavior. Distinct from **ST-LINK-GDB-Server**, which should be exposed through CubeCLT/IDE unless standalone distribution is permitted.
+- [ ] **STM32CubeCLT**: Windows 1.23.0; inspect bundled programmer, GDB server, GCC/GDB and licensing, overlap with CubeIDE and CubeProgrammer; follow official bundle-manager transition.
+- [ ] **STM32CubeMX**: official configurator; verify installer, Java/runtime, settings and updates.
+- [ ] **STM32CubeMonitor**, **STM32CubeMonPwr**, **STM32CubeMonRF**, **STM32CubeMonUCPD**: separate monitoring tools; catalog evidence and versions in research; check exact Windows assets and runtimes.
+- [ ] **STVD-STM8**, **STVP-STM8**, **STVP-STM32**: ST MCU Toolset may share one distribution; inspect contents before choosing independent manifests or aliases. STM32 STVP superseded by CubeProgrammer.
+- [ ] **STVP-LIB-STM8**, **STVP-LIB-STM32**, **STM-STUDIO-STM32**, **STSW-STM32103**: legacy SDKs/monitor/trace tools; confirm license, release, actual payload and Windows compatibility.
+- [ ] **ST-MCU-FINDER-PC**: supplied 6.1.0 reported; old product page redirects to MCU portfolio. Verify archive hash, support status and lawful local-installer route; archive-only candidate.
+- [ ] **stlink**, **OpenOCD**, **probe-rs**: official Main has 1.9.0, 0.12.0 and 0.32.0 respectively at review time. Research upstream Windows releases, licenses, shims and driver interaction; one stlink package for shipped tools.
+- [ ] **stm8flash**, **pystlink**, **pyOCD**: verify upstream Windows build or isolated Python route, dependencies, licenses and USB backend; no exact-name Main/Extras manifests found.
+- [ ] **Cortex-Debug**: VS Code extension; document extension-manager installation and debugger dependencies, not an independent IDE package.
+
+- [ ] **IAR Embedded Workbench STM8 (official only)**: Research licensed vendor installer/trial. Supplied torrent references crack files and is rejected; no peer download. See [ST tools research](st-development-tools.md).

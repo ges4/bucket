@@ -110,3 +110,9 @@ git status --short
 Checkver reported 11.6.0.420. The approval updater reported Already current. The git status output was empty, confirming that re-approving the current digest leaves the checkout unchanged. These tests establish live version discovery and the no-change approval path. The scheduled Excavator check, changed-candidate approval path, rollback path, revised Scoop install hook, fresh install/uninstall, reboot and serial I/O, and non-x64 downloader builds still need separate validation. Automatic acceptance of new hashes remains disabled.
 
 [Back to research](README.md)
+
+## Remaining tasks
+
+### Drivers
+
+- [ ] **SiLabs-CP210x-Driver custom downloader validation**: Windows x64 Scoop update and active INF verified (11.6.0.420, COM11); shared Hashes/VT integration, both PowerShell CI environments, live local checkver and the unchanged-digest approval path verified. Remaining: reboot, serial I/O, fresh installation/uninstall with the shared hook, ARM64/x86 downloader builds, scheduled Excavator check, changed-candidate approval and rollback tests. Standard unattended autoupdate remains disabled pending trusted upstream hashes or a complete signed-payload verification policy. See [research](heltec-v3-usb.md).
