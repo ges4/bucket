@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "a81667737957d5877f849fde08e2a4589d2864cb8ea77e826930633d6490e3c8",
+  "snapshot_sha256": "db997f2849f7c0ade870a34f49f1f018180be649979b304723f220211a32f6bc",
   "manifests": 523,
   "applications": 412,
   "aliases": 111,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 494,
-      "applications": 383,
+      "manifests": 495,
+      "applications": 384,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -378,6 +378,7 @@
         "gsudo",
         "iloader",
         "innoextract-crazy-max",
+        "jEveAssets",
         "lessmsi",
         "libusb",
         "mpv",
@@ -514,11 +515,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.0
+      "application_percent": 93.2
     },
     "daily": {
-      "manifests": 21,
-      "applications": 21,
+      "manifests": 20,
+      "applications": 20,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
@@ -540,11 +541,10 @@
         "UltraDefrag",
         "Victoria",
         "WinMX",
-        "jEveAssets",
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 5.1
+      "application_percent": 4.9
     },
     "eol": {
       "manifests": 8,
