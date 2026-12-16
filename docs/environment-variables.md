@@ -8,6 +8,8 @@ PowerShell's `$env:NAME = 'value'` changes the environment of the current proces
 
 ## User settings
 
+Full unattended installation is the bucket's goal. Users must not need to set or modify these variables to perform a normal supported installation. Prefer automatic preparation and checks in `pre_install`, declarative dependencies and separate package variants. Existing optional overrides and runtime configuration are not required setup steps; they must never become mandatory for ordinary installation. See [Full unattended installation](conventions.md#full-unattended-installation).
+
 | Variable | Accepted values | Unset/default | Consumer |
 |---|---|---|---|
 | [`GESU_ALLOW_EXISTING`](#gesu_allow_existing) | `1` enables the override; other values do not | Conflict checks remain enabled | Package-specific installation hooks and shared scripts |
@@ -121,6 +123,6 @@ Some manifests use Scoop's `env_set` or `env_add_path` to configure the upstream
 
 ## Maintenance
 
-When adding or changing a bucket-specific environment variable, update this page, its consuming manifest or script, and affected package and migration documentation in the same commit. Include accepted values, default or unset behavior, precedence, scope, reset instructions and side effects. Keep credentials out of the documentation. Reuse shared controls; prefer an explicitly named experimental package rather than introducing a separate opt-in variable for it.
+When adding or changing a bucket-specific environment variable, update this page, its consuming manifest or script, and affected package and migration documentation in the same commit. Include accepted values, default or unset behavior, precedence, scope, reset instructions and side effects. Keep credentials out of the documentation. Reuse shared controls. Materially different installation or distribution branches must use explicitly named [package variants](conventions.md#package-variants), not environment-variable selectors, installation prompts or saved mode switches. Existing `GESU_KAG_SOURCE` is a documented legacy selector, not a pattern for new packages; propose a migration before changing it. Ordinary runtime settings, the existing shared conflict override, upstream variables and CI settings remain separate from package selection. No custom user environment variable may be mandatory for a normal supported install; prefer hooks and declarative dependencies. Record any unavoidable external prerequisite and do not claim unattended support until tested.
 
 [Back to the documentation index](README.md)
