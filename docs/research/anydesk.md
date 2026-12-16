@@ -164,6 +164,71 @@ The maintainer also supplied an executable named `AnyDesk (ban bypass).exe`, rep
 
 The exact Archive.org item URL is unknown. A previous conversation reported matching embedded Authenticode digests and historical Chocolatey checksum; these checks were not independently repeated in this pass. The name is not evidence of modification or of bypass functionality. Certificate chain, timestamp trust, revocation and VirusTotal verdict remain unverified here. No uploaded executable or screenshot is redistributed.
 
+## Archived Windows executables: provenance and static inspection
+
+Follow-up on 16 December 2026: the maintainer supplied a Wayback CDX index, Windows download/verification transcript and a ZIP containing part of the recovered collection. The [CDX query](https://web.archive.org/cdx/search/cdx?url=download.anydesk.com%2FAnyDesk.exe&from=2019&to=2025&output=json&filter=statuscode%3A200&collapse=digest) returned 109 records with 89 distinct digest values. The dates span January 2019 to December 2025; repeated digests remain in the returned index despite the collapse parameter. CDX `length` is the archived record length, not the executable byte count. A capture date is not a release date or a guarantee of which version it contains.
+
+### Provenance and verification scope
+
+- CDX JSON SHA-256: `d893ee0da90e1f096c75b81291e776d1aa54b368727e004b8b02e919cc178d42`.
+- Received ZIP SHA-256: `cddb1dda1f15b50079042df9323ad15d2f7a0e67fd080423e105f289ab9cfa23`.
+- The Windows transcript reports 19 downloads with `CDX_MATCH` and Authenticode `Valid`. The ZIP actually contains 11 executables and 11 CSV data rows (through 6.3.3). ZIP CRC verification passed. For these 11, SHA-1 was recomputed and encoded as Base32 to compare against the original CDX digest; SHA-256 was independently recomputed against the CSV. All matched. The CSV reports `Valid` and signer philandro Software GmbH for all 11; this is the maintainer's Windows trust result, not a separate local certificate-chain or revocation check.
+- The recovered 5.4.2.0 executable from 21 December 2019 is byte-for-byte identical to the earlier maintainer-supplied executable. This establishes a match with the archived official download URL; the filename assigned to the earlier copy has no evidentiary value for licensing behavior.
+
+### Locally verified specimens
+
+Versions are the file-version strings recorded by the Windows collector; sizes and SHA-256 below were recomputed locally. Links are the selected archived official URL captures, not current vendor downloads or a recommendation to install legacy software.
+
+| File version | Capture timestamp (UTC) | Bytes | SHA-256 |
+|---|---|---:|---|
+| 5.4.2.0 | [20191221001349](https://web.archive.org/web/20191221001349id_/https://download.anydesk.com/AnyDesk.exe) | 3,153,872 | `b9ad79eaf7a4133f95f24c3b9d976c72f34264dc5c99030f0e57992cb5621f78` |
+| 6.0.8.0 | [20200904143608](https://web.archive.org/web/20200904143608id_/https://download.anydesk.com/AnyDesk.exe) | 3,670,480 | `fb8fb89b5f56ce2acd9668021a470a18b7898808750800861151e908d5b1a20e` |
+| 6.1.0.0 | [20201211005308](https://web.archive.org/web/20201211005308id_/https://download.anydesk.com/AnyDesk.exe) | 3,706,832 | `8d7a66b358a2aa010b3eca61f1881daa0a3a480b620cf1704361ce956f5b3a08` |
+| 6.1.5.0 | [20210127153552](https://web.archive.org/web/20210127153552id_/https://download.anydesk.com/AnyDesk.exe) | 3,713,760 | `ea08e06199e45a123b8930664a7a63197068e4c6655e91bca7b79f72faab37ba` |
+| 6.2.1.0 | [20210213125013](https://web.archive.org/web/20210213125013id_/https://download.anydesk.com/AnyDesk.exe) | 3,720,416 | `a036ca1adc7f96d01e028f4eeae4162cda3e01deff3c48ac46134c0e784680be` |
+| 6.2.2.0 | [20210218195042](https://web.archive.org/web/20210218195042id_/https://download.anydesk.com/AnyDesk.exe) | 3,720,920 | `39ba5236a2afa04fd27d87daa9e43ef1e943025d59a45e24dbcfc28d3d145fdb` |
+| 6.2.3.0 | [20210309130651](https://web.archive.org/web/20210309130651id_/https://download.anydesk.com/AnyDesk.exe) | 3,743,464 | `1c702e234542e2bb53e45211cc3ae4426a5088de9510dae58a9ff8b7a65e294f` |
+| 6.3.0 | [20210507195048](https://web.archive.org/web/20210507195048id_/https://download.anydesk.com/AnyDesk.exe) | 3,761,896 | `a2e447f3cb8265e7365922a41c4489a757e5079b5203d97ff4a3597fcd9a6a88` |
+| 6.3.1 | [20210603041513](https://web.archive.org/web/20210603041513id_/http://download.anydesk.com/AnyDesk.exe) | 3,763,944 | `4857b57e94a509a0cedd1f9fe38b0807d5dd2727012fe6c06c40413a45275c13` |
+| 6.3.2 | [20210618122825](https://web.archive.org/web/20210618122825id_/https://download.anydesk.com/AnyDesk.exe) | 3,765,992 | `8f09c538fc587b882eecd9cfb869c363581c2c646d8c32a2f7c1ff3763dcb4e7` |
+| 6.3.3 | [20210907225332](https://web.archive.org/web/20210907225332id_/https://download.anydesk.com/AnyDesk.exe) | 3,766,512 | `4a9dde3979c2343c024c6eeeddff7639be301826dd637c006074e04a1e4e9fe7` |
+
+Earlier retrieved Chocolatey checksums for [6.3.1](https://community.chocolatey.org/packages/anydesk.portable/6.3.1), [6.3.2](https://community.chocolatey.org/packages/anydesk.portable/6.3.2) and [6.3.3](https://community.chocolatey.org/packages/anydesk.portable/6.3.3) agree with the locally recomputed SHA-256 values. The earlier reference for [6.3.5](https://community.chocolatey.org/packages/anydesk.portable/6.3.5) is `36d9e08b2f2599e2886f2959d3ef4171ceebe8e3435b07905d21d6ca8cc7744b`; its binary is not in this ZIP. Chocolatey references were not reopened in this pass. Its historic manifests point to a mutable upstream download URL; a checksum is not a preserved executable.
+
+### Remaining specimens: Windows transcript only
+
+| Expected candidate | Reported file version | Capture UTC | Reported bytes |
+|---|---|---|---:|
+| 6.3.5 | 6.3.5 | 20211109071956 | 3,766,512 |
+| 7.0.7 | 7.0.7 | 20220324233816 | 3,829,888 |
+| 7.0.10 | 7.0.10 | 20220604095251 | 3,847,864 |
+| 7.1.1 | 7.0.14 | 20220922045937 | 3,853,384 |
+| 7.1.4 | 7.1.3 | 20221003184021 | 3,985,472 |
+| 7.1.5 | 7.1.5 | 20221009191951 | 3,987,016 |
+| 7.1.6 | 7.1.6 | 20221019033335 | 3,999,808 |
+| 9.5.4 | 9.5.4 | 20250513144120 | 7,775,040 |
+
+All eight are reported as `CDX_MATCH` and `Valid` by the maintainer, but at the time of this initial inspection their bytes and CSV rows had not been received. Two capture-date guesses were incorrect: the selected September 2022 capture contains 7.0.14, not 7.1.1, and the October 3 capture contains 7.1.3, not 7.1.4. Do not assign version-qualified package names from capture dates. 6.1.4, 7.1.0, 7.1.1, 7.1.2, 7.1.4 and 7.1.7 remain absent from the reported collection.
+
+### Static inspection of the 11 received files
+
+Read-only PE parsing, resource enumeration, entropy calculation and case-insensitive ASCII/UTF-16LE literal searches were repeated locally. No executable was launched. All eleven specimens have six PE sections; the `.data` raw-section Shannon entropy ranges from 7.999940 to 7.999960 bits per byte (8.000 rounded). This is consistent with packed, compressed or encrypted content but does not identify a specific packing algorithm or prove encryption. The 6.3.2 file is exactly 2,048 bytes larger than 6.3.1; size alone does not establish the purpose of the changes.
+
+| Standard PE resource type | Entries per specimen | Comparison |
+|---|---:|---|
+| RT_ICON (3) | 5 | Identical resource payloads across all 11 |
+| RT_GROUP_ICON (14) | 1 | Identical payload |
+| RT_VERSION (16) | 1 | Not identical across all specimens |
+| RT_MANIFEST (24) | 1 | Not identical across all specimens |
+| RT_DIALOG (5) | 0 | Not present |
+| RT_STRING (6) | 0 | Not present |
+
+No literal hits were found in any of the 11 complete files for `Free license`, `non-professional use`, `Session will be closed`, `Start trial license`, `commercial use`, `business license`, `license` or `session` in either searched encoding. This is a negative result for the specified byte-search method, not evidence that a warning, translation or enforcement mechanism is absent. The lack of standard dialog/string resources is not proof that the program lacks a UI.
+
+### Research limits and next checks
+
+Only the first 11 specimens (5.4.2–6.3.3) have been inspected locally. A second ZIP containing the eight remaining executable filenames has since been received; independent provenance and resource checks are pending, and the original CSV for those eight has not been supplied in that ZIP. Include 9.5.4 as the version named in a later five-minute-notice report. The 7.1.x binaries have not yet been subjected to the static method, so its sensitivity to the target text remains unknown. Preserve exact version strings and hashes; investigate documented historical behavior and release provenance separately from the contents of proprietary binaries. No unpacked payload, source-code comparison, live session or license enforcement test has been performed. The exact first build displaying the five-minute notice and a universal last unrestricted build remain unestablished. Do not infer current security, license rights or supported network operation from archival availability or a valid signature. No executable or private archive is redistributed here.
+
 ## Security and licensing
 
 [NVD CVE-2020-35483](https://nvd.nist.gov/vuln/detail/CVE-2020-35483) identifies a local DLL-loading issue in Windows portable builds from 5.4.2 up to but excluding 6.1.0, CVSS 3.1 7.8. The issue requires attacker write access to the application directory. See also [OpenCVE record](https://app.opencve.io/cve/CVE-2020-35483). The correction in 6.1.0 does not make that historical release generally secure. No connection between the CVE and license enforcement is demonstrated.
@@ -186,6 +251,6 @@ The bucket already lists AnyDesk in TODO, with a choice between portable mode an
 
 If multiple minor lines are retained, apply the repository's hierarchical alias convention. Never publish a version-qualified alias that can silently resolve to a different patch when the name implies an exact version. Legacy versions are archival research, not a recommendation to downgrade or avoid license requirements. The [official versions page](https://www.anydesk.com/en/downloads/versions) does not currently list the historical Windows builds examined here; third-party archives are not automatically trusted.
 
-Outstanding work: seek a vendor statement or contemporaneous versioned screenshot identifying the exact UI and remaining-time message; request official confirmation of the original release and policy rollout; obtain verifiable original historical artifacts for archival inspection; confirm signature and security advisories, official distribution rights and supported platforms. For any proposed package follow the bucket skill: compare other buckets, check direct sources, architecture, hashes, TLS, VirusTotal, file associations, AppData and service ownership, conflict handling and supported Windows installation/uninstallation. No executable downloads, Windows sessions, source-code inspection of the proprietary implementation, or live enforcement tests were performed for this note.
+Outstanding work: seek a vendor statement or contemporaneous versioned screenshot identifying the exact UI and remaining-time message; request official confirmation of the original release and policy rollout; obtain verifiable original historical artifacts for archival inspection; confirm signature and security advisories, official distribution rights and supported platforms. For any proposed package follow the bucket skill: compare other buckets, check direct sources, architecture, hashes, TLS, VirusTotal, file associations, AppData and service ownership, conflict handling and supported Windows installation/uninstallation. The maintainer downloaded archival executables; see the static-inspection section for local verification scope. No Windows sessions, source-code inspection of the proprietary implementation, or live enforcement tests were performed for this note.
 
 [Research index](README.md) · [TODO](../../TODO.md)
