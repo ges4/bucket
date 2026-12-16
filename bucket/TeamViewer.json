@@ -1,5 +1,5 @@
 {
-    "version": "15.84.8",
+    "version": "15.85.3",
     "description": "TeamViewer Full Client: remote control, screen sharing and file transfer. Installs the official machine-wide MSI, including the TeamViewer service.",
     "homepage": "https://www.teamviewer.com/en-us/download/windows/",
     "license": {
@@ -18,16 +18,16 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8.zip",
-            "hash": "e5309884f753a1bd39bed6060692f2cb560bf4afd91cc26760f287077dfba7d8"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3.zip",
+            "hash": "41bc8264cdf664fa4d8ba5994781fa74ea9ba2831d869cac829e278d9eb68189"
         },
         "64bit": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8_x64.zip",
-            "hash": "4380f6c67125d249be7d8a93edba3a0e1874f8463680c99cb101875edc65c63e"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3_x64.zip",
+            "hash": "768b4f19c52b16f0e2fe7b08bc3b1f6cf9df525be68df8c0f3d2b23776d032a5"
         },
         "arm64": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.84.8_arm64.zip",
-            "hash": "7308fee2e9933c30c517414cdbd0c19538243c5286c0dd9ac3f345980f2279a0"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3_arm64.zip",
+            "hash": "06c412164900e17fe47593e6a663f44dde1b48fadba11502ca5ac2db1d78fd7f"
         }
     },
     "pre_install": [
@@ -40,9 +40,7 @@
         "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'CheckInstall' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
     ],
     "installer": {
-        "script": [
-            "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Install' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
-        ]
+        "script": "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Install' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
     },
     "pre_uninstall": [
         "if (!$global -or !(is_admin)) { error 'TeamViewer requires elevated native PowerShell for update or uninstall.'; break }",
@@ -50,9 +48,7 @@
         "try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'PrepareRemove' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break }"
     ],
     "uninstaller": {
-        "script": [
-            "if ($cmd -eq 'uninstall') { try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Remove' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break } }"
-        ]
+        "script": "if ($cmd -eq 'uninstall') { try { & \"$dir\\Manage-TeamViewer.ps1\" -Action 'Remove' -Operation $cmd -Architecture $ProcessorArchitecture -Version $manifest.version } catch { error ($_.Exception.Message -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'); break } }"
     },
     "shortcuts": [
         [
