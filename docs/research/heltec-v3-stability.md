@@ -39,4 +39,75 @@ The current [MeshCore 1.19.0 release notes](https://blog.meshcore.io/2026/12/03/
 
 A successful 14-day test would support stability for that unit and configuration, not a universal fix. The historical symptom remains unresolved for the maintainer's specific hardware until it is reproduced or tested under comparable conditions.
 
+## Follow-up: Serial-session termination resets (16 December 2026)
+
+### Environment and observations
+
+- Heltec V3, Meshtastic 2.8.3.65961e2, Windows, CP210x driver
+  11.6.0.420, COM11, 115200 baud in MeshAPP.
+- MeshAPP repeatedly lost the V3 connection approximately every ten seconds;
+  the COM port reportedly remained present. V4 also reportedly exhibited
+  disconnects, but its selected protocol differed and its reset behaviour
+  was not independently established. Mesh Node T1 remained connected.
+- The historical reboot counter of 6744 predates this experiment and was
+  attributed to an earlier firmware stability problem.
+
+| Test | Result |
+|---|---|
+| `meshtastic --port COM11 --listen --debug` | 47 min 1 s of increasing local uptime, 76 to 2897 s; no recorded disconnect |
+| MeshAPP and subsequent CLI tests | Counter increased from 6744 to 6770; individual resets not attributed |
+| `meshtastic --port COM11 --info --debug` | Three sessions obtained configuration, then disconnected; counters 6770, 6771, 6772 |
+| Second `--listen --debug` session | Counter 6773; 32 min 1 s of increasing uptime, 136 to 2057 s; no recorded disconnect |
+| Ctrl+C terminating the second listener | Immediate restart reported, visually equivalent to pressing RST |
+
+Both listener runs received 11 unexpected FromRadio payload events during
+initial configuration. These did not prevent sustained telemetry. Free heap
+was 40240 to 40144 bytes in the first run; in the second it was 40308,
+40196 and 40272 bytes. Reported voltage was stable. Neither measurement
+excludes a transient failure at session termination.
+
+### Interpretation and unresolved questions
+
+The failure is reproducible without MeshAPP. Session termination is a
+strong candidate trigger, not a proven root cause. Normal CLI disconnection
+messages alone do not indicate a crash; the increasing reboot counter and
+reported restart provide separate evidence. The reset reason is unknown.
+
+Investigate these mechanisms separately:
+
+- DTR/RTS transitions on CP210x port closure and their relationship to the
+  board's EN/BOOT automatic reset circuit. Verify the exact board revision
+  and schematic before attributing the reset to these signals.
+- Python CLI and pySerial shutdown paths, including any protocol disconnect
+  message, port closure and signal handling. Record the installed CLI version.
+- Firmware handling of client disconnect, including MQTT proxy cleanup,
+  watchdog, panic and reset paths. Wi-Fi, serial module, API debug logging
+  and MQTT proxy-to-client were enabled during the recorded sessions.
+- Driver-specific control-line behaviour and differences between V3, V4
+  and T1. Do not assume the boards share the same USB implementation.
+
+### Next verification
+
+Obtain the boot/reset reason without repeatedly inducing resets. Review
+[Meshtastic Python](https://github.com/meshtastic/python),
+[firmware](https://github.com/meshtastic/firmware),
+[pySerial API](https://pyserial.readthedocs.io/en/latest/pyserial_api.html),
+[Espressif boot-mode documentation](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html)
+and the exact Heltec schematic. These are investigation targets, not sources
+independently reviewed for this follow-up. Compare controlled port-only and
+protocol-level closure tests only after establishing a safe capture method.
+Avoid firmware erase, configuration reset or driver replacement as initial
+steps. Preserve configuration and identity backups before invasive tests.
+
+### Evidence handling
+
+The observations derive from anonymized CLI transcripts and reported physical
+observations. The [sanitizer](https://github.com/ges4/scripts/blob/b3dca70ea3b24dd0a17503e5a4888f8dc22bd6fa/windows/network/sanitize-meshtastic-log.ps1)
+separates local and remote telemetry, pseudonymizes node identifiers and
+filters secrets. Its relative time is derived from the last local uptime,
+not wall time. It discards raw protocol payloads and may omit reset diagnostics.
+Do not publish original logs containing credentials, keys or location data.
+No hardware signal measurement, reset-reason capture or source-code trace
+has yet confirmed the mechanism.
+
 [Back to research](README.md)
