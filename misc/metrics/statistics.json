@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "e54bf7afe525dc1da23246372d7ef4da37e68ab26c3a946f3719ba00e7e4882c",
+  "snapshot_sha256": "a81667737957d5877f849fde08e2a4589d2864cb8ea77e826930633d6490e3c8",
   "manifests": 523,
   "applications": 412,
   "aliases": 111,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 496,
-      "applications": 385,
+      "manifests": 494,
+      "applications": 383,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -165,7 +165,6 @@
         "KeePassXC-Beta",
         "Kilo-Code",
         "Kilo-Code-Extension",
-        "King-Arthurs-Gold",
         "Kontur-Talk",
         "LILYGO-Drivers-All",
         "LibreWolf",
@@ -337,7 +336,6 @@
         "VSTOR-4",
         "VectorCraft",
         "Ventoy",
-        "Victoria",
         "Vulkan-SDK",
         "WCH-CH341SER-Driver",
         "WCH-CH343SER-Driver",
@@ -516,11 +514,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.4
+      "application_percent": 93.0
     },
     "daily": {
-      "manifests": 19,
-      "applications": 19,
+      "manifests": 21,
+      "applications": 21,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
@@ -532,6 +530,7 @@
         "Ghidra",
         "Google-USB-Driver",
         "JkDefrag",
+        "King-Arthurs-Gold",
         "NBT-Explorer",
         "NBT-Studio",
         "NetTime",
@@ -539,12 +538,13 @@
         "Privoxy",
         "Radmin-VPN",
         "UltraDefrag",
+        "Victoria",
         "WinMX",
         "jEveAssets",
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.6
+      "application_percent": 5.1
     },
     "eol": {
       "manifests": 8,
