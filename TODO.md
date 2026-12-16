@@ -449,6 +449,20 @@ All candidates still need independent download/hash and archive checks, licence 
 
 ## Reverse engineering
 
+- [ ] **Frida / Frida-Tools**: [upstream](https://github.com/frida/frida), [CLI on PyPI](https://pypi.org/project/frida-tools/). Investigate a private uv-managed environment, pinned compatible dependencies, wheel/source distribution and all CLI shims; `Frida` alias. See [research](docs/research/frida.md).
+
+- [ ] **Frida native Windows components**: `Frida-Server`, `Frida-Inject`, `Frida-Portal`, `Frida-Gadget`; official x86/x64/ARM64 XZ assets. Verify payloads, licences, hashes, signatures and VirusTotal, extraction, command conflicts and update lifecycle; no automatic server exposure or service registration. See [research](docs/research/frida.md).
+
+- [ ] **Frida SDKs and QML**: `Frida-Core-DevKit`, `Frida-Gum-DevKit`, `Frida-GumJS-DevKit` (x86/x64/ARM64), `Frida-QML` (x64); verify archive layout, toolchain/Qt compatibility and licensing. Prefer TAR.XZ over self-extracting EXE. See [research](docs/research/frida.md).
+
+- [ ] **Luma / Frida-Luma**: [official GUI](https://github.com/frida/luma), 5.1.0 MSI for x64/ARM64; investigate portable extraction or supported unattended MSI lifecycle, licence, signature and hashes. See [research](docs/research/frida.md).
+
+- [ ] **Frida Android artifacts**: Server, Gadget, Inject, Portal and Core/Gum/GumJS DevKits for ARM, ARM64, x86 and x86_64; explicit target-ABI packages, not host architecture selection. Install files on PC only. See [research](docs/research/frida.md).
+
+- [ ] **Frida bindings and ecosystem**: Python, Node.js, .NET, Go, Rust, Pharo, bridges, compiler, instruction tracing, binding generator, web client, Barebone Agent, releng and related projects. Check package-manager-native distribution and standalone usefulness; defer Linux-only releases and forks. See [research](docs/research/frida.md).
+
+- [ ] **Frida meta-packages**: `Frida-Native-All`, `Frida-DevKit-All`, `Frida-Android-All`, `Frida-All`; settle exact dependency scope, architecture compatibility (including QML), version alignment and aliases after individual packages pass testing. See [research](docs/research/frida.md).
+
 - [ ] **spotter_nnet**: [YSE script](https://github.com/Marker284/yandex-station-extended/blob/main/contrib/spotter_nnet.py), read-only Kaldi/Yandex model parser, Python standard library. No independent release; pin a commit and determine per-file licence scope, Python dependency, `--help`/fixture validation and commit tracking.
 
 - [ ] **HxD**: hex editor ([mh-nexus.de](https://mh-nexus.de/en/hxd/), freeware), portable zip. mh-nexus.de answered 502 on 5 Dec 2026: retry.
