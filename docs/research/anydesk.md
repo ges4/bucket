@@ -1,24 +1,24 @@
 # AnyDesk: release history and free-license session notices
 
-Research date: 15 December 2026. Scope: Windows standard client, historical release identification, licensing behavior and possible Scoop packaging. No runtime reproduction or license bypass is claimed.
+Research period: 15–16 December 2026. Scope: Windows standard client, historical release identification, licensing behavior and possible Scoop packaging. No runtime reproduction or license bypass is claimed.
 
 ## Findings
 
-The exact first build displaying the red in-session notice and five-minute remaining-time warning is not established. Separate the client implementation, the deployment of server-side policy, the persistent license strip, session watermark, pre-connection nag screen and enforced session end. These need not have appeared together.
+The exact first build displaying the red in-session notice and five-minute remaining-time warning is not established. The client implementation, deployment of server-side policy, persistent license strip, session watermark, pre-connection nag screen and enforced session end may have originated at different times.
 
 - **7.1.0 (5 September 2022)** is the leading candidate for the implementation of the new license UI: the vendor records changes to client-side awareness of license restrictions. It does not explicitly say that this exact strip or countdown was introduced.
 - **7.1.3 (29 September 2022)** is the earliest explicit reference to a new license banner found in the Windows changelog. It adds purchase/upgrade links to an existing banner. The entry does not establish its appearance, placement, exact wording or countdown length.
-- **7.1.5 (7 October 2022)** is the build explicitly identified as the onset of the red in-session strip and session duration limits in the 19 October contemporary report. A later discussion reports conflicting behavior on 7.0.10; 7.1.5 is not a proven minimum build. The report was posted on 19 October. This is strong historical testimony, not a controlled comparison of 7.1.4 and 7.1.5.
+- **7.1.5 (7 October 2022)** is the build explicitly identified as the onset of the red in-session strip and session duration limits in the 19 October contemporary report. A later discussion reports conflicting behavior on 7.0.10; 7.1.5 is not a proven minimum build. This is a contemporaneous user report, not a controlled comparison of 7.1.4 and 7.1.5.
 - **7.1.6 (13 October 2022)** fixes incorrect display of the license banner in licensed sessions. A same-day community report describes the large red strip with a free-license notice and trial/purchase links. A 21 October discussion describes the strip with a countdown and disconnections. Neither report establishes the five-minute warning specifically.
 - **7.1.7 (20 December 2022)** has explicit fixes to free-license banner behavior and session enforcement, including a 30-minute session issue. This does not imply a five-minute total session limit; the screenshot describes remaining time.
 
-Therefore record September–October 2022 as the likely rollout period for this Windows UI, with 7.1.5 as the best directly reported onset, 7.1.3 as the earliest explicit vendor reference, and 7.1.0 as an implementation hypothesis. Do not label any of these the proven first build of the exact five-minute warning.
+September–October 2022 is the likely rollout period for this Windows UI, with 7.1.5 as a directly reported onset, 7.1.3 as the earliest explicit vendor reference located, and 7.1.0 as an implementation hypothesis. None is established as the first build of the exact five-minute warning.
 
 ## Evidence and timeline
 
 | Date | Version / source | Observation and limits |
 |---|---|---|
-| 18 Dec 2019 | 5.4.2 | Historical executable supplied by maintainer; version resource and hash checked below. |
+| 18 Dec 2019 | 5.4.2 | Historical executable; version resource and hash verified (see static inspection). |
 | 1 Sep 2020 | 6.0.8 | Frequently mentioned in later community discussions. No evidence that it is the definitive last build without restrictions. |
 | 8 Dec 2020 | 6.1.0 | Added custom-client connection-count settings; distinct from free-license policy. Fixes CVE-2020-35483. |
 | 7 May 2021 | 6.3.0 | Start of 6.3 line. |
@@ -47,11 +47,11 @@ Primary release-date and change source: [AnyDesk Windows changelog](https://anyd
 
 ## Earlier professional-use monitoring: Windows 6.x (2020–2021)
 
-The 2022 red in-session strip is distinct from the earlier professional-use warnings and reported forced disconnections. The [21 June 2021 Reddit thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/) and [20 July 2021 thread](https://www.reddit.com/r/AnyDesk/comments/oo6ejl/) were initially only partly accessible. The maintainer subsequently supplied full visible SingleFile captures, resolving the earlier source-access problem. The June author identifies 6.0.8 on the remote server, but later locates the warning on the controlling PC of unspecified version. An undated edit describes a ten-second commercial-use countdown. See the recovered evidence section below; the post creation date cannot independently date every edit.
+The 2022 red in-session strip is distinct from the earlier professional-use warnings and reported forced disconnections. The [21 June 2021 Reddit thread](https://www.reddit.com/r/AnyDesk/comments/o53pkx/) and [20 July 2021 thread](https://www.reddit.com/r/AnyDesk/comments/oo6ejl/) were examined using preserved SingleFile HTML captures after initial direct retrieval returned incomplete content. The June author identifies 6.0.8 on the remote server, but later locates the warning on the controlling PC of unspecified version. An undated edit describes a ten-second commercial-use countdown. See the recovered evidence section below; the post creation date cannot independently date every edit.
 
-On 29 October 2021, [AnyDesk's official Professional Use Monitoring statement](https://www.reddit.com/r/AnyDesk/comments/qiid2u/) acknowledged feedback about incorrect professional-use classifications over the preceding months and described improvements to its whitelisting process. This confirms monitoring and false positives by that date, not the first release carrying the mechanism. The statement was reopened and checked in this follow-up.
+On 29 October 2021, [AnyDesk's official Professional Use Monitoring statement](https://www.reddit.com/r/AnyDesk/comments/qiid2u/) acknowledged feedback about incorrect professional-use classifications over the preceding months and described improvements to its whitelisting process. This confirms monitoring and false positives by that date, not the first release carrying the mechanism. The statement was inspected directly.
 
-On 15 November 2021, 14:28, Alexxx_Sh reported in [Mista forum thread 873729, post 122](https://forum.mista.ru/topic/873729) that warnings and a 15-second countdown had ceased after changing from a client identified only as 6.3 to 6.0.8. The author speculated that checking was introduced above 6.1. This was an uncontrolled observation, with no exact 6.3 patch number, no evidence of the red strip, and no proof of the first implementation. The report also mentions another configuration change, so the client version alone cannot be isolated as the cause. The original post was reopened and checked.
+On 15 November 2021, 14:28, Alexxx_Sh reported in [Mista forum thread 873729, post 122](https://forum.mista.ru/topic/873729) that warnings and a 15-second countdown had ceased after changing from a client identified only as 6.3 to 6.0.8. The author speculated that checking was introduced above 6.1. This was an uncontrolled observation, with no exact 6.3 patch number, no evidence of the red strip, and no proof of the first implementation. The report also mentions another configuration change, so the client version alone cannot be isolated as the cause. The original post was inspected directly.
 
 ### Windows release and evidence matrix
 
@@ -73,7 +73,7 @@ Dates below are from the [official Windows changelog](https://anydesk.com/en/cha
 | 6.3.4 | Not listed | The current Windows changelog jumps from 6.3.3 to 6.3.5; existence and behavior of a public 6.3.4 release are not established. |
 | 6.3.5 | 8 Nov 2021 | Latest listed 6.3 release at the time of post 122; the poster did not specify a patch number. |
 
-**Conclusion:** 6.1.0–6.3.2 is a provisional historical investigation range, not a proven introduction interval: even its lower bound is unverified. The June/July 2021 reports, October statement and November 6.3 report establish an earlier enforcement history, not separate confirmation for 6.3.3, 6.3.4 and 6.3.5. Keep the 7.1.x visual-notice timeline separate. Neither an exact first enforcing build nor the last unrestricted build has been demonstrated. Seek dated, versioned screenshots and vendor documentation; do not infer current license behavior from the absence of an old warning. No client execution or new binary analysis was performed for this follow-up.
+**Conclusion:** 6.1.0–6.3.2 is a provisional historical investigation range, not a proven introduction interval: even its lower bound is unverified. The June/July 2021 reports, October statement and November 6.3 report establish an earlier enforcement history, not separate confirmation for 6.3.3, 6.3.4 and 6.3.5. The 7.1.x visual-notice timeline is a separate line of evidence. Neither an exact first enforcing build nor the last unrestricted build has been demonstrated. Dated, versioned screenshots or vendor documentation would be needed to narrow the interval. The absence of an old warning does not establish current license behavior. These findings are based on documentary evidence, not runtime tests.
 
 ## Contractual change in June 2021: primary evidence
 
@@ -89,21 +89,21 @@ The February and June editions both retain B.2.4, which reserves the ability to 
 
 The 14 June 2021 revision precedes Windows 6.3.2 (17 June) by three days and the 21 June Reddit report by seven days. The July 20 report describes a change from a ten-second nag to a one-minute disconnect. This temporal association makes June 2021 a particularly important period in the enforcement history, with 6.3.2 the latest listed release at the time, not an established first enforcing build. The number of affected users and exact rollout date remain unquantified.
 
-The June and July support comments have now been verified in the maintainer's saved HTML, including their timestamps, account name and AnyDesk flair. On 22 June support suggested a false-positive classification; on 22 July it described periodic screening; on 23 July it denied blocking sessions. These are attributed public statements, not independent verification of the technical implementation. The October 2021 official statement remains separate corroboration.
+The June and July support comments were verified in preserved HTML, including their timestamps, account name and AnyDesk flair. On 22 June support suggested a false-positive classification; on 22 July it described periodic screening; on 23 July it denied blocking sessions. These are attributed public statements, not independent verification of the technical implementation. The October 2021 official statement remains separate corroboration.
 
 ### Later visual notice evidence
 
-- The [21 October 2022 discussion](https://www.reddit.com/r/AnyDesk/comments/ya12s0/now_anydesk_is_going_to_make_us_suffer_with_this/) contains conflicting reports about 7.0.10, according to the preceding search pass. This does not establish the exact build, rollout conditions or absence of the strip before 7.1.5.
-- [Sparisoma Viridi, 23 August 2025](https://medium.com/@6unpnp/certain-version-of-anydesk-37b04f0532a1), explicitly identifies Windows 9.5.4 and describes a remaining-session-time notice in a section headed as a reproduction of the five-minute notification. The text was reopened on this follow-up; embedded screenshot pixels were not independently inspected. This is a versioned historical report, not proof of first appearance.
-- [4PDA, thread 804625, offset 1340](https://4pda.to/forum/index.php?showtopic=804625&st=1340): the maintainer's saved page now resolves the authors and post IDs. A user reporting five-second access subsequently identifies file version 7.0.7.0; another reports successful use of Windows 7.0.14 and Android 6.4.0. See the recovered evidence section below. The opposite endpoint and exact UI remain unknown.
+- The [21 October 2022 discussion](https://www.reddit.com/r/AnyDesk/comments/ya12s0/now_anydesk_is_going_to_make_us_suffer_with_this/) contains conflicting reports about 7.0.10, in the historical discussion. This does not establish the exact build, rollout conditions or absence of the strip before 7.1.5.
+- [Sparisoma Viridi, 23 August 2025](https://medium.com/@6unpnp/certain-version-of-anydesk-37b04f0532a1), explicitly identifies Windows 9.5.4 and describes a remaining-session-time notice in a section headed as a reproduction of the five-minute notification. The article text was inspected; embedded screenshot pixels were not independently inspected. This is a versioned historical report, not proof of first appearance.
+- [4PDA, thread 804625, offset 1340](https://4pda.to/forum/index.php?showtopic=804625&st=1340): the preserved page identifies the authors and post IDs. A user reporting five-second access subsequently identifies file version 7.0.7.0; another reports successful use of Windows 7.0.14 and Android 6.4.0. See the recovered evidence section below. The opposite endpoint and exact UI remain unknown.
 
 ### Source capture status
 
-All four requested sources were supplied by the maintainer and inspected locally. The initial scripted retrieval returned HTTP 200 with a Reddit shell, HTTP 403 for 4PDA and Screencast metadata rather than image pixels. Browser SingleFile captures and the separately downloaded PNG resolved those content gaps. All three legal PDFs were accessible via the vendor archive in the preceding pass. No raw HTML, account data, signed media URL, executable attachment or screenshot is redistributed here.
+Four historical source captures were inspected locally. The initial scripted retrieval returned HTTP 200 with a Reddit shell, HTTP 403 for 4PDA and Screencast metadata rather than image pixels. Browser SingleFile captures and the separately downloaded PNG resolved those content gaps. All three legal PDFs were accessible via the vendor archive in the preceding pass. No raw HTML, account data, signed media URL, executable attachment or screenshot is redistributed here.
 
 ## Recovered historical sources: June 2021 to November 2022
 
-The maintainer supplied three SingleFile HTML captures saved 16 December 2026 Moscow time (15 December UTC) and the original Screencast PNG. The HTML was parsed locally without executing page scripts; dates, author names, post identifiers and text were checked against the captured markup. Reddit timestamps below are UTC; 4PDA dates/times are displayed forum times, with no independently verified timezone. These are preserved public reports, not controlled client tests.
+The source set comprises three SingleFile HTML captures dated 16 December 2026 Moscow time (15 December UTC) and the original Screencast PNG. The HTML was parsed locally without executing page scripts; dates, author names, post identifiers and text were checked against the captured markup. Reddit timestamps below are UTC; 4PDA dates/times are displayed forum times, with no independently verified timezone. These are preserved public reports, not controlled client tests.
 
 ### June 2021: advertisement, detection and 6.0.8
 
@@ -144,15 +144,15 @@ The complainant's reported version 7.0.7.0 is a concrete pre-7.1 Windows build a
 
 ### Revised interpretation
 
-The June 2021 contractual revision, contemporaneous advertisement, support's classification statements and November 2022 report for 7.0.7 support separating client capabilities from activation and classification policy. A single universally applicable last unrestricted Windows version may not exist. Keep 6.3.2 as the latest listed build at the time of the June 2021 complaints, 7.1.3 as the earliest located explicit changelog reference to the new license banner, 7.1.5 as a reported onset of the red strip, and 9.5.4 as a later versioned report of the five-minute notice. None establishes the exact first build of the five-minute warning. No client execution, binary comparison, or present-day enforcement test was performed.
+The June 2021 contractual revision, contemporaneous advertisement, support's classification statements and November 2022 report for 7.0.7 support separating client capabilities from activation and classification policy. A single universally applicable last unrestricted Windows version may not exist. The latest listed build at the time of the June 2021 complaints was 6.3.2. Version 7.1.3 is the earliest located explicit changelog reference to the new license banner, 7.1.5 is a reported onset of the red strip, and 9.5.4 is a later versioned report of the five-minute notice. None establishes the exact first build of the five-minute warning. This interpretation is based on historical documentary evidence, not a live enforcement test.
 
-## Maintainer-supplied evidence
+## Additional historical evidence
 
-The screenshot supplied on 15 Dec 2026 displays a red strip with the text `Free license (non-professional use). Start trial license or buy. Session will be closed in 5 min...`. It has no visible client version or date of original capture. The maintainer says they routinely upgraded to the newest version and cannot identify the original appearance date. The screenshot is not published here.
+A screenshot examined on 15 December 2026 displays a red strip with the text `Free license (non-professional use). Start trial license or buy. Session will be closed in 5 min...`. It has no visible client version or original capture date. The screenshot therefore establishes the wording and appearance, but not the introduction date. The image is not reproduced here.
 
-The saved [NNM-Club thread](https://nnmclub.to/forum/viewtopic.php?t=1880441), captured 15 Dec 2026, contains references to 5.5.3 (suggested as a historical version), 6.0.8 (claimed to be the last unrestricted version), 7.0.15 (reported as working for four years) and the thread's subject, 9.7.9. These are forum statements, not vendor guarantees. 7.0.15 was not independently established as a public Windows release in this review; do not silently substitute 7.0.14. A filename or recollection alone is not a version check.
+The saved [NNM-Club thread](https://nnmclub.to/forum/viewtopic.php?t=1880441), captured 15 Dec 2026, contains references to 5.5.3 (suggested as a historical version), 6.0.8 (claimed to be the last unrestricted version), 7.0.15 (reported as working for four years) and the thread's subject, 9.7.9. These are forum statements, not vendor guarantees. 7.0.15 was not independently established as a public Windows release in this review and is not interchangeable with 7.0.14. A filename or recollection alone is not a version check.
 
-The maintainer also supplied an executable named `AnyDesk (ban bypass).exe`, reportedly obtained from Archive.org. Its SHA-256 was independently recomputed for this note; PE type and UTF-16 version-resource strings were checked without execution:
+An earlier archival specimen, reportedly obtained from Archive.org, was inspected without execution. Its SHA-256, PE type and UTF-16 version-resource strings were checked:
 
 | Property | Value |
 |---|---|
@@ -162,11 +162,11 @@ The maintainer also supplied an executable named `AnyDesk (ban bypass).exe`, rep
 | Size | 3,153,872 bytes |
 | SHA-256 | `b9ad79eaf7a4133f95f24c3b9d976c72f34264dc5c99030f0e57992cb5621f78` |
 
-The exact Archive.org item URL is unknown. A previous conversation reported matching embedded Authenticode digests and historical Chocolatey checksum; these checks were not independently repeated in this pass. The name is not evidence of modification or of bypass functionality. Certificate chain, timestamp trust, revocation and VirusTotal verdict remain unverified here. No uploaded executable or screenshot is redistributed.
+The original Archive.org item URL is unknown. Earlier inspection reported matching embedded Authenticode digests and historical Chocolatey checksum; those particular checks were not independently repeated. The specimen was subsequently matched byte-for-byte to the archived official download (see below). Its provenance does not establish licensing behavior. Certificate chain, timestamp trust, revocation and VirusTotal verdict remain independently unverified. No executable or screenshot is redistributed.
 
 ## Archived Windows executables: provenance and static inspection
 
-Follow-up on 16 December 2026: the maintainer supplied a Wayback CDX index, Windows download/verification transcript and two ZIP archives containing the recovered collection. The [CDX query](https://web.archive.org/cdx/search/cdx?url=download.anydesk.com%2FAnyDesk.exe&from=2019&to=2025&output=json&filter=statuscode%3A200&collapse=digest) returned 109 records with 89 distinct digest values. The dates span January 2019 to December 2025; repeated digests remain in the returned index despite the collapse parameter. CDX `length` is the archived record length, not the executable byte count. A capture date is not a release date or a guarantee of which version it contains.
+The static inspection of 16 December 2026 used a Wayback CDX index, a Windows download and verification log, and two ZIP archives containing the recovered collection. The [CDX query](https://web.archive.org/cdx/search/cdx?url=download.anydesk.com%2FAnyDesk.exe&from=2019&to=2025&output=json&filter=statuscode%3A200&collapse=digest) returned 109 records with 89 distinct digest values. The dates span January 2019 to December 2025; repeated digests remain in the returned index despite the collapse parameter. CDX `length` is the archived record length, not the executable byte count. A capture date is not a release date or a guarantee of which version it contains.
 
 ### Provenance and verification scope
 
@@ -174,8 +174,8 @@ Follow-up on 16 December 2026: the maintainer supplied a Wayback CDX index, Wind
 - First ZIP SHA-256: `cddb1dda1f15b50079042df9323ad15d2f7a0e67fd080423e105f289ab9cfa23`; second ZIP SHA-256: `f0335bc2bb9c628e3d13b6f3c33fdb5ee75f3ce1620c9b1eaa2e472865cc085e`.
 - The first ZIP contains 11 executables and the original collector CSV for those 11. The second contains the remaining eight executables without an additional Windows CSV. Both ZIPs pass CRC verification. SHA-1 was independently recomputed for all 19 executables and encoded as Base32; all match the respective CDX digest. The first 11 SHA-256 values match the original Windows CSV; all 19 match the generated static-analysis CSV on a further local recheck.
 - Generated `AnyDesk-Static-Analysis.csv` SHA-256: `77fb3227e4b342cafe0b360b958fbc244df52052ca3b7423b45978d2eab344c4`. It records the version, capture timestamp, size, SHA-256, Base32 SHA-1, CDX match, PE architecture, section names, entropy, resource counts, literal hits and certificate-table size. Neither archive nor CSV is republished here.
-- The maintainer's Windows transcript reports Authenticode `Valid` for all 19. The original CSV also identifies philandro Software GmbH for the first 11. Local inspection confirms a nonempty certificate table for all specimens; this is not a separate signature-chain, timestamp-trust or revocation verification.
-- The recovered 5.4.2.0 executable from 21 December 2019 is byte-for-byte identical to the earlier maintainer-supplied executable. This establishes a match with the archived official download URL; the filename assigned to the earlier copy has no evidentiary value for licensing behavior.
+- The Windows verification log reports Authenticode `Valid` for all 19. The original CSV also identifies philandro Software GmbH for the first 11. Local inspection confirms a nonempty certificate table for all specimens; this is not a separate signature-chain, timestamp-trust or revocation verification.
+- The recovered 5.4.2.0 executable from 21 December 2019 is byte-for-byte identical to the earlier archival specimen. This establishes a match with the archived official download URL, not licensing behavior.
 
 ### All 19 locally verified specimens
 
@@ -205,7 +205,7 @@ The version column uses the four-component numerical PE file version (`VS_FIXEDF
 
 Earlier retrieved Chocolatey checksums for [6.3.1](https://community.chocolatey.org/packages/anydesk.portable/6.3.1), [6.3.2](https://community.chocolatey.org/packages/anydesk.portable/6.3.2), [6.3.3](https://community.chocolatey.org/packages/anydesk.portable/6.3.3) and [6.3.5](https://community.chocolatey.org/packages/anydesk.portable/6.3.5) agree with the locally recomputed SHA-256 values. Chocolatey references were not reopened in this pass. Its historic manifests point to a mutable upstream download URL; a checksum is not a preserved executable.
 
-The September 2022 capture initially guessed to be 7.1.1 actually contains 7.0.14; the October 3 capture initially guessed to be 7.1.4 actually contains 7.1.3. Do not assign version-qualified package names from capture dates. The selected 19-file collection is complete, but 6.1.4, 7.1.0, 7.1.1, 7.1.2, 7.1.4 and 7.1.7 remain absent from it. Completeness of this collection does not imply completeness of the Windows release archive.
+The September 2022 capture contains 7.0.14 rather than the date-based estimate of 7.1.1; the October 3 capture contains 7.1.3 rather than 7.1.4. Capture dates alone do not establish package versions. The selected 19-file collection is complete, but 6.1.4, 7.1.0, 7.1.1, 7.1.2, 7.1.4 and 7.1.7 remain absent from it. Completeness of this collection does not imply completeness of the Windows release archive.
 
 ### Static inspection of all 19 specimens
 
@@ -225,9 +225,9 @@ The five common icon payloads and the original icon-group payload match across a
 
 No literal hits were found in any of the 19 complete files for `Free license`, `non-professional use`, `Session will be closed`, `Start trial license`, `commercial use`, `business license`, `license` or `session` in either searched encoding. Crucially, 9.5.4 also produces no hits, despite the separate August 2025 report naming that version and describing the five-minute notice. This is an external historical reference, not a locally reproduced positive control. The negative byte-search result therefore cannot discriminate between builds reported with or without the notice. The lack of standard dialog/string resources is not proof of absent UI or enforcement.
 
-### Research limits and next checks
+### Research limits
 
-Independent static inspection and CDX digest checks now cover all 19 received executables. No unpacked payload, source-code comparison, live session or license enforcement test has been performed. The exact first build displaying the five-minute notice and a universal last unrestricted build remain unestablished. Additional archival releases would improve coverage but are unlikely to resolve the question using the same literal-search method. Prioritize dated vendor documentation and versioned visual evidence; maintain the distinction between historical reports, client capabilities and current policy. Do not infer current security, license rights or supported network operation from archival availability or a valid signature. No executable or private archive is redistributed here.
+Independent static inspection and CDX digest checks cover all 19 specimens. No unpacked payload, source-code comparison, live session or license enforcement test has been performed. The exact first build displaying the five-minute notice and a universal last unrestricted build remain unestablished. Additional archival releases would improve coverage but are unlikely to resolve the question using the same literal-search method. The remaining historical uncertainty concerns dated vendor documentation and versioned visual evidence. Historical reports, client capabilities and current policy are distinct. Archival availability or a valid signature does not establish current security, license rights or supported network operation. No executable or private archive is redistributed here.
 
 ## Security and licensing
 
@@ -237,20 +237,20 @@ The vendor's [personal/professional use policy](https://anydesk.com/en/professio
 
 ## Packaging research plan
 
-The bucket already lists AnyDesk in TODO, with a choice between portable mode and a separate unattended-access service package. No manifest exists in the retrieved AnyDesk search results; that search is not an exhaustive tree inventory. Do not add a package until original sources, license, checksums, security and conflict handling are established.
+The bucket already lists AnyDesk in TODO, with a choice between portable mode and a separate unattended-access service package. No manifest exists in the retrieved AnyDesk search results; that search is not an exhaustive tree inventory. Packaging remains pending verification of original sources, license, checksums, security and conflict handling.
 
 | Candidate | Scope / status |
 |---|---|
 | AnyDesk-1 through AnyDesk-4 | Historical archive candidates only; final patch levels not verified. |
-| AnyDesk-5 | Investigate latest 5.x and historical 5.4.2 / 5.5.3. |
-| AnyDesk-6 | Investigate the 6.x release history and early professional-use monitoring; see the Windows release and evidence matrix above. Patch-level onset remains unverified. |
-| AnyDesk-7 | Investigate 7.0 and 7.1 history; prioritize official documentation of UI transition. 7.0.15 remains unverified. |
-| AnyDesk-8 | Investigate latest 8.x, including 8.0.8 as a historical candidate; review security advisories. |
-| AnyDesk-9 | Current major line; historical 9.7.9 is the supplied thread subject. Official versions page listed Windows 9.8.5 at review. |
+| AnyDesk-5 | Historical 5.4.2 verified; latest 5.x and 5.5.3 require source verification. |
+| AnyDesk-6 | Release history and early professional-use monitoring documented above. Patch-level onset remains unverified. |
+| AnyDesk-7 | Selected 7.0 and 7.1 specimens verified; exact UI transition and 7.0.15 remain unverified. |
+| AnyDesk-8 | Latest 8.x, historical candidate 8.0.8 and applicable security advisories not yet verified. |
+| AnyDesk-9 | Current major line; historical 9.7.9 is the NNM-Club thread subject. Official versions page listed Windows 9.8.5 at review. |
 | AnyDesk | Alias to newest major only if separate major packages are approved and safe to maintain. |
 
-If multiple minor lines are retained, apply the repository's hierarchical alias convention. Never publish a version-qualified alias that can silently resolve to a different patch when the name implies an exact version. Legacy versions are archival research, not a recommendation to downgrade or avoid license requirements. The [official versions page](https://www.anydesk.com/en/downloads/versions) does not currently list the historical Windows builds examined here; third-party archives are not automatically trusted.
+Multiple retained minor lines would follow the repository's hierarchical alias convention. Exact-version aliases must identify the corresponding patch without silent substitution. Legacy versions are archival research, not a recommendation to downgrade or avoid license requirements. The [official versions page](https://www.anydesk.com/en/downloads/versions) does not currently list the historical Windows builds examined here; third-party archives are not automatically trusted.
 
-Outstanding work: seek a vendor statement or contemporaneous versioned screenshot identifying the exact UI and remaining-time message; request official confirmation of the original release and policy rollout; obtain verifiable original historical artifacts for archival inspection; confirm signature and security advisories, official distribution rights and supported platforms. For any proposed package follow the bucket skill: compare other buckets, check direct sources, architecture, hashes, TLS, VirusTotal, file associations, AppData and service ownership, conflict handling and supported Windows installation/uninstallation. The maintainer downloaded archival executables; see the static-inspection section for local verification scope. No Windows sessions, source-code inspection of the proprietary implementation, or live enforcement tests were performed for this note.
+Research status (16 December 2026): historical documentation and static inspection of 19 archived executables are complete within the scope described above. The exact introduction of the five-minute notice and the original policy rollout date remain unverified. Packaging feasibility remains unresolved pending source availability, signature and security review, distribution rights, supported platforms, installation and removal behavior, and conflict handling. No Windows sessions, source-code inspection of the proprietary implementation, or live enforcement tests were performed.
 
 [Research index](README.md) · [TODO](../../TODO.md)
