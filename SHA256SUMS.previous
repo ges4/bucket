@@ -4,6 +4,8 @@ ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.
 fa067aa0fd3231e31db0f084086d270a776cff569eb6cc04afcef329ca241680  ArtCraft-Launcher@0.20.9/64bit/artcraft-launcher-0.20.9-windows-x64-portable.zip
 39be76af724d3286c8b951fd527b2ce464e08b0eb9a3d70d64a7d102fe6a1165  ArtCraft-Launcher@0.20.9/arm64/artcraft-launcher-0.20.9-windows-arm64-portable.zip
 48a9c468e339b343fb9718780756ad3775dac07ca19600cb42c9cef91f4b3947  Chocolate4U-Iran-v2ray-rules@202612131928/geoip.dat
+4decc9c4b50b689d6e48f6365bc962298da14cab0d0e40b2d99e4d3e40147b3d  Chocolate4U-Iran-v2ray-rules@202612131928/geosite.dat
+0c9b1b92914502e4fec3bea6b01122c493994da8c73d4d6bb89355ee5042c3d6  Chocolate4U-Iran-v2ray-rules@202612131928/geoip-lite.dat
 2d2010e566ffbd9ca28fe9caf79f3225190019dbc912498ae06b18eeee72ec5b  Chocolate4U-Iran-v2ray-rules@202612131928/geosite-lite.dat
 d2aca3e92cd1e4b741cb1bc093a4ba164a24a750cf6e8176ae5f78de35b5e772  Chocolate4U-Iran-v2ray-rules@202612131928/geoip-services.dat
 d4e7014a4cc18d9c2af310308c63b9fb5311ab2d96400ed47cb22424c9c91e94  Chocolate4U-Iran-v2ray-rules@202612131928/security.dat
@@ -12,8 +14,6 @@ d4e7014a4cc18d9c2af310308c63b9fb5311ab2d96400ed47cb22424c9c91e94  Chocolate4U-Ir
 7327cf40f1b70eb81599cf4c854acae9ff03f117a4ebd21082b6720e4091d124  Chocolate4U-Iran-v2ray-rules@202612131928/Country-lite.mmdb
 b3766230dc96c72a4bdae679a5cf10ac00e11884f3ab7ce549417891f3bb040f  Chocolate4U-Iran-v2ray-rules@202612131928/Services.mmdb
 6e341953f9236a65e75d4661bb3ca986d3bd28b8def92a3a79664bd8269936e6  Chocolate4U-Iran-v2ray-rules@202612131928/Security-ip.mmdb
-4decc9c4b50b689d6e48f6365bc962298da14cab0d0e40b2d99e4d3e40147b3d  Chocolate4U-Iran-v2ray-rules@202612131928/geosite.dat
-0c9b1b92914502e4fec3bea6b01122c493994da8c73d4d6bb89355ee5042c3d6  Chocolate4U-Iran-v2ray-rules@202612131928/geoip-lite.dat
 4fe3ab818eaffc3857f488458159d8607730c08707684d080a90893af6b5dd9d  CircuitPython-Community-Bundle@20261213/circuitpython-community-bundle-11.x-mpy-20261213.zip
 6b7d503a8ff6b683a6c0b637c1be4ce71a723fa832de01a44d01b4b2d7b412db  CircuitPython-Library-Bundle@20261215/adafruit-circuitpython-bundle-11.x-mpy-20261215.zip
 b5a0a64845ce97f00069a31c10278ac5eb66dab56f186e53cd33a12ff66ea7d6  Claude-Code@2.1.347/64bit/claude.exe
@@ -73,6 +73,7 @@ e43e3eb688df47307f3b769cac460cb743d8709368f4f8bb27d93afe7dc731aa  iloader@2.4.3/
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
 b67478eb22fedff149c37e7dd4512d716c5e1dbe7425a591ae8cf8eb773da158  ILSpyCmd@11.2.0.10050/64bit/ilspycmd.win-x64.11.2.0.10050.nupkg
 b67478eb22fedff149c37e7dd4512d716c5e1dbe7425a591ae8cf8eb773da158  ILSpyCmd@11.2.0.10050/arm64/ilspycmd.win-x64.11.2.0.10050.nupkg
+b4b57715032e9560b926cdec86c9457d803d9db4975ccc1935a5309b28b0a935  jEveAssets@8.2.3/jeveassets-8.2.3.zip
 e777ef234999ad5228c0b054dec168ff00848807dbe6375f922c0b172951ca85  Kilo-Code-Extension@7.8.40/64bit/kilocode.kilo-code-7.8.40@win32-x64.vsix
 d19ce6748383e3d70d8254841fcf651b4f8c29fd692a791b11aed42707831249  Kilo-Code-Extension@7.8.40/arm64/kilocode.kilo-code-7.8.40@win32-arm64.vsix
 e9ba952d79c2a322680422ab45121ff021b0f122e9bcc28f12d8fd7e18656f25  Kilo-Code@7.8.40/64bit/cli-windows-x64-7.8.40.tgz

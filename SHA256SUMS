@@ -57,6 +57,8 @@ e1406abe7f4f8a790999f58837f6505d154f8acb5f954c32086625d24b90ffcc  BYOND-515@515.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 2ad3bd15b39e8c33173c303279da9899d8e6d930d2cea95aa05f5e72c4631670  Chocolate4U-Iran-v2ray-rules@202612160041/geoip.dat
+a906d6944d29cf31aa6a9895739c269f26f88789a1dfa2ed4377689ffea59222  Chocolate4U-Iran-v2ray-rules@202612160041/Country.mmdb
+0ea6fdbe99bf6737011a2c1af4489763babd25780e6b15fe5971d7351646bad6  Chocolate4U-Iran-v2ray-rules@202612160041/Country-lite.mmdb
 4310842848c946a8873f668b4e64828c24c7c6f6139f573e491dddc7ed0cafd5  Chocolate4U-Iran-v2ray-rules@202612160041/Services.mmdb
 fa831a8164af3912a28d6354f5482d5d859a6adcd0531465a96fc955a75a5074  Chocolate4U-Iran-v2ray-rules@202612160041/Security-ip.mmdb
 96bc41be4a072b588eb13a45499e7c2ad938ba8ef45b9b6f1db55895b09e126b  Chocolate4U-Iran-v2ray-rules@202612160041/geosite.dat
@@ -65,8 +67,6 @@ a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Ir
 c361442b52b0ec2cd2710115deec61528ee3d60980bbdaac5155a87a63eeedb5  Chocolate4U-Iran-v2ray-rules@202612160041/geoip-services.dat
 153bb70ce0f8ef26c7fa4fbc90fc089ff27cfb403caacf70822fe5c62197481d  Chocolate4U-Iran-v2ray-rules@202612160041/security.dat
 76172836711b50cd435e5d7bd0af8a86b6a2f837cc572860b48cd0a982721262  Chocolate4U-Iran-v2ray-rules@202612160041/security-ip.dat
-a906d6944d29cf31aa6a9895739c269f26f88789a1dfa2ed4377689ffea59222  Chocolate4U-Iran-v2ray-rules@202612160041/Country.mmdb
-0ea6fdbe99bf6737011a2c1af4489763babd25780e6b15fe5971d7351646bad6  Chocolate4U-Iran-v2ray-rules@202612160041/Country-lite.mmdb
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 c303c1bc6df46eaf5f3c0bfe000ce31c12742d2d2d2dca63e851214d28d875c6  CircuitPython-Community-Bundle@20261215/circuitpython-community-bundle-11.x-mpy-20261215.zip
 1e78a352ce58bef478827c986e88972f7faafa4c86a47594389653ac77a9b9b4  CircuitPython-Library-Bundle@20261216/adafruit-circuitpython-bundle-11.x-mpy-20261216.zip
@@ -350,7 +350,7 @@ c4dbd64a92628abe7d7316c43f9325396e4d48417866027ee3d993d4f5b54c6a  Inkscape@1.4.4
 75caaaca116c59aa933b562aa895a29dd5ac2961f6b5223bb88fccc87a63c532  Inkscape@1.4.4/arm64/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.7z
 5700fb1e82e6812bb341b964470537161e07a127d29eecfe176f5198cf215a59  innoextract-crazy-max@1.13.0/64bit/innoextract-windows-amd64.exe
 6989342c9b026a00a72a38f23b62a8e6a22cc5de69805cf47d68ac2fec993065  innoextract@1.9/innoextract-1.9-windows.zip
-b4b57715032e9560b926cdec86c9457d803d9db4975ccc1935a5309b28b0a935  jEveAssets@8.2.3/jeveassets-8.2.3.zip
+7e6af0afb92eb4c0a24d81a7e5ac33ea73428ee60969f23e1287ff4bbc2139a8  jEveAssets@8.2.4/jeveassets-8.2.4.zip
 bc14dead89d55e50e5f4828f84b654a1a4b16a1badf0b000fac45fd2cbb6a1e8  JkDefrag@3.36/JkDefragPortable_3.36_Rev_2.paf.exe
 49b008e4ca9e9db9cb22e1173ec0f7676235b5309d7b47213cf81010cd1bbeed  KeePass@2.62/KeePass-2.62.zip
 48ff4f088e9ce70e241da1270e5081528dba77c38b17dae4aa6690ffc50fc828  KeePassXC-Beta@2.8.0/64bit/KeePassXC-2.8.0-x64.zip
