@@ -1,5 +1,5 @@
 {
-    "version": "8.2.3",
+    "version": "8.2.4",
     "description": "Out-of-game asset manager for EVE Online: assets, wealth tracking, market orders, transactions, industry jobs and stockpiles across characters and corporations.",
     "homepage": "https://eve.nikr.net/jeveasset",
     "license": {
@@ -28,8 +28,8 @@
     "suggest": {
         "JRE": "java/temurin-jre"
     },
-    "url": "https://github.com/GoldenGnu/jeveassets/releases/download/jeveassets-8.2.3/jeveassets-8.2.3.zip",
-    "hash": "b4b57715032e9560b926cdec86c9457d803d9db4975ccc1935a5309b28b0a935",
+    "url": "https://github.com/GoldenGnu/jeveassets/releases/download/jeveassets-8.2.4/jeveassets-8.2.4.zip",
+    "hash": "7e6af0afb92eb4c0a24d81a7e5ac33ea73428ee60969f23e1287ff4bbc2139a8",
     "extract_dir": "jEveAssets",
     "pre_install": [
         "# jEveAssets answers on 127.0.0.1:2222 while it runs (its single-instance check). It runs in javaw.exe",
