@@ -1,5 +1,5 @@
 {
-    "version": "2.12.10",
+    "version": "2.12.13",
     "description": "View and extract Windows Installer (MSI) files without installing them; graphical MSI table viewer and command-line utility.",
     "homepage": "https://lessmsi.activescott.com",
     "license": {
@@ -14,8 +14,8 @@
         "Optional Explorer integration: use the registry templates described on the package page. Do not enable the upstream Preferences integration as it uses a version-specific path.",
         "Only one of gesu/lessmsi and main/lessmsi can be installed: Scoop treats them as the same app."
     ],
-    "url": "https://github.com/activescott/lessmsi/releases/download/v2.12.10/lessmsi-v2.12.10.zip",
-    "hash": "b4848a10ddd66ef34310d1266b69a4cc96b77aba7c35297c490a34ea52b17016",
+    "url": "https://github.com/activescott/lessmsi/releases/download/v2.12.13/lessmsi-v2.12.13.zip",
+    "hash": "848c109420b594bce66a902c78c357dce62b5d6a3e4bc3d66d81e2bbdbd87725",
     "pre_install": [
         "# Other copies of lessmsi (scripts/common/Find-CommandConflict.ps1): another Scoop app with the same shims",
         "# stops a fresh install, since installing or removing either one breaks the other; a copy installed without",
@@ -63,9 +63,7 @@
         "}"
     ],
     "uninstaller": {
-        "script": [
-            "if ($cmd -eq 'uninstall' -and (Test-Path \"$dir\\uninstall-associations.reg\")) { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
-        ]
+        "script": "if ($cmd -eq 'uninstall' -and (Test-Path \"$dir\\uninstall-associations.reg\")) { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
     },
     "checkver": {
         "github": "https://github.com/activescott/lessmsi"
