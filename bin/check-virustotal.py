@@ -180,9 +180,11 @@ def lookup(opener, key, digest):
     return {'status': status, 'stats': stats,
             'analysis_date': datetime.fromtimestamp(date, timezone.utc).isoformat() if date else None}, False
   except HTTPError as exc:
-    if exc.code == 404:
+    code = exc.code
+    exc.close()
+    if code == 404:
       return {'status': 'NO_REPORT'}, False
-    return {'status': 'ERROR', 'note': f'HTTP {exc.code}'}, exc.code in (401, 403, 429)
+    return {'status': 'ERROR', 'note': f'HTTP {code}'}, code in (401, 403, 429)
   except (URLError, TimeoutError, ValueError, KeyError, TypeError, AttributeError, OSError):
     return {'status': 'ERROR', 'note': 'Request or report parsing failed'}, False
 
@@ -262,7 +264,9 @@ def fetch_quota(opener, key, user_id=None):
     with opener.open(request, timeout=30) as response:
       return quota_snapshot(json.load(response))
   except HTTPError as exc:
-    raise ValueError(f'Quota lookup failed: HTTP {exc.code}') from None
+    code = exc.code
+    exc.close()
+    raise ValueError(f'Quota lookup failed: HTTP {code}') from None
   except (OSError, ValueError, KeyError, TypeError, AttributeError):
     raise ValueError('Quota lookup or parsing failed') from None
 
@@ -336,15 +340,20 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
       report = cache[digest]['report']
       checked = cache[digest]['checked_at']
       source = 'cache'
-    elif stop or requests >= limit:
-      report = {'status': 'NOT_CHECKED', 'note': 'API stopped or request limit reached'}
+    elif stop:
+      report = {'status': 'NOT_CHECKED', 'defer_reason': 'API_STOPPED', 'note': 'API stopped after an error'}
+      source = 'none'
+    elif requests >= limit:
+      report = {'status': 'NOT_CHECKED', 'defer_reason': 'REQUEST_LIMIT', 'note': 'Per-run request limit reached'}
       source = 'none'
     else:
       if quota is not None and quota.remaining != 0 and requests % QUOTA_INTERVAL == 0:
         pace()
         quota.update(opener, key, user_id)
       if quota is not None and quota.remaining == 0:
-        report = {'status': 'NOT_CHECKED', 'note': quota.error or 'Shared quota reserve reached'}
+        report = {'status': 'NOT_CHECKED',
+                  'defer_reason': 'QUOTA_ERROR' if quota.error else 'QUOTA_RESERVE',
+                  'note': quota.error or 'Shared quota reserve reached'}
         source = 'none'
       else:
         pace()
@@ -361,6 +370,8 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
     row = {'sha256': digest, 'files': names, 'url': GUI + digest, 'source': source,
            'checked_at': datetime.fromtimestamp(checked, timezone.utc).isoformat() if checked else None,
            **report}
+    if row['status'] == 'NOT_CHECKED' and digest in cache:
+      row['previous_status'] = cache[digest]['report']['status']
     if tiers is not None:
       row['tiers'] = sorted({tiers[app_name(name)] for name in names}, key=TIER_RANK.__getitem__)
     results.append(row)
@@ -372,9 +383,17 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
   return results
 
 
-def exit_code(results):
-  """Unknown hashes are warnings; detections and failed checks remain errors."""
+def expected_deferral(row):
+  """A budget stop is not a verdict and must not hide an earlier detection."""
+  return (row['status'] == 'NOT_CHECKED'
+          and row.get('defer_reason') in ('REQUEST_LIMIT', 'QUOTA_RESERVE')
+          and row.get('previous_status') != 'DETECTED')
+
+
+def exit_code(results, *, allow_deferred=False):
+  """Allow only expected budget stops when explicitly requested."""
   return 0 if results and all(row['status'] in ('NO_DETECTIONS', 'NO_REPORT')
+                              or (allow_deferred and expected_deferral(row))
                               for row in results) else 1
 
 
@@ -385,6 +404,8 @@ def main():
   parser.add_argument('--public-hashes', action='store_true', help='Confirm hashes may appear in public Actions logs and artifacts')
   parser.add_argument('--tier', choices=('all', *TIER_RANK), help='Use Excavator tiers (requires pwsh and full git history)')
   parser.add_argument('--max-requests', type=int, default=480)
+  parser.add_argument('--allow-deferred', action='store_true',
+                      help='Warn instead of failing on expected budget stops (scheduled runs)')
   parser.add_argument('--output', type=Path, default=Path('virustotal-results.json'))
   parser.add_argument('--cache', type=Path, help='Optional persistent JSON report cache')
   parser.add_argument('--refresh', action='store_true', help='Ignore cache freshness for selected hashes')
@@ -427,7 +448,9 @@ def main():
                 quota=quota, user_id=os.environ.get('VIRUSTOTAL_USER_ID', '').strip() or None)
   sources = Counter(row['source'] for row in results)
   counts = Counter(row['status'] for row in results)
-  args.output.write_text(json.dumps({'source': 'public_sha256' if args.sha256 else 'SHA256SUMS', 'tier': None if args.sha256 else args.tier, 'results': results, 'counts': counts, 'sources': sources, 'quota': quota.report(), 'index_issues': issues}, indent=2) + '\n', encoding='utf-8')
+  deferrals = Counter(row['defer_reason'] for row in results if row['status'] == 'NOT_CHECKED')
+  expected = sum(expected_deferral(row) for row in results)
+  args.output.write_text(json.dumps({'source': 'public_sha256' if args.sha256 else 'SHA256SUMS', 'tier': None if args.sha256 else args.tier, 'results': results, 'counts': counts, 'sources': sources, 'deferrals': deferrals, 'allow_deferred': args.allow_deferred, 'quota': quota.report(), 'index_issues': issues}, indent=2) + '\n', encoding='utf-8')
   summary = ['## VirusTotal report lookup', '', f"Tier: {args.tier or 'unclassified'}", f'Unique hashes: {len(results)}',
              f"API requests: {sources['api']}", f"Cache hits: {sources['cache']}",
              f"Not queried: {sources['none']}", '']
@@ -448,6 +471,17 @@ def main():
     summary.append(f'Quota error: {quota.error}')
   summary.append('')
   summary.extend(f'- {status}: {count}' for status, count in sorted(counts.items()))
+  if deferrals:
+    summary.extend(['', 'Unqueried hashes by reason:'])
+    summary.extend(f'- {reason}: {count}' for reason, count in sorted(deferrals.items()))
+    if args.allow_deferred and expected:
+      message = f'{expected} unique hash(es) deferred by the request budget; no current verdict.'
+      summary.extend(['', 'Warning: ' + message])
+      if os.environ.get('GITHUB_ACTIONS') == 'true':
+        print(f'::warning title=VirusTotal budget deferral::{message}', flush=True)
+    prior_detections = sum(row.get('previous_status') == 'DETECTED' for row in results)
+    if prior_detections:
+      summary.append(f'Unrefreshed prior detections: {prior_detections} (fail the run).')
   if counts['NO_REPORT']:
     summary.extend(['', f"Warning: {counts['NO_REPORT']} unique hash(es) have no VirusTotal report.",
                     'These files are unknown, not cleared by the check.'])
@@ -458,7 +492,7 @@ def main():
       stream.write('\n'.join(summary))
   if issues:
     return 1
-  return exit_code(results) if results else 0
+  return exit_code(results, allow_deferred=args.allow_deferred) if results else 0
 
 
 if __name__ == '__main__':

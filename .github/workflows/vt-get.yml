@@ -103,6 +103,7 @@ jobs:
             APPS='*'
             REFRESH=false
             VALIDATE_INDEX=true
+            extra+=(--allow-deferred)
             case "$SCHEDULE" in
               '20 2,6,10,14,18,22 * * *') TIER=frequent; MAX_REQUESTS=40 ;;
               '10 1 * * *') TIER=daily; MAX_REQUESTS=120 ;;
