@@ -1,5 +1,5 @@
 {
-    "version": "3.0.76",
+    "version": "3.0.77",
     "description": "Cline CLI: the Cline AI coding agent in the terminal (TUI), with any model provider. Native build from the official npm packages.",
     "homepage": "https://cline.bot",
     "license": {
@@ -13,12 +13,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@cline/cli-windows-x64/-/cli-windows-x64-3.0.76.tgz#/cline.bin",
-            "hash": "sha512:160ae58caf7b90c844722914f49caf77735ab262c0c59e819f45b4ddaa6994e8a35d1381bdd7c36281c89d5de474e819cf39615d89fbee56367b86660995f3c3"
+            "url": "https://registry.npmjs.org/@cline/cli-windows-x64/-/cli-windows-x64-3.0.77.tgz#/cline.bin",
+            "hash": "sha512:9fcb6c9e2b7c1c1bf6bb1e1f66cb4a48c1ebab9f6665a938af5bc3899fa354dc985a45a166f38cf96bce82c31caa46836865dc82decf46395b6957d6374fe718"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@cline/cli-windows-arm64/-/cli-windows-arm64-3.0.76.tgz#/cline.bin",
-            "hash": "sha512:3c4cb9bc61cca4178b1a414a668fb982935519bad6060cfe7065bd5bff3143a058d0b77230eb0444aeaf3a85672d84b0bbc09e2357ae74462e2f8443a8463fed"
+            "url": "https://registry.npmjs.org/@cline/cli-windows-arm64/-/cli-windows-arm64-3.0.77.tgz#/cline.bin",
+            "hash": "sha512:013cd9a25df767ed54c65aa9cc725e2432e7444d6d6cf31f1b21a798469fb5b145a16a13c786dc5e18fb31737ebe406b237d764617d62fc61ef033909c1abef4"
         }
     },
     "pre_install": [
