@@ -1,5 +1,5 @@
 {
-    "version": "12.3.1.0",
+    "version": "12.3.2.0",
     "description": "GUI for flashing and managing Google Pixel phones: factory images, OTA updates, boot images, adb and fastboot.",
     "homepage": "https://github.com/badabing2005/PixelFlasher",
     "license": {
@@ -33,8 +33,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.1.0/PixelFlasher.exe",
-            "hash": "ae564f47216edfca79b877610974ff62cfbafd41269037131cf12a6cc9836c52",
+            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.2.0/PixelFlasher.exe",
+            "hash": "2587ca03648557752a28871c49f61e777ab655033d773c212cdc5c18db8ff463",
             "shortcuts": [
                 [
                     "PixelFlasher.exe",
@@ -43,8 +43,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.1.0/PixelFlasher-arm64.exe",
-            "hash": "78e4742c28cd43a64e785e59a736faf058f007a42f281fc508ef4e03bb7468e7",
+            "url": "https://github.com/badabing2005/PixelFlasher/releases/download/v12.3.2.0/PixelFlasher-arm64.exe",
+            "hash": "ebbb5f92d1133508d9ea833ac2a04f71adba09243afdf28fc2bf9023193eab46",
             "shortcuts": [
                 [
                     "PixelFlasher-arm64.exe",
