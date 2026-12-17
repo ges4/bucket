@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "0eec9053ef68b5b6fd9af24984473650613f1b09789187e81c91ff3c8f53bd1b",
+  "snapshot_sha256": "1e29d4c0f0a845e8e84085a7aaaf2ae9a28e36df45e81cef9a809d1810a5999f",
   "manifests": 523,
   "applications": 412,
   "aliases": 111,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 488,
-      "applications": 377,
+      "manifests": 486,
+      "applications": 375,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -24,7 +24,6 @@
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
-        "Apple-Mobile-Device-Support",
         "Arduino-Drivers-All",
         "Arduino-IDE-1",
         "Arduino-IDE-2",
@@ -109,7 +108,6 @@
         "ESP-Prog-Driver",
         "ESP32-Drivers-All",
         "ESP32-S2-DFU-Driver",
-        "EVEMon",
         "EditiX",
         "EffectCraft",
         "Embedded-Drivers-All",
@@ -508,18 +506,20 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 91.5
+      "application_percent": 91.0
     },
     "daily": {
-      "manifests": 27,
-      "applications": 27,
+      "manifests": 29,
+      "applications": 29,
       "aliases": 0,
       "application_names": [
+        "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "Bulk-Crap-Uninstaller",
         "DarkMX",
         "DriverStore-Explorer",
         "EVE-IPH",
+        "EVEMon",
         "Fopnu",
         "Ghidra",
         "Google-USB-Driver",
@@ -544,7 +544,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 6.6
+      "application_percent": 7.0
     },
     "eol": {
       "manifests": 8,
