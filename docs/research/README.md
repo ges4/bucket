@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`nvdriver-windows.md`](nvdriver-windows.md): experimental NVIDIA Windows kernel driver, upstream alpha evidence, signing and rollback gates.
+
 - [`scoop-bucket-recovery.md`](scoop-bucket-recovery.md): interrupted fast-forward evidence, preservation-first recovery, maintenance script audit and regression plan.
 
 - [`anydesk.md`](anydesk.md): Windows release history, free-license session notices, historical binary evidence, security and packaging research.

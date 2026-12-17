@@ -24,6 +24,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Package and ecosystem work
 
+- [ ] Complete [nvdriver-windows research](docs/research/nvdriver-windows.md#remaining-tasks).
+
 - [ ] Complete [Steam game packaging](docs/research/steam-games.md#remaining-tasks). <a id="games"></a> <a id="steam-games"></a>
 - [ ] Complete [Quake packaging](docs/research/quake.md#remaining-tasks).
 - [ ] Complete [Amazing Online](docs/research/amazing-online.md#remaining-tasks).
