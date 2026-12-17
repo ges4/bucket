@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "50062369aa641e88e583fecbb44ead1ac00ede029c7393cecb47a0465c2ae585",
+  "snapshot_sha256": "0eec9053ef68b5b6fd9af24984473650613f1b09789187e81c91ff3c8f53bd1b",
   "manifests": 523,
   "applications": 412,
   "aliases": 111,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 495,
-      "applications": 384,
+      "manifests": 488,
+      "applications": 377,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -177,7 +177,6 @@
         "MATLAB-Experimental",
         "MATLAB-Package-Manager",
         "MCHPRS",
-        "MTKClient",
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
@@ -246,7 +245,6 @@
         "Portmaster",
         "PowerShell",
         "PrusaSlicer",
-        "PuTTY",
         "Pumpkin",
         "Python-2",
         "Python-3",
@@ -299,12 +297,10 @@
         "System-Informer",
         "System-Informer-Canary",
         "TG-WS-Proxy",
-        "Tabby",
         "TeamViewer",
         "TeamViewer-Host",
         "TeamViewer-QuickSupport",
         "TextureCraft",
-        "Tftpd64",
         "Thonny",
         "TigerVNC-Viewer",
         "TinyWall",
@@ -323,7 +319,6 @@
         "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
-        "UsbDk",
         "VCRedist-10",
         "VCRedist-11",
         "VCRedist-12",
@@ -359,7 +354,6 @@
         "XNA-4",
         "Xray-core",
         "YubiKey-Manager",
-        "Zadig",
         "Zed",
         "arduino-cli",
         "aria2",
@@ -384,7 +378,6 @@
         "mpv",
         "mpv-chapterskip",
         "mtg-multi",
-        "mtk_uartboot",
         "opencode",
         "osmo-fl2k",
         "platform-tools",
@@ -515,11 +508,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 93.2
+      "application_percent": 91.5
     },
     "daily": {
-      "manifests": 20,
-      "applications": 20,
+      "manifests": 27,
+      "applications": 27,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Drivers-Installer",
@@ -532,19 +525,26 @@
         "Google-USB-Driver",
         "JkDefrag",
         "King-Arthurs-Gold",
+        "MTKClient",
         "NBT-Explorer",
         "NBT-Studio",
         "NetTime",
         "PlanetSide-2",
         "Privoxy",
+        "PuTTY",
         "Radmin-VPN",
+        "Tabby",
+        "Tftpd64",
         "UltraDefrag",
+        "UsbDk",
         "Victoria",
         "WinMX",
+        "Zadig",
+        "mtk_uartboot",
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 4.9
+      "application_percent": 6.6
     },
     "eol": {
       "manifests": 8,
