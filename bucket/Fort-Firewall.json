@@ -1,5 +1,5 @@
 {
-    "version": "3.22.0",
+    "version": "3.22.1",
     "description": "Firewall with its own driver: rules per program, group and address, Ask to Connect, per-program speed limits, blocklists and a DNS forwarder.",
     "homepage": "https://github.com/tnodir/fort",
     "license": {
@@ -25,12 +25,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tnodir/fort/releases/download/v3.22.0/FortFirewall-3.22.0-windows10-x86_64.exe#/setup.exe",
-            "hash": "4406b22d8aff68d4a7349c6ff38b3149b2f93de4026046fd03e72bd9aacc85fd"
+            "url": "https://github.com/tnodir/fort/releases/download/v3.22.1/FortFirewall-3.22.1-windows10-x86_64.exe#/setup.exe",
+            "hash": "bc08b3efa341b2dc54a2b212be557eea774644e8184af0668fd096370132afa1"
         },
         "arm64": {
-            "url": "https://github.com/tnodir/fort/releases/download/v3.22.0/FortFirewall-3.22.0-windows10-arm64.exe#/setup.exe",
-            "hash": "13fb20d73f66a9e224db9e5f144cf5f857b536b28c877d9a5ae1f71192220768"
+            "url": "https://github.com/tnodir/fort/releases/download/v3.22.1/FortFirewall-3.22.1-windows10-arm64.exe#/setup.exe",
+            "hash": "bced584ea63e509ff743596e1e32f92d4ca4de96cba6acbb80847c4abeff805d"
         }
     },
     "pre_install": [
