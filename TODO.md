@@ -4,6 +4,7 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Priority and automation
 
+- [ ] Implement [Safe Scoop bucket recovery](docs/research/scoop-bucket-recovery.md#remaining-tasks).
 - [ ] Implement [Renovate integration](docs/research/ci/renovate.md#remaining-tasks). <a id="renovate-and-infrastructure-dependencies"></a>
 - [ ] Implement [Authenticode checks](docs/research/ci/authenticode.md#remaining-tasks). <a id="security-and-supply-chain-checks"></a>
 - [ ] Implement [Link validation](docs/research/ci/links.md#remaining-tasks). <a id="package-quality-and-availability"></a>

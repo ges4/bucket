@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`scoop-bucket-recovery.md`](scoop-bucket-recovery.md): interrupted fast-forward evidence, preservation-first recovery, maintenance script audit and regression plan.
+
 - [`anydesk.md`](anydesk.md): Windows release history, free-license session notices, historical binary evidence, security and packaging research.
 
 - [`remote-access-and-out-of-band-management.md`](remote-access-and-out-of-band-management.md): remote desktop and support alternatives, fleet management, Intel AMT, AMD DASH security advisory, IPMI/Redfish, KVM appliances and Windows packaging gates.
