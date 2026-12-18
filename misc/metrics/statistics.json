@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "0519cdbf6990baf3251b2f5a33c50f39b3dacf5404cf4244f207251c224502ae",
-  "manifests": 528,
-  "applications": 417,
+  "snapshot_sha256": "cf364feeea129b4e8bd472046cec8324cc60ba24d02e5e98617524cac2fcf20e",
+  "manifests": 529,
+  "applications": 418,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 417,
+  "eligible": 418,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 490,
-      "applications": 379,
+      "manifests": 491,
+      "applications": 380,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -269,6 +269,7 @@
         "SEGGER-J-Link",
         "SP-Flash-Tool-5",
         "SP-Flash-Tool-6",
+        "SQLite",
         "ST-LINK-USB-Driver",
         "STM32CubeIDE",
         "Samsung-Magician",
@@ -573,7 +574,7 @@
     "x86": {
       "declared": 120,
       "unknown": 150,
-      "not_declared": 147,
+      "not_declared": 148,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -954,6 +955,7 @@
         "RustDesk-Server-Service",
         "RustDesk-Service",
         "SEGGER-J-Link",
+        "SQLite",
         "STM32CubeIDE",
         "SenseCAP-Node-Configuration-Tool",
         "ShareX",
@@ -999,7 +1001,7 @@
       ]
     },
     "x64": {
-      "declared": 269,
+      "declared": 270,
       "unknown": 148,
       "not_declared": 0,
       "declared_names": [
@@ -1168,6 +1170,7 @@
         "RustDesk-Service",
         "Rustup",
         "SEGGER-J-Link",
+        "SQLite",
         "ST-LINK-USB-Driver",
         "STM32CubeIDE",
         "Samsung-USB-Driver",
@@ -1426,7 +1429,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 145,
+      "declared": 146,
       "unknown": 158,
       "not_declared": 114,
       "declared_names": [
@@ -1521,6 +1524,7 @@
         "RustDesk-Service",
         "Rustup",
         "SEGGER-J-Link",
+        "SQLite",
         "Samsung-USB-Driver",
         "SignTool",
         "SoundCraft",
@@ -1861,7 +1865,7 @@
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 41,
+    "unknown": 42,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -2274,6 +2278,7 @@
       "Rustup",
       "SP-Flash-Tool-5",
       "SP-Flash-Tool-6",
+      "SQLite",
       "Seeed-Drivers-All",
       "SumatraPDF",
       "Vulkan-SDK",
@@ -2287,7 +2292,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.7,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2568,6 +2573,7 @@
       "SEGGER-J-Link": "Proprietary",
       "SP-Flash-Tool-5": "Unknown",
       "SP-Flash-Tool-6": "Unknown",
+      "SQLite": "Public Domain",
       "ST-LINK-USB-Driver": "Proprietary",
       "STM32CubeIDE": "Freeware",
       "Samsung-Magician": "Freeware",
@@ -2708,9 +2714,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 325,
-  "autoupdate": 321,
-  "checkver_percent": 77.9,
+  "checkver": 326,
+  "autoupdate": 322,
+  "checkver_percent": 78.0,
   "autoupdate_percent": 77.0,
   "alias_names": [
     "Android-Drivers-All",
