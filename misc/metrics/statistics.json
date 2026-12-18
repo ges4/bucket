@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "844a89e0b3570e830f242be33478c1cabf7cad3b91f2204487cb86f9950f2371",
-  "manifests": 523,
-  "applications": 412,
+  "snapshot_sha256": "bd4c0a70be50e4377eabf474d12f21b83cd0e784f41e7130d64ae909203cbdd4",
+  "manifests": 524,
+  "applications": 413,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 412,
+  "eligible": 413,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 486,
-      "applications": 375,
+      "manifests": 487,
+      "applications": 376,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -381,6 +381,7 @@
         "platform-tools",
         "q-DNS",
         "runetfreedom-russia-v2ray-rules-dat",
+        "scoop-search",
         "simplewall",
         "simplewall-beta",
         "v2fly-GeoIP",
@@ -568,7 +569,7 @@
     "x86": {
       "declared": 120,
       "unknown": 149,
-      "not_declared": 143,
+      "not_declared": 144,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -980,6 +981,7 @@
         "mtk_uartboot",
         "opencode",
         "q-DNS",
+        "scoop-search",
         "yt-dlp",
         "yt-dlp-nightly",
         "zapret",
@@ -989,7 +991,7 @@
       ]
     },
     "x64": {
-      "declared": 265,
+      "declared": 266,
       "unknown": 147,
       "not_declared": 0,
       "declared_names": [
@@ -1249,6 +1251,7 @@
         "opencode",
         "osmo-fl2k",
         "q-DNS",
+        "scoop-search",
         "simplewall",
         "simplewall-beta",
         "x64dbg",
@@ -1413,7 +1416,7 @@
     "arm64": {
       "declared": 145,
       "unknown": 157,
-      "not_declared": 110,
+      "not_declared": 111,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1827,6 +1830,7 @@
         "innoextract-crazy-max",
         "mtk_uartboot",
         "osmo-fl2k",
+        "scoop-search",
         "zapret",
         "zapret-discord-youtube-1",
         "zapret-discord-youtube-2",
@@ -1837,7 +1841,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 265,
+    "floss": 266,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2096,6 +2100,7 @@
       "osmo-fl2k",
       "q-DNS",
       "runetfreedom-russia-v2ray-rules-dat",
+      "scoop-search",
       "simplewall",
       "simplewall-beta",
       "v2fly-GeoIP",
@@ -2262,7 +2267,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.3,
+    "floss_percent": 64.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2664,6 +2669,7 @@
       "platform-tools": "Proprietary",
       "q-DNS": "GPL-3.0-only",
       "runetfreedom-russia-v2ray-rules-dat": "GPL-3.0-only",
+      "scoop-search": "MIT",
       "simplewall": "GPL-3.0-only",
       "simplewall-beta": "GPL-3.0-only",
       "v2fly-GeoIP": "CC-BY-SA-4.0",
@@ -2678,10 +2684,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 320,
-  "autoupdate": 316,
+  "checkver": 321,
+  "autoupdate": 317,
   "checkver_percent": 77.7,
-  "autoupdate_percent": 76.7,
+  "autoupdate_percent": 76.8,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
