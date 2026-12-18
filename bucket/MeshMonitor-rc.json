@@ -14,8 +14,7 @@
         "Configuration, database and logs stay in %APPDATA%\\MeshMonitor, outside Scoop persist. Existing data is reused, not moved or deleted. Back it up before updates.",
         "Quit MeshMonitor from its tray menu before updating or uninstalling. Use Scoop for package updates.",
         "The upstream server may listen on all network interfaces. Review access settings before exposing the dashboard.",
-        "The stable and RC packages share %APPDATA%\\MeshMonitor and cannot coexist. Back up before switching; an older build may require a database backup from that version.",
-        "Windows lifecycle and VirusTotal results remain unverified."
+        "The stable and RC packages share %APPDATA%\\MeshMonitor and cannot coexist. Back up before switching; an older build may require a database backup from that version."
     ],
     "architecture": {
         "64bit": {
