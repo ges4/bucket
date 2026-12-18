@@ -13,8 +13,7 @@
         "The CLI ignores portable.txt. The CLI shim selects CADCraftData when CADCRAFT_CONFIG_DIR is not set. A custom --config-dir can override it. Window preferences may remain in %APPDATA%\\ai.storyteller.cadcraft.",
         "Optional Open with entries do not change defaults.",
         "cmd: reg import \"%USERPROFILE%\\scoop\\apps\\CADCraft\\current\\install-associations.reg\"",
-        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\CADCraft\\current\\install-associations.reg\"",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\CADCraft\\current\\install-associations.reg\""
     ],
     "architecture": {
         "64bit": {

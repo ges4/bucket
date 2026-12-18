@@ -21,4 +21,15 @@ Only the executable is shimmed; upstream's per-browser batch wrappers remain ins
 
 GitHub release tags drive version checks and autoupdate. Windows Scoop install/update/uninstall, all architecture builds and VirusTotal results remain to be verified.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/curl-impersonate.json` (version `2.4.2`):
+
+> The native Windows x64 build was checked against the GitHub release digest and tested with Silicon Labs' driver ZIP.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

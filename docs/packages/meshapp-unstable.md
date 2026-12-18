@@ -17,4 +17,15 @@ The version retains the upstream build suffix; checkver selects the appropriate 
 
 Version `2.4.2-unstable.34`: maintainer downloaded the x64 MSI (95123079 bytes), confirmed SHA-256 against GitHub metadata and extracted all 373 files with lessmsi. The MSI was unsigned. The extracted GUI and RPC launchers, JavaFX 27.0.1, runtime and native BLE/serial libraries were present. [VirusTotal](https://www.virustotal.com/gui/file/62ad16fc96ee6c532f8576a041cc98c683a080750fec3d2709f5c037ad300e5b) verdict is not verified. Windows launch, runtime updater bypass, conflict checks, forced autoupdate and uninstall remain untested. Main and Extras searches found no match; all-bucket search inconclusive. UniGetUI icon pending.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/MeshApp-Unstable.json` (version `2.4.2-unstable.34`):
+
+> VirusTotal and Windows runtime/autoupdate validation are pending.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

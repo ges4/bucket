@@ -68,4 +68,15 @@ The filter covers Silicon Labs USB devices with VID 10C4. Check the matching CP2
 
 This reports the driver associated with the matching device, not every package staged in the Windows driver store.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/SiLabs-CP210x-Driver.json` (version `11.6.0.420`):
+
+> The bucket's Hashes and vt-get workflows check the real ZIP, not the placeholder.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

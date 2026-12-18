@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 18 Dec 2026
 
+- [x] **Manifest notes cleanup**: audited 531 manifests, moved maintenance/verification status out of notes in 40 active manifests and deprecated MATLAB, preserving historical package records and concrete warnings. See [cleanup record](docs/research/manifest-notes.md).
+
 - [x] **SQLite**: prepared [SQLite](docs/packages/sqlite.md) 3.55.0, official x64/ARM64 tools, verified ZIPs, PE architectures, upstream SHA3-256 and independent SHA-256, usage shortcut, conflict checks and autoupdate. Windows and VirusTotal validation remain in [research](docs/research/databases.md#remaining-tasks).
 
 - [x] **MeshMonitor RC**: prepared [MeshMonitor-rc](docs/packages/meshmonitor-rc.md) 4.18.3-rc8, verified x64 installer and digest, RC-only asset-gated version checks and shared-channel safeguards. Windows and VirusTotal validation remain in research.

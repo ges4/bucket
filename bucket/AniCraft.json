@@ -9,11 +9,10 @@
     "notes": [
         "Use Scoop to update this package instead of the application's own updater.",
         "Pre-release builds are not tracked. A numbered release does not imply production readiness.",
-        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\AniCraft\\data. Install without -g. Windows runtime behavior has not been tested.",
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\AniCraft\\data. Install without -g.",
         "Optional Open with registration (does not change defaults):",
         "  cmd: reg import \"%USERPROFILE%\\scoop\\apps\\AniCraft\\current\\install-associations.reg\"",
-        "  PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\AniCraft\\current\\install-associations.reg\"",
-        "Windows installation, file opening and VirusTotal status have not been verified."
+        "  PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\AniCraft\\current\\install-associations.reg\""
     ],
     "architecture": {
         "64bit": {

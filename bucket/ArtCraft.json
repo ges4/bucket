@@ -11,8 +11,7 @@
         "Microsoft Edge WebView2 Runtime is required; use the installed Evergreen Runtime or Microsoft's official installer. The optional fixed-version gesu/WebView2-Runtime package changes a machine-wide policy and is not installed automatically.",
         "Use Scoop for updates.",
         "Numbered releases may still be early development builds.",
-        "The default data folder is %USERPROFILE%\\Artcraft, including settings, assets and credentials. It is not managed by Scoop persist; protect backups and do not share credential files.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "The default data folder is %USERPROFILE%\\Artcraft, including settings, assets and credentials. It is not managed by Scoop persist; protect backups and do not share credential files."
     ],
     "architecture": {
         "64bit": {

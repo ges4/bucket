@@ -10,8 +10,7 @@
         "Use Scoop to update this package instead of the application's own updater.",
         "Pre-release builds are not tracked. A numbered release does not imply production readiness.",
         "Portable data is documented in %USERPROFILE%\\scoop\\persist\\EffectCraft\\EffectCraftData. Install without -g.",
-        "No file associations are registered; upstream command-line opening support needs further verification.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "No file associations are registered."
     ],
     "architecture": {
         "64bit": {

@@ -19,4 +19,19 @@ The archive's third-party Credits.txt and web shortcuts are removed. The built-i
 
 `option.ini` is copied out before update/uninstall and restored on installation/update. No standalone settings are imported automatically. The actual runtime log location has not been tested. Settings written outside the app folder are not managed by Scoop. The application has not been launched or tested with a device in Windows.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/SP-Flash-Tool-6.json` (version `6.2404`):
+
+> No VirusTotal verdict or original vendor checksum has been verified. Review the binary before running it.
+>
+> 32-bit Windows executable; compatible x86 emulation on other Windows architectures is untested.
+>
+> Updates are pinned pending manual review of the distribution source and hashes.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

@@ -10,8 +10,7 @@
         "Command: curl-impersonate. This package does not replace Windows curl.exe or change Scoop's default downloader.",
         "Use an explicit browser profile when a site requires browser-compatible HTTP behavior:",
         "curl-impersonate --compressed --impersonate firefox160 --help",
-        "The upstream browser wrapper files stay in the app folder; only curl-impersonate.exe gets a shim.",
-        "The native Windows x64 build was checked against the GitHub release digest and tested with Silicon Labs' driver ZIP."
+        "The upstream browser wrapper files stay in the app folder; only curl-impersonate.exe gets a shim."
     ],
     "architecture": {
         "64bit": {

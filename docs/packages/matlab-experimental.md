@@ -36,4 +36,26 @@ Global elevated installation, dedicated Program Files path, signed global MPM de
 
 PowerShell parsing/linting, Scoop schema and hook semantics, global dependency resolution, actual install/launch/activation, update, conflict checks, signed binary and TLS checks, task cleanup through Scoop and post-uninstall residual review. Test in a Windows VM with sufficient free space. No icon yet. No MATLAB binary is included in this repository.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/MATLAB-Experimental.json` (version `R2026b`):
+
+> Experimental package: Windows Scoop lifecycle has not been validated.
+>
+> Previously named MATLAB. The plain name is reserved for a future validated package; see CHANGELOG.md.
+>
+> Scoop updates are intentionally blocked pending in-place update validation.
+>
+
+From `deprecated/MATLAB.json` (version `R2026b`):
+
+> Experimental package: Windows Scoop lifecycle has not been validated.
+>
+> Scoop updates are intentionally blocked pending in-place update validation.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

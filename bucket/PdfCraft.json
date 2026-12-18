@@ -12,8 +12,7 @@
         "Portable data is documented in %USERPROFILE%\\scoop\\persist\\PdfCraft\\PdfCraftData. Install without -g.",
         "Optional Open with entries do not change defaults.",
         "cmd: reg import \"%USERPROFILE%\\scoop\\apps\\PdfCraft\\current\\install-associations.reg\"",
-        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\PdfCraft\\current\\install-associations.reg\"",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\PdfCraft\\current\\install-associations.reg\""
     ],
     "architecture": {
         "64bit": {

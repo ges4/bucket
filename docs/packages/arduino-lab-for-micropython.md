@@ -17,4 +17,15 @@ Experimental Electron-based MicroPython editor, not a CircuitPython distribution
 
 The assistant did not independently download binaries. VirusTotal report, mirror verification, TLS, Windows runtime and Scoop wrapper/CI tests are pending. No claim of a clean scan.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/Arduino-Lab-for-MicroPython.json` (version `0.31.1`):
+
+> User settings are in Electron userData outside Scoop; the exact Windows directory needs runtime validation.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

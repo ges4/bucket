@@ -9,8 +9,7 @@
     "notes": [
         "Use Scoop for updates.",
         "Numbered releases may still be early development builds.",
-        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\FilmCraft\\data. Install without -g.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "Portable data is documented in %USERPROFILE%\\scoop\\persist\\FilmCraft\\data. Install without -g."
     ],
     "architecture": {
         "64bit": {

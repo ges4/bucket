@@ -33,3 +33,16 @@ The upstream MSI does not register file associations; command-line opening suppo
 ## Verification status
 
 Windows installation, GUI/CLI launch, profile behavior, update and uninstall have not been tested. PowerShell lint, live autoupdate, TLS, VirusTotal reports, bundled third-party notices and icons remain unverified.
+
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/EffectCraft.json` (version `0.26.0`):
+
+> No file associations are registered; upstream command-line opening support needs further verification.
+>
+> Windows runtime behavior and VirusTotal status have not been verified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.

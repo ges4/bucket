@@ -17,4 +17,17 @@ Seeed's fork of BOSSA (Basic Open Source SAM-BA Application) programs Atmel/Micr
 
 **Verification.** The maintainer downloaded the [official Windows archive](https://github.com/Seeed-Studio/BOSSA/releases/download/1.9.1-seeeduino/bossac-1.9.1-seeeduino-windows.tar.bz2) and verified its size (493,021 bytes), SHA-256 (`3dba3c4128e95f27a469c39b79e93652b26df7a40f0a8d27b399b30f373ad5a1`, matching the board index), and archive contents with `tar -tf`. [VirusTotal](https://www.virustotal.com/gui/file/3dba3c4128e95f27a469c39b79e93652b26df7a40f0a8d27b399b30f373ad5a1) could not be retrieved during research; this is not a clean verdict. The sandbox could not resolve github.com; Windows install, update, uninstall, command execution and hardware flashing have not been tested. Main/Extras searches did not find a counterpart; all-bucket search and byte-identical mirrors remain unconfirmed.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/BOSSA-Seeeduino.json` (version `1.9.1-seeeduino`):
+
+> The upstream Windows archive is listed as i686-mingw32; the executable architecture and Windows ARM64 compatibility are not verified.
+>
+> The upstream release dates from October 2019. VirusTotal status is unverified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

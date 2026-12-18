@@ -39,3 +39,16 @@ reg import "$env:USERPROFILE\scoop\apps\AniCraft\current\install-associations.re
 ## Verification status
 
 Windows installation, GUI/CLI launch, associations, profile behavior, update and uninstall have not been tested. PowerShell lint, Scoop schema, TLS and live autoupdate checks remain pending. VirusTotal reports and bundled third-party license notices have not been reviewed. Icons and screenshots are not included.
+
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/AniCraft.json` (version `0.3.0`):
+
+> Portable data is documented in %USERPROFILE%\scoop\persist\AniCraft\data. Install without -g. Windows runtime behavior has not been tested.
+>
+> Windows installation, file opening and VirusTotal status have not been verified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.

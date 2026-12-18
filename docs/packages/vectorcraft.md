@@ -31,3 +31,14 @@ No associations are registered; the upstream MSI does not register them.
 ## Verification status
 
 Windows runtime, Scoop update/uninstall, PowerShell lint, TLS, live autoupdate, VirusTotal and bundled third-party notices have not been verified. Icons and screenshots are not included.
+
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/VectorCraft.json` (version `0.26.0`):
+
+> Windows runtime behavior and VirusTotal status have not been verified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.

@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`manifest-notes.md`](manifest-notes.md): 531-manifest notes audit, maintenance-status relocation, preserved security warnings and static verification.
+
 - [`scoop-search.md`](scoop-search.md): 13 search manifest names, duplicate distributions, upstream source review, remote index dependencies and multisource packaging gates.
 
 - [`nvdriver-windows.md`](nvdriver-windows.md): experimental NVIDIA Windows kernel driver, upstream alpha evidence, signing and rollback gates.

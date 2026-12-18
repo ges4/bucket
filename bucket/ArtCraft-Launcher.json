@@ -11,8 +11,7 @@
         "Numbered releases may still be early development builds.",
         "Portable data is documented in %USERPROFILE%\\scoop\\persist\\ArtCraft-Launcher\\ArtCraftLauncherData. Install without -g.",
         "Do not use the launcher to install or update Scoop-managed apps. It uses separate MSI installations, and can create independent copies.",
-        "craft-ai-mcp.exe is included for internal use; no PATH shim is exposed.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "craft-ai-mcp.exe is included for internal use; no PATH shim is exposed."
     ],
     "architecture": {
         "64bit": {

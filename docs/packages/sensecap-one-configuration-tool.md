@@ -27,4 +27,17 @@ Both original and final ASAR hashes are pinned. The install stops if the archive
 
 **Signature and test status.** The maintainer verified the outer wrapper and inner EXE hashes and archive structure. Windows Authenticode reports `UnknownError` (`A certificate chain could not be built to a trusted root authority`) for both, with Apple Developer ID Application: Seeed Technology Inc. (7CTJQZ6G85), thumbprint `01196F53CEFF0553EAD58B31030E4BEF9AC13F20`. This is not a trusted Windows signature; do not install the certificate as a workaround. It is not by itself evidence of malware. [VirusTotal download report](https://www.virustotal.com/gui/file/f7b4e4528be57efd7c4ecdbfac1769d8085ff4c79ee8f94217efff1b6012f6a9): detection result unverified. The maintainer reproduced the patched ASAR hashes with PowerShell 7.7.1 and Windows PowerShell 5.1 using test-copy mode, and marked a runtime checklist complete; per-architecture runtime logs, network traces and actual firmware flashing were not supplied. In-place application of the patch by the Scoop hook and the Scoop install/update/uninstall lifecycle remain untested. All-bucket search and byte-identical mirrors could not be confirmed; Main/Extras searches did not locate a counterpart. No icon has been submitted to UniGetUI.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/SenseCAP-One-Configuration-Tool.json` (version `1.4.0`):
+
+> The scheduled application updater is disabled using a hash-pinned ASAR patch. Electron 11 is unsupported. VirusTotal status is unverified.
+>
+> Electron settings are expected under %APPDATA%\SenseCAP One Configuration Tool; the exact folder is not verified. AppData is outside Scoop persist.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

@@ -13,4 +13,15 @@ The application identifier is `org.meshtastic.network-management`. The Tauri sto
 
 Version 0.4.0: the maintainer downloaded and listed the official NSIS installer; SHA-256 matched the GitHub asset digest. Authenticode reported NotSigned. [VirusTotal](https://www.virustotal.com/gui/file/66fd9c7659b8693eee16b5b49a7a0832f424612d00c068f45839b440966a3501) was inaccessible during research. No clean verdict is claimed. Windows launch, shortcut, conflict handling and autoupdate must still be tested. Main and Extras searches found no match; all-bucket search was inconclusive. The UniGetUI icon is pending.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/Meshtastic-Network-Management-Client-Pre.json` (version `0.4.0`):
+
+> VirusTotal verdict and Windows runtime behavior have not yet been verified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

@@ -25,4 +25,15 @@ Only newly identified published INF names and exact hashes are recorded in `pers
 
 Maintainer's 14 Dec 2026 Windows tests: six CATs Valid, six INF/catalog pairs passed SignTool /pa, all six /kp tests failed Microsoft root-chain policy. All three original INFs were staged and deleted successfully with exit code 0; published INF hashes matched. Windows reported 2.2.0.0 (1 Apr 2021), ST signer, Legacy, WHCP Unknown. No claim of WHQL certification. See [research](../research/st-link-usb.md). Actual physical probe binding, coinstaller behavior, x86 runtime, Scoop lifecycle and VirusTotal verdict are not verified. The exact licensed user download is required; the bucket does not redistribute it. No autoupdate: future archive hashes, signatures and driver IDs need review.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/ST-LINK-USB-Driver.json` (version `2.0.2`):
+
+> Windows x86/x64 only. Authenticode passed; SignTool kernel policy failed. No WHQL claim. Device binding remains untested.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

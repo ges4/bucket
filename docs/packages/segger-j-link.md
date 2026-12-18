@@ -46,4 +46,15 @@ For a global installation use its global current directory in an elevated shell.
 
 Maintainer-supplied 90,121,520-byte x64 and 80,541,544-byte ARM64 installers match the offline SHA-256 evidence. Both report valid Windows Authenticode signatures (SEGGER Microcontroller GmbH). 7-Zip identified NSIS-3 Unicode LZMA; x64 extraction succeeded (474 files, 192,591,783 bytes); ARM64 listing contained 386 files. Extracted x64 Commander started with DLL and program version 10.12, then reported no connected probe as expected. This proves startup on the tested host, not clean-machine independence or actual programming. ARM64 extraction/runtime, PE architecture enforcement in the helper, all other tools, hardware, Scoop lifecycle, exact licensing terms, associations and VirusTotal verdicts remain unverified. Main/Extras have no matching manifest; all-bucket search is incomplete.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/SEGGER-J-Link.json` (version `10.12`):
+
+> Windows x64/ARM64. x64 Commander startup verified; ARM64 runtime, hardware binding, full GUI suite and clean-machine behavior not yet tested.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

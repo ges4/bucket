@@ -51,3 +51,16 @@ Checkver follows GitHub releases and autoupdate downloads the versioned ZIP, ext
 The [5.1.0 archive VirusTotal report](https://www.virustotal.com/gui/file/5b315854a1700760dbb9bd4b0278e924b55cbc368d233cce429c7e6d0ea2ca69) showed 5/55 detections in the saved snapshot on 2026-12-16 UTC. Four selected binaries (cocmd, apelink, cp.ape, echo.ape) showed 12/69, 9/68, 6/69 and 6/69 respectively. Their matching hashes, common APE loader region, repeated detection labels and selected source-correlated AMD64 call sites are documented in the [5.1.0 security review](../research/cosmocc/README.md). Runtime/format-related false positives are plausible, but the samples and the full toolchain are not cleared. No behavior reports were returned for the four files. No antivirus exclusions or CI detection suppressions are recommended.
 
 The older [5.0.0 archive report](https://www.virustotal.com/gui/file/a452a98100902479a8f36eda9c2b5f99556784127799609b01bb4cffc345efe0) was not independently reviewed. A matching upstream hash is not a security clearance. Full archive inspection, independent reproducible builds, isolated dynamic analysis, unattended Windows installation, compiler execution, update and uninstall remain pending. See the [bareiron review](../research/bareiron/README.md) for the separate APE investigation; it is not evidence that this release is safe.
+
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/cosmocc.json` (version `5.1.0`):
+
+> Windows support in this package is x64 only pending tests on other host architectures. Both x86-64 and AArch64 compilation targets are included.
+>
+> Windows integration is not yet validated. Test a small C and C++ program in an isolated VM before using this package for production builds.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.

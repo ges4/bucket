@@ -19,4 +19,15 @@ Codecraft Lite is the Scratch 3-based desktop editor from Seeed Studio and Tinke
 
 **Verification.** GitHub's [release metadata](https://github.com/Seeed-Studio/CodeCraft/releases/tag/v1.1.0) reports 367,721,555 bytes for the Windows setup. The maintainer's local download matches that size; 7-Zip identifies NSIS-3 Unicode and lists `app-64.7z`. SHA-256: `d03a441419def3aec5130d2a928d62d1679d9a95e4ff0c42d2177bc5c7580697`. GitHub reports no asset digest. Authenticode: `NotSigned`. [VirusTotal](https://www.virustotal.com/gui/file/d03a441419def3aec5130d2a928d62d1679d9a95e4ff0c42d2177bc5c7580697): report unavailable during research, not a clean verdict. Nested extraction, startup, hardware uploads, file associations and Windows lifecycle testing remain to be verified. No byte-identical mirror or Main/Extras counterpart was found.
 
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/Codecraft-Lite.json` (version `1.1.0`):
+
+> This release is from January 2024 and uses Electron 22, an unsupported branch. VirusTotal status is unverified.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.
+
 [All packages](../../README.md#packages)

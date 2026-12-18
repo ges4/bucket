@@ -10,8 +10,7 @@
         "Use Scoop for updates.",
         "Numbered releases may still be early development builds.",
         "Portable data is documented in %USERPROFILE%\\scoop\\persist\\LightCraft\\LightCraftData. Install without -g.",
-        "The ZIP lacks portable.txt; the install hook creates it.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "The ZIP lacks portable.txt; the install hook creates it."
     ],
     "architecture": {
         "64bit": {

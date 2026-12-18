@@ -40,3 +40,14 @@ Windows x64 only.
 No data is imported automatically from standalone copies. No file associations are registered by this package. No standalone installer is supplied for this binary. Windows install, update and uninstall have not yet been tested.
 
 No counterpart was found in the official Main, Extras, Games, Java or Versions buckets in December 2026. A complete third-party bucket search was not available. No verified alternative download mirror was found.
+
+## Historical verification record
+
+On 18 December 2026, maintenance and verification statements were moved out of manifest notes. The following preserves the previous record; this documentation-only cleanup did not run new application, hardware or security tests and does not upgrade the verification status.
+
+From `bucket/bareiron.json` (version `2026.08.22.011958`):
+
+> Historical security reports include CVE-2025-69806, CVE-2025-69807, CVE-2025-69808 and CVE-2025-69809. A later upstream security-fix commit exists; this package has not been independently audited.
+>
+
+See the [manifest notes cleanup record](../research/manifest-notes.md) for scope and checks.

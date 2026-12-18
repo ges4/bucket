@@ -10,8 +10,7 @@
         "Use Scoop for updates.",
         "Numbered releases may still be early development builds.",
         "Portable data is documented in %USERPROFILE%\\scoop\\persist\\VectorCraft\\VectorCraftData. Install without -g.",
-        "Upstream has first-run migration logic; Scoop creates the persisted folder during installation, so back up existing settings and do not rely on automatic migration.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "Upstream has first-run migration logic; Scoop creates the persisted folder during installation, so back up existing settings and do not rely on automatic migration."
     ],
     "architecture": {
         "64bit": {

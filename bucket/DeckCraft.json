@@ -13,8 +13,7 @@
         "Optional Open with entries do not change defaults.",
         "cmd: reg import \"%USERPROFILE%\\scoop\\apps\\DeckCraft\\current\\install-associations.reg\"",
         "PowerShell: reg import \"$env:USERPROFILE\\scoop\\apps\\DeckCraft\\current\\install-associations.reg\"",
-        "For global installations import the matching file as administrator from %ProgramData%\\scoop\\apps\\DeckCraft\\current.",
-        "Windows runtime behavior and VirusTotal status have not been verified."
+        "For global installations import the matching file as administrator from %ProgramData%\\scoop\\apps\\DeckCraft\\current."
     ],
     "architecture": {
         "64bit": {
