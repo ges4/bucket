@@ -708,6 +708,7 @@ scoop install gesu/ArtCraft-Launcher # conflicts with extras/artcraft-launcher
 
 | Package | Upstream | About |
 |---|---|---|
+| [`scoop-search`](docs/packages/scoop-search.md) | [shilangyu/scoop-search](https://github.com/shilangyu/scoop-search) (MIT) | Fast search across locally installed Scoop buckets; x64 |
 | 📌 [`Bulk-Crap-Uninstaller`](docs/packages/bulk-crap-uninstaller.md) | [BCUninstaller/Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | Bulk program uninstaller with leftover cleanup |
 | [`OS-Debloater`](docs/packages/os-debloater.md) | This bucket | Removes optional Windows system apps that refuse a normal uninstall |
 | [`UltraDefrag`](docs/packages/ultradefrag.md) | [SourceForge](https://sourceforge.net/projects/ultradefrag/) (GPL, last open source release) | Disk defragmenter, last open source release |
@@ -729,6 +730,7 @@ scoop install gesu/ArtCraft-Launcher # conflicts with extras/artcraft-launcher
 | [`WinGet`](docs/packages/winget.md) | [microsoft/winget-cli](https://github.com/microsoft/winget-cli) (MIT) | Windows Package Manager: installs or updates App Installer, which provides winget |
 
 ```powershell
+scoop install gesu/scoop-search          # fast local bucket search
 scoop install gesu/Bulk-Crap-Uninstaller   # runs elevated (UAC prompt)
 scoop install gesu/OS-Debloater            # run os-debloater elevated; -WhatIf first
 scoop install gesu/UltraDefrag             # runs elevated (UAC prompt)

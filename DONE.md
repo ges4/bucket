@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 18 Dec 2026
+
+- [x] **scoop-search**: added [scoop-search](docs/packages/scoop-search.md) 2.1.0, official x64 EXE, verified release digest, usage shortcut, conflict checks and autoupdate. Windows lifecycle and VirusTotal analysis remain unverified.
+
 ## 15 Dec 2026
 
 - [x] **MATLAB**: added as experimental [MATLAB-Experimental](docs/packages/matlab-experimental.md) R2026b via MPM (originally named MATLAB). Manual install, registration, product inventory, launch to licence check, silent uninstall and guarded accelerator cleanup observed; wrapper lifecycle remains untested. Separate experimental package name; see TODO.

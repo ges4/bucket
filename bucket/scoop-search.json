@@ -1,0 +1,68 @@
+{
+    "version": "2.1.0",
+    "description": "Fast command-line search across locally installed Scoop buckets.",
+    "homepage": "https://github.com/shilangyu/scoop-search",
+    "license": {
+        "identifier": "MIT",
+        "url": "https://github.com/shilangyu/scoop-search/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Command: scoop-search <term>. Searches locally installed buckets; use scoop update to refresh their metadata.",
+        "The Scoop Apps shortcut shows usage. PowerShell profiles are not modified; optional scoop search integration is documented on the package page.",
+        "gesu/scoop-search and main/scoop-search are the same app to Scoop; uninstall one before installing the other."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/shilangyu/scoop-search/releases/download/v2.1.0/scoop-search.exe",
+            "hash": "387ef78ad8c212a36bb38077e67b51adaec1cee8bbcdc50f35d1107d1fe70705"
+        }
+    },
+    "pre_install": [
+        "# Warn about standalone copies on the PATH; another Scoop app must not own the shim.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'scoop-search' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which owns the scoop-search shim. Uninstall the other package first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another scoop-search is on the PATH: $where. Both copies can remain; the first on the PATH answers.\"",
+        "    }",
+        "  }",
+        "}",
+        "# Create the usage shortcut without changing PowerShell profiles.",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  'ECHO scoop-search: fast search across locally installed Scoop buckets.',",
+        "  'ECHO Usage: scoop-search search-term',",
+        "  'ECHO Example: scoop-search nodejs',",
+        "  'ECHO Update bucket metadata with: scoop update',",
+        "  'ECHO Optional PowerShell integration is documented on the package page.',",
+        "  'ECHO.',",
+        "  'PAUSE',",
+        "  ''",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\scoop-search-help.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "bin": "scoop-search.exe",
+    "shortcuts": [
+        [
+            "scoop-search-help.cmd",
+            "scoop-search"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/shilangyu/scoop-search/releases/download/v$version/scoop-search.exe"
+            }
+        }
+    }
+}
