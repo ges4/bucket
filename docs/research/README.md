@@ -2,6 +2,8 @@
 
 Research behind some manifests, kept as data where it fits:
 
+- [`scoop-search.md`](scoop-search.md): 13 search manifest names, duplicate distributions, upstream source review, remote index dependencies and multisource packaging gates.
+
 - [`nvdriver-windows.md`](nvdriver-windows.md): experimental NVIDIA Windows kernel driver, upstream alpha evidence, signing and rollback gates.
 
 - [`scoop-bucket-recovery.md`](scoop-bucket-recovery.md): interrupted fast-forward evidence, preservation-first recovery, maintenance script audit and regression plan.
