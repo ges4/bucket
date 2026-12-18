@@ -27,6 +27,14 @@ Follow the [maintainer approval rule in AGENTS.md](../../AGENTS.md#maintainer-ap
 - Match the destination: in this bucket, follow the existing package pages' level of detail. In other people's repositories (issues, pull requests, comments), be brief: a few lines on what changes and why, details only on request. Suggest, do not demand.
 - Whenever this skill says "tell the user", do it in the reply that presents the manifest, not only in `notes`.
 
+### Manifest notes
+
+Write `notes` for people installing and using the package: required prerequisites, launch instructions, data locations, migration steps, conflicts and concrete limitations that affect use.
+
+Do not put development or verification status in `notes`: pending tests, unverified Windows lifecycle or VirusTotal results, CI/check progress, agent environment restrictions, research TODOs or requests for validation. For example, never add "Windows lifecycle and VirusTotal results remain unverified." Report these facts in the reply and record them in the package page's verification section and the relevant research checklist. Keep actionable warnings about known defects, actual security findings and unsupported behavior when they affect package users.
+
+Before finishing, review every `notes` entry: keep it only if it helps a package user install, run, update, migrate or remove the application, understand its data handling, or act on a concrete usage or security limitation. Move maintenance status to documentation.
+
 ## 1. Research
 
 1. **Source.** Prefer a source-code repository that publishes built binaries; if there are several, prefer GitHub Releases. Otherwise use the developer's site. If the official source is unreachable, say so and give the user options to choose from.
