@@ -16,3 +16,7 @@ Both packages add the command `ckan`, so only one can be installed: each manifes
 Everything else (updates, [`Play-KSP.cmd`](ckan.md#launching-ksp-steam-and-ckan-play-time), `ckan://` links, data, other buckets) is as described for [`CKAN`](ckan.md), with `CKAN-NetFx` in the commands. The self-updater of this build always asks for `ckan.exe`, so it stays on this build. `checkver` follows GitHub releases; upstream publishes no hashes, so autoupdate computes them.
 
 [All packages](../../README.md#packages)
+
+## Development channel
+
+[CKAN-Dev](ckan-dev.md) and [CKAN-NetFx-Dev](ckan-netfx-dev.md) track upstream development builds. All four variants are mutually exclusive and share user data. Back up AppData and game CKAN folders before switching; see the dev package pages for migration and rolling-download limits.
