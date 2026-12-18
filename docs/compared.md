@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`SQLite`](packages/sqlite.md) | `main/sqlite` | Same official x64/ARM64 archives and tools; adds usage shortcut, command conflict checks and data guidance (18 Dec 2026) | No additional bundled tool |
 | [`scoop-search`](packages/scoop-search.md) | `main/scoop-search` | Same official executable; adds a usage shortcut, command conflict checks and explicit x64 architecture (checked 18 Dec 2026) | Same standalone command and optional PowerShell hook; no additional feature |
 | [`MATLAB-Package-Manager`](packages/matlab-package-manager.md) | `main/matlab-package-manager` | Same official executable; upstream `mpm` command, usage shortcut and conflict checks | Single descriptive shim avoids occupying the generic `mpm` command |
 | [`arduino-cli`](packages/arduino-cli.md) | `main/arduino-cli` | Adds native ARM64, isolated portable configuration and a shortcut | Direct executable shim; shares default Arduino paths |

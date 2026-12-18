@@ -1318,6 +1318,7 @@ scoop install gesu/Vulkan-SDK        # conflicts with main/vulkan
 
 | Package | Upstream | About |
 |---|---|---|
+| [`SQLite`](docs/packages/sqlite.md) | [sqlite.org](https://www.sqlite.org/) (public domain) | Portable SQL shell, database comparison and synchronization tools; x64 and ARM64 |
 | [`Loyalsoldier-GeoIP`](docs/packages/loyalsoldier-geoip.md) | [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) | Weekly GeoIP databases for MaxMind readers and Xray; used by `RealiTLScanner` |
 | [`Loyalsoldier-v2ray-rules-dat`](docs/packages/loyalsoldier-v2ray-rules-dat.md) | [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | Daily geoip and geosite rules for Xray; the default of `3X-UI` |
 | [`Chocolate4U-Iran-v2ray-rules`](docs/packages/chocolate4u-iran-v2ray-rules.md) | [Chocolate4U/Iran-v2ray-rules](https://github.com/Chocolate4U/Iran-v2ray-rules) | Daily geo files for Iran, with block lists; `_IR` files of `3X-UI` |
@@ -1328,6 +1329,7 @@ scoop install gesu/Vulkan-SDK        # conflicts with main/vulkan
 | [`EDLClient-Loaders`](docs/packages/edlclient-loaders.md) | [bkerler/Loaders](https://github.com/bkerler/Loaders) | Firehose loaders for Qualcomm EDL; used by `EDLClient` |
 
 ```powershell
+scoop install gesu/SQLite                               # sqlite3, sqldiff, sqlite3_rsync
 scoop install gesu/Loyalsoldier-GeoIP                    # GeoIP databases (.mmdb, .dat)
 scoop install gesu/Loyalsoldier-v2ray-rules-dat          # geoip.dat, geosite.dat
 scoop install gesu/Chocolate4U-Iran-v2ray-rules          # Iran

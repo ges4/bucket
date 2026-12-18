@@ -1,0 +1,83 @@
+{
+    "version": "3.55.0",
+    "description": "Self-contained SQL database engine and portable command-line tools: sqlite3, sqldiff and sqlite3_rsync.",
+    "homepage": "https://www.sqlite.org/",
+    "license": {
+        "identifier": "Public Domain",
+        "url": "https://www.sqlite.org/copyright.html"
+    },
+    "notes": [
+        "Commands: sqlite3, sqldiff, sqlite3_rsync. The Scoop Apps shortcut shows usage.",
+        "Keep databases outside the Scoop application folder; databases are not automatically migrated or persisted.",
+        "The shell reads %USERPROFILE%\\.sqliterc when present; this file is outside Scoop and survives uninstall.",
+        "main/sqlite and gesu/SQLite are the same app to Scoop; uninstall one before installing the other."
+    ],
+    "architecture": {
+        "arm64": {
+            "url": "https://www.sqlite.org/2026/sqlite-tools-win-arm64-3550000.zip",
+            "hash": "dc60af97fc2ce758519a5a41fae033078e32270dba915da2f01454d3b5cada83"
+        },
+        "64bit": {
+            "url": "https://www.sqlite.org/2026/sqlite-tools-win-x64-3550000.zip",
+            "hash": "dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe"
+        }
+    },
+    "pre_install": [
+        "# Warn about standalone copies on the PATH; another Scoop app must not own the shim.",
+        "if ($cmd -eq 'install') {",
+        "  $bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "  $finder = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Find-CommandConflict.ps1' } else { $null }",
+        "  if ($finder -and (Test-Path -LiteralPath $finder)) {",
+        "    $found = @(& $finder -App $app -Command 'sqlite3', 'sqldiff', 'sqlite3_rsync' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "    $owners = @($found | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "    if ($owners) {",
+        "      $list = $owners -join ', '",
+        "      error \"$app conflicts with $list, which owns a SQLite tool shim. Uninstall the other package first. Scoop has already downloaded and unpacked ${app}: run 'scoop uninstall $app' or install again, which cleans that up.\"",
+        "      break",
+        "    }",
+        "    foreach ($copy in @($found | Where-Object Kind -eq 'Outside')) {",
+        "      $where = $copy.Path -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%'",
+        "      warn \"Another SQLite tool is on the PATH: $where. Both copies can remain; the first on the PATH answers.\"",
+        "    }",
+        "  }",
+        "}",
+        "# Create the usage launcher before Scoop creates shortcuts.",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  'ECHO SQLite: portable SQL database command-line tools.',",
+        "  'ECHO Usage: sqlite3 database.db',",
+        "  'ECHO Help: sqlite3 --help',",
+        "  'ECHO Tools: sqldiff and sqlite3_rsync',",
+        "  'ECHO Keep databases outside the Scoop application folder.',",
+        "  'ECHO.',",
+        "  'PAUSE',",
+        "  ''",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\SQLite-help.cmd\", ($lines -join \"`r`n\") + \"`r`n\")"
+    ],
+    "bin": [
+        "sqlite3.exe",
+        "sqldiff.exe",
+        "sqlite3_rsync.exe"
+    ],
+    "shortcuts": [
+        [
+            "SQLite-help.cmd",
+            "SQLite"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.sqlite.org/download.html",
+        "regex": "PRODUCT,([\\d.]+),(?<year>\\d+)/sqlite-tools-win-x64-(?<clean>\\d+)\\.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "arm64": {
+                "url": "https://www.sqlite.org/$matchYear/sqlite-tools-win-arm64-$matchClean.zip"
+            },
+            "64bit": {
+                "url": "https://www.sqlite.org/$matchYear/sqlite-tools-win-x64-$matchClean.zip"
+            }
+        }
+    }
+}

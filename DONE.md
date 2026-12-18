@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 18 Dec 2026
 
+- [x] **SQLite**: prepared [SQLite](docs/packages/sqlite.md) 3.55.0, official x64/ARM64 tools, verified ZIPs, PE architectures, upstream SHA3-256 and independent SHA-256, usage shortcut, conflict checks and autoupdate. Windows and VirusTotal validation remain in [research](docs/research/databases.md#remaining-tasks).
+
 - [x] **MeshMonitor RC**: prepared [MeshMonitor-rc](docs/packages/meshmonitor-rc.md) 4.18.3-rc8, verified x64 installer and digest, RC-only asset-gated version checks and shared-channel safeguards. Windows and VirusTotal validation remain in research.
 
 - [x] **MeshMonitor**: prepared 4.18.3 Windows x64 Desktop packaging, verified installer extraction and upstream digest, added safeguards and documentation. Windows lifecycle and VirusTotal remain in [research](docs/research/mesh-radio/README.md#remaining-tasks).
