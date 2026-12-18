@@ -8,17 +8,17 @@ fa067aa0fd3231e31db0f084086d270a776cff569eb6cc04afcef329ca241680  ArtCraft-Launc
 39be76af724d3286c8b951fd527b2ce464e08b0eb9a3d70d64a7d102fe6a1165  ArtCraft-Launcher@0.20.9/arm64/artcraft-launcher-0.20.9-windows-arm64-portable.zip
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
-bf74f6ee53b655986f64c0f46bc38c7f354418ebf54164ff4840a3deb53fcfcf  Chocolate4U-Iran-v2ray-rules@202612161536/geoip.dat
-a3bc9e011decc3d480b2f8befda055c4dd047ce4e2acde9a880a176b26018319  Chocolate4U-Iran-v2ray-rules@202612161536/geosite-lite.dat
-3b6e418b9e31f5be86a5322e69b5becd2beab01795a4e49aae878ee04d6dd728  Chocolate4U-Iran-v2ray-rules@202612161536/geoip-services.dat
-61f1ce43d6902331b2673a13fa3b7550316ccee82e88239eea8eed9aa1a89e8a  Chocolate4U-Iran-v2ray-rules@202612161536/security.dat
-82e53a080e6881cdc113d38d644e8c94a60f6deda0e66e3463b55f55ed579d39  Chocolate4U-Iran-v2ray-rules@202612161536/security-ip.dat
-32483c6e61a5cb71e86fd9876f76fc1885ad7dd9811a23a22c0b7ad76cb2a27a  Chocolate4U-Iran-v2ray-rules@202612161536/Country.mmdb
-07ba4aca933c19d39c1a1a531da585367cb3732526c24faab5fe534a043fb2ec  Chocolate4U-Iran-v2ray-rules@202612161536/Country-lite.mmdb
-f5521d3518da2aa2f06c3c9f7728bac6b11ebce91a477005ce8d80a78067e1cc  Chocolate4U-Iran-v2ray-rules@202612161536/Services.mmdb
-ae1093e929d8f346c4934cd8a9c016b60ac7de4d416d0a21126edbe9c55a847a  Chocolate4U-Iran-v2ray-rules@202612161536/Security-ip.mmdb
-667552fa4ffaab34233d70b7a6e0a537a56f26d41678bdfd8dc9aadcc8b0d8d0  Chocolate4U-Iran-v2ray-rules@202612161536/geosite.dat
-a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Iran-v2ray-rules@202612161536/geoip-lite.dat
+e044dac1d8a37025c3a4e1d2969ad6205e5a609d9a33494ccc71fd4f6e4f02ef  Chocolate4U-Iran-v2ray-rules@202612171113/geoip.dat
+76038754c7408f32c12889b10750f2028ab9120f53a7f313d52599edcfd9ae78  Chocolate4U-Iran-v2ray-rules@202612171113/geosite-lite.dat
+0a4c92c9dad421f3e9f3df6f3cb40d10e1191a15025423d7922592a8df1dd3bc  Chocolate4U-Iran-v2ray-rules@202612171113/geoip-services.dat
+b143c59afda5269dd01be25399d89886bac5d657b1888038f5cf9bf4bc67070f  Chocolate4U-Iran-v2ray-rules@202612171113/security.dat
+bef878280401462f0b238d5ab2d4f445f744d5bad73c4df525fcc896e203abde  Chocolate4U-Iran-v2ray-rules@202612171113/security-ip.dat
+2400f951a1074a4958bccc9f69c0cb8a4dd809577ccabf91fbd64da4e693c1e8  Chocolate4U-Iran-v2ray-rules@202612171113/Country.mmdb
+685d309016da31a91a29ae510bb416287e521977e3f7f143cf93831a34dff60b  Chocolate4U-Iran-v2ray-rules@202612171113/Country-lite.mmdb
+5e2e97afe888f0f938eddefe17e45991172b9a0aa79d1faf240afcd549128a14  Chocolate4U-Iran-v2ray-rules@202612171113/Services.mmdb
+91e41e35644c79fa9561808a85eb2ac72a805bb258310a508c390f413712a67b  Chocolate4U-Iran-v2ray-rules@202612171113/Security-ip.mmdb
+ef334047fbde50425eeb20069aa0fad8b1d57d79415a76645b514b41d20e71c5  Chocolate4U-Iran-v2ray-rules@202612171113/geosite.dat
+a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Iran-v2ray-rules@202612171113/geoip-lite.dat
 c303c1bc6df46eaf5f3c0bfe000ce31c12742d2d2d2dca63e851214d28d875c6  CircuitPython-Community-Bundle@20261215/circuitpython-community-bundle-11.x-mpy-20261215.zip
 1e78a352ce58bef478827c986e88972f7faafa4c86a47594389653ac77a9b9b4  CircuitPython-Library-Bundle@20261216/adafruit-circuitpython-bundle-11.x-mpy-20261216.zip
 75202132ee12f652d018d711092243bbfce75c36b450b3d705ade897f6196f5a  Claude-Code@2.1.351/64bit/claude.exe
@@ -29,6 +29,8 @@ ef63b9387dc71c2f53ab4154e25df9fc72c04af5a7bbc4a1ae630e0364235528  Claude-Code@2.
 b46485bda8f31d2368e59f6afab21dacc0497b2324c72c64ed36e3cbc017ba64  Codex@0.178.0/64bit/codex-package-x86_64-pc-windows-msvc.tar.gz
 278d697205e3da28496d9178b88522d2bb098b8b7035124eb30f65f17c5a3600  Codex@0.178.0/arm64/codex-package-aarch64-pc-windows-msvc.tar.gz
 a452a98100902479a8f36eda9c2b5f99556784127799609b01bb4cffc345efe0  cosmocc@5.0.0/64bit/cosmocc-5.0.0.zip
+12ebcfb9d525207a0857bebbaa06e7d5864cce0c862ea8b26aaa58ee70698d4a  curl@8.24.0_1/64bit/curl-8.24.0_1-win64-mingw.zip
+92f4639b44687f58b60bcb19ab5d96b2464becf765db1fa13c63354e47b9e1fa  curl@8.24.0_1/arm64/curl-8.24.0_1-win64a-mingw.zip
 451b23bf60fdaa4c73aeaa07a13922216439c186ca14d06fa9f0b07f52a61178  Cursor@3.34.23/64bit/CursorUserSetup-x64-3.34.23.exe
 91665f65c9e7c352c738170109b0ec2d5ce5c4d44c30ada2ed04da13fcd05857  Cursor@3.34.23/arm64/CursorUserSetup-arm64-3.34.23.exe
 cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf  Deno@2.9.8/64bit/deno-x86_64-pc-windows-msvc.zip
@@ -46,30 +48,30 @@ b14581e097f94801c7a223267ff1b1182c6b640cb82aaae7dd12efebce76f0a7  FFmpeg-yt-dlp@
 b373ccd1abf8e189a89965a35e09fa684f8db03b95f87dce8e34b78df176171e  FFmpeg-yt-dlp@20261216-130108-ga969c0ca8a/arm64/ffmpeg-N-130108-ga969c0ca8a-winarm64-gpl-shared.zip
 c7e8b6b2b9e8ba8696b2411c9e11d826f36d41b6d200939b9d97127013d095c6  FigCraft@0.20.0/64bit/figcraft-0.20.0-windows-x64-portable.zip
 0931078af687307c1cdd28795846dca92c156ec4a9b7f38a7d25d9aab93a46f4  FigCraft@0.20.0/arm64/figcraft-0.20.0-windows-arm64-portable.zip
-5a36ac940364001ce067efa93b53a9c3aa45a0acbc419d2751cf66e5d0edad76  Firefox-Developer@163.0b4/32bit/Firefox Setup 163.0b4.exe
-af72ca12d217b9171b3f17291d66d2d82df3eb863fc2c47044d8997530034606  Firefox-Developer@163.0b4/64bit/Firefox Setup 163.0b4.exe
-72d1a590d68aa504cb958dba6a16f517c9b683e4ff578b7128fe53a6cf6ee56c  Firefox-Developer@163.0b4/arm64/Firefox Setup 163.0b4.exe
+ff6e97da1e71c2858cc68bda3844631be670e52325c99366a522e5bcbd35d744  Firefox-Developer@163.0b5/32bit/Firefox Setup 163.0b5.exe
+fbc8cdbb6a6b4950ae676a2323d772e754532694c6b902ac99befb9e5bd72a36  Firefox-Developer@163.0b5/64bit/Firefox Setup 163.0b5.exe
+a753549b42c85cd815771b77a42e1d4c707fd27da46ea0d5b9440e0899a15e61  Firefox-Developer@163.0b5/arm64/Firefox Setup 163.0b5.exe
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-80a52facd225526a1037924e9c37265915f69e1d6893481b0881c638ed96a9cc  Firefox-Nightly@164.0a1.20261217094530/32bit/firefox-164.0a1.en-US.win32.installer.exe
-db17d5b500af7cd1d36ad1a6b1497cbaaa61f07a6239dc701548273d40e91bc3  Firefox-Nightly@164.0a1.20261217094530/64bit/firefox-164.0a1.en-US.win64.installer.exe
-df8221af9da56351a8a72fabee40c42552e17dab736f13d7858a21f9e937be59  Firefox-Nightly@164.0a1.20261217094530/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+82a3aa5a51389b496f7c08258ac930a4332e72ba5cf0a70851fbae24227f59c6  Firefox-Nightly@164.0a1.20261217215134/32bit/firefox-164.0a1.en-US.win32.installer.exe
+950909558a0864ba196c82851fa09bdfebdfeebadd27d410774fee6893597bbe  Firefox-Nightly@164.0a1.20261217215134/64bit/firefox-164.0a1.en-US.win64.installer.exe
+138a86029dd19851bceafe0d3e0803dd1ed2b60d03a4eecb33c9fb054b9bf694  Firefox-Nightly@164.0a1.20261217215134/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 a86e32c1d88fb17154c872db69e283634028704cd143f37a1681b460896c8a8e  Firefox@162.0/32bit/Firefox Setup 162.0.exe
 d39a510cb4c0053ff75619cd7ef2a26e6eb7cea7f3b0ba1dcc441d2002431990  Firefox@162.0/64bit/Firefox Setup 162.0.exe
 bb980853e6f881ac0d9f9a49b019667803a63ad7a4df801822f2f1d383c14793  Firefox@162.0/arm64/Firefox Setup 162.0.exe
-4406b22d8aff68d4a7349c6ff38b3149b2f93de4026046fd03e72bd9aacc85fd  Fort-Firewall@3.22.0/64bit/FortFirewall-3.22.0-windows10-x86_64.exe
-13fb20d73f66a9e224db9e5f144cf5f857b536b28c877d9a5ae1f71192220768  Fort-Firewall@3.22.0/arm64/FortFirewall-3.22.0-windows10-arm64.exe
+bc08b3efa341b2dc54a2b212be557eea774644e8184af0668fd096370132afa1  Fort-Firewall@3.22.1/64bit/FortFirewall-3.22.1-windows10-x86_64.exe
+bced584ea63e509ff743596e1e32f92d4ca4de96cba6acbb80847c4abeff805d  Fort-Firewall@3.22.1/arm64/FortFirewall-3.22.1-windows10-arm64.exe
 328be97e3cf20f874c45f3e7d0e900dac0963ef906f31fe992dfeb2e9984915a  FreeCAD-Weekly@2026.12.09/64bit/FreeCAD_weekly-2026.12.09-Windows-x86_64.7z
 82d3a8214a0c8e5b56f917ff65840f288216ff1fe9118d3801813a046b59d2d5  FreeCAD-Weekly@2026.12.09/arm64/FreeCAD_weekly-2026.12.09-Windows-arm64-experimental.7z
 0c2cb45799d3f1aa668289dbca48e77b90fc359534d81cd82431ab4a45f953d1  Freesm-Launcher@2.3.2/64bit/FreesmLauncher-Windows-MSVC-Portable-2.3.2.zip
 e068fc349abf4d32de8dc9a215b72f58df793ad736c6aaa7aaf0d4b12b218129  Freesm-Launcher@2.3.2/arm64/FreesmLauncher-Windows-MSVC-arm64-Portable-2.3.2.zip
-cca9986ed9d8e66a76f054ce6ae8b6f0a94889b8760a55dde68565215139cc88  Geo-Aggregator@20261216-1359/geoip_GA.dat
-65c920f47547fff84dd03d8d261eefd6931fc57440ac0f4975351d079b22929e  Geo-Aggregator@20261216-1359/geosite_GA.dat
+64be2c947a97d4d0df80a75f944695e1fc72c40a57a077d96c65758029418d62  Geo-Aggregator@20261217-0917/geoip_GA.dat
+ac6546c566dec3e2c38604a64bbfdeff7ed9a409ba9b4480a2a743a1d03c813e  Geo-Aggregator@20261217-0917/geosite_GA.dat
 e93b966cabfc9a85658b3e4630314517ae4efa435978c3c141744a5ca0dd13b7  Google-Chrome-Beta@160.0.8195.19/32bit/160.0.8195.19_chrome_installer_uncompressed.exe
 280ebaaa1b4b73d92ddf6cd4020c694fcbcbb4b0674c44293cb1495f53649a1b  Google-Chrome-Beta@160.0.8195.19/64bit/160.0.8195.19_chrome_installer_uncompressed.exe
-d23e2e9431c8432f8007e50d3bad88b35467fd06b1aafe33695d4182d3b7fec9  Google-Chrome-Canary@162.0.8222.0/64bit/162.0.8222.0_chrome_installer_uncompressed.exe
-a91f891da7dc394d904dd4edebdb4d740c5427c6b35ada580eac5c8908c73275  Google-Chrome-Canary@162.0.8222.0/arm64/162.0.8222.0_chrome_installer_uncompressed.exe
+379788a9958082bd5f737c8e580b0aa457ae451f91f77bb95ec800049fa1d423  Google-Chrome-Canary@162.0.8223.0/64bit/162.0.8223.0_chrome_installer_uncompressed.exe
+a16eaa0d845028b1eea149932d4c59833efafb4a1e3c6c12d55c141a87100f0d  Google-Chrome-Canary@162.0.8223.0/arm64/162.0.8223.0_chrome_installer_uncompressed.exe
 d81e4f90316866cdf79fef6bc487566f9eb86865d91ac0fc3190ba1946e81be9  Google-Chrome-Dev@161.0.8198.0/32bit/161.0.8198.0_chrome_installer_uncompressed.exe
 4d73868e5cfcbac7eaccfecf38dba65e082f492b349c0ae4720e640c2ad220a5  Google-Chrome-Dev@161.0.8198.0/64bit/161.0.8198.0_chrome_installer_uncompressed.exe
 1d67f515c333b84aedbd3c92971af6bc4841f2d0bc7302bcc6bf775c7880b85e  Google-Chrome@159.0.8154.108/32bit/159.0.8154.108_chrome_installer_uncompressed.exe
@@ -117,18 +119,18 @@ d71b91b9b7a9bcc218c4206dc64eea08f6c34f55c4bd9b3433fbd2a743e65416  Microsoft-Team
 e3f601d61cd03d73857a45826fee0292a6ed8b1bdec149953aed2527c7a4f6df  NodeJS-LTS@26.15.0/arm64/node-v26.15.0-win-arm64.7z
 238843e66c84218d594cbcc7d2d9ac25fe8df0107f1ccf93a705561f56bde13e  NodeJS@26.15.0/64bit/node-v26.15.0-win-x64.7z
 e3f601d61cd03d73857a45826fee0292a6ed8b1bdec149953aed2527c7a4f6df  NodeJS@26.15.0/arm64/node-v26.15.0-win-arm64.7z
-0998e169cb37df701eb70e42ba79ffbe06f0687ee9b5184db5560a4bfd8d378d  OCCT@18.0.1/os:Windows
-540e14f8a23d49aa0af3fdcd558e920834482b0c8dfcb8d61ae6356a923dd988  Ollama-App@0.40.22/OllamaSetup.exe
-8c07d3b7cdc20d8d5a5e129b44f2001e1bd55a06623c448ddcfa91673103f0a8  Ollama-ROCm@0.40.22/64bit/ollama-windows-amd64.zip
-6c605f1e61416c4e6dc105926459708962980bdead5a7d0fb09779f5bfce64dd  Ollama-ROCm@0.40.22/64bit/ollama-windows-amd64-rocm.zip
-8c07d3b7cdc20d8d5a5e129b44f2001e1bd55a06623c448ddcfa91673103f0a8  Ollama@0.40.22/64bit/ollama-windows-amd64.zip
-5365065ba4c90299453726ad209fbe018afca1f135e120ba0b2a3461e11797b7  Ollama@0.40.22/arm64/ollama-windows-arm64.zip
-ef1ccd7228bba9786735dcc0bdaee5e75b20a56349a76a3ffefa14ded3661a20  OpenClaw@2026.12.13/openclaw-2026.12.13.tgz
-9815f0eaeab5326dc1cbbe80ffe77eb8e71305805f8d4e8e07ec8aa10ec75cb3  OpenCode-Desktop@2.6.1/64bit/opencode-desktop-win-x64.exe
-85d11b11756d30331041883839517e9d87be091611a47c28e52a1625ce42367a  OpenCode-Desktop@2.6.1/arm64/opencode-desktop-win-arm64.exe
-3b432dfb6294b4e394ed13ad99c009f0ebed4f7717ce2ad596426b9dc0f0db73  opencode@2.6.1/64bit/cli-windows-x64-2.6.1.tgz
-2be772463214b3c4831ecc1525d259a1a33ec95fd160e043da9a51a7c7e49564  opencode@2.6.1/64bit/cli-windows-x64-baseline-2.6.1.tgz
-de84b437ce7583ffb31717d7c2eded2a2990532f2318ce4a4ecd75532e375d13  opencode@2.6.1/arm64/cli-windows-arm64-2.6.1.tgz
+ae2373b7c824b380474f9c6ed157d5eb70fc33e903c9645d5ce1508ef5b10fdc  OCCT@18.0.2/os:Windows
+ab11abbbec528719564035320b059156dce1b5b7812c36c0c5ca7c581ca35e99  Ollama-App@0.40.23/OllamaSetup.exe
+c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358  Ollama-ROCm@0.40.23/64bit/ollama-windows-amd64.zip
+a989baadcb06ce26efa64e4bf3bcde18ea9c4c73148521db851d894ba4b51e0e  Ollama-ROCm@0.40.23/64bit/ollama-windows-amd64-rocm.zip
+c43626a8ce01eb4c7b87cc2feca472871ce4acf040c8a3ddccde176e02af8358  Ollama@0.40.23/64bit/ollama-windows-amd64.zip
+274c63f91e61f598dd20fd5f406e2e7ffccc02359315f4148b95fa736f57effd  Ollama@0.40.23/arm64/ollama-windows-arm64.zip
+d5e40ad43a2d0a72ee90bd9b64f541ce627a5548595191be79b0f0a1f37ad220  OpenClaw@2026.12.14/openclaw-2026.12.14.tgz
+0d3aac707352bca493cfd396dabcd3222f60e16bbe8be2d02225529cd12a4409  OpenCode-Desktop@2.6.3/64bit/opencode-desktop-win-x64.exe
+96476d225c02e491e21a406b6a936f25449c598fd3ee076ed446be8338a41af5  OpenCode-Desktop@2.6.3/arm64/opencode-desktop-win-arm64.exe
+539fe67af6ab27eacdc2dead6ad5fa00fa7ef9d957d9c1d4edc4bba77bbd7172  opencode@2.6.3/64bit/cli-windows-x64-2.6.3.tgz
+e1905078b326c591a3ff2088b58aec748795188ecdfa47cbd099a6b20695cc40  opencode@2.6.3/64bit/cli-windows-x64-baseline-2.6.3.tgz
+cd7a60c9e7021350340d4ccfaeaff9a490e259cc4a81440d5ff358fe287665dd  opencode@2.6.3/arm64/cli-windows-arm64-2.6.3.tgz
 08ba1904960ecc6f49dfd21f7ee9b1012ce69ae0ee9cbf3e9a8c388ed71929bb  OpenDream-Compiler@20261213.0733/64bit/DMCompiler_win-x64.tar.gz
 22d17086dd42f71faa68c423fb9f41693ab0d6177fb4421dd676acf1d0f257a4  OpenDream-Server@20261213.0733/64bit/OpenDreamServer_win-x64.tar.gz
 c09a9f04955e1b711424ec5b0236b064ce53bd20cd8c9ca7de1c9687ec8bd850  OpenSSL-Light@4.1.0/32bit/Win32OpenSSL_Light-4_1_0.exe
