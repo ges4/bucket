@@ -63,3 +63,7 @@ The [DEV-tools](https://github.com/anderlli0053/DEV-tools) bucket has two CKAN m
 Neither is in Scoop's official buckets.
 
 [All packages](../../README.md#packages)
+
+## Development channel
+
+[CKAN-Dev](ckan-dev.md) and [CKAN-NetFx-Dev](ckan-netfx-dev.md) track upstream development builds. All four variants are mutually exclusive and share user data. Back up AppData and game CKAN folders before switching; see the dev package pages for migration and rolling-download limits.
