@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 18 Dec 2026
 
+- [x] **CKAN dev packaging**: prepared CKAN-Dev and CKAN-NetFx-Dev 1.36.5.26274, official binaries, hashes, version checks, conflict checks and documentation. Windows lifecycle, VirusTotal and live autoupdate validation remain in research.
+
 - [x] **scoop-search**: added [scoop-search](docs/packages/scoop-search.md) 2.1.0, official x64 EXE, verified release digest, usage shortcut, conflict checks and autoupdate. Windows lifecycle and VirusTotal analysis remain unverified.
 
 ## 15 Dec 2026

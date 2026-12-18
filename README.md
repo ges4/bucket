@@ -235,6 +235,8 @@ scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
 | [`RimSort`](docs/packages/rimsort.md) | [RimSort/RimSort](https://github.com/RimSort/RimSort) (GPL-3.0-or-later) | Mod manager for RimWorld: load order, Workshop mods through SteamCMD |
 | [`CKAN`](docs/packages/ckan.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Mod manager for Kerbal Space Program, self-contained .NET 10 build |
 | [`CKAN-NetFx`](docs/packages/ckan-netfx.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Mod manager for Kerbal Space Program, small .NET Framework 4.8.1 build |
+| [`CKAN-NetFx-Dev`](docs/packages/ckan-netfx-dev.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Development channel, .NET Framework 4.8.1 |
+| [`CKAN-Dev`](docs/packages/ckan-dev.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Development channel, self-contained .NET 10 x64 |
 | [`KML`](docs/packages/kml.md) | [my-th-os/KML](https://github.com/my-th-os/KML) | Save file editor for Kerbal Space Program (Kerbal Markup Lister) |
 | [`KSP-Mod-Admin`](docs/packages/ksp-mod-admin.md) | [MacTee/KSP-Mod-Admin-aOS](https://github.com/MacTee/KSP-Mod-Admin-aOS) (CC BY-NC-SA 3.0 DE) | Mod manager for Kerbal Space Program from archives and URLs (abandoned since 2019) |
 | [`KSP-Retooled-Launcher`](docs/packages/ksp-retooled-launcher.md) | [KSP1Retooled/launcher](https://github.com/KSP1Retooled/launcher) | Installs KSP Retooled, the community continuation of Kerbal Space Program 1, by patching a stock KSP 1.12.5 |
@@ -249,6 +251,8 @@ scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
 scoop install gesu/Ahwoo        # beta; runs the official installer for your account
 scoop install gesu/Gale            # Thunderstore mod manager
 scoop install gesu/RimSort         # RimWorld mod manager; conflicts with games/rimsort
+scoop install gesu/CKAN-Dev      # development channel; choose one CKAN variant
+scoop install gesu/CKAN-NetFx-Dev      # development channel; choose one CKAN variant
 scoop install gesu/CKAN            # KSP mod manager, .NET 10 build
 scoop install gesu/CKAN-NetFx      # KSP mod manager, .NET Framework build; one of the two
 scoop install gesu/KML             # KSP save file editor

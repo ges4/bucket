@@ -81,6 +81,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Validation and upstream work
 
+- [ ] Complete [CKAN dev validation](docs/research/ckan-dev.md#remaining-tasks).
+
 - [ ] Complete [UniGetUI icons](docs/research/unigetui-icons.md#remaining-tasks). <a id="icons-for-unigetui"></a>
 - [ ] Complete [Windows validation](docs/research/windows-validation.md#remaining-tasks). <a id="checks-on-windows"></a>
 - [ ] Complete [Upstream fixes](docs/research/upstream-fixes.md#remaining-tasks). <a id="upstream-fixes"></a>

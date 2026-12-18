@@ -68,6 +68,8 @@ Research behind some manifests, kept as data where it fits:
 
 - [`boorusama.md`](boorusama.md): Windows x64 release metadata, archive packaging, update ownership, user data and outstanding validation.
 
+- [`ckan-dev.md`](ckan-dev.md): official development binaries, rolling S3 downloads, package variants and outstanding acceptance checks.
+
 ## Additional research and work plans
 
 - [File associations](file-associations.md)
