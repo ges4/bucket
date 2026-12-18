@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "385f024b055fd55e84fa3ddd596568619dd4dea18e52bee0d779e3ebcde1dfb0",
-  "manifests": 527,
-  "applications": 416,
+  "snapshot_sha256": "0519cdbf6990baf3251b2f5a33c50f39b3dacf5404cf4244f207251c224502ae",
+  "manifests": 528,
+  "applications": 417,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 416,
+  "eligible": 417,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 489,
-      "applications": 378,
+      "manifests": 490,
+      "applications": 379,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -182,6 +182,7 @@
         "MeshApp",
         "MeshApp-Unstable",
         "MeshMonitor",
+        "MeshMonitor-rc",
         "Meshtastic-CLI",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
@@ -572,7 +573,7 @@
     "x86": {
       "declared": 120,
       "unknown": 150,
-      "not_declared": 146,
+      "not_declared": 147,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -921,6 +922,7 @@
         "MeshApp",
         "MeshApp-Unstable",
         "MeshMonitor",
+        "MeshMonitor-rc",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -997,7 +999,7 @@
       ]
     },
     "x64": {
-      "declared": 268,
+      "declared": 269,
       "unknown": 148,
       "not_declared": 0,
       "declared_names": [
@@ -1114,6 +1116,7 @@
         "MeshApp",
         "MeshApp-Unstable",
         "MeshMonitor",
+        "MeshMonitor-rc",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "Microsoft-Teams",
@@ -1425,7 +1428,7 @@
     "arm64": {
       "declared": 145,
       "unknown": 158,
-      "not_declared": 113,
+      "not_declared": 114,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1778,6 +1781,7 @@
         "MeshApp",
         "MeshApp-Unstable",
         "MeshMonitor",
+        "MeshMonitor-rc",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -1853,7 +1857,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 269,
+    "floss": 270,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -1979,6 +1983,7 @@
       "MeshApp",
       "MeshApp-Unstable",
       "MeshMonitor",
+      "MeshMonitor-rc",
       "Meshtastic-CLI",
       "Meshtastic-Network-Management-Client",
       "Meshtastic-Network-Management-Client-Pre",
@@ -2465,6 +2470,7 @@
       "MeshApp": "AGPL-3.0-only",
       "MeshApp-Unstable": "AGPL-3.0-only",
       "MeshMonitor": "BSD-3-Clause",
+      "MeshMonitor-rc": "BSD-3-Clause",
       "Meshtastic-CLI": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client-Pre": "GPL-3.0-only",
@@ -2702,10 +2708,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 324,
-  "autoupdate": 320,
+  "checkver": 325,
+  "autoupdate": 321,
   "checkver_percent": 77.9,
-  "autoupdate_percent": 76.9,
+  "autoupdate_percent": 77.0,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
