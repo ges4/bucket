@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "bd4c0a70be50e4377eabf474d12f21b83cd0e784f41e7130d64ae909203cbdd4",
-  "manifests": 524,
-  "applications": 413,
+  "snapshot_sha256": "0e18517fac1759bde0b8e85a551393b30898d7c5914847a887278ffa557e0536",
+  "manifests": 526,
+  "applications": 415,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 413,
+  "eligible": 415,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 487,
-      "applications": 376,
+      "manifests": 489,
+      "applications": 378,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -46,7 +46,9 @@
         "CH341SER-Driver",
         "CH343SER-Driver",
         "CKAN",
+        "CKAN-Dev",
         "CKAN-NetFx",
+        "CKAN-NetFx-Dev",
         "CP210x-Driver",
         "Character-Map-UWP",
         "Chocolate4U-Iran-v2ray-rules",
@@ -507,7 +509,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 91.0
+      "application_percent": 91.1
     },
     "daily": {
       "manifests": 29,
@@ -568,8 +570,8 @@
   "architectures": {
     "x86": {
       "declared": 120,
-      "unknown": 149,
-      "not_declared": 144,
+      "unknown": 150,
+      "not_declared": 145,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -712,6 +714,7 @@
         "CH341SER-Driver",
         "CH343SER-Driver",
         "CKAN-NetFx",
+        "CKAN-NetFx-Dev",
         "CP210x-Driver",
         "Character-Map-UWP",
         "Chocolate4U-Iran-v2ray-rules",
@@ -857,6 +860,7 @@
         "Bun",
         "CADCraft",
         "CKAN",
+        "CKAN-Dev",
         "Claude-Code",
         "Claude-Code-Usage-Monitor",
         "Claude-Desktop",
@@ -991,8 +995,8 @@
       ]
     },
     "x64": {
-      "declared": 266,
-      "unknown": 147,
+      "declared": 267,
+      "unknown": 148,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1009,6 +1013,7 @@
         "Bun",
         "CADCraft",
         "CKAN",
+        "CKAN-Dev",
         "Claude-Code",
         "Claude-Code-Usage-Monitor",
         "Claude-Desktop",
@@ -1282,6 +1287,7 @@
         "CH341SER-Driver",
         "CH343SER-Driver",
         "CKAN-NetFx",
+        "CKAN-NetFx-Dev",
         "CP210x-Driver",
         "Character-Map-UWP",
         "Chocolate4U-Iran-v2ray-rules",
@@ -1415,8 +1421,8 @@
     },
     "arm64": {
       "declared": 145,
-      "unknown": 157,
-      "not_declared": 111,
+      "unknown": 158,
+      "not_declared": 112,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1584,6 +1590,7 @@
         "CH341SER-Driver",
         "CH343SER-Driver",
         "CKAN-NetFx",
+        "CKAN-NetFx-Dev",
         "CP210x-Driver",
         "Character-Map-UWP",
         "Chocolate4U-Iran-v2ray-rules",
@@ -1732,6 +1739,7 @@
         "ArtCraft",
         "Bambu-Studio",
         "CKAN",
+        "CKAN-Dev",
         "Claude-Code-Usage-Monitor",
         "Codecraft-Lite",
         "CopyQ",
@@ -1841,7 +1849,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 266,
+    "floss": 268,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -1863,7 +1871,9 @@
       "Bun",
       "CADCraft",
       "CKAN",
+      "CKAN-Dev",
       "CKAN-NetFx",
+      "CKAN-NetFx-Dev",
       "Character-Map-UWP",
       "Chocolate4U-Iran-v2ray-rules",
       "Chocolatey",
@@ -2267,7 +2277,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.4,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2301,7 +2311,9 @@
       "CH341SER-Driver": "Proprietary",
       "CH343SER-Driver": "Proprietary",
       "CKAN": "MIT",
+      "CKAN-Dev": "MIT",
       "CKAN-NetFx": "MIT",
+      "CKAN-NetFx-Dev": "MIT",
       "CP210x-Driver": "Proprietary",
       "Character-Map-UWP": "MIT",
       "Chocolate4U-Iran-v2ray-rules": "GPL-3.0-only",
@@ -2684,10 +2696,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 321,
-  "autoupdate": 317,
-  "checkver_percent": 77.7,
-  "autoupdate_percent": 76.8,
+  "checkver": 323,
+  "autoupdate": 319,
+  "checkver_percent": 77.8,
+  "autoupdate_percent": 76.9,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
