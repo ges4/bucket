@@ -24,6 +24,9 @@ Related bucket material: [mesh node USB drivers](../mesh-node-usb-drivers.md), [
 
 ### Mesh radio clients
 
+- [x] **MeshMonitor packaging**: added [MeshMonitor](../../packages/meshmonitor.md) 4.18.3, extracted official Windows x64 NSIS, bundled Node/Apprise, verified GitHub SHA-256, stable asset-gated checkver and digest autoupdate.
+- [ ] **MeshMonitor validation**: clean Windows unattended install on a prepared WebView2 system; runtime detection; tray/dashboard launch; external-install and data-lock safeguards; child shutdown; update/database preservation; uninstall; forced autoupdate; VirusTotal. No UniGetUI icon requested.
+
 Candidates from [meshtastic.ru/cliens/](https://meshtastic.ru/cliens/), checked on 15 Dec 2026. None of the following was found in the bucket, Main or Extras by code search; the all-bucket search on scoop.sh requires JavaScript and was inconclusive. The existing Meshtastic-CLI and planned Meshtastic-Web-Flasher are separate products.
 
 - [ ] **Meshtastic-Network-Management-Client-Pre validation**: Windows install/launch/BLE, shared settings, conflicts, autoupdate, uninstall, VirusTotal and original UniGetUI icon.

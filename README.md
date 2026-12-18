@@ -798,6 +798,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 
 | Package | Upstream | About |
 |---|---|---|
+| [`MeshMonitor`](docs/packages/meshmonitor.md) | [Yeraze/meshmonitor](https://github.com/Yeraze/meshmonitor) (BSD-3-Clause) | Mesh dashboard; Windows x64 tray launcher with bundled server |
 | [`MeshApp`](docs/packages/meshapp.md) | [MeshApp](https://meshapp.ru/) (AGPL-3.0-only) | Meshtastic / MeshCore desktop client; maps, telemetry, BLE and RPC |
 | [`MeshApp-Unstable`](docs/packages/meshapp-unstable.md) | [MeshApp](https://meshapp.ru/) (AGPL-3.0-only) | Unstable Meshtastic / MeshCore desktop client |
 | [`Meshtastic-CLI`](docs/packages/meshtastic-cli.md) | [meshtastic/python](https://github.com/meshtastic/python) (GPL-3.0-only) | Official mesh-radio CLI; serial, TCP and BLE; private Python with uv |
@@ -808,6 +809,7 @@ scoop install gesu/Sensor-Hub-Configuration-Tool-NG
 | [`osmo-fl2k`](docs/packages/osmo-fl2k.md) | [osmocom/osmo-fl2k](https://github.com/osmocom/osmo-fl2k) (GPL-2.0-or-later) | FL2000 USB 3.0 VGA adapter DAC tools; fixed Windows archive |
 
 ```powershell
+scoop install gesu/MeshMonitor
 scoop install gesu/MeshApp
 scoop install gesu/MeshApp-Unstable
 scoop install gesu/Meshtastic-CLI
