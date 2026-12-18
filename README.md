@@ -91,6 +91,22 @@ scoop bucket add gesu https://github.com/ges4/bucket
 
 `gesu` is only a local name for the bucket; any other name works too.
 
+> [!TIP]
+> For faster searches across your installed buckets, install [scoop-search](docs/packages/scoop-search.md):
+>
+> ```powershell
+> scoop install gesu/scoop-search
+> scoop-search nodejs
+> ```
+>
+> To use it through `scoop search` in the current PowerShell session:
+>
+> ```powershell
+> . ([ScriptBlock]::Create((& scoop-search --hook | Out-String)))
+> ```
+>
+> Add the hook line to your PowerShell profile (`$PROFILE`) to enable it in future sessions.
+
 > [!WARNING]
 > This bucket's history is occasionally rewritten (force-pushed), most recently on 28 November 2026. After that, `scoop update` may fail to pull the bucket (a git error such as *divergent branches* or *Not possible to fast-forward*) or merge the old history back into your copy. Either way, [`bin/Repair-BucketHistory.ps1`](bin/Repair-BucketHistory.ps1) fixes it (see the [CHANGELOG](CHANGELOG.md#2026-11-28-history-of-main-rewritten) for how to run it), or reset your copy to GitHub's by hand:
 >
