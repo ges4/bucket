@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 18 Dec 2026
 
+- [x] **MeshMonitor RC**: prepared [MeshMonitor-rc](docs/packages/meshmonitor-rc.md) 4.18.3-rc8, verified x64 installer and digest, RC-only asset-gated version checks and shared-channel safeguards. Windows and VirusTotal validation remain in research.
+
 - [x] **MeshMonitor**: prepared 4.18.3 Windows x64 Desktop packaging, verified installer extraction and upstream digest, added safeguards and documentation. Windows lifecycle and VirusTotal remain in [research](docs/research/mesh-radio/README.md#remaining-tasks).
 
 - [x] **CKAN dev packaging**: prepared CKAN-Dev and CKAN-NetFx-Dev 1.36.5.26274, official binaries, hashes, version checks, conflict checks and documentation. Windows lifecycle, VirusTotal and live autoupdate validation remain in research.
