@@ -1,5 +1,5 @@
 {
-    "version": "163.0b5",
+    "version": "163.0b6",
     "description": "Firefox Developer Edition: Mozilla's web browser, the beta-based edition for web developers. English (en-US); profile in Scoop's persist folder.",
     "homepage": "https://github.com/ges4/bucket/blob/HEAD/docs/packages/firefox-developer.md",
     "license": "MPL-2.0",
@@ -23,16 +23,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b5/win64/en-US/Firefox%20Setup%20163.0b5.exe#/dl.7z",
-            "hash": "sha512:14bc11bf3e71b9739e4e98da1c8d214322408ca4972d7026420f34eaa5adc2ea42b7da41c60f7662561d0420d917c4a848ab0eed37b25637b9aeed42be4d76fc"
+            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b6/win64/en-US/Firefox%20Setup%20163.0b6.exe#/dl.7z",
+            "hash": "sha512:d826d2b3649cde7ff01bbe6681dd9c125ebdd471a2f840d4eb2a494555e4e3b0b24207f74b1f6f7030eafbe67a13a5347297bcfa7aa0926516e09c752476ddf2"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b5/win32/en-US/Firefox%20Setup%20163.0b5.exe#/dl.7z",
-            "hash": "sha512:8807461413a6a73d8d6f6280a2f055645f863fd841b69bacb441cf5461fd5f1932240ec8619f830d24e8b66225c60bb34bddb4b12b9d37dc24cc2310457f6d15"
+            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b6/win32/en-US/Firefox%20Setup%20163.0b6.exe#/dl.7z",
+            "hash": "sha512:777e52aba2083f18d90d381df7a569494d22668192a8da4a24a25f87c8ab397cdf59286986cc72c7631ee497cfeae292be554889b185f42ad0f27a58f65fd8a8"
         },
         "arm64": {
-            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b5/win64-aarch64/en-US/Firefox%20Setup%20163.0b5.exe#/dl.7z",
-            "hash": "sha512:b895a5fce9f03b16e1a71cda211f410f8f896e3f21e47ecf5b6c874bd1e2aa8632fa80c4499f7ab2719c4dd4839e2299c7db69a7767cb6e8262ce258da3090db"
+            "url": "https://archive.mozilla.org/pub/devedition/releases/163.0b6/win64-aarch64/en-US/Firefox%20Setup%20163.0b6.exe#/dl.7z",
+            "hash": "sha512:86e880c8942c71b4c886d28a14c15aa517b53a04123a47e85e233e780250e4f5f85fa977de57ace109add538fab8574e4726ede76b93e57d2f8f0d01f0929a31"
         }
     },
     "extract_dir": "core",
