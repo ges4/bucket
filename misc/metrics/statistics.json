@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "44067f4f961e6665d7f1492cf10668a7b2a23aa8dec6bdbc3896c566a64ebe51",
-  "manifests": 526,
-  "applications": 415,
+  "snapshot_sha256": "4176a4889234b66ecb2aca7d286e9e8099207809ebb1d8f4a5865b3f6dd48ec7",
+  "manifests": 527,
+  "applications": 416,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 415,
+  "eligible": 416,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -40,7 +40,6 @@
         "BYOND-Beta",
         "BabelMap",
         "Bambu-Studio",
-        "Borderless-Gaming",
         "Bun",
         "CADCraft",
         "CH341SER-Driver",
@@ -182,6 +181,7 @@
         "MediaTek-VCOM-Driver",
         "MeshApp",
         "MeshApp-Unstable",
+        "MeshMonitor",
         "Meshtastic-CLI",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
@@ -509,15 +509,16 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 91.1
+      "application_percent": 90.9
     },
     "daily": {
-      "manifests": 29,
-      "applications": 29,
+      "manifests": 30,
+      "applications": 30,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
+        "Borderless-Gaming",
         "Bulk-Crap-Uninstaller",
         "DarkMX",
         "DriverStore-Explorer",
@@ -547,7 +548,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 7.0
+      "application_percent": 7.2
     },
     "eol": {
       "manifests": 8,
@@ -571,7 +572,7 @@
     "x86": {
       "declared": 120,
       "unknown": 150,
-      "not_declared": 145,
+      "not_declared": 146,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -919,6 +920,7 @@
         "MaterialCraft",
         "MeshApp",
         "MeshApp-Unstable",
+        "MeshMonitor",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -995,7 +997,7 @@
       ]
     },
     "x64": {
-      "declared": 267,
+      "declared": 268,
       "unknown": 148,
       "not_declared": 0,
       "declared_names": [
@@ -1111,6 +1113,7 @@
         "MediaTek-VCOM-Driver",
         "MeshApp",
         "MeshApp-Unstable",
+        "MeshMonitor",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "Microsoft-Teams",
@@ -1422,7 +1425,7 @@
     "arm64": {
       "declared": 145,
       "unknown": 158,
-      "not_declared": 112,
+      "not_declared": 113,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1774,6 +1777,7 @@
         "MediaTek-VCOM-Driver",
         "MeshApp",
         "MeshApp-Unstable",
+        "MeshMonitor",
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
@@ -1849,7 +1853,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 268,
+    "floss": 269,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -1974,6 +1978,7 @@
       "MaterialCraft",
       "MeshApp",
       "MeshApp-Unstable",
+      "MeshMonitor",
       "Meshtastic-CLI",
       "Meshtastic-Network-Management-Client",
       "Meshtastic-Network-Management-Client-Pre",
@@ -2277,7 +2282,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2459,6 +2464,7 @@
       "MediaTek-VCOM-Driver": "Proprietary",
       "MeshApp": "AGPL-3.0-only",
       "MeshApp-Unstable": "AGPL-3.0-only",
+      "MeshMonitor": "BSD-3-Clause",
       "Meshtastic-CLI": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client": "GPL-3.0-only",
       "Meshtastic-Network-Management-Client-Pre": "GPL-3.0-only",
@@ -2696,9 +2702,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 323,
-  "autoupdate": 319,
-  "checkver_percent": 77.8,
+  "checkver": 324,
+  "autoupdate": 320,
+  "checkver_percent": 77.9,
   "autoupdate_percent": 76.9,
   "alias_names": [
     "Android-Drivers-All",
