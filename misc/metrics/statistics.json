@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 491,
-      "applications": 380,
+      "manifests": 490,
+      "applications": 379,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -309,7 +309,6 @@
         "Tixati",
         "TortoiseSVN",
         "Total-Registry",
-        "TrueConf",
         "TurboWarp",
         "Tweego",
         "Twine-1",
@@ -511,11 +510,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 90.9
+      "application_percent": 90.7
     },
     "daily": {
-      "manifests": 30,
-      "applications": 30,
+      "manifests": 31,
+      "applications": 31,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -541,6 +540,7 @@
         "Radmin-VPN",
         "Tabby",
         "Tftpd64",
+        "TrueConf",
         "UltraDefrag",
         "UsbDk",
         "Victoria",
@@ -550,7 +550,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 7.2
+      "application_percent": 7.4
     },
     "eol": {
       "manifests": 8,
