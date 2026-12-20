@@ -1,5 +1,7 @@
 # Research
 
+- [`teamspeak.md`](teamspeak.md): historical client and server releases, archive recovery, published hashes and packaging gates.
+
 Research behind some manifests, kept as data where it fits:
 
 - [`manifest-notes.md`](manifest-notes.md): 531-manifest notes audit, maintenance-status relocation, preserved security warnings and static verification.
