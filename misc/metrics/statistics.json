@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "60c8308bb54ffcf173d5bba6b1d1309b7932a0150e4883960a7a1623697f4190",
-  "manifests": 529,
-  "applications": 418,
+  "snapshot_sha256": "9cba115a8a07b08d4e9378d77f2c58210673ea6e936ad71f4a7d64d7944c7007",
+  "manifests": 530,
+  "applications": 419,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 418,
+  "eligible": 419,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 490,
-      "applications": 379,
+      "manifests": 491,
+      "applications": 380,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -251,6 +251,7 @@
         "Python-3",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "Qwen-Code",
         "RTL-SDR-Blog",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
@@ -574,7 +575,7 @@
     "x86": {
       "declared": 120,
       "unknown": 150,
-      "not_declared": 148,
+      "not_declared": 149,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -946,6 +947,7 @@
         "PrusaSlicer",
         "Pumpkin",
         "QDL",
+        "Qwen-Code",
         "RTLSDR-Scanner",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
@@ -1001,7 +1003,7 @@
       ]
     },
     "x64": {
-      "declared": 270,
+      "declared": 271,
       "unknown": 148,
       "not_declared": 0,
       "declared_names": [
@@ -1155,6 +1157,7 @@
         "Python-3",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "Qwen-Code",
         "RTL-SDR-Blog",
         "RTLSDR-Scanner",
         "RealiTLScanner",
@@ -1431,7 +1434,7 @@
     "arm64": {
       "declared": 146,
       "unknown": 158,
-      "not_declared": 114,
+      "not_declared": 115,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1801,6 +1804,7 @@
         "Python-2",
         "QDL",
         "Qualcomm-QDLoader-Driver",
+        "Qwen-Code",
         "RTL-SDR-Blog",
         "RTLSDR-Scanner",
         "RealiTLScanner",
@@ -1861,7 +1865,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 270,
+    "floss": 271,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2034,6 +2038,7 @@
       "Python-2",
       "Python-3",
       "QDL",
+      "Qwen-Code",
       "RTL-SDR-Blog",
       "RTLSDR-Scanner",
       "RealiTLScanner",
@@ -2292,7 +2297,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.7,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2551,6 +2556,7 @@
       "Python-3": "PSF-2.0",
       "QDL": "BSD-3-Clause",
       "Qualcomm-QDLoader-Driver": "Proprietary",
+      "Qwen-Code": "Apache-2.0",
       "RTL-SDR-Blog": "GPL-2.0-or-later",
       "RTLSDR-Scanner": "GPL-3.0-or-later",
       "Radmin-VPN": "Freeware",
@@ -2714,10 +2720,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 326,
-  "autoupdate": 322,
+  "checkver": 327,
+  "autoupdate": 323,
   "checkver_percent": 78.0,
-  "autoupdate_percent": 77.0,
+  "autoupdate_percent": 77.1,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
