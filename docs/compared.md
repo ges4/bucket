@@ -77,6 +77,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 | [`Ollama`](packages/ollama.md) | `main/ollama` | Same files and hashes. Shortcuts for the server and for help; stops while another Ollama package or Ollama's setup is installed, and an update while Ollama runs | |
 | [`Ollama-App`](packages/ollama-app.md) | `extras/ollama-full` | Same file and hash, another app name. Stops while another Ollama package or Ollama's setup is installed, and an update while Ollama runs | |
 | [`Codex`](packages/codex.md) | `main/codex` | Shortcut in Scoop Apps that opens it in the profile folder; stops on another Scoop app owning `codex` and warns about an npm copy | — |
+| [`Qwen-Code`](packages/qwen-code.md) | `zeldrisho/scoop-bucket/qwen-code` | Official standalone x64 archive with its own runtime; upstream SHA-256; conflict check and Scoop Apps shortcut | Uses the smaller `cli.js` release asset with a shared Node.js dependency; no standalone runtime |
 | [`Cursor`](packages/cursor.md) | `extras/cursor` | Same files and portable mode; stops on a copy from Cursor's installer instead of running next to it | — |
 | [`opencode`](packages/opencode.md) | `main/opencode` | Same files. Picks the AVX2 or the baseline x64 build for the CPU; shortcut that starts it in your profile folder; checks for other `opencode` | |
 | [`OpenCode-Desktop`](packages/opencode-desktop.md) | `extras/opencode-desktop` | Same files and method; links the CLI package and the shared config | — |

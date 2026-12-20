@@ -893,6 +893,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Cline-Extension`](docs/packages/cline-extension.md) | [Open VSX](https://open-vsx.org/extension/saoudrizwan/claude-dev) (Apache-2.0) | Cline extension, installed into every VS Code-based editor on the PATH |
 | [`Codex`](docs/packages/codex.md) | [openai/codex](https://github.com/openai/codex) (Apache-2.0) | OpenAI's Codex CLI, AI coding agent for the terminal |
 | [`Codex-Desktop`](docs/packages/codex-desktop.md) | [developers.openai.com](https://developers.openai.com/codex/app/windows) (proprietary) | OpenAI's Codex desktop app, the Microsoft Store package, installed from Microsoft's Store delivery service |
+| [`Qwen-Code`](docs/packages/qwen-code.md) | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) (Apache-2.0) | Open-source AI coding agent for the terminal; standalone x64 build with its own Node.js runtime |
 | [`Cursor`](docs/packages/cursor.md) | [cursor.com](https://cursor.com/) (proprietary) | AI code editor based on VS Code; portable mode, settings and extensions in persist |
 | [`Kilo-Code`](docs/packages/kilo-code.md) | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) (MIT) | Kilo Code CLI, AI coding agent for the terminal; AVX2 or baseline build picked for the CPU |
 | [`Kilo-Code-Extension`](docs/packages/kilo-code-extension.md) | [Open VSX](https://open-vsx.org/extension/kilocode/kilo-code) (MIT) | Kilo Code extension, installed into every VS Code-based editor on the PATH |
@@ -960,6 +961,7 @@ scoop install gesu/Cline
 scoop install gesu/Cline-Extension  # into VS Code, Cursor, VSCodium, Windsurf
 scoop install gesu/Codex           # conflicts with main/codex
 scoop install gesu/Codex-Desktop   # per user, the Store package
+scoop install gesu/Qwen-Code       # official standalone x64 build
 scoop install gesu/Cursor          # conflicts with extras/cursor
 scoop install gesu/Kilo-Code
 scoop install gesu/Kilo-Code-Extension
