@@ -2,6 +2,17 @@
 
 This is a [Scoop](https://scoop.sh) bucket. To add or change a package, follow [`skills/scoop-bucket-add/SKILL.md`](skills/scoop-bucket-add/SKILL.md); the conventions it relies on are in [`docs/conventions.md`](docs/conventions.md).
 
+## Resource-efficient agent workflow
+
+- Check current instruction files and their Git blob SHAs before starting work. Reuse previously read content only when its SHA is unchanged and the complete content remains available.
+- Discover applicable instructions and skills even when no AGENTS.md is present.
+- Read only relevant sections of large reference documents unless a complete review is required.
+- Reuse existing research, verified evidence and prepared changes instead of repeating completed work.
+- When publishing prepared changes, recheck instructions and the target branch without repeating the original task unnecessarily.
+- Batch independent requests where supported and avoid redundant tool calls and excessive output.
+- Prefer the least resource-intensive approach sufficient for the task.
+- Never sacrifice correctness, security, required verification or repository integrity to reduce resource consumption.
+
 ## Full unattended installation
 
 The bucket's primary installation goal is full unattended installation. On a supported, correctly prepared system, selecting the intended package and running a standard `scoop install` command (with `-g` and an already elevated shell where required) should be sufficient. Prefer declarative Scoop fields, named package variants, dependencies and automatic preparation in `pre_install`; use the appropriate installer and other lifecycle hooks for work that belongs there. Never require users to set or change custom environment variables, run preparatory scripts, answer installation questions or perform avoidable manual steps for an ordinary installation. Use safe defaults, supported silent installer switches, and non-interactive checks. Do not silently adopt existing installations, bypass licence or security requirements, force elevation, or make destructive changes to achieve unattended operation. If a necessary prerequisite cannot safely or legitimately be automated, fail clearly, document the limitation and propose an alternative; do not claim full unattended support until verified.
