@@ -1,5 +1,5 @@
 {
-    "version": "8.24.0_3",
+    "version": "8.24.0_4",
     "description": "Official curl command-line URL transfer tool for Windows. Separate from curl-impersonate and the Windows system curl.",
     "homepage": "https://curl.se/",
     "license": {
@@ -18,14 +18,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://curl.se/windows/dl-8.24.0_3/curl-8.24.0_3-win64-mingw.zip",
-            "hash": "bb0c8b1cfd86738ec66486a307f03b3cdeb0ec22483136e108816a391d5840a5",
-            "extract_dir": "curl-8.24.0_3-win64-mingw"
+            "url": "https://curl.se/windows/dl-8.24.0_4/curl-8.24.0_4-win64-mingw.zip",
+            "hash": "0dde57adcdb805c3eb0a1200d944527c19c16bddc84c5465ce3efdad7b4e4064",
+            "extract_dir": "curl-8.24.0_4-win64-mingw"
         },
         "arm64": {
-            "url": "https://curl.se/windows/dl-8.24.0_3/curl-8.24.0_3-win64a-mingw.zip",
-            "hash": "de86e1a70460eebc7880f913d1e278c42cc277924452709d57531c6b4a3b7793",
-            "extract_dir": "curl-8.24.0_3-win64a-mingw"
+            "url": "https://curl.se/windows/dl-8.24.0_4/curl-8.24.0_4-win64a-mingw.zip",
+            "hash": "9dd5a3caeb2cebcd59163bb2d9e485861abf11e78b9900ac853a23d30072cb6a",
+            "extract_dir": "curl-8.24.0_4-win64a-mingw"
         }
     },
     "pre_install": [
