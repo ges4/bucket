@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 491,
-      "applications": 380,
+      "manifests": 490,
+      "applications": 379,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -136,7 +136,6 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
-        "Gale",
         "Geo-Aggregator",
         "Git",
         "Google-Chrome",
@@ -511,11 +510,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 90.7
+      "application_percent": 90.5
     },
     "daily": {
-      "manifests": 31,
-      "applications": 31,
+      "manifests": 32,
+      "applications": 32,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -527,6 +526,7 @@
         "EVE-IPH",
         "EVEMon",
         "Fopnu",
+        "Gale",
         "Ghidra",
         "Google-USB-Driver",
         "JkDefrag",
@@ -551,7 +551,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 7.4
+      "application_percent": 7.6
     },
     "eol": {
       "manifests": 8,
