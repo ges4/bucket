@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "6aeab435be947041d04ebddb75becc093f58f11066782bd34b5754f135812745",
+  "snapshot_sha256": "780f565957226e3a79f960022c2c297e864115cb32df87f219872f3d5773abb0",
   "manifests": 530,
   "applications": 419,
   "aliases": 111,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 490,
-      "applications": 379,
+      "manifests": 485,
+      "applications": 374,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -252,8 +252,6 @@
         "Qualcomm-QDLoader-Driver",
         "Qwen-Code",
         "RTL-SDR-Blog",
-        "RealiTLScanner",
-        "RealiTLScanner-GUI",
         "RenderDoc",
         "Reset-WSUS-Client-ID",
         "Reset-Windows-Update-Tool-10",
@@ -363,8 +361,6 @@
         "cosmocc",
         "curl",
         "curl-impersonate",
-        "dnSpyEx",
-        "dnslookup",
         "doggo",
         "gitoxide",
         "gitoxide-lean",
@@ -382,7 +378,6 @@
         "opencode",
         "osmo-fl2k",
         "platform-tools",
-        "q-DNS",
         "runetfreedom-russia-v2ray-rules-dat",
         "scoop-search",
         "simplewall",
@@ -510,11 +505,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 90.5
+      "application_percent": 89.3
     },
     "daily": {
-      "manifests": 32,
-      "applications": 32,
+      "manifests": 37,
+      "applications": 37,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -539,6 +534,8 @@
         "Privoxy",
         "PuTTY",
         "Radmin-VPN",
+        "RealiTLScanner",
+        "RealiTLScanner-GUI",
         "Tabby",
         "Tftpd64",
         "TrueConf",
@@ -547,11 +544,14 @@
         "Victoria",
         "WinMX",
         "Zadig",
+        "dnSpyEx",
+        "dnslookup",
         "mtk_uartboot",
+        "q-DNS",
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 7.6
+      "application_percent": 8.8
     },
     "eol": {
       "manifests": 8,
