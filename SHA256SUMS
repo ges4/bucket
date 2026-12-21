@@ -5,7 +5,7 @@ bd5009fa0e197546d5e01b529c5479d7b01f22dce9e72087a03178363396fb7c  3X-UI@3.12.0/6
 e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc  7zip@26.06/arm64/7zr.exe
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Adafruit-Drivers-All@1.0/LICENSE
 3e4afd14cadf8d4bf0350faac3e77205f88214739a5362a8d921d6762de6e3d7  Ahwoo@2026.12.49.1885/download
-86c6149eec530a8eb73745b7bcd844cf7d553e051989bb1bcb43f351b24304a5  Americas-Launcher@3.5.2/64bit/AmericasLauncher-v3.5.2-win-x64.zip
+8667b644d7ab90c8113209f6efd751e4f9d6424ca8c62262f137fef75b6791d1  Americas-Launcher@3.5.3/64bit/AmericasLauncher-v3.5.3-win-x64.zip
 9ee3c5314655b8b52b4f3599be63a46ba84f8d5aa0f11c768178415c052378f1  Android-CLI@1.1.17205650/64bit/android-cli.exe
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Android-Drivers-All@1.0/LICENSE
 0517bb09cd3ba8a053b7f8d44d3c34b5cda834f27501fcb8279b1ae2b6828514  AniCraft@0.3.0/64bit/anicraft-0.3.0-windows-x64-portable.zip
@@ -57,6 +57,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 61ea4efe0e7ae87e2f5f53c49a61156844405c4361995382f4bde2fc11250481  Chocolate4U-Iran-v2ray-rules@202612201022/geoip.dat
+506abdfccfe5506df9bb6be681906d0770f79d47073e0bd6634adc08cb8aa00a  Chocolate4U-Iran-v2ray-rules@202612201022/Country.mmdb
+80f3179ecf94354d67012a4bad55508982607b3282ef92b06a8d6f65798f3ac4  Chocolate4U-Iran-v2ray-rules@202612201022/Country-lite.mmdb
 93d37665ff70445ff844753bccf719f164072d0dae57c78d029fb7d45bf53cd8  Chocolate4U-Iran-v2ray-rules@202612201022/Services.mmdb
 bc757a39f8a3ca130f4128569846aec8cbad741749905c679beee191a2bbb32a  Chocolate4U-Iran-v2ray-rules@202612201022/Security-ip.mmdb
 7f75525c4aeba4c2c0b19d64e9321d83cacd7467bd33b17d4cc156e7fa664857  Chocolate4U-Iran-v2ray-rules@202612201022/geosite.dat
@@ -65,10 +67,8 @@ b64d01db7bab679924dca15405fa7da11c3ecfabd43e54322e74e21f65e6e6aa  Chocolate4U-Ir
 e021186d025048eed13fed87ef0822ea49919da3da6ed485b0ed0460d6172221  Chocolate4U-Iran-v2ray-rules@202612201022/geoip-services.dat
 d04d38d65a3b40f6c3eedf9328e477a17781e927ba620b372d81a7e16873a800  Chocolate4U-Iran-v2ray-rules@202612201022/security.dat
 b774017717b611e19c381f0bcff75276f7272ac93a7c14d6b24351b746f6bc39  Chocolate4U-Iran-v2ray-rules@202612201022/security-ip.dat
-506abdfccfe5506df9bb6be681906d0770f79d47073e0bd6634adc08cb8aa00a  Chocolate4U-Iran-v2ray-rules@202612201022/Country.mmdb
-80f3179ecf94354d67012a4bad55508982607b3282ef92b06a8d6f65798f3ac4  Chocolate4U-Iran-v2ray-rules@202612201022/Country-lite.mmdb
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
-3a17f41fd272877674a36edc7eca317074ca8ee96181d6099b011a3dcb49122b  CircuitPython-Community-Bundle@20261219/circuitpython-community-bundle-11.x-mpy-20261219.zip
+201c43db9a955c535631aaf9e4c0ce2566b758a05895e67471e691e77f9c8817  CircuitPython-Community-Bundle@20261221/circuitpython-community-bundle-11.x-mpy-20261221.zip
 1c49a14faf5ae122092b3b08e4ccf72109aa2ee4af97ebf97fae95d184ca2c62  CircuitPython-Library-Bundle@20261219/adafruit-circuitpython-bundle-11.x-mpy-20261219.zip
 361d682f371e3313e632c79560b6e9aa484f2b2d1d70d8c29e76e815330046db  CKAN-Dev@1.36.5.26274/64bit/ckan-windows.exe
 020256d778bc32bdc822620f226f793d2135ec545778e71b5329d9c0b1316e7b  CKAN-NetFx-Dev@1.36.5.26274/ckan.exe
@@ -597,8 +597,8 @@ ba0e3a24947a40c84edf9b7706ad42ee95b17b985749612018fe7c4425377f83  Reset-WSUS-Cli
 98ed754c049becdb1c2abf676fc9fb99b0e3adc96cb19991e8413be000f93a00  RTLSDR-Scanner@1.3.0/64bit/rtlsdr_scan-windows-64bit.exe
 efa494d6aa671b15ffb73644894b80fa20cf5daee8f6e677ba00ccc920ea05ed  Ruffle@0.8.0/32bit/ruffle-0.8.0-windows-x86_32.zip
 7833834077b76700dd69e01c0dbd8e7fce735235da555a59f9e83f27793bcf82  Ruffle@0.8.0/64bit/ruffle-0.8.0-windows-x86_64.zip
-2d96b40a49c9d72e57189fa156e90ce2eac42f3a54cf04dde8044bc1e0a9d577  runetfreedom-russia-v2ray-rules-dat@202612201929/geoip.dat
-688e9e5c5eec697047c6a5291a89297640293f8ac51d626a4035628fe7319728  runetfreedom-russia-v2ray-rules-dat@202612201929/geosite.dat
+2d96b40a49c9d72e57189fa156e90ce2eac42f3a54cf04dde8044bc1e0a9d577  runetfreedom-russia-v2ray-rules-dat@202612210036/geoip.dat
+013831b4a7d368b240d46b2fb89d90082bf7be533fe684b5e295fa9dff1989a9  runetfreedom-russia-v2ray-rules-dat@202612210036/geosite.dat
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-All@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-Current@1.0/LICENSE
 b865a3a62fc8755b45480c508f1c4871c3338590408dda8c58c7e9c373b7adb0  RustDesk-Server-Service@1.1.16/64bit/rustdesk-server-windows-x86_64-unsigned.zip

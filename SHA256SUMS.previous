@@ -1,5 +1,5 @@
 1e7b28cd129a0e43bc959d7acf3a9a68bffabeea63494912763f8c650e99ab60  Ahwoo@2026.12.41.1788/download
-770c1626c2de7e8613d90d2dfc57dac33942fa8805253edadff6cb64be2bb560  Americas-Launcher@3.5.0/64bit/AmericasLauncher-v3.5.0-win-x64.zip
+86c6149eec530a8eb73745b7bcd844cf7d553e051989bb1bcb43f351b24304a5  Americas-Launcher@3.5.2/64bit/AmericasLauncher-v3.5.2-win-x64.zip
 ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.1.17123800/64bit/android-cli.exe
 ce3681599b02a2c917a44a9a7caf2e4e87919ba38438b3c46ee1499f6771468a  arduino-cli@1.6.0/32bit/arduino-cli_1.6.0_Windows_32bit.zip
 2769b9b282ce597db9679d8ec14d726d57004ca4205ef4d7a795bf36b6cdc9d8  arduino-cli@1.6.0/64bit/arduino-cli_1.6.0_Windows_64bit.zip
@@ -12,6 +12,8 @@ fa067aa0fd3231e31db0f084086d270a776cff569eb6cc04afcef329ca241680  ArtCraft-Launc
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 d955b8ecd3461ad904938b11b4e80b66e88a28ad9469845555cecb105536637d  Chocolate4U-Iran-v2ray-rules@202612181046/geoip.dat
+6e633345813b0cb635ae4165f161d2e83e35043e1c7023591916189b64b6d3bb  Chocolate4U-Iran-v2ray-rules@202612181046/Services.mmdb
+968877aac36a0e026517d3e0d0cc879d114902bbfec9f6dcf2ade6d56ea45aad  Chocolate4U-Iran-v2ray-rules@202612181046/Security-ip.mmdb
 9376772f0ddc4cbbc9dc389d1c651702ce196aba7b4c3078f45d140511f267b5  Chocolate4U-Iran-v2ray-rules@202612181046/geosite.dat
 a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Iran-v2ray-rules@202612181046/geoip-lite.dat
 55a28524ab2b41e6916bf8d17ea343a6c7426dbe2fc6458ad69a7d6ba8d6617e  Chocolate4U-Iran-v2ray-rules@202612181046/geosite-lite.dat
@@ -20,9 +22,7 @@ b4df9c858c6ff809be549208fbabf46ba657c87ca758d910b1236e3587e44557  Chocolate4U-Ir
 68123555f655175419e6994f67d17dd06f32b0f99ad81736c03bfeb3ea3b4783  Chocolate4U-Iran-v2ray-rules@202612181046/security-ip.dat
 a5dc8b630f8b11cdb10418899cc28350d9432c74cb9ad62c75b1b08236794220  Chocolate4U-Iran-v2ray-rules@202612181046/Country.mmdb
 ee39b8ce0808d151cd3b6ba146296f57eb4a04f227c08f46d247f05ee312e3a2  Chocolate4U-Iran-v2ray-rules@202612181046/Country-lite.mmdb
-6e633345813b0cb635ae4165f161d2e83e35043e1c7023591916189b64b6d3bb  Chocolate4U-Iran-v2ray-rules@202612181046/Services.mmdb
-968877aac36a0e026517d3e0d0cc879d114902bbfec9f6dcf2ade6d56ea45aad  Chocolate4U-Iran-v2ray-rules@202612181046/Security-ip.mmdb
-66fd8bd624c84a576398e627ab9e75d526b7e97ad624974dfd86a8a16a3b8bf5  CircuitPython-Community-Bundle@20261218/circuitpython-community-bundle-11.x-mpy-20261218.zip
+3a17f41fd272877674a36edc7eca317074ca8ee96181d6099b011a3dcb49122b  CircuitPython-Community-Bundle@20261219/circuitpython-community-bundle-11.x-mpy-20261219.zip
 2d8dd49ee32ad26c2f6c5f59a51a31b5962098abcaf96c369f01d58e799aa76b  CircuitPython-Library-Bundle@20261217/adafruit-circuitpython-bundle-11.x-mpy-20261217.zip
 4302cbd6697cfa9e0d91c268092968c0b1b0b4e4a3865000d87e0d8c8381a7e7  Claude-Code@2.1.352/64bit/claude.exe
 5ef1ffd5b1f2db85d5e26724dfc2e931635e8c28be4782b21c3279ffe89f5a14  Claude-Code@2.1.352/arm64/claude.exe
@@ -156,7 +156,7 @@ a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-L
 38748e5f211ef4a6e3191056b1c7b2663d549a978291b34708b49634f4990bf1  Pumpkin@0.2.2/arm64/pumpkin-ARM64-Windows.exe
 258e277a7d70a1c490b9b09df6f57d3f88c41d5c1d6377391dc76699471964a7  Qwen-Code@0.30.8/64bit/qwen-code-win-x64.zip
 70beedb81286f87a89b115dea06350f1afd1979c8d836646ddaa4fed05ea0b23  runetfreedom-russia-v2ray-rules-dat@202612191914/geoip.dat
-82ed7e5b59c61d38c10a615fa040626aeb9aa77d2f7db1a5c8fb2e592049947e  runetfreedom-russia-v2ray-rules-dat@202612191914/geosite.dat
+688e9e5c5eec697047c6a5291a89297640293f8ac51d626a4035628fe7319728  runetfreedom-russia-v2ray-rules-dat@202612201929/geosite.dat
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk-Service@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
 284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c  RustDesk-Service@1.5.4/arm64/rustdesk-1.5.4-aarch64.msi
 5601b408dc8a9daedcd576cab65ba824c9ae1d4835d38143827a7b3a1e6b5de1  RustDesk@1.5.4/32bit/rustdesk-1.5.4-x86-sciter.exe
