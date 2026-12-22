@@ -627,6 +627,7 @@ scoop install gesu/WordCraft # conflicts with extras/wordcraft
 | [`mpv`](docs/packages/mpv.md) | [mpv-player/mpv](https://github.com/mpv-player/mpv) ([mpv.io](https://mpv.io), GPL-2.0-or-later) | Media player for the command line with a minimal on-screen controller; official Windows builds, plays URLs through yt-dlp |
 | [`mpv-chapterskip`](docs/packages/mpv-chapterskip.md) | [po5/chapterskip](https://github.com/po5/chapterskip) (no license) | mpv script that skips chapters by title; set up to skip the SponsorBlock chapters yt-dlp marks |
 | [`Ruffle`](docs/packages/ruffle.md) | [ruffle.rs](https://ruffle.rs/) ([ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle), MIT or Apache-2.0) | Flash Player emulator: plays SWF files and Flash games |
+| [`Spotify`](docs/packages/spotify.md) | [spotify.com](https://www.spotify.com/) (Spotify AB, freeware) | Official stable Desktop, x64/ARM64; non-destructive extraction, optional spotify: handler; user data in AppData |
 | [`SunVox`](docs/packages/sunvox.md) | [warmplace.ru](https://warmplace.ru/soft/sunvox/) (freeware) | Modular synthesizer and tracker with instruments and example songs; portable, settings in persist |
 | [`yt-dlp`](docs/packages/yt-dlp.md) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense) | Downloads video and audio from YouTube and thousands of other sites; stable releases, installs Deno |
 | [`yt-dlp-nightly`](docs/packages/yt-dlp-nightly.md) | [yt-dlp/yt-dlp-nightly-builds](https://github.com/yt-dlp/yt-dlp-nightly-builds) (Unlicense) | yt-dlp nightly builds, upstream's recommendation for regular users; fixes arrive sooner |
@@ -652,6 +653,7 @@ scoop install gesu/Paint.NET-3 # legacy, for XP and Vista; needs .NET 3.5 SP1 an
 scoop install gesu/mpv              # conflicts with extras/mpv; settings in portable_config
 scoop install gesu/mpv-chapterskip  # installs gesu/mpv; skips SponsorBlock chapters
 scoop install gesu/Ruffle   # conflicts with versions/ruffle-nightly
+scoop install gesu/Spotify         # stable x64/ARM64; close running Spotify first
 scoop install gesu/SunVox
 scoop install gesu/yt-dlp           # stable; install one of the two; installs gesu/Deno
 scoop install gesu/yt-dlp-nightly   # nightly; install one of the two; installs gesu/Deno

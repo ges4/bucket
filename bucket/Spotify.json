@@ -1,0 +1,101 @@
+{
+    "version": "1.3.14.3042.gfdd7fef95d9f",
+    "description": "Official Spotify Desktop client for music, podcasts and audiobooks (x64 and ARM64).",
+    "homepage": "https://www.spotify.com/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://www.spotify.com/legal/end-user-agreement/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://download.scdn.co/SpotifyFullSetupX64.exe",
+            "hash": "ceba3041c2748dfcf8849b24ea619c85f07082c2cf354429e6a3bc2b6869696d"
+        },
+        "arm64": {
+            "url": "https://download.scdn.co/SpotifyFullSetupARM64.exe",
+            "hash": "ab7ee71677cbf89ef4689964abcfe7308b7832b8563e9124d8ef7230aac5d387"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'Spotify requires a per-user installation.'; break }",
+        "if (Get-Process -Name Spotify -ErrorAction SilentlyContinue) { error 'Close Spotify before installing or updating.'; break }",
+        "if ($cmd -eq 'install') {",
+        "  if (Test-Path \"$env:APPDATA\\Spotify\\Spotify.exe\") { error 'A standalone Spotify installation exists in %APPDATA%\\Spotify. Uninstall it first; account and user data can remain in AppData. A retry of scoop install cleans the incomplete package directory.'; break }",
+        "  if (Get-AppxPackage -Name SpotifyAB.SpotifyMusic -ErrorAction SilentlyContinue) { error 'Uninstall Microsoft Store Spotify before installing this package. A retry of scoop install cleans the incomplete package directory.'; break }",
+        "}"
+    ],
+    "installer": {
+        "script": [
+            "$exe = Join-Path $dir $fname",
+            "$signature = Get-AuthenticodeSignature -LiteralPath $exe",
+            "if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch '(^|,\\s*)CN=Spotify AB(,|$)') { throw 'Spotify installer signature verification failed.' }",
+            "$foundVersion = (Get-Item -LiteralPath $exe).VersionInfo.ProductVersion",
+            "if ($foundVersion -ne $version) { throw \"Spotify installer version does not match manifest: expected $version, found $foundVersion.\" }",
+            "$process = Start-Process -FilePath $exe -ArgumentList @('/extract', ('\"' + $dir + '\"')) -Wait -PassThru",
+            "if ($process.ExitCode -ne 0 -or !(Test-Path -LiteralPath (Join-Path $dir 'Spotify.exe') -PathType Leaf)) { throw 'Spotify extraction failed.' }",
+            "Remove-Item -LiteralPath $exe -Force",
+            "Remove-Item -LiteralPath (Join-Path $dir 'SpotifyMigrator.exe') -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "post_install": [
+        "$templates = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\spotify'",
+        "if (!(Test-Path -LiteralPath $templates -PathType Container)) { warn 'Spotify protocol registry templates are unavailable.'; return }",
+        "$currentDir = Join-Path (Split-Path $dir -Parent) 'current'",
+        "foreach ($name in 'install-associations.reg', 'uninstall-associations.reg') {",
+        "  $template = Join-Path $templates $name",
+        "  if (!(Test-Path -LiteralPath $template -PathType Leaf)) { warn \"Missing Spotify registry template: $name\"; continue }",
+        "  $content = [IO.File]::ReadAllText($template).Replace('{{app_dir}}', $currentDir.Replace('\\', '\\\\'))",
+        "  [IO.File]::WriteAllText((Join-Path $dir $name), $content, [Text.Encoding]::Unicode)",
+        "}"
+    ],
+    "shortcuts": [
+        [
+            "Spotify.exe",
+            "Spotify"
+        ]
+    ],
+    "pre_uninstall": [
+        "if (Get-Process -Name Spotify -ErrorAction SilentlyContinue) { error 'Close Spotify before updating or uninstalling.'; break }"
+    ],
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "$registryFile = Join-Path $dir 'uninstall-associations.reg'",
+            "if (Test-Path -LiteralPath $registryFile) {",
+            "  & reg.exe import $registryFile | Out-Null",
+            "  if ($LASTEXITCODE -ne 0) { warn 'Could not remove optional Spotify (Scoop) protocol registration.' }",
+            "}"
+        ]
+    },
+    "notes": [
+        "Spotify keeps account and user data in %APPDATA%\\Spotify and %LOCALAPPDATA%\\Spotify, outside Scoop persist. Uninstall does not remove these folders.",
+        "Spotify's built-in updater remains enabled and may update application files independently of Scoop.",
+        "Optional spotify: protocol handler registration for the current user:",
+        "In cmd:",
+        "  reg import \"%USERPROFILE%\\scoop\\apps\\Spotify\\current\\install-associations.reg\"",
+        "In PowerShell:",
+        "  reg import \"$env:USERPROFILE\\scoop\\apps\\Spotify\\current\\install-associations.reg\"",
+        "Choose Spotify (Scoop) as the default for spotify: in Windows Settings > Apps > Default apps."
+    ],
+    "checkver": {
+        "script": [
+            "$versions = @(",
+            "  foreach ($arch in @('X64', 'ARM64')) {",
+            "    $url = \"https://download.scdn.co/SpotifyFullSetup$arch.exe\"",
+            "    $file = Join-Path ([IO.Path]::GetTempPath()) ([IO.Path]::GetRandomFileName() + '.exe')",
+            "    try {",
+            "      Invoke-WebRequest -Uri $url -OutFile $file -ErrorAction Stop",
+            "      $signature = Get-AuthenticodeSignature -LiteralPath $file",
+            "      if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch '(^|,\\s*)CN=Spotify AB(,|$)') { throw \"Invalid Spotify signature: $arch\" }",
+            "      $productVersion = (Get-Item -LiteralPath $file).VersionInfo.ProductVersion",
+            "      if (!$productVersion) { throw \"Missing Spotify version: $arch\" }",
+            "      $productVersion",
+            "    } finally { Remove-Item -LiteralPath $file -Force -ErrorAction SilentlyContinue }",
+            "  }",
+            ")",
+            "if ($versions.Count -ne 2 -or $versions[0] -ne $versions[1]) { throw 'Spotify architecture versions do not match.' }",
+            "$versions[0]"
+        ],
+        "regex": "([\\d.]+\\.g[0-9a-f]+)"
+    }
+}

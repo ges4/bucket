@@ -1,0 +1,23 @@
+Windows Registry Editor Version 5.00
+
+; Register a separate Spotify (Scoop) spotify: handler without changing default.
+
+[HKEY_CURRENT_USER\Software\Classes\Spotify.Scoop.URL]
+@="Spotify (Scoop) URL"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\Spotify.Scoop.URL\DefaultIcon]
+@="\"{{app_dir}}\\Spotify.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\Spotify.Scoop.URL\shell\open\command]
+@="\"{{app_dir}}\\Spotify.exe\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\SpotifyScoop\Capabilities]
+"ApplicationName"="Spotify (Scoop)"
+"ApplicationDescription"="Spotify Desktop installed via the gesu Scoop bucket"
+
+[HKEY_CURRENT_USER\Software\SpotifyScoop\Capabilities\URLAssociations]
+"spotify"="Spotify.Scoop.URL"
+
+[HKEY_CURRENT_USER\Software\RegisteredApplications]
+"Spotify (Scoop)"="Software\\SpotifyScoop\\Capabilities"
