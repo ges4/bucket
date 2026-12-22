@@ -1,5 +1,5 @@
 1e7b28cd129a0e43bc959d7acf3a9a68bffabeea63494912763f8c650e99ab60  Ahwoo@2026.12.41.1788/download
-8667b644d7ab90c8113209f6efd751e4f9d6424ca8c62262f137fef75b6791d1  Americas-Launcher@3.5.3/64bit/AmericasLauncher-v3.5.3-win-x64.zip
+66da98dd42e4d29816b3e57234c60668da9dec84c35179f18c88c6ce50e3bfd9  Americas-Launcher@3.5.4/64bit/AmericasLauncher-v3.5.4-win-x64.zip
 ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.1.17123800/64bit/android-cli.exe
 ce3681599b02a2c917a44a9a7caf2e4e87919ba38438b3c46ee1499f6771468a  arduino-cli@1.6.0/32bit/arduino-cli_1.6.0_Windows_32bit.zip
 2769b9b282ce597db9679d8ec14d726d57004ca4205ef4d7a795bf36b6cdc9d8  arduino-cli@1.6.0/64bit/arduino-cli_1.6.0_Windows_64bit.zip
@@ -11,21 +11,21 @@ fa067aa0fd3231e31db0f084086d270a776cff569eb6cc04afcef329ca241680  ArtCraft-Launc
 41f57d49c3c6811888d9633c569e40b4eb1f7e92b5e5336e3abd3af03187d77a  Bun@1.4.5/arm64/bun-windows-aarch64.zip
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
-61ea4efe0e7ae87e2f5f53c49a61156844405c4361995382f4bde2fc11250481  Chocolate4U-Iran-v2ray-rules@202612201022/geoip.dat
-7f75525c4aeba4c2c0b19d64e9321d83cacd7467bd33b17d4cc156e7fa664857  Chocolate4U-Iran-v2ray-rules@202612201022/geosite.dat
-a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Iran-v2ray-rules@202612201022/geoip-lite.dat
-b64d01db7bab679924dca15405fa7da11c3ecfabd43e54322e74e21f65e6e6aa  Chocolate4U-Iran-v2ray-rules@202612201022/geosite-lite.dat
-e021186d025048eed13fed87ef0822ea49919da3da6ed485b0ed0460d6172221  Chocolate4U-Iran-v2ray-rules@202612201022/geoip-services.dat
-d04d38d65a3b40f6c3eedf9328e477a17781e927ba620b372d81a7e16873a800  Chocolate4U-Iran-v2ray-rules@202612201022/security.dat
-b774017717b611e19c381f0bcff75276f7272ac93a7c14d6b24351b746f6bc39  Chocolate4U-Iran-v2ray-rules@202612201022/security-ip.dat
-506abdfccfe5506df9bb6be681906d0770f79d47073e0bd6634adc08cb8aa00a  Chocolate4U-Iran-v2ray-rules@202612201022/Country.mmdb
-80f3179ecf94354d67012a4bad55508982607b3282ef92b06a8d6f65798f3ac4  Chocolate4U-Iran-v2ray-rules@202612201022/Country-lite.mmdb
-93d37665ff70445ff844753bccf719f164072d0dae57c78d029fb7d45bf53cd8  Chocolate4U-Iran-v2ray-rules@202612201022/Services.mmdb
-bc757a39f8a3ca130f4128569846aec8cbad741749905c679beee191a2bbb32a  Chocolate4U-Iran-v2ray-rules@202612201022/Security-ip.mmdb
+04572126d70502238b10c11a8c7426547b2fff24913c3031cf7e4a11e7548841  Chocolate4U-Iran-v2ray-rules@202612211216/geoip.dat
+9de466ce555e7f91b826225e415df0b4ef6e10ea32c0eb9f2e2fdc670278db5e  Chocolate4U-Iran-v2ray-rules@202612211216/geosite-lite.dat
+a4d64bf0f0e6e3864550a91fa3a4f0398303a8dda8c7668f2da673dcc4bd1c93  Chocolate4U-Iran-v2ray-rules@202612211216/geoip-services.dat
+7d0f47d6fc95a3834f1bc4b808d1c42d8fb35d809bc9423e10122c958e1f63a8  Chocolate4U-Iran-v2ray-rules@202612211216/security.dat
+477cdbe87e38ea0f1b4a49034aa2f80824bd0c0cf5b4c585696735d465d981a7  Chocolate4U-Iran-v2ray-rules@202612211216/security-ip.dat
+7330daf195ec3b1bdc8cb47dc29f3cc2d998cf3ba544c8ed29bbf5bf0315ddf3  Chocolate4U-Iran-v2ray-rules@202612211216/Country.mmdb
+e5a72552b7fd14b72eaa4762b25c0ad4e5665c59e6ad5bd35e3400ea112c4500  Chocolate4U-Iran-v2ray-rules@202612211216/Country-lite.mmdb
+b2e069ff23546c21be1f3fdfcb862f00f20b225e6d7d90c1533fcf42a85ac6f4  Chocolate4U-Iran-v2ray-rules@202612211216/Services.mmdb
+d4f74743e3a789baffdb5001279c808ca098eca91916c12b1d410dd5f558e652  Chocolate4U-Iran-v2ray-rules@202612211216/Security-ip.mmdb
+35e8d4dc67a8bab319268a78ca41a0a27f7d06f4f1ca9a937e25829837d66298  Chocolate4U-Iran-v2ray-rules@202612211216/geosite.dat
+a0de4a607a1520b36c62015575ee67fd9d34ad4a1d0d0392910f0fc633808fca  Chocolate4U-Iran-v2ray-rules@202612211216/geoip-lite.dat
 201c43db9a955c535631aaf9e4c0ce2566b758a05895e67471e691e77f9c8817  CircuitPython-Community-Bundle@20261221/circuitpython-community-bundle-11.x-mpy-20261221.zip
 1c49a14faf5ae122092b3b08e4ccf72109aa2ee4af97ebf97fae95d184ca2c62  CircuitPython-Library-Bundle@20261219/adafruit-circuitpython-bundle-11.x-mpy-20261219.zip
-93abcc68fac0d2ae8fd38ad83a4e87318b899e441faf9ab1403632f380bd874f  Claude-Code@2.1.354/64bit/claude.exe
-1c114c837ef64aad71ed479f94650ae7779a4310d3d9a3386948507ed550e6e3  Claude-Code@2.1.354/arm64/claude.exe
+c00fd28083c4f6156959eab0e4fa419bd8d4a66604368fdec09aad74e8c653e0  Claude-Code@2.1.355/64bit/claude.exe
+a019a4e456f56e58cfc9472c1350e1c8f4dec053ec85e31b7de22ad2b1433ee7  Claude-Code@2.1.355/arm64/claude.exe
 83b87f50bbe83b8192f3f19c2a6c69be12526a58adaf6dcbc6bb8a2d0e382582  Cline-Extension@4.1.28/saoudrizwan.claude-dev-4.1.28.vsix
 09c154d3fa1d5529311c7f37656470fcfaedb35e81d0c969f53df1774f8f74b5  Cline@3.0.76/64bit/cli-windows-x64-3.0.76.tgz
 43ba9fd762f12fc0aee41f55eaafe9632809e692004fc6769f22c06e3363b3b9  Cline@3.0.76/arm64/cli-windows-arm64-3.0.76.tgz
@@ -36,8 +36,8 @@ bb0c8b1cfd86738ec66486a307f03b3cdeb0ec22483136e108816a391d5840a5  curl@8.24.0_3/
 de86e1a70460eebc7880f913d1e278c42cc277924452709d57531c6b4a3b7793  curl@8.24.0_3/arm64/curl-8.24.0_3-win64a-mingw.zip
 eb50d359f5378ba3376c8998304c71a1c53ce2ceae9b23f75b7a6ed7cd0474fb  Cursor@3.35.4/64bit/CursorUserSetup-x64-3.35.4.exe
 3db79b79c2e211905f38c76b8003e68422bee85e171cb686f59481b5dc9ede88  Cursor@3.35.4/arm64/CursorUserSetup-arm64-3.35.4.exe
-cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf  Deno@2.9.8/64bit/deno-x86_64-pc-windows-msvc.zip
-b413b92b735b50c198e8fe3b85af1aa50e29d5f72e229aab701d132286e14cef  Deno@2.9.8/arm64/deno-aarch64-pc-windows-msvc.zip
+efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade  Deno@2.9.9/64bit/deno-x86_64-pc-windows-msvc.zip
+ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41  Deno@2.9.9/arm64/deno-aarch64-pc-windows-msvc.zip
 975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c  DesignCraft@0.22.0/64bit/designcraft-0.22.0-windows-x64-portable.zip
 81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2  DesignCraft@0.22.0/arm64/designcraft-0.22.0-windows-arm64-portable.zip
 68fcd8b8d0bd6ce88f60660446ec71ebdbfe9a3e2890e3454511a5dc02c1f49b  doggo@1.4.2/32bit/doggo-windows-i386.zip
@@ -61,14 +61,14 @@ eb40731df0c046657e269a554acbeb1c4d3dd78f218561cad02b079be4e2dd43  Firefox-Develo
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-3ee2ed08c11071ac16d1164f4e4c5bd8a27ac4fdd5e21c2a2a061e2306800a77  Firefox-Nightly@164.0a1.20261221095020/32bit/firefox-164.0a1.en-US.win32.installer.exe
-510487c635e760d52c7e0b359d4039d0405cbb85d512b31a844d3e79bcda3214  Firefox-Nightly@164.0a1.20261221095020/64bit/firefox-164.0a1.en-US.win64.installer.exe
-4f9516485c582ebfcb40d729b9612cedfc8f04d93dc8d72f743c1c55a266ef64  Firefox-Nightly@164.0a1.20261221095020/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+37875f6c291a5ca65faa5d99b909f1f9febd50f652c7ff1572d313767344f174  Firefox-Nightly@164.0a1.20261221215106/32bit/firefox-164.0a1.en-US.win32.installer.exe
+629ae8648da6d284f5bb9be773f4b37ccf1b31d6059df6303c8f16e1e97cfca8  Firefox-Nightly@164.0a1.20261221215106/64bit/firefox-164.0a1.en-US.win64.installer.exe
+eaca692b2ed343a9855dcc1528f22636b66a28b77a16356a2f6b237a03801290  Firefox-Nightly@164.0a1.20261221215106/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 93c91c32a4597e9386dec03d918c31cbd92536f14f16320d63c751a348e7a2a3  Firefox@162.0.1/32bit/Firefox Setup 162.0.1.exe
 bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9  Firefox@162.0.1/64bit/Firefox Setup 162.0.1.exe
 55f6094fa5cc7a6cb8b565ed26860abfb405c4e8a1a8e62d399450d2eb6afcba  Firefox@162.0.1/arm64/Firefox Setup 162.0.1.exe
-a6862fb967653213caa8bcbe6c1613dd11b83858ad1bf4817bb79c39679c8b8a  Fort-Firewall@3.22.2/64bit/FortFirewall-3.22.2-windows10-x86_64.exe
-911acbbbd667bf1a147dc93ed97fc2315be46119a94a220282927d6c5e4bd259  Fort-Firewall@3.22.2/arm64/FortFirewall-3.22.2-windows10-arm64.exe
+9c00624a7f7de80ace6bb6ccd00b7cb73e2e9b862cf2dbf2eff2637cfa2ab12a  Fort-Firewall@3.22.3/64bit/FortFirewall-3.22.3-windows10-x86_64.exe
+b5025ccde8b585b2612e8a9dfa5ef2b2d2b0febb8abf2c99f8a87b4a5cd13b0c  Fort-Firewall@3.22.3/arm64/FortFirewall-3.22.3-windows10-arm64.exe
 328be97e3cf20f874c45f3e7d0e900dac0963ef906f31fe992dfeb2e9984915a  FreeCAD-Weekly@2026.12.09/64bit/FreeCAD_weekly-2026.12.09-Windows-x86_64.7z
 82d3a8214a0c8e5b56f917ff65840f288216ff1fe9118d3801813a046b59d2d5  FreeCAD-Weekly@2026.12.09/arm64/FreeCAD_weekly-2026.12.09-Windows-arm64-experimental.7z
 0c2cb45799d3f1aa668289dbca48e77b90fc359534d81cd82431ab4a45f953d1  Freesm-Launcher@2.3.2/64bit/FreesmLauncher-Windows-MSVC-Portable-2.3.2.zip
@@ -134,7 +134,7 @@ facd06d85ff7375a14e8f32a0b32295357a8325500090b7768ab3d3b05dbda7d  Ollama-ROCm@0.
 fa46cd6045b468e234568fd4ee2c445a87d3dc52beeacc981e1ea77d075093ad  Ollama-ROCm@0.40.24/64bit/ollama-windows-amd64-rocm.zip
 facd06d85ff7375a14e8f32a0b32295357a8325500090b7768ab3d3b05dbda7d  Ollama@0.40.24/64bit/ollama-windows-amd64.zip
 e10e01b07c6d50cd744e3e4c8d0cd9e03ffc0b5e4c3c0ef810d82c6f072b7e6e  Ollama@0.40.24/arm64/ollama-windows-arm64.zip
-4d404aa31a890166bbf19a1cea52f42a9d5e09e1284787476f2e118452935362  OpenClaw@2026.12.16/openclaw-2026.12.16.tgz
+0dc3808d51e1c26e860c32fd763b9449fc14f8e951e683141c6cdd188a17f663  OpenClaw@2026.12.17/openclaw-2026.12.17.tgz
 695356f591ef62c6f92768e17309e6caa5fca137bcc8ccf6834f80d175804267  OpenCode-Desktop@2.6.6/64bit/opencode-desktop-win-x64.exe
 8fc00c73bad48487f96d99503695ac821c143b8a301ae474f2989ccd7658550f  OpenCode-Desktop@2.6.6/arm64/opencode-desktop-win-arm64.exe
 4197093059d2dc0201da380a6f62b5485b67d2add8a6bfec0d0ca5543a63d16c  opencode@2.6.6/64bit/cli-windows-x64-2.6.6.tgz
@@ -171,7 +171,7 @@ fa448cc3839d6fbacb5ed1954c16f60c4d16e7e6476677a66fffb34dc91bd201  Rustup@1.29.3/
 7ea8a03769a05c7bb78718c360b5079be354ed6437623408d51b9c1e8f5a122a  SiLabs-CP210x-Driver@11.5.0.417/64bit/3bc68c22-eb83-4383-b451-4c581d06d3fb_6092f1062939e09f524b5d8e9108530f7f516f13.cab
 7ea8a03769a05c7bb78718c360b5079be354ed6437623408d51b9c1e8f5a122a  SiLabs-CP210x-Driver@11.5.0.417/arm64/3bc68c22-eb83-4383-b451-4c581d06d3fb_6092f1062939e09f524b5d8e9108530f7f516f13.cab
 020bae61260ad59b1f4b812affa2ae62161a790d8fa899f469f5d5fd900035cf  simplewall-beta@3.9.2.1/simplewall-3.9.2.1-bin.7z
-b4b5dbe194d40fd09b396eae2188a880db69b3733542f637207fed6e0dad1999  Soulshale@0.1.0-beta.34/64bit/soulshale-0.1.0-beta.34-mc26.4-windows-x86_64.exe
+6d496203b8ad6ada0c16d33067d37a180793eb097d4023efae2bfb41d6132f16  Soulshale@0.1.0-beta.35/64bit/soulshale-0.1.0-beta.35-mc26.4.1-windows-x86_64.exe
 d4a5055d248fd7750c7cbc7a3ee0e1bb119b8430927ae2cb507978e3939c3e2c  SteelMC@0.17.2/64bit/steel-windows.exe
 3686119dd6901c1fbd9ec7c42d1792cfe511526e3018c719a1b0b96c6ca36274  STM32CubeIDE@2.3.0/64bit/Scoop-README.txt
 bd7413705a4a7f09b8397f72719229323afee86811b0e44d7f54710110eea613  Sysinternals@2026.12.10/64bit/SysinternalsSuite.zip
@@ -179,14 +179,14 @@ bd7413705a4a7f09b8397f72719229323afee86811b0e44d7f54710110eea613  Sysinternals@2
 4df482afdd13c5ee9221ae580edba92a87f39b8eacd1a428ff93a55e457fece2  System-Informer-Canary@4.0.26344.2041/32bit/systeminformer-build-win32-bin.zip
 7e35983a2e701a5dd43ee304489e4608243c3c595a8f8b51a6adff83a5ce8c0c  System-Informer-Canary@4.0.26344.2041/64bit/systeminformer-build-win64-bin.zip
 2be1f8faf49d1ec450e252dab1a1b26513808479816ab8e8a46ae91b9e8ada3e  System-Informer-Canary@4.0.26344.2041/arm64/systeminformer-build-arm64-bin.zip
-8a33e0e6604024517f27975dcb830e1e928d8fd9c512b5ea37c4a83185aef481  TeamViewer-Host@15.84.8/32bit/Update_msi_Host_15.84.8.zip
-a0f8c389330201944482e4009f5075ddd0deadeafafca5635a8c5e187ca0bdd8  TeamViewer-Host@15.84.8/64bit/Update_msi_Host_15.84.8_x64.zip
-75d4c306f55e0c75a253091a2d3e76c31693351b83d64f14a22e900095a1df2b  TeamViewer-Host@15.84.8/arm64/Update_msi_Host_15.84.8_arm64.zip
-3511aef00114ea845c8b4695505e4e21c2affe7de90b4b2299212f58317df800  TeamViewer-QuickSupport@15.84.8/32bit/TeamViewerQS.exe
-a3851723e9825b72d13ae56b57ae400d6934b02902701905cb946a8860405435  TeamViewer-QuickSupport@15.84.8/64bit/TeamViewerQS_x64.exe
-e5309884f753a1bd39bed6060692f2cb560bf4afd91cc26760f287077dfba7d8  TeamViewer@15.84.8/32bit/Update_msi_15.84.8.zip
-4380f6c67125d249be7d8a93edba3a0e1874f8463680c99cb101875edc65c63e  TeamViewer@15.84.8/64bit/Update_msi_15.84.8_x64.zip
-7308fee2e9933c30c517414cdbd0c19538243c5286c0dd9ac3f345980f2279a0  TeamViewer@15.84.8/arm64/Update_msi_15.84.8_arm64.zip
+56bdbce299dee1075aeddb95878c5e11f1947b717690c8d6d1710b2e60295b24  TeamViewer-Host@15.85.3/32bit/Update_msi_Host_15.85.3.zip
+62c00bd5cdd81a4db301b2c0c276f96952b813c485bede2caf3171a0371a03b6  TeamViewer-Host@15.85.3/64bit/Update_msi_Host_15.85.3_x64.zip
+dc68ad4e89dfdad9f3d619ef6d65e93e507f0944ae8fc132c988dd2c59552ca2  TeamViewer-Host@15.85.3/arm64/Update_msi_Host_15.85.3_arm64.zip
+53cd9c899a2243de4c2fd772a7228cbf9cedd8728400e271a06b0ac500320f6c  TeamViewer-QuickSupport@15.85.3/32bit/TeamViewerQS.exe
+bb3927253c26cfdff7268f28fdddaea72430c1b31ee5692e4a3c13c149094eb4  TeamViewer-QuickSupport@15.85.3/64bit/TeamViewerQS_x64.exe
+41bc8264cdf664fa4d8ba5994781fa74ea9ba2831d869cac829e278d9eb68189  TeamViewer@15.85.3/32bit/Update_msi_15.85.3.zip
+768b4f19c52b16f0e2fe7b08bc3b1f6cf9df525be68df8c0f3d2b23776d032a5  TeamViewer@15.85.3/64bit/Update_msi_15.85.3_x64.zip
+06c412164900e17fe47593e6a663f44dde1b48fadba11502ca5ac2db1d78fd7f  TeamViewer@15.85.3/arm64/Update_msi_15.85.3_arm64.zip
 20ed7848d24b342f05bd3491c4ac5593b244a21ff7b2f798f4934a68528d02cd  TextureCraft@0.7.3/64bit/texturecraft-0.7.3-windows-x64-portable.zip
 89f6d9ae65224c9299a1297ffbb71221f7e05b1f5ea84f0db38a8dbaadf537be  TextureCraft@0.7.3/arm64/texturecraft-0.7.3-windows-arm64-portable.zip
 95cbffd64b58266584ab2c14db957d453a57c982e8847d0b023efbaf4b114e0f  Tixati@3.45/32bit/tixati-3.45-1.win32-standalone.zip
@@ -208,13 +208,16 @@ c02932bd9a968b22d404536108adaacac908c081cd6b0113f5bfefc523dd0a6a  Vulkan-SDK@1.4
 9ed3e4a3bd6582f02806e2e2134717fbcecfe3234e17825a969b44306b60c9c6  WebView2-Runtime@159.0.4402.72/32bit/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.72.x86.cab
 6b8a580170cdf6e49d984178564ab298d95069d57165627f623da4b5a2d80192  WebView2-Runtime@159.0.4402.72/64bit/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.72.x64.cab
 9b0dbc3a3f69e78490d41d200cd319eb18c93b08c77413dc3ec42a3d6c7b1a35  WebView2-Runtime@159.0.4402.72/arm64/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.72.arm64.cab
-61c103a995ad4140dd3fcff6d637b770f709f4ea0eff0431cc02f90a37ef3518  Windows-Terminal@1.25.3131.0/32bit/Microsoft.WindowsTerminal_1.25.3131.0_x86.zip
-273d6f1502eca1b5bd95c43f5d4d7ec72cc503df340102f8659717e5bead3437  Windows-Terminal@1.25.3131.0/64bit/Microsoft.WindowsTerminal_1.25.3131.0_x64.zip
-b7e1d2a414e6368affd098d91a4cba441dcacd3ab634a6f39c8e6f5490deef89  Windows-Terminal@1.25.3131.0/arm64/Microsoft.WindowsTerminal_1.25.3131.0_arm64.zip
+da55ee321f8c3ef9285aaf0f2f1b6694fb743eaad16038e3d2e906dc69b8ee71  Windows-Terminal@1.25.3521.0/32bit/Microsoft.WindowsTerminal_1.25.3521.0_x86.zip
+cb1628dab101d77713bbe180d53fdb8b47caedb42172cc0c4e02f45658091d21  Windows-Terminal@1.25.3521.0/64bit/Microsoft.WindowsTerminal_1.25.3521.0_x64.zip
+48763fc5c9981e4aa7dc6cbdfee73d5710ae681352d577f932d25faf62db2d05  Windows-Terminal@1.25.3521.0/arm64/Microsoft.WindowsTerminal_1.25.3521.0_arm64.zip
 65dea9c01ce08ee7b763366b27c0e651f97db857c11ca9b9c301826c10092f2e  WinGet@1.29.380/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle
 ba875afe9d190f61218985ac0292a99d1db710bf93e13c68944ca9d89f0d82d1  WinGet@1.29.380/DesktopAppInstaller_Dependencies.zip
 e2fe24d88eb688fcddbd17072921c68b38b8b6f954b8e5c42a9b928f2012d419  Wireshark@5.0.0/64bit/Wireshark-5.0.0-x64.exe
 2aa7ce93aecc8fe02ad8f2fe6a467a6175f22a905c7ac20a39b369b11d6d2d28  Wireshark@5.0.0/arm64/Wireshark-5.0.0-arm64.exe
+a5b6d456688612b678d2d528626d192972c96e645ae4e1e7fbb2566421f60bce  Xray-core@26.11.9/32bit/Xray-windows-32.zip
+1262522266337b824f07beb8e1375786b437683b3890105469088f8e17e0a69d  Xray-core@26.11.9/64bit/Xray-windows-64.zip
+9fdd48ff890e54ffdc37f92df9037c940fe4d4f914755b70cc644b97e9678a83  Xray-core@26.11.9/arm64/Xray-windows-arm64-v8a.zip
 7efe61f57de14bf16e2ee6e7fc7b83b56058d23953f0e97592a3f925b50149db  yt-dlp-nightly@2026.12.17.232812/64bit/yt-dlp_win.zip
 1628adae0ef5615079139c7eda4bd027333b644132519e0930cdc9fb4fd8b3cb  yt-dlp-nightly@2026.12.17.232812/arm64/yt-dlp_win_arm64.zip
 f5b1b60670e58b85079603c2c86e4a55ca71f50247061322ed7eec193dd65ea5  yt-dlp@2026.12.06/64bit/yt-dlp_win.zip
