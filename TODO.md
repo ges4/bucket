@@ -26,6 +26,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Package and ecosystem work
 
+- [ ] Complete [Unity Assets Explorer validation and provenance research](docs/research/unity-assets-explorer.md#remaining-tasks).
+
 - [ ] Complete [Battlelog Web Plugins research](docs/research/battlelog-web-plugins.md#remaining-tasks).
 
 - [ ] Complete [TeamSpeak historical release research](docs/research/teamspeak.md#remaining-tasks).

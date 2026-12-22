@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 22 Dec 2026
+
+- [x] **Unity Assets Explorer Test**: added [`Unity-Assets-Explorer-Test`](docs/packages/unity-assets-explorer-test.md) 1.5-20150902 from Internet Archive, with the verified download hash; remaining checks are in [research](docs/research/unity-assets-explorer.md).
+
 ## 18 Dec 2026
 
 - [x] **Manifest notes cleanup**: audited 531 manifests, moved maintenance/verification status out of notes in 40 active manifests and deprecated MATLAB, preserving historical package records and concrete warnings. See [cleanup record](docs/research/manifest-notes.md).

@@ -1,5 +1,7 @@
 # Research
 
+- [`unity-assets-explorer.md`](unity-assets-explorer.md): preserved test build, provenance, compatibility and packaging validation.
+
 - [`battlelog-web-plugins.md`](battlelog-web-plugins.md): legacy installer inventory, hashes, historical source leads and packaging gates.
 
 - [`teamspeak.md`](teamspeak.md): historical client and server releases, archive recovery, published hashes and packaging gates.
