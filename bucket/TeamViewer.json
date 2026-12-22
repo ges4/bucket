@@ -1,5 +1,5 @@
 {
-    "version": "15.85.3",
+    "version": "15.85.6",
     "description": "TeamViewer Full Client: remote control, screen sharing and file transfer. Installs the official machine-wide MSI, including the TeamViewer service.",
     "homepage": "https://www.teamviewer.com/en-us/download/windows/",
     "license": {
@@ -18,16 +18,16 @@
     ],
     "architecture": {
         "32bit": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3.zip",
-            "hash": "41bc8264cdf664fa4d8ba5994781fa74ea9ba2831d869cac829e278d9eb68189"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.6.zip",
+            "hash": "cdefc5cadb4eb2e30eb0941ba42f3f82b735e29cfc424306d06ba27f13f8e09e"
         },
         "64bit": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3_x64.zip",
-            "hash": "768b4f19c52b16f0e2fe7b08bc3b1f6cf9df525be68df8c0f3d2b23776d032a5"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.6_x64.zip",
+            "hash": "65467d5cb96611a46d19ca6e77410e1509eb8a60e8823dc132fc479d54f5c984"
         },
         "arm64": {
-            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.3_arm64.zip",
-            "hash": "06c412164900e17fe47593e6a663f44dde1b48fadba11502ca5ac2db1d78fd7f"
+            "url": "https://download.teamviewer.com/download/version_15x/update/Update_msi_15.85.6_arm64.zip",
+            "hash": "696440fffd5318bd93791996c25c59af73b88bc10807de4e49cab7014744c606"
         }
     },
     "pre_install": [
