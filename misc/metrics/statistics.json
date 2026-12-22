@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "636cc752273275a65173cef1bb1b7679a07c541b4b6957329a9e9b309791a001",
-  "manifests": 531,
-  "applications": 420,
+  "snapshot_sha256": "49ebe4e120095139fdd8a9219f99a61adb26ee397a4b7057c236515df53eb253",
+  "manifests": 532,
+  "applications": 421,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 420,
+  "eligible": 421,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 486,
-      "applications": 375,
+      "manifests": 487,
+      "applications": 376,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -363,6 +363,7 @@
         "curl",
         "curl-impersonate",
         "doggo",
+        "esptool",
         "gitoxide",
         "gitoxide-lean",
         "gitoxide-max-pure",
@@ -576,7 +577,7 @@
     "x86": {
       "declared": 120,
       "unknown": 151,
-      "not_declared": 149,
+      "not_declared": 150,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -990,6 +991,7 @@
         "bareiron",
         "cosmocc",
         "curl",
+        "esptool",
         "iloader",
         "innoextract-crazy-max",
         "mtk_uartboot",
@@ -1005,7 +1007,7 @@
       ]
     },
     "x64": {
-      "declared": 271,
+      "declared": 272,
       "unknown": 149,
       "not_declared": 0,
       "declared_names": [
@@ -1256,6 +1258,7 @@
         "dnSpyEx",
         "dnslookup",
         "doggo",
+        "esptool",
         "gitoxide",
         "gitoxide-lean",
         "gitoxide-max-pure",
@@ -1437,7 +1440,7 @@
     "arm64": {
       "declared": 146,
       "unknown": 159,
-      "not_declared": 115,
+      "not_declared": 116,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1854,6 +1857,7 @@
         "dnSpyEx",
         "dnslookup",
         "doggo",
+        "esptool",
         "iloader",
         "innoextract-crazy-max",
         "mtk_uartboot",
@@ -1869,7 +1873,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 271,
+    "floss": 272,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2119,6 +2123,7 @@
       "dnSpyEx",
       "dnslookup",
       "doggo",
+      "esptool",
       "gsudo",
       "iloader",
       "innoextract",
@@ -2302,7 +2307,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.5,
+    "floss_percent": 64.6,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2691,6 +2696,7 @@
       "dnSpyEx": "GPL-3.0-or-later",
       "dnslookup": "MIT",
       "doggo": "GPL-3.0-only",
+      "esptool": "GPL-2.0-or-later",
       "gitoxide": "MIT|Apache-2.0",
       "gitoxide-lean": "MIT|Apache-2.0",
       "gitoxide-max-pure": "MIT|Apache-2.0",
@@ -2726,10 +2732,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 327,
-  "autoupdate": 323,
+  "checkver": 328,
+  "autoupdate": 324,
   "checkver_percent": 77.9,
-  "autoupdate_percent": 76.9,
+  "autoupdate_percent": 77.0,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
