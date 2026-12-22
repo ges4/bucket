@@ -1,5 +1,5 @@
 {
-    "version": "2.6.6",
+    "version": "2.6.7",
     "description": "opencode: open source AI coding agent for the terminal (TUI), with any model provider. Native build from the official npm packages.",
     "homepage": "https://opencode.ai",
     "license": {
@@ -15,17 +15,17 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.6.tgz#/cli-windows-x64.bin",
-                "https://registry.npmjs.org/@opencode/cli-windows-x64-baseline/-/cli-windows-x64-baseline-2.6.6.tgz#/cli-windows-x64-baseline.bin"
+                "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.7.tgz#/cli-windows-x64.bin",
+                "https://registry.npmjs.org/@opencode/cli-windows-x64-baseline/-/cli-windows-x64-baseline-2.6.7.tgz#/cli-windows-x64-baseline.bin"
             ],
             "hash": [
-                "sha512:3c61b22e38ba8bc648b07a2c6d636bd1f4ddab0349dbd3bf47e1f563451999ebf469ebffa1cfe5dd8985c538d3d5153b187fa1688af3060734dc083a7819f718",
-                "sha512:4c3fdbff656a7b8d9f360f6934c6c5c0a5e3f408cb9cd3960558bd1184dbb09c6e3b73383d6619cee5af348c801b06e97fff74ed5bc4b147047e0e69e9ef8a40"
+                "sha512:19cc94ee3fb843c4965f7ba79beff5e5b864a767bcdb33020b3bdd1a61b9ccacdef0ea2a141e140ee12502d403c0b5443decd14ce775913b30e641b393242c16",
+                "sha512:c1bb246fd2d55ad5d62eeca22f71b74857c663e53950d90941472700a2d4153665443fb9c867a2d70a13a79db3aae67e7f53946506f384011c94553bd60c78e4"
             ]
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.6.6.tgz#/cli-windows-arm64.bin",
-            "hash": "sha512:448b4a1319a64d0f2ec2011750be27e433b5aaaf8f033627369e332feea6ee51fa163e8a1ac8d5c48f9c405d7dc28129d78e33c34b4a212c4a97d2e80361bb69"
+            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.6.7.tgz#/cli-windows-arm64.bin",
+            "hash": "sha512:81c449ce8e628c4cbaeee203be0f3f575acb7997c4d6f289510be692679b8c067e131924d2ac1852fdcc09137e0161991cb6a53f9a6505fade1fc4cb17d091d5"
         }
     },
     "pre_install": [
