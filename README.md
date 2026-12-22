@@ -867,6 +867,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Arduino-IDE-1`](docs/packages/arduino-ide-1.md) | [arduino/Arduino](https://github.com/arduino/Arduino) (GPL-2.0) | Legacy Arduino IDE 1.8.19 with separate portable data |
 | [`Arduino-IDE`](docs/packages/arduino-ide.md)[`-2`](docs/packages/arduino-ide-2.md) | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) (AGPL-3.0) | Arduino IDE 2, official portable x64 ZIP, bundled CLI and debugger |
 | [`arduino-cli`](docs/packages/arduino-cli.md) | [arduino/arduino-cli](https://github.com/arduino/arduino-cli) | Arduino CLI with native ARM64 and isolated persisted config, platforms and sketchbook |
+| [`esptool`](docs/packages/esptool.md) | [espressif/esptool](https://github.com/espressif/esptool) (GPL-2.0-or-later) | Official standalone ESP firmware flashing CLI and companion tools, no Python required |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -928,6 +929,7 @@ scoop install gesu/Arduino-IDE-1   # not with -g
 scoop install gesu/Arduino-IDE   # alias of Arduino-IDE-2
 scoop install gesu/Arduino-IDE-2
 scoop install gesu/arduino-cli
+scoop install gesu/esptool
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny

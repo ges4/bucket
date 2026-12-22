@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 22 Dec 2026
 
+- [x] **esptool**: prepared [esptool](docs/packages/esptool.md) 5.7.0, verified official standalone x64 ZIP, four shims, usage shortcut, conflict checks and autoupdate; remaining checks are in [research](docs/research/microcontrollers.md#remaining-tasks).
+
 - [x] **Unity Assets Explorer Test**: added [`Unity-Assets-Explorer-Test`](docs/packages/unity-assets-explorer-test.md) 1.5-20150902 from Internet Archive, with the verified download hash; remaining checks are in [research](docs/research/unity-assets-explorer.md).
 
 ## 18 Dec 2026
