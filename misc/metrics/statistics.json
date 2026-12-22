@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "37b832b71bb168e1be45b7045388de25adf0ce7b70a82e841fce865ee5b9ba04",
-  "manifests": 530,
-  "applications": 419,
+  "snapshot_sha256": "636cc752273275a65173cef1bb1b7679a07c541b4b6957329a9e9b309791a001",
+  "manifests": 531,
+  "applications": 420,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 419,
+  "eligible": 420,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 485,
-      "applications": 374,
+      "manifests": 486,
+      "applications": 375,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -318,6 +318,7 @@
         "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
+        "Unity-Assets-Explorer-Test",
         "VCRedist-10",
         "VCRedist-11",
         "VCRedist-12",
@@ -574,7 +575,7 @@
   "architectures": {
     "x86": {
       "declared": 120,
-      "unknown": 150,
+      "unknown": 151,
       "not_declared": 149,
       "declared_names": [
         "7zip",
@@ -824,6 +825,7 @@
         "Total-Registry",
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
+        "Unity-Assets-Explorer-Test",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1004,7 +1006,7 @@
     },
     "x64": {
       "declared": 271,
-      "unknown": 148,
+      "unknown": 149,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1404,6 +1406,7 @@
         "Total-Registry",
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
+        "Unity-Assets-Explorer-Test",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1433,7 +1436,7 @@
     },
     "arm64": {
       "declared": 146,
-      "unknown": 158,
+      "unknown": 159,
       "not_declared": 115,
       "declared_names": [
         "7zip",
@@ -1717,6 +1720,7 @@
         "UltraVNC-Repeater",
         "UltraVNC-Server",
         "UltraVNC-Viewer",
+        "Unity-Assets-Explorer-Test",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1869,7 +1873,7 @@
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 42,
+    "unknown": 43,
     "floss_names": [
       "3X-UI",
       "Americas-Launcher",
@@ -2286,6 +2290,7 @@
       "SQLite",
       "Seeed-Drivers-All",
       "SumatraPDF",
+      "Unity-Assets-Explorer-Test",
       "Vulkan-SDK",
       "WEMOS-Drivers-All",
       "WinDivert",
@@ -2297,7 +2302,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.7,
+    "floss_percent": 64.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2634,6 +2639,7 @@
       "UltraVNC-Repeater": "GPL-3.0-or-later",
       "UltraVNC-Server": "GPL-3.0-or-later",
       "UltraVNC-Viewer": "GPL-3.0-or-later",
+      "Unity-Assets-Explorer-Test": "Unknown",
       "UsbDk": "Apache-2.0",
       "VCRedist-10": "Proprietary",
       "VCRedist-11": "Proprietary",
@@ -2722,8 +2728,8 @@
   },
   "checkver": 327,
   "autoupdate": 323,
-  "checkver_percent": 78.0,
-  "autoupdate_percent": 77.1,
+  "checkver_percent": 77.9,
+  "autoupdate_percent": 76.9,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
@@ -2913,6 +2919,7 @@
     "Twine-1",
     "USB-Debug-Drivers-All",
     "USB-Serial-Drivers-All-With-FTDI",
+    "Unity-Assets-Explorer-Test",
     "VCRedist-10",
     "VCRedist-11",
     "VCRedist-12",
@@ -3011,6 +3018,7 @@
     "Twine-1",
     "USB-Debug-Drivers-All",
     "USB-Serial-Drivers-All-With-FTDI",
+    "Unity-Assets-Explorer-Test",
     "VCRedist-10",
     "VCRedist-11",
     "VCRedist-12",
