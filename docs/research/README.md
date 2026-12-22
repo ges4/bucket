@@ -1,5 +1,7 @@
 # Research
 
+- [`battlelog-web-plugins.md`](battlelog-web-plugins.md): legacy installer inventory, hashes, historical source leads and packaging gates.
+
 - [`teamspeak.md`](teamspeak.md): historical client and server releases, archive recovery, published hashes and packaging gates.
 
 Research behind some manifests, kept as data where it fits:
