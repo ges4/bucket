@@ -26,6 +26,9 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Package and ecosystem work
 
+- [ ] Complete [Spotify Desktop packaging validation](docs/research/spotify.md#remaining-tasks).
+
+
 - [ ] Complete [TeamSpeak historical release research](docs/research/teamspeak.md#remaining-tasks).
 
 - [ ] Complete [nvdriver-windows research](docs/research/nvdriver-windows.md#remaining-tasks).

@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 22 Dec 2026
+
+- [x] **Spotify Desktop draft**: prepared [Spotify](docs/packages/spotify.md) 1.3.14.3042.gfdd7fef95d9f with official x64/ARM64 executables, signature and version checks, reversible optional protocol registration and documentation. Remaining lifecycle, updater and URL-pinning validation is tracked in [research](docs/research/spotify.md#remaining-tasks).
+
 ## 18 Dec 2026
 
 - [x] **Manifest notes cleanup**: audited 531 manifests, moved maintenance/verification status out of notes in 40 active manifests and deprecated MATLAB, preserving historical package records and concrete warnings. See [cleanup record](docs/research/manifest-notes.md).

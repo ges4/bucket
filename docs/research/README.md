@@ -1,5 +1,7 @@
 # Research
 
+- [`spotify.md`](spotify.md): official x64/ARM64 Spotify Desktop packaging, validated hashes, mutable CDN updates, protocol registration and Windows validation gates.
+
 - [`teamspeak.md`](teamspeak.md): historical client and server releases, archive recovery, published hashes and packaging gates.
 
 Research behind some manifests, kept as data where it fits:
