@@ -925,6 +925,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-lilygo-t-dongle-c5-tft`](docs/packages/launcher-lilygo-t-dongle-c5-tft.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-dongle-c5-tft`; data only, no automatic flashing |
 | [`Launcher-lilygo-t-dongle-s3-tft`](docs/packages/launcher-lilygo-t-dongle-s3-tft.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-dongle-s3-tft`; data only, no automatic flashing |
 | [`Launcher-lilygo-t-embed-all`](docs/packages/launcher-lilygo-t-embed-all.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-embed-all`; data only, no automatic flashing |
+| [`Launcher-lilygo-t-hmi`](docs/packages/launcher-lilygo-t-hmi.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-hmi`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1038,6 +1039,7 @@ scoop install gesu/Launcher-lilygo-t-display-S3-touch
 scoop install gesu/Launcher-lilygo-t-dongle-c5-tft
 scoop install gesu/Launcher-lilygo-t-dongle-s3-tft
 scoop install gesu/Launcher-lilygo-t-embed-all
+scoop install gesu/Launcher-lilygo-t-hmi
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
