@@ -140,7 +140,7 @@ function Get-MirrorUrl([object] $Entry, [string] $Arch, [int] $FileIndex, [strin
   $urls = @($urls | ForEach-Object { $_ })
   if ($urls.Count -eq 0) { throw "Mirror '$($Entry.name)' has no file for $Arch." }
   if ($FileIndex -ge $urls.Count) { throw "Mirror '$($Entry.name)' lists $($urls.Count) file(s) for $Arch; -Index $FileIndex is out of range." }
-  $url = $urls[$FileIndex].Replace('$version', $Version)
+  $url = $urls[$FileIndex].Replace('$version', $Version).Replace('$majorVersion', ($Version -split '\.')[0])
   if ($url.Contains('$tag')) {
     if (!$Tag) { throw "Mirror '$($Entry.name)' uses `$tag, but the manifest URL is not a GitHub release download." }
     $url = $url.Replace('$tag', $Tag)

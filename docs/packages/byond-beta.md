@@ -7,7 +7,7 @@
 | Install | `scoop install gesu/BYOND-Beta` |
 | UniGetUI | `unigetui://package?manager=scoop&source=gesu&id=BYOND-Beta` |
 
-BYOND's beta channel: the newest build BYOND publishes. `checkver` reads [`version.txt`](https://www.byond.com/download/version.txt), whose first line is the stable build and whose second line, while there is a beta, is the beta; it takes the last line. With no beta running (as in December 2026) that is the stable build, so this package then installs the same files as [`BYOND-516`](byond-516.md). The download URL comes from the build's major version (`download/build/<major>/`).
+BYOND's beta channel: the newest build BYOND publishes. `checkver` reads [`version.txt`](https://www.byond.com/download/version.txt), whose first line is the stable build and whose second line, while there is a beta, is the beta; it takes the last line. With no beta running (as in December 2026) that is the stable build, so this package then installs the same files as [`BYOND-516`](byond-516.md). The download URL comes from the build's major version (`download/build/<major>/`); checkver falls back to the official Secure host.
 
 BYOND has one user folder for stable and beta, so this package installs instead of the stable one, not next to it. A beta can change the compiled `.dmb` format: worlds compiled with it may not run on servers with the stable version.
 
@@ -66,6 +66,8 @@ reg import "$env:USERPROFILE\scoop\apps\BYOND-Beta\current\install-associations.
 Paths point to `current`, so they survive updates. `scoop uninstall` removes them again (when they were imported), including the `byond://` handler. A global install writes the templates for `HKEY_LOCAL_MACHINE` (import them from an elevated shell). Not copied from upstream's installer: the `.dmi` thumbnail handler (`{3F30C968-...}`, which no file in the zip registers), `PerceivedType` and `Content Type` values, the Netscape plugin entries (`MozillaPlugins`, `npbyond.dll`, `byondstub.dll`) and the `byond_5.0` user-agent token for Internet Explorer.
 
 ## Updates
+
+The [BYOND mirror and format research](../research/games.md#byond-mirror-and-format-research) records verified alternate downloads. Use [`Use-Mirror.ps1`](../mirrors.md) to populate Scoop's cache with a hash-verified matching ZIP if the manifest download fails.
 
 Update with `scoop update BYOND-Beta`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
 

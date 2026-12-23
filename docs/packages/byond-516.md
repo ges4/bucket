@@ -7,9 +7,9 @@
 | Install | `scoop install gesu/BYOND-516` |
 | UniGetUI | `unigetui://package?manager=scoop&source=gesu&id=BYOND-516` |
 
-BYOND 516, the current stable line (516.1689): the platform behind Space Station 13 and other BYOND games. One zip has the pager (`byond.exe`), the client Dream Seeker, the server Dream Daemon and the editor and compiler Dream Maker. [`BYOND`](byond.md) is an alias of this package, so `scoop install gesu/BYOND` gives the same.
+BYOND 516, the current stable line (516.1694): the platform behind Space Station 13 and other BYOND games. One zip has the pager (`byond.exe`), the client Dream Seeker, the server Dream Daemon and the editor and compiler Dream Maker. [`BYOND`](byond.md) is an alias of this package, so `scoop install gesu/BYOND` gives the same.
 
-Upstream: *Runs on Windows 10/11*. `checkver` reads the descending list of `download/build/516/` and takes the newest `516.NNNN_byond.zip`; BYOND publishes no hash, so Excavator hashes the download. When BYOND 517 becomes the stable line, it gets its own `BYOND-517` package and the alias moves to it (a breaking change, in the CHANGELOG).
+Upstream: *Runs on Windows 10/11*. `checkver` reads the stable first line of `version.txt` while 516 remains stable, falling back to the official Secure host; after the stable channel advances, it reads the fixed 516 build directory. BYOND publishes no hash, so Excavator hashes the selected official download. When BYOND 517 becomes the stable line, it gets its own `BYOND-517` package and the alias moves to it (a breaking change, in the CHANGELOG).
 
 ## One BYOND at a time
 
@@ -66,6 +66,8 @@ reg import "$env:USERPROFILE\scoop\apps\BYOND-516\current\install-associations.r
 Paths point to `current`, so they survive updates. `scoop uninstall` removes them again (when they were imported), including the `byond://` handler. A global install writes the templates for `HKEY_LOCAL_MACHINE` (import them from an elevated shell). Not copied from upstream's installer: the `.dmi` thumbnail handler (`{3F30C968-...}`, which no file in the zip registers), `PerceivedType` and `Content Type` values, the Netscape plugin entries (`MozillaPlugins`, `npbyond.dll`, `byondstub.dll`) and the `byond_5.0` user-agent token for Internet Explorer.
 
 ## Updates
+
+The [BYOND mirror and format research](../research/games.md#byond-mirror-and-format-research) records verified alternate downloads. Use [`Use-Mirror.ps1`](../mirrors.md) to populate Scoop's cache with a hash-verified matching ZIP if the manifest download fails.
 
 Update with `scoop update BYOND-516`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
 

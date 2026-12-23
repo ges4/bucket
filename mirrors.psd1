@@ -6,9 +6,66 @@
 #   description  shown when listing mirrors
 #   '64bit', '32bit', 'arm64'  URL for that architecture; 'url' for apps without architectures.
 #                An array of URLs when the manifest downloads several files. '$version' is replaced
-#                with the manifest's version and '$tag' with the release tag from the manifest's GitHub URL
+#                with the manifest's version, '$majorVersion' with its first component, and '$tag' with the release tag from the manifest's GitHub URL
 #                (keep such URLs in single quotes).
 @{
+  'BYOND-512' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+  )
+  'BYOND-513' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+  )
+  'BYOND-514' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+  )
+  'BYOND-515' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+    @{
+      name        = 'dm-lang.org'
+      description = 'Third-party archive; identical portable ZIP SHA-256 for the tested 515 and 516 releases only'
+      url         = 'https://byond-builds.dm-lang.org/$majorVersion/$version_byond.zip'
+    }
+  )
+  'BYOND-516' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+    @{
+      name        = 'dm-lang.org'
+      description = 'Third-party archive; identical portable ZIP SHA-256 for the tested 515 and 516 releases only'
+      url         = 'https://byond-builds.dm-lang.org/$majorVersion/$version_byond.zip'
+    }
+  )
+  'BYOND-Beta' = @(
+    @{
+      name        = 'secure.byond.com'
+      description = 'Official BYOND alternate host; identical portable ZIP SHA-256 for the tested releases'
+      url         = 'https://secure.byond.com/download/build/$majorVersion/$version_byond.zip'
+    }
+    @{
+      name        = 'dm-lang.org'
+      description = 'Third-party archive; identical portable ZIP SHA-256 for the tested 515 and 516 releases only'
+      url         = 'https://byond-builds.dm-lang.org/$majorVersion/$version_byond.zip'
+    }
+  )
   innoextract = @(
     @{
       name        = 'constexpr.org'

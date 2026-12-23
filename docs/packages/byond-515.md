@@ -9,7 +9,7 @@
 
 BYOND 515, a legacy line: 515.1647 is its last build, and BYOND gets new builds only in the newest line. For current games use [`BYOND`](byond.md) (BYOND 516); keep this one for an older Windows, for a game or server that needs this exact version, or to test a codebase against it.
 
-The manifest still has `checkver` (the descending list of `download/build/515/`), which finds nothing new. The executables are marked for Windows Vista (subsystem 6.0) and need the Visual C++ v14 runtime; WebView2 came with 516. The zip hash matches the one in [scoop-lucy](https://github.com/Absolucy/scoop-lucy)'s `byond` manifest.
+The manifest still has `checkver` (the newest ZIP in `download/build/515/` on either official host), which finds nothing new. The executables are marked for Windows Vista (subsystem 6.0) and need the Visual C++ v14 runtime; WebView2 came with 516. The zip hash matches the one in [scoop-lucy](https://github.com/Absolucy/scoop-lucy)'s `byond` manifest.
 
 ## One BYOND at a time
 
@@ -65,6 +65,8 @@ reg import "$env:USERPROFILE\scoop\apps\BYOND-515\current\install-associations.r
 Paths point to `current`, so they survive updates. `scoop uninstall` removes them again (when they were imported), including the `byond://` handler. A global install writes the templates for `HKEY_LOCAL_MACHINE` (import them from an elevated shell). Not copied from upstream's installer: the `.dmi` thumbnail handler (`{3F30C968-...}`, which no file in the zip registers), `PerceivedType` and `Content Type` values, the Netscape plugin entries (`MozillaPlugins`, `npbyond.dll`, `byondstub.dll`) and the `byond_5.0` user-agent token for Internet Explorer.
 
 ## Updates
+
+The [BYOND mirror and format research](../research/games.md#byond-mirror-and-format-research) records verified alternate downloads. Use [`Use-Mirror.ps1`](../mirrors.md) to populate Scoop's cache with a hash-verified matching ZIP if the manifest download fails.
 
 Update with `scoop update BYOND-515`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
 
