@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "cc25c1489cb8b456a348adcb15b6287f747600dd39bb87c1348527ec01198a33",
-  "manifests": 532,
-  "applications": 421,
+  "snapshot_sha256": "206a5da0792b8ec9779a0ec70880992a00deea324e6d48b979ff866cb7d9993e",
+  "manifests": 534,
+  "applications": 423,
   "aliases": 111,
   "deprecated": 3,
-  "eligible": 421,
+  "eligible": 423,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 482,
-      "applications": 371,
+      "manifests": 484,
+      "applications": 373,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -268,6 +268,8 @@
         "Samsung-Magician",
         "Samsung-USB-Driver",
         "Scratch",
+        "Second-Life-Viewer",
+        "Second-Life-Viewer-RC",
         "Seeed-Drivers-All",
         "SenseCAP-Node-Configuration-Tool",
         "SenseCAP-One-Configuration-Tool",
@@ -502,7 +504,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 88.1
+      "application_percent": 88.2
     },
     "daily": {
       "manifests": 42,
@@ -553,7 +555,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 10.0
+      "application_percent": 9.9
     },
     "eol": {
       "manifests": 8,
@@ -577,7 +579,7 @@
     "x86": {
       "declared": 120,
       "unknown": 151,
-      "not_declared": 150,
+      "not_declared": 152,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -962,6 +964,8 @@
         "SEGGER-J-Link",
         "SQLite",
         "STM32CubeIDE",
+        "Second-Life-Viewer",
+        "Second-Life-Viewer-RC",
         "SenseCAP-Node-Configuration-Tool",
         "ShareX",
         "Soulshale",
@@ -1007,7 +1011,7 @@
       ]
     },
     "x64": {
-      "declared": 272,
+      "declared": 274,
       "unknown": 149,
       "not_declared": 0,
       "declared_names": [
@@ -1181,6 +1185,8 @@
         "ST-LINK-USB-Driver",
         "STM32CubeIDE",
         "Samsung-USB-Driver",
+        "Second-Life-Viewer",
+        "Second-Life-Viewer-RC",
         "Seeed-Drivers-All",
         "SenseCAP-Node-Configuration-Tool",
         "SenseCAP-One-Configuration-Tool",
@@ -1440,7 +1446,7 @@
     "arm64": {
       "declared": 146,
       "unknown": 159,
-      "not_declared": 116,
+      "not_declared": 118,
       "declared_names": [
         "7zip",
         "AniCraft",
@@ -1823,6 +1829,8 @@
         "RustDesk-Server-Service",
         "ST-LINK-USB-Driver",
         "STM32CubeIDE",
+        "Second-Life-Viewer",
+        "Second-Life-Viewer-RC",
         "Seeed-Drivers-All",
         "SenseCAP-Node-Configuration-Tool",
         "SenseCAP-One-Configuration-Tool",
@@ -1873,7 +1881,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 272,
+    "floss": 274,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2064,6 +2072,8 @@
       "RustDesk-Server-Service",
       "RustDesk-Service",
       "Scratch",
+      "Second-Life-Viewer",
+      "Second-Life-Viewer-RC",
       "SenseCAP-Node-Configuration-Tool",
       "SenseCAP-One-Configuration-Tool",
       "Sensor-Hub-Configuration-Tool-NG",
@@ -2307,7 +2317,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 64.6,
+    "floss_percent": 64.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2595,6 +2605,8 @@
       "Samsung-Magician": "Freeware",
       "Samsung-USB-Driver": "Proprietary",
       "Scratch": "AGPL-3.0-only",
+      "Second-Life-Viewer": "LGPL-2.1-only",
+      "Second-Life-Viewer-RC": "LGPL-2.1-only",
       "Seeed-Drivers-All": "Unknown",
       "SenseCAP-Node-Configuration-Tool": "MIT",
       "SenseCAP-One-Configuration-Tool": "MIT",
@@ -2732,10 +2744,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 328,
-  "autoupdate": 324,
-  "checkver_percent": 77.9,
-  "autoupdate_percent": 77.0,
+  "checkver": 330,
+  "autoupdate": 326,
+  "checkver_percent": 78.0,
+  "autoupdate_percent": 77.1,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
