@@ -46,3 +46,14 @@ For 103 firmware manifests in one tier, the theoretical version-plus-forced-hash
 - [ ] Evaluate other repeated release endpoints and a general upstream integration after the Launcher pilot.
 
 Status: source and failure-log inspection complete; implementation, PowerShell execution, integration and live performance measurements remain outstanding. This proposal is distinct from the persistent file/security-result cache above.
+
+### Read-only pilot (23 December 2026)
+
+The [planner](launcher-snapshot/launcher_snapshot.py) and [offline tests](launcher-snapshot/test_launcher_snapshot.py) are available as a research prototype. From the repository root:
+
+```powershell
+python docs/research/ci/launcher-snapshot/launcher_snapshot.py bucket
+python -m unittest discover -s docs/research/ci/launcher-snapshot -v
+```
+
+The planner makes a single latest-release metadata request, optionally using the existing `GITHUB_TOKEN` environment variable, and emits a JSON plan. It does not write manifests, download firmware, or push anything. It derives the asset filename from the current manifest URL, preserving case, underscores and hyphens. The ten synthetic regression tests passed locally. Full live validation against all 103 manifests, bounded retries for rate limiting, application of the plan, checksum-index updates and tier-aware Excavator integration remain outstanding. The production workflows are unchanged.
