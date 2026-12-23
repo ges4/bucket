@@ -895,6 +895,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-elecrow-24B`](docs/packages/launcher-elecrow-24b.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `elecrow-24B`; data only, no automatic flashing |
 | [`Launcher-elecrow-28B`](docs/packages/launcher-elecrow-28b.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `elecrow-28B`; data only, no automatic flashing |
 | [`Launcher-elecrow-35B`](docs/packages/launcher-elecrow-35b.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `elecrow-35B`; data only, no automatic flashing |
+| [`Launcher-elecrow-35Bv2-2`](docs/packages/launcher-elecrow-35bv2-2.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `elecrow-35Bv2_2`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -978,6 +979,7 @@ scoop install gesu/Launcher-CYD-8048W550C
 scoop install gesu/Launcher-elecrow-24B
 scoop install gesu/Launcher-elecrow-28B
 scoop install gesu/Launcher-elecrow-35B
+scoop install gesu/Launcher-elecrow-35Bv2-2
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
