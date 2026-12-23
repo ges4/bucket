@@ -57,3 +57,7 @@ python -m unittest discover -s docs/research/ci/launcher-snapshot -v
 ```
 
 The planner makes a single latest-release metadata request, optionally using the existing `GITHUB_TOKEN` environment variable, and emits a JSON plan. It does not write manifests, download firmware, or push anything. It derives the asset filename from the current manifest URL, preserving case, underscores and hyphens. The ten synthetic regression tests passed locally. Full live validation against all 103 manifests, bounded retries for rate limiting, application of the plan, checksum-index updates and tier-aware Excavator integration remain outstanding. The production workflows are unchanged.
+
+### Production integration (23 December 2026)
+
+The production [handler](../../../bin/launcher_snapshot.py) and [tests](../../../bin/test_launcher_snapshot.py) extend the read-only pilot with bounded retries, an explicit CI apply mode, a single commit for changed manifests and both checksum files, and additional sparse-checkout exclusion before standard Excavator. The monthly EOL path consumes the same planner without writing firmware manifests. Twenty local synthetic and Git sparse-checkout tests passed. Windows PowerShell, full live manifest inventory, scheduled workflow execution and measured request reduction remain to be verified. No manual workflow dispatch was performed.

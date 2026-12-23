@@ -260,6 +260,12 @@ Each full run of the *TLS* workflow uploads its results as the artifact `tls-res
 
 `MITM` means that both runs got a certificate, but its chain ends in another root. Only the root is compared: intermediates change often (Let's Encrypt picks one of several at random). A CDN that serves other certificates in other regions gives the same picture, so look at the root named in the note before you panic: an antivirus or a proxy is usually easy to recognise by name. A host that fails only at home gets the note *fails only here*: it is blocked or filtered on the way. Russian filtering (TSPU) blocks or slows connections rather than replacing certificates, so it shows up this way, not as `MITM`.
 
+## Shared Launcher release snapshot
+
+Frequent and Daily runs use [launcher_snapshot.py](../bin/launcher_snapshot.py) after sparse tier selection. A single authenticated latest-release response supplies exact firmware filenames, versions, URLs and SHA-256 digests. The handler rejects downgrades and invalid/missing assets, records per-package failures in CHECKVER_FAILURES, and includes same-version digest changes. It updates changed manifests and both checksum indexes in one commit using Test-Hashes.ps1, without force-pushing. It then hides the handled Launcher firmware manifests (including failed checks) from the stock Excavator and excludes their forced checks. No request is made if the tier has no firmware manifests. Other packages follow the original workflow.
+
+The monthly EOL check uses the same read-only planner only for Launcher packages already in EOL; new versions go through the existing promotion logic. A same-version digest change alone does not promote an EOL package. Manual Scoop checkver/autoupdate is unchanged. The planner retries throttling up to three attempts within a 120-second delay budget and does not reuse stale responses. Run the offline tests with `python -m unittest discover -s bin -p test_launcher_snapshot.py -v`. See [research](research/ci/shared-cache.md#github-release-metadata-snapshots).
+
 ## Checking hashes
 
 The live Hashes log appends the architecture and, for multiple URLs in one field, the file position to the manifest name (for example `7zip [arm64, file 1/2]`). Single non-architecture downloads have no suffix. The result table still identifies the original manifest field.

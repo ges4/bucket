@@ -48,6 +48,13 @@ jobs:
         # The SHA256SUMS step below updates the manifests that changed since this commit.
         shell: pwsh
         run: '"EXCAVATOR_START=$(git rev-parse HEAD)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8'
+      - name: Excavate Launcher from a shared release snapshot
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python ./bin/launcher_snapshot.py bucket --excavate
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
       - name: Pick manifests to re-hash
         # Every manifest of this tier whose autoupdate takes the hash from upstream (bin/Test-Hashes.ps1) is forced:
         # a file replaced under the same version gets its new hash within one run. That costs one small request
@@ -59,7 +66,7 @@ jobs:
           FORCE: ${{ inputs.force }}
         run: |
           $names = @(./bin/Test-Hashes.ps1 -Source Upstream -ListOnly) + @($env:FORCE -split '\s*,\s*' | Where-Object { $_ })
-          $names = @($names | Select-Object -Unique)
+          $names = @($names | Where-Object { $_ -notlike 'Launcher-*' } | Select-Object -Unique)
           Write-Host "Re-hashing $($names.Count): $($names -join ', ')"
           "SPECIAL_SNOWFLAKES=$($names -join ',')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
       - name: Excavate

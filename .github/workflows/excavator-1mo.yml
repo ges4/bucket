@@ -50,6 +50,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           # GitHub API requests of checkver (github checkver type)
           SCOOP_GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           # Through env, not ${{ }} in the script, so the input cannot inject code
           DRY_RUN: ${{ inputs.dry_run }}
         # Table in the log and the run summary; checkver errors as warnings. Outputs: changed, promoted.

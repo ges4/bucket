@@ -387,6 +387,22 @@ $CheckActions = @{
   Checks each EOL manifest and applies $CheckActions.
 #>
 function Invoke-Check($List) {
+  $launcherNames = @($List.eol.Keys | Where-Object {
+    $_ -like 'Launcher-*' -and $_ -ne 'Launcher-All' -and (Test-Path -LiteralPath (Join-Path $BucketDir "$_.json"))
+  })
+  $snapshot = @{}
+  if ($launcherNames.Count -gt 0) {
+    try {
+      $planner = Join-Path $Root 'bin/launcher_snapshot.py'
+      $raw = & python $planner $BucketDir --apps @launcherNames
+      if ($LASTEXITCODE -gt 1) { throw 'Launcher snapshot planner failed.' }
+      foreach ($row in @(($raw -join "`n") | ConvertFrom-Json -ErrorAction Stop)) {
+        $snapshot[$row.app] = $row
+      }
+    } catch {
+      Write-Warning "Launcher snapshot unavailable: $($_.Exception.Message)"
+    }
+  }
   foreach ($name in @($List.eol.Keys)) {
     $manifest = Get-Manifest $name
     if (-not $manifest) {
@@ -394,7 +410,21 @@ function Invoke-Check($List) {
       Get-ChangeRecord -Name $name -Action 'dropped' -Detail 'the manifest no longer exists'
       continue
     }
-    $result = Invoke-Checkver $name $manifest
+    if ($name -in $launcherNames) {
+      $result = [pscustomobject]@{ Status = 'error'; Current = [string] $manifest.version; Latest = ''; Message = 'Launcher snapshot unavailable' }
+      if ($snapshot.ContainsKey($name)) {
+        $row = $snapshot[$name]
+        if ($row.status -eq 'error') {
+          $result.Message = $row.reason
+        } else {
+          $result.Latest = $row.version
+          $result.Status = if ($row.version -eq $result.Current) { 'current' } else { 'new' }
+          $result.Message = ''
+        }
+      }
+    } else {
+      $result = Invoke-Checkver $name $manifest
+    }
     Write-Host "${name}: $($result.Status) $($result.Latest) $($result.Message)"
     & $CheckActions[$result.Status] $name $manifest $result $List
   }
