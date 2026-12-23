@@ -9,7 +9,7 @@
 
 BYOND 513, a legacy line: 513.1542 is its last build, and BYOND gets new builds only in the newest line. For current games use [`BYOND`](byond.md) (BYOND 516); keep this one for an older Windows, for a game or server that needs this exact version, or to test a codebase against it.
 
-The manifest still has `checkver` (the newest ZIP in `download/build/513/` on either official host), which finds nothing new. The executables are marked for Windows XP (subsystem 5.1), and the zip carries the Visual C++ 2013 DLLs that BYOND loads (`msvcr120.dll`, `msvcp120.dll` and `mfc120.dll` or `mfc120u.dll`), so no Visual C++ runtime is needed. Only `dreamdeploy.exe`, BYOND's own updater, wants `mfc120.dll`, which the zip lacks; it is not used with Scoop. There is no `dd.exe` yet (it came with 515).
+The manifest is pinned to 513.1542 without `checkver` or `autoupdate`: this historical line is no longer tracked, and the official directory indexes can return HTTP 403 to CI. The download URL and verified SHA-256 are retained. The executables are marked for Windows XP (subsystem 5.1), and the zip carries the Visual C++ 2013 DLLs that BYOND loads (`msvcr120.dll`, `msvcp120.dll` and `mfc120.dll` or `mfc120u.dll`), so no Visual C++ runtime is needed. Only `dreamdeploy.exe`, BYOND's own updater, wants `mfc120.dll`, which the zip lacks; it is not used with Scoop. There is no `dd.exe` yet (it came with 515).
 
 ## One BYOND at a time
 
@@ -67,7 +67,7 @@ Paths point to `current`, so they survive updates. `scoop uninstall` removes the
 
 The [BYOND mirror and format research](../research/games.md#byond-mirror-and-format-research) records verified alternate downloads. Use [`Use-Mirror.ps1`](../mirrors.md) to populate Scoop's cache with a hash-verified matching ZIP if the manifest download fails.
 
-Update with `scoop update BYOND-513`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
+If the manifest is revised manually, update with `scoop update BYOND-513`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
 
 ## Copies installed without Scoop
 
