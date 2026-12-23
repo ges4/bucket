@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 590,
-      "applications": 477,
+      "manifests": 585,
+      "applications": 472,
       "aliases": 113,
       "application_names": [
         "3X-UI",
@@ -65,7 +65,6 @@
         "Counter-Strike-Source",
         "Craft-Anything",
         "Cursor",
-        "Cygwin-Runtime",
         "DFRobot-Drivers-All",
         "DeckCraft",
         "Deno",
@@ -153,7 +152,6 @@
         "ILSpy",
         "ILSpyCmd",
         "Inkscape",
-        "KML",
         "KSP-Retooled-Launcher",
         "KeePass",
         "KeePassXC",
@@ -397,7 +395,6 @@
         "Sysinternals",
         "System-Informer",
         "System-Informer-Canary",
-        "TG-WS-Proxy",
         "TeamViewer",
         "TeamViewer-Host",
         "TeamViewer-QuickSupport",
@@ -442,7 +439,6 @@
         "WebView2-Runtime-Debloated",
         "Win11-Toggle-Rounded-Corners",
         "WinDirStat",
-        "WinDivert",
         "WinDivert-hide",
         "WinGet",
         "Windows-Calculator",
@@ -490,7 +486,6 @@
         "vcpkg",
         "yt-dlp",
         "yt-dlp-nightly",
-        "zapret",
         "zapret-discord-youtube-1",
         "zapret-discord-youtube-2",
         "zapret2"
@@ -610,11 +605,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 90.5
+      "application_percent": 89.6
     },
     "daily": {
-      "manifests": 42,
-      "applications": 42,
+      "manifests": 47,
+      "applications": 47,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -624,6 +619,7 @@
         "CKAN",
         "CKAN-NetFx",
         "Cromite",
+        "Cygwin-Runtime",
         "DarkMX",
         "DriverStore-Explorer",
         "EVE-IPH",
@@ -634,6 +630,7 @@
         "Ghidra",
         "Google-USB-Driver",
         "JkDefrag",
+        "KML",
         "King-Arthurs-Gold",
         "MCHPRS",
         "MTKClient",
@@ -646,22 +643,25 @@
         "Radmin-VPN",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
+        "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
         "TrueConf",
         "UltraDefrag",
         "UsbDk",
         "Victoria",
+        "WinDivert",
         "WinMX",
         "Zadig",
         "dnSpyEx",
         "dnslookup",
         "mtk_uartboot",
         "q-DNS",
-        "x64dbg"
+        "x64dbg",
+        "zapret"
       ],
       "alias_names": [],
-      "application_percent": 8.0
+      "application_percent": 8.9
     },
     "eol": {
       "manifests": 8,
