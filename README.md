@@ -218,6 +218,7 @@ scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; need
 | [`PlanetSide-2-LaunchPad`](docs/packages/planetside-2-launchpad.md) | [planetside2.com](https://www.planetside2.com) (Daybreak Game Company) | PlanetSide 2 through Daybreak's own launcher |
 | [`King-Arthurs-Gold`](docs/packages/king-arthurs-gold.md) | [kag2d.com](https://kag2d.com) (Transhuman Design, free to play; [Steam app 219830](https://store.steampowered.com/app/219830/King_Arthurs_Gold/)) | King Arthur's Gold, through Steam or standalone |
 | [`Second-Life-Viewer`](docs/packages/second-life-viewer.md) | [secondlife/viewer](https://github.com/secondlife/viewer) | Official Second Life virtual world client, Default release, portable x64 |
+| [`Second-Life-Viewer-RC`](docs/packages/second-life-viewer-rc.md) | [secondlife/viewer](https://github.com/secondlife/viewer) | Official release-line prerelease, portable x64; choose one Viewer variant |
 
 ```powershell
 scoop install gesu/Counter-Strike-Source   # through Steam (paid)
@@ -227,6 +228,7 @@ scoop install gesu/Rodina-Demo              # needs DirectX June 2010 and VC++ 2
 scoop install gesu/PlanetSide-2-LaunchPad   # standalone, elevated shell
 scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
 scoop install gesu/Second-Life-Viewer      # stable Default
+# scoop install gesu/Second-Life-Viewer-RC  # alternative prerelease; one variant at a time
 ```
 
 #### Mods and tools

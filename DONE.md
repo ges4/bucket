@@ -4,7 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 23 Dec 2026
 
-- [x] **Second Life Viewer**: prepared [Default](docs/packages/second-life-viewer.md) portable package, verified ZIP integrity and upstream digest; Windows lifecycle and VirusTotal checks remain in [research](docs/research/second-life-viewer.md#remaining-tasks).
+- [x] **Second Life Viewer**: prepared [Default](docs/packages/second-life-viewer.md) and [RC](docs/packages/second-life-viewer-rc.md) portable packages, verified ZIP integrity and upstream digests; Windows lifecycle and VirusTotal checks remain in [research](docs/research/second-life-viewer.md#remaining-tasks).
 
 ## 22 Dec 2026
 
