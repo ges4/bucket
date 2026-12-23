@@ -9,7 +9,7 @@
 
 BYOND 516, the current stable line (516.1694): the platform behind Space Station 13 and other BYOND games. One zip has the pager (`byond.exe`), the client Dream Seeker, the server Dream Daemon and the editor and compiler Dream Maker. [`BYOND`](byond.md) is an alias of this package, so `scoop install gesu/BYOND` gives the same.
 
-Upstream: *Runs on Windows 10/11*. `checkver` reads the stable first line of `version.txt` while 516 remains stable, falling back to the official Secure host; after the stable channel advances, it reads the fixed 516 build directory. BYOND publishes no hash, so Excavator hashes the selected official download. When BYOND 517 becomes the stable line, it gets its own `BYOND-517` package and the alias moves to it (a breaking change, in the CHANGELOG).
+Upstream: *Runs on Windows 10/11*. `checkver` reads the stable first line of `version.txt` while 516 remains stable, falling back to the official Secure host; after the stable channel advances, it reads the fixed 516 build directory. BYOND publishes no hash, so Excavator hashes the selected official download. When BYOND 517 becomes the stable line, it gets its own `BYOND-517` package, automatic version checks and updates are disabled on `BYOND-516`, and the alias moves to the new stable package (a breaking change, in the CHANGELOG).
 
 ## One BYOND at a time
 

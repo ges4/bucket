@@ -20,7 +20,7 @@ Planned work migrated from the [bucket TODO](../../TODO.md). This is a task inve
 
 - [ ] **BYOND update resilience and formats**: [mirror evidence and remaining validation](#byond-mirror-and-format-research).
 
-- [ ] **`BYOND-517`**: when BYOND 517 becomes the stable line (`version.txt` then starts with `517.`), add it like [`BYOND-516`](../packages/byond-516.md) (`checkver` on `download/build/517/`), move the alias [`BYOND`](../../bucket/BYOND.json) to it with a [CHANGELOG](../../CHANGELOG.md) entry, and check whether its runtimes changed. While 517 is in beta, `BYOND-Beta` already follows it.
+- [ ] **`BYOND-517`**: when BYOND 517 becomes the stable line (`version.txt` then starts with `517.`), add it like [`BYOND-516`](../packages/byond-516.md) (track the stable line of `version.txt`), disable `checkver` and `autoupdate` on `BYOND-516`, move the alias [`BYOND`](../../bucket/BYOND.json) to it with a [CHANGELOG](../../CHANGELOG.md) entry, and check whether its runtimes changed. While 517 is in beta, `BYOND-Beta` already follows it.
 
 - [ ] **`SS14-Launcher`**: the [Space Station 14 launcher](https://github.com/space-wizards/SS14.Launcher), which players need to join an [`OpenDream-Server`](../packages/opendream-server.md) (it downloads the client from the server). To check: release assets for Windows (zip or installer), its self-updater, where it keeps accounts and downloaded engines, `ss14://` links.
 - [ ] **`OpenDream-Server-Tools`**: upstream's `OpenDreamServer_TOOLS_win-x64.tar.gz` (Robust's developer tools build), as a variant of `OpenDream-Server` that does not install next to it. Decide whether anyone needs it outside OpenDream's own development.
@@ -43,6 +43,29 @@ Research completed 2026-12-23 UTC (2026-12-24 in the local test environment). Se
 - `_byond_linux.zip`: Linux distribution, outside the Windows package scope.
 
 The official, secure and DM-Lang version files all reported 516.1694 on the test date. An unofficial host is not authoritative for a new build: use only the known manifest hash to validate third-party copies. Matching hashes show byte identity, not software safety or host independence. Tau Ceti is not a portable mirror for any tested build.
+
+### Major-version archive inventory and update policy
+
+The saved [official build index](https://www.byond.com/download/build/) from 2026-12-23 UTC (2026-12-24 in the local test environment) lists 119 numbered major-version directories: **354, 355 and every integer from 400 through 516 inclusive**. It also lists `LATEST/`, which is not an additional major version.
+
+| Major versions | Count | Bucket status |
+| --- | ---: | --- |
+| 354, 355 | 2 | Historical archive candidates; no manifest |
+| 400–511 (inclusive) | 112 | Historical archive candidates; no manifest |
+| 512–515 | 4 | Existing fixed-version packages: 512.1488, 513.1542, 514.1589, 515.1647 |
+| 516 | 1 | Current stable major, with separate stable and beta tracking |
+
+The separately saved [515 index](https://www.byond.com/download/build/515/), [516 index](https://www.byond.com/download/build/516/) and [LATEST index](https://www.byond.com/download/build/LATEST/) contain the following portable Windows ZIP filenames:
+
+| Directory | Distinct listed builds | First–last listed ZIP |
+| --- | ---: | --- |
+| 515 | 56 | 515.1590–515.1647 |
+| 516 | 47 | 516.1648–516.1694 |
+| LATEST | 47 | 516.1648–516.1694 |
+
+Directory entries are discovery evidence, not proof that each advertised file can be downloaded or installed. No build inventory or hash validation was performed for 354, 355 or 400–511; no new manifests are planned solely on the basis of these listings. The archive is freeware under the [BYOND terms](https://www.byond.com/TOS); verify the corresponding historical terms, portable package structure, runtime requirements, hashes and Windows compatibility before packaging any older line.
+
+[Excavator run 51451771549](https://github.com/ges4/bucket/actions/runs/51451771549) encountered HTTP 403 from both official hosts' 512–515 directory listings. Saved browser pages also show Cloudflare restrictions, while local file downloads succeeded. Keep `checkver` and `autoupdate` only for `BYOND-516` (newest stable major) and `BYOND-Beta` (newest beta, or stable when no beta exists). Keep 512–515 installable at their pinned versions and hashes, with no automatic version checks or updates. Retire the previous stable major's automatic checks when the next stable major is added; do not remove its package.
 
 ### Verified SHA-256 inventory
 
@@ -88,6 +111,6 @@ The Scoop schema requires a literal URI host in `autoupdate.url`. The BYOND chec
 
 ### Remaining validation
 
-- [ ] Confirm the shared BYOND checkver and official-host fallback in the next scheduled Excavator run in each applicable tier; validate a new build without accepting a stale index or an unverified third-party release.
+- [ ] Confirm the shared stable and beta BYOND checkver and official-host fallback in the next scheduled Excavator run in each applicable tier; confirm 512–515 are skipped and validate a new build without accepting a stale index or an unverified third-party release.
 - [ ] Verify ordinary Scoop install, update and uninstall on Windows; no lifecycle test has been performed for these files.
 - [ ] Decide whether a separate BYONDexe package is useful given the game-specific key requirement. Do not treat Setup ZIP as a portable mirror.
