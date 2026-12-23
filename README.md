@@ -909,6 +909,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-headless-esp32s3-4mb`](docs/packages/launcher-headless-esp32s3-4mb.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `headless-esp32s3-4mb`; data only, no automatic flashing |
 | [`Launcher-headless-esp32s3-8mb`](docs/packages/launcher-headless-esp32s3-8mb.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `headless-esp32s3-8mb`; data only, no automatic flashing |
 | [`Launcher-headless-xiao-esp32c5-8mb`](docs/packages/launcher-headless-xiao-esp32c5-8mb.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `headless-xiao-esp32c5-8mb`; data only, no automatic flashing |
+| [`Launcher-headless-xiao-esp32s3-16mb`](docs/packages/launcher-headless-xiao-esp32s3-16mb.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `headless-xiao-esp32s3-16mb`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1006,6 +1007,7 @@ scoop install gesu/Launcher-headless-esp32s3-16mb
 scoop install gesu/Launcher-headless-esp32s3-4mb
 scoop install gesu/Launcher-headless-esp32s3-8mb
 scoop install gesu/Launcher-headless-xiao-esp32c5-8mb
+scoop install gesu/Launcher-headless-xiao-esp32s3-16mb
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
