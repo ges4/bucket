@@ -901,6 +901,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-elecrow-thinknode-m9`](docs/packages/launcher-elecrow-thinknode-m9.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `elecrow-thinknode-m9`; data only, no automatic flashing |
 | [`Launcher-ES3C28P`](docs/packages/launcher-es3c28p.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `ES3C28P`; data only, no automatic flashing |
 | [`Launcher-ES3C40P`](docs/packages/launcher-es3c40p.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `ES3C40P`; data only, no automatic flashing |
+| [`Launcher-ESP32-E32R40T`](docs/packages/launcher-esp32-e32r40t.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `ESP32-E32R40T`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -990,6 +991,7 @@ scoop install gesu/Launcher-elecrow-esp32s3-5in
 scoop install gesu/Launcher-elecrow-thinknode-m9
 scoop install gesu/Launcher-ES3C28P
 scoop install gesu/Launcher-ES3C40P
+scoop install gesu/Launcher-ESP32-E32R40T
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
