@@ -950,6 +950,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-Marauder-v4-OG`](docs/packages/launcher-marauder-v4-og.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Marauder-v4-OG`; data only, no automatic flashing |
 | [`Launcher-Marauder-v61`](docs/packages/launcher-marauder-v61.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Marauder-v61`; data only, no automatic flashing |
 | [`Launcher-Marauder-v7`](docs/packages/launcher-marauder-v7.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Marauder-v7`; data only, no automatic flashing |
+| [`Launcher-Marauder-v8`](docs/packages/launcher-marauder-v8.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Marauder-v8`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1088,6 +1089,7 @@ scoop install gesu/Launcher-Marauder-Mini
 scoop install gesu/Launcher-Marauder-v4-OG
 scoop install gesu/Launcher-Marauder-v61
 scoop install gesu/Launcher-Marauder-v7
+scoop install gesu/Launcher-Marauder-v8
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
