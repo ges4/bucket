@@ -22,6 +22,9 @@ Related bucket material: [mesh node USB drivers](../mesh-node-usb-drivers.md), [
 
 ## Remaining tasks
 
+- [x] **Launcher packaging**: [103 board-specific image packages](../../packages/launcher-all.md), aggregate and alias; verified release asset digests and sizes.
+- [ ] **Launcher validation**: [development and multi-boot](development.md#launcher-and-multi-boot): Windows lifecycle, actual Scoop checkver/autoupdate, API load, VirusTotal and board compatibility/recovery tests. No automatic hardware writes.
+
 ### Mesh radio clients
 
 - [x] **MeshMonitor packaging**: added [MeshMonitor](../../packages/meshmonitor.md) 4.18.3, extracted official Windows x64 NSIS, bundled Node/Apprise, verified GitHub SHA-256, stable asset-gated checkver and digest autoupdate.
