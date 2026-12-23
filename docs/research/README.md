@@ -1,5 +1,7 @@
 # Research
 
+- [`second-life-viewer.md`](second-life-viewer.md): Default and release-line prerelease portable packages, evidence and Windows lifecycle gates.
+
 - [`unity-assets-explorer.md`](unity-assets-explorer.md): preserved test build, provenance, compatibility and packaging validation.
 
 - [`battlelog-web-plugins.md`](battlelog-web-plugins.md): legacy installer inventory, hashes, historical source leads and packaging gates.

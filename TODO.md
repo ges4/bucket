@@ -4,6 +4,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Priority and automation
 
+- [ ] Complete [Second Life Viewer validation](docs/research/second-life-viewer.md#remaining-tasks).
+
 - [ ] Complete [Scoop search implementations](docs/research/scoop-search.md#remaining-tasks).
 
 - [ ] Implement [Safe Scoop bucket recovery](docs/research/scoop-bucket-recovery.md#remaining-tasks).

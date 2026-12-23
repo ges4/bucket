@@ -1,0 +1,23 @@
+Windows Registry Editor Version 5.00
+
+; Optional URL protocol registration. Importing replaces the existing handler.
+
+[HKEY_CURRENT_USER\Software\Classes\secondlife]
+@="URL:Second Life"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\secondlife\DefaultIcon]
+@="\"{{app_dir}}\\current\\SecondLifeViewer.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\secondlife\shell\open\command]
+@="\"{{app_dir}}\\current\\SecondLifeViewer.exe\" --skipupdatecheck -url \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\x-grid-location-info]
+@="URL:Second Life"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\x-grid-location-info\DefaultIcon]
+@="\"{{app_dir}}\\current\\SecondLifeViewer.exe\",0"
+
+[HKEY_CURRENT_USER\Software\Classes\x-grid-location-info\shell\open\command]
+@="\"{{app_dir}}\\current\\SecondLifeViewer.exe\" --skipupdatecheck -url \"%1\""

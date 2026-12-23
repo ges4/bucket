@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 23 Dec 2026
+
+- [x] **Second Life Viewer**: prepared [Default](docs/packages/second-life-viewer.md) portable package, verified ZIP integrity and upstream digest; Windows lifecycle and VirusTotal checks remain in [research](docs/research/second-life-viewer.md#remaining-tasks).
+
 ## 22 Dec 2026
 
 - [x] **esptool**: prepared [esptool](docs/packages/esptool.md) 5.7.0, verified official standalone x64 ZIP, four shims, usage shortcut, conflict checks and autoupdate; remaining checks are in [research](docs/research/microcontrollers.md#remaining-tasks).
