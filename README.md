@@ -929,6 +929,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-lilygo-t-lora-pager`](docs/packages/launcher-lilygo-t-lora-pager.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-lora-pager`; data only, no automatic flashing |
 | [`Launcher-lilygo-t-watch-s3`](docs/packages/launcher-lilygo-t-watch-s3.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-watch-s3`; data only, no automatic flashing |
 | [`Launcher-lilygo-t-watch-ultra`](docs/packages/launcher-lilygo-t-watch-ultra.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t-watch-ultra`; data only, no automatic flashing |
+| [`Launcher-lilygo-t5-epaper-s3-pro`](docs/packages/launcher-lilygo-t5-epaper-s3-pro.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `lilygo-t5-epaper-s3-pro`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1046,6 +1047,7 @@ scoop install gesu/Launcher-lilygo-t-hmi
 scoop install gesu/Launcher-lilygo-t-lora-pager
 scoop install gesu/Launcher-lilygo-t-watch-s3
 scoop install gesu/Launcher-lilygo-t-watch-ultra
+scoop install gesu/Launcher-lilygo-t5-epaper-s3-pro
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
