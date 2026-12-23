@@ -113,7 +113,22 @@
     "persist": "profile",
     "checkver": {
         "url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
-        "jsonpath": "$[?(@.tag_name =~ /^weekly-/)].tag_name",
+        "script": [
+            "try {",
+            "    $current = [version]$expected_ver",
+            "    $releases = $page | ConvertFrom-Json -ErrorAction Stop",
+            "    $eligible = foreach ($release in $releases) {",
+            "        if ($release.draft -or $release.tag_name -notmatch '^weekly-(\\d{4}\\.\\d{2}\\.\\d{2})$') { continue }",
+            "        $candidate = $Matches[1]",
+            "        if ([version]$candidate -lt $current) { continue }",
+            "        $assets = @($release.assets | Where-Object { $_.digest -cmatch '^sha256:[a-f0-9]{64}$' } | ForEach-Object { $_.name })",
+            "        if ($assets -ccontains \"FreeCAD_weekly-$candidate-Windows-x86_64.7z\" -and $assets -ccontains \"FreeCAD_weekly-$candidate-Windows-arm64-experimental.7z\") { $candidate }",
+            "    }",
+            "    $latest = $eligible | Sort-Object { [version]$_ } -Descending | Select-Object -First 1",
+            "    if (!$latest) { throw 'No complete weekly release at or above the current manifest version.' }",
+            "    Write-Output \"weekly-$latest\"",
+            "} catch { Write-Warning \"FreeCAD-Weekly: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"FreeCAD-Weekly: $($_.Exception.Message)\" } }"
+        ],
         "regex": "weekly-([\\d.]+)"
     },
     "autoupdate": {
