@@ -965,6 +965,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-smoochiee-board`](docs/packages/launcher-smoochiee-board.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `smoochiee-board`; data only, no automatic flashing |
 | [`Launcher-WaveSentry-R1`](docs/packages/launcher-wavesentry-r1.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `WaveSentry-R1`; data only, no automatic flashing |
 | [`Launcher-waveshare-esp32-c3-lcd-147`](docs/packages/launcher-waveshare-esp32-c3-lcd-147.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `waveshare-esp32-c3-lcd-147`; data only, no automatic flashing |
+| [`Launcher-waveshare-esp32-c5-lcd-147`](docs/packages/launcher-waveshare-esp32-c5-lcd-147.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `waveshare-esp32-c5-lcd-147`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1118,6 +1119,7 @@ scoop install gesu/Launcher-seeedstudio-wio-tracker-l2
 scoop install gesu/Launcher-smoochiee-board
 scoop install gesu/Launcher-WaveSentry-R1
 scoop install gesu/Launcher-waveshare-esp32-c3-lcd-147
+scoop install gesu/Launcher-waveshare-esp32-c5-lcd-147
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
