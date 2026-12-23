@@ -960,6 +960,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-seeedstudio-reterminal-d1001`](docs/packages/launcher-seeedstudio-reterminal-d1001.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `seeedstudio-reterminal-d1001`; data only, no automatic flashing |
 | [`Launcher-seeedstudio-reterminal-e1001`](docs/packages/launcher-seeedstudio-reterminal-e1001.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `seeedstudio-reterminal-e1001`; data only, no automatic flashing |
 | [`Launcher-seeedstudio-reterminal-sticky`](docs/packages/launcher-seeedstudio-reterminal-sticky.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `seeedstudio-reterminal-sticky`; data only, no automatic flashing |
+| [`Launcher-seeedstudio-sensecap`](docs/packages/launcher-seeedstudio-sensecap.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `seeedstudio-sensecap`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1108,6 +1109,7 @@ scoop install gesu/Launcher-seeedstudio-esp32s3-touch-147
 scoop install gesu/Launcher-seeedstudio-reterminal-d1001
 scoop install gesu/Launcher-seeedstudio-reterminal-e1001
 scoop install gesu/Launcher-seeedstudio-reterminal-sticky
+scoop install gesu/Launcher-seeedstudio-sensecap
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
