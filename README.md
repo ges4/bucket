@@ -886,6 +886,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-CYD-2432W328C`](docs/packages/launcher-cyd-2432w328c.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2432W328C`; data only, no automatic flashing |
 | [`Launcher-CYD-2432W328C-2`](docs/packages/launcher-cyd-2432w328c-2.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2432W328C_2`; data only, no automatic flashing |
 | [`Launcher-CYD-2432W328R`](docs/packages/launcher-cyd-2432w328r.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2432W328R`; data only, no automatic flashing |
+| [`Launcher-CYD-3248S035C`](docs/packages/launcher-cyd-3248s035c.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-3248S035C`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -960,6 +961,7 @@ scoop install gesu/Launcher-CYD-2432S032R
 scoop install gesu/Launcher-CYD-2432W328C
 scoop install gesu/Launcher-CYD-2432W328C-2
 scoop install gesu/Launcher-CYD-2432W328R
+scoop install gesu/Launcher-CYD-3248S035C
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
