@@ -876,6 +876,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`esptool`](docs/packages/esptool.md) | [espressif/esptool](https://github.com/espressif/esptool) (GPL-2.0-or-later) | Official standalone ESP firmware flashing CLI and companion tools, no Python required |
 | [`Launcher-arduino-nesso-n1`](docs/packages/launcher-arduino-nesso-n1.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `arduino-nesso-n1`; data only, no automatic flashing |
 | [`Launcher-Awok-Mini`](docs/packages/launcher-awok-mini.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Awok-Mini`; data only, no automatic flashing |
+| [`Launcher-Awok-Touch`](docs/packages/launcher-awok-touch.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Awok-Touch`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -940,6 +941,7 @@ scoop install gesu/arduino-cli
 scoop install gesu/esptool
 scoop install gesu/Launcher-arduino-nesso-n1
 scoop install gesu/Launcher-Awok-Mini
+scoop install gesu/Launcher-Awok-Touch
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
