@@ -879,6 +879,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-Awok-Touch`](docs/packages/launcher-awok-touch.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `Awok-Touch`; data only, no automatic flashing |
 | [`Launcher-CYD-2-USB`](docs/packages/launcher-cyd-2-usb.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2-USB`; data only, no automatic flashing |
 | [`Launcher-CYD-2432S022C`](docs/packages/launcher-cyd-2432s022c.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2432S022C`; data only, no automatic flashing |
+| [`Launcher-CYD-2432S024R`](docs/packages/launcher-cyd-2432s024r.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `CYD-2432S024R`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -946,6 +947,7 @@ scoop install gesu/Launcher-Awok-Mini
 scoop install gesu/Launcher-Awok-Touch
 scoop install gesu/Launcher-CYD-2-USB
 scoop install gesu/Launcher-CYD-2432S022C
+scoop install gesu/Launcher-CYD-2432S024R
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
