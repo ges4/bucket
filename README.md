@@ -939,6 +939,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-m5stack-cplus2`](docs/packages/launcher-m5stack-cplus2.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `m5stack-cplus2`; data only, no automatic flashing |
 | [`Launcher-m5stack-dinmeter`](docs/packages/launcher-m5stack-dinmeter.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `m5stack-dinmeter`; data only, no automatic flashing |
 | [`Launcher-m5stack-paper-color`](docs/packages/launcher-m5stack-paper-color.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `m5stack-paper-color`; data only, no automatic flashing |
+| [`Launcher-m5stack-paper-diy`](docs/packages/launcher-m5stack-paper-diy.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `m5stack-paper-diy`; data only, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1066,6 +1067,7 @@ scoop install gesu/Launcher-m5stack-cores3
 scoop install gesu/Launcher-m5stack-cplus2
 scoop install gesu/Launcher-m5stack-dinmeter
 scoop install gesu/Launcher-m5stack-paper-color
+scoop install gesu/Launcher-m5stack-paper-diy
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
