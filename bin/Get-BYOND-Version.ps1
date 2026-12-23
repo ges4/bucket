@@ -10,6 +10,7 @@
 param(
   [Parameter(Mandatory)] [ValidatePattern('^BYOND-(\d{3}|Beta)$')] [string] $App,
   [Parameter(Mandatory)] [ValidatePattern('^\d{3}\.\d{4}$')] [string] $CurrentVersion,
+  [Parameter(Mandatory)] [PSObject] $Manifest,
   [switch] $ProbeCurrent
 )
 
@@ -17,6 +18,16 @@ $ErrorActionPreference = 'Stop'
 $hosts = @('www.byond.com', 'secure.byond.com')
 $series = $App.Substring(6)
 $errors = @()
+
+# The Scoop manifest schema validates autoupdate.url as a URI. A
+# placeholder in the host is invalid. The checkver script shares the manifest
+# object with Invoke-AutoUpdate; set a concrete, allowlisted host on that object.
+function Write-Build([string] $Version, [string] $DownloadHost) {
+  if ($DownloadHost -notin $hosts) { throw 'Unexpected BYOND download host.' }
+  $Manifest.autoupdate.url = 'https://' + $DownloadHost + '/download/build/$majorVersion/$version_byond.zip'
+  "build $Version host $DownloadHost"
+}
+
 foreach ($source in $hosts) {
   try {
     $base = "https://$source/download"
@@ -40,8 +51,8 @@ foreach ($source in $hosts) {
       if (-not $build) { throw "No ZIP builds found for $series." }
     }
     if ([version]$build -lt [version]$CurrentVersion) { throw "Stale build $build (current: $CurrentVersion)." }
-    if ($build -eq $CurrentVersion) {
-      "build $build host $source"
+    if ($build -eq $CurrentVersion -and -not $ProbeCurrent) {
+      Write-Build $build $source
       return
     }
 
@@ -57,7 +68,7 @@ foreach ($source in $hosts) {
         if ($stream.ReadByte() -ne 80 -or $stream.ReadByte() -ne 75 -or $stream.ReadByte() -ne 3 -or $stream.ReadByte() -ne 4) {
           throw 'Response is not a ZIP.'
         }
-        "build $build host $downloadHost"
+        Write-Build $build $downloadHost
         return
       } catch {
         $errors += "$($downloadHost) payload: $($_.Exception.Message)"

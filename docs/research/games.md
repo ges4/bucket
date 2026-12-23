@@ -84,6 +84,8 @@ The official, secure and DM-Lang version files all reported 516.1694 on the test
 | 516.1694_byond_linux.zip | 4888084 | `e2bf06aaa040decfa74fa777611cda94557c5b357ecbe37fb90a00c1ff19bf67` |
 | 516.1694_byond.exe | 7285709 | `b58c6fd032db5004834fb9a2d86b681abea41fd7ad856703a716c913c91b3dc5` |
 
+The Scoop schema requires a literal URI host in `autoupdate.url`. The BYOND checkver therefore selects an allowlisted official host and sets the concrete template on the in-memory manifest before Scoop hashes the download; committed templates remain schema-valid. The default template uses `www.byond.com`.
+
 ### Remaining validation
 
 - [ ] Confirm the shared BYOND checkver and official-host fallback in the next scheduled Excavator run in each applicable tier; validate a new build without accepting a stale index or an unverified third-party release.
