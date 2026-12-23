@@ -4,7 +4,7 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Priority and automation
 
-- [ ] Complete [Second Life Viewer validation](docs/research/second-life-viewer.md#remaining-tasks).
+- [ ] Complete [Second Life Viewer and OpenSimulator ecosystem research and validation](docs/research/second-life-viewer.md#remaining-tasks).
 
 - [ ] Complete [Scoop search implementations](docs/research/scoop-search.md#remaining-tasks).
 

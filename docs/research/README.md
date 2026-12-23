@@ -1,6 +1,6 @@
 # Research
 
-- [`second-life-viewer.md`](second-life-viewer.md): Default and release-line prerelease portable packages, evidence and Windows lifecycle gates.
+- [`second-life-viewer.md`](second-life-viewer.md): Default and release-line prerelease packages, third-party viewer candidates, OpenSimulator/Hypergrid research and packaging gates.
 
 - [`unity-assets-explorer.md`](unity-assets-explorer.md): preserved test build, provenance, compatibility and packaging validation.
 
