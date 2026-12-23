@@ -977,6 +977,7 @@ scoop install gesu/OrcaSlicer        # conflicts with extras/orcaslicer
 | [`Launcher-xteink-x3-x4`](docs/packages/launcher-xteink-x3-x4.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `xteink-x3-x4`; data only, no automatic flashing |
 | [`Launcher-xteink-x4pro`](docs/packages/launcher-xteink-x4pro.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `xteink-x4pro`; data only, no automatic flashing |
 | [`Launcher-xueersi-xiaomiao`](docs/packages/launcher-xueersi-xiaomiao.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | Firmware image for `xueersi-xiaomiao`; data only, no automatic flashing |
+| [`Launcher-All`](docs/packages/launcher-all.md) | [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) (MIT) | All 103 Launcher board images as independent packages, no automatic flashing |
 | [`CircuitPython-Library-Bundle`](docs/packages/circuitpython-library-bundle.md) | [adafruit/Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`CircuitPython-Community-Bundle`](docs/packages/circuitpython-community-bundle.md) | [adafruit/CircuitPython_Community_Bundle](https://github.com/adafruit/CircuitPython_Community_Bundle) | CircuitPython 11.x MPY libraries, local data only |
 | [`Thonny`](docs/packages/thonny.md) | [thonny/thonny](https://github.com/thonny/thonny) | Portable Python IDE with MicroPython and CircuitPython support |
@@ -1142,6 +1143,7 @@ scoop install gesu/Launcher-waveshare-esp32-s3-touch-amoled-216
 scoop install gesu/Launcher-xteink-x3-x4
 scoop install gesu/Launcher-xteink-x4pro
 scoop install gesu/Launcher-xueersi-xiaomiao
+scoop install gesu/Launcher-All
 scoop install gesu/CircuitPython-Library-Bundle
 scoop install gesu/CircuitPython-Community-Bundle
 scoop install gesu/Thonny
