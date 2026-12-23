@@ -13,8 +13,8 @@
   "deprecated_percent": 0.7,
   "tiers": {
     "frequent": {
-      "manifests": 487,
-      "applications": 376,
+      "manifests": 482,
+      "applications": 371,
       "aliases": 111,
       "application_names": [
         "3X-UI",
@@ -44,9 +44,7 @@
         "CADCraft",
         "CH341SER-Driver",
         "CH343SER-Driver",
-        "CKAN",
         "CKAN-Dev",
-        "CKAN-NetFx",
         "CKAN-NetFx-Dev",
         "CP210x-Driver",
         "Character-Map-UWP",
@@ -66,7 +64,6 @@
         "CopyQ",
         "Counter-Strike-Source",
         "Craft-Anything",
-        "Cromite",
         "Cursor",
         "Cygwin-Runtime",
         "DFRobot-Drivers-All",
@@ -124,7 +121,6 @@
         "FFmpeg-yt-dlp",
         "FTDI-CDM-Driver",
         "FastStone-Image-Viewer",
-        "FerrumC",
         "FigCraft",
         "FileZilla",
         "FilmCraft",
@@ -174,7 +170,6 @@
         "M5Stack-Drivers-All",
         "MATLAB-Experimental",
         "MATLAB-Package-Manager",
-        "MCHPRS",
         "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
@@ -507,27 +502,32 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.3
+      "application_percent": 88.1
     },
     "daily": {
-      "manifests": 37,
-      "applications": 37,
+      "manifests": 42,
+      "applications": 42,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
         "Apple-Mobile-Drivers-Installer",
         "Borderless-Gaming",
         "Bulk-Crap-Uninstaller",
+        "CKAN",
+        "CKAN-NetFx",
+        "Cromite",
         "DarkMX",
         "DriverStore-Explorer",
         "EVE-IPH",
         "EVEMon",
+        "FerrumC",
         "Fopnu",
         "Gale",
         "Ghidra",
         "Google-USB-Driver",
         "JkDefrag",
         "King-Arthurs-Gold",
+        "MCHPRS",
         "MTKClient",
         "NBT-Explorer",
         "NBT-Studio",
@@ -553,7 +553,7 @@
         "x64dbg"
       ],
       "alias_names": [],
-      "application_percent": 8.8
+      "application_percent": 10.0
     },
     "eol": {
       "manifests": 8,
