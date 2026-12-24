@@ -5,8 +5,8 @@ ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.
 ce3681599b02a2c917a44a9a7caf2e4e87919ba38438b3c46ee1499f6771468a  arduino-cli@1.6.0/32bit/arduino-cli_1.6.0_Windows_32bit.zip
 2769b9b282ce597db9679d8ec14d726d57004ca4205ef4d7a795bf36b6cdc9d8  arduino-cli@1.6.0/64bit/arduino-cli_1.6.0_Windows_64bit.zip
 ac31be09fcb5ca34af5450ba5a3106ea23394561d6a187cb9f4074756d18b0c6  arduino-cli@1.6.0/arm64/arduino-cli_1.6.0_Windows_ARM64.zip
-fcec1c481101fb308a935d6a55cb99ce359b85d9054eaf84e68cc094f7a4aa18  ArtCraft-Launcher@0.21.0/64bit/artcraft-launcher-0.21.0-windows-x64-portable.zip
-0370b40013222197d5b729b192eb842a0442a55e5efd2f25c89ceda6069a9525  ArtCraft-Launcher@0.21.0/arm64/artcraft-launcher-0.21.0-windows-arm64-portable.zip
+fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e  ArtCraft-Launcher@0.21.1/64bit/artcraft-launcher-0.21.1-windows-x64-portable.zip
+833cf61b8da6b803142172e76c60cb43c39bbfaed2bd2f322c71368df0d9f36c  ArtCraft-Launcher@0.21.1/arm64/artcraft-launcher-0.21.1-windows-arm64-portable.zip
 815ab45ec7f549abf87e6869584b506eab088e24225683957b7e150b47d6de30  Bun@1.4.5/64bit/bun-windows-x64.zip
 3c081c73865e7a3453a9d514cc2ba3d699880621bcf67bb17241ff5194cb1d4b  Bun@1.4.5/64bit/bun-windows-x64-baseline.zip
 41f57d49c3c6811888d9633c569e40b4eb1f7e92b5e5336e3abd3af03187d77a  Bun@1.4.5/arm64/bun-windows-aarch64.zip
@@ -15,6 +15,8 @@ fcec1c481101fb308a935d6a55cb99ce359b85d9054eaf84e68cc094f7a4aa18  ArtCraft-Launc
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 0d002ac1f13643d7ac165939b9690604e09dcfbcfc4a4512bdfc97d93d72c2db  Chocolate4U-Iran-v2ray-rules@202612221201/geoip.dat
+499c9b47add3c9f3e42cf7883858d1fc699640170aca389f084bad4571a5bb6a  Chocolate4U-Iran-v2ray-rules@202612221201/security.dat
+84f01e7750ee2595e583533f9132aca4e95fa17752cc913a8e00c736fef6c388  Chocolate4U-Iran-v2ray-rules@202612221201/security-ip.dat
 3be41f39b0d7ebc12afd722fa02b2c4f649ced92969dc58661ae64ea4d7dd2a9  Chocolate4U-Iran-v2ray-rules@202612221201/Country.mmdb
 4fd852c9f22072b327184b83531115ca500aff8800609ccbcece9ed26a22b6ea  Chocolate4U-Iran-v2ray-rules@202612221201/Country-lite.mmdb
 9c5133f5e30706cf3cdc3118e7f93d3b862eb7748ef731ad39f84945bffa8a26  Chocolate4U-Iran-v2ray-rules@202612221201/Services.mmdb
@@ -23,8 +25,6 @@ fcec1c481101fb308a935d6a55cb99ce359b85d9054eaf84e68cc094f7a4aa18  ArtCraft-Launc
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612221201/geoip-lite.dat
 f4b18464bda8059a2459e6defcf90fbd1e2f733416a95d01461ad88fd411d0eb  Chocolate4U-Iran-v2ray-rules@202612221201/geosite-lite.dat
 eafecfad746859fc146d641bf66ad7b789d333f273c65c0e8a56490d723e11a3  Chocolate4U-Iran-v2ray-rules@202612221201/geoip-services.dat
-499c9b47add3c9f3e42cf7883858d1fc699640170aca389f084bad4571a5bb6a  Chocolate4U-Iran-v2ray-rules@202612221201/security.dat
-84f01e7750ee2595e583533f9132aca4e95fa17752cc913a8e00c736fef6c388  Chocolate4U-Iran-v2ray-rules@202612221201/security-ip.dat
 7aa06b95be667bb062dc471d828fbc5f3a566f672e80ef233a49aea80dd4a889  CircuitPython-Community-Bundle@20261222/circuitpython-community-bundle-11.x-mpy-20261222.zip
 1c49a14faf5ae122092b3b08e4ccf72109aa2ee4af97ebf97fae95d184ca2c62  CircuitPython-Library-Bundle@20261219/adafruit-circuitpython-bundle-11.x-mpy-20261219.zip
 3b0d13887fd48acda609da307745b241e334b613016ac55eb976f87202e48bd5  Claude-Code@2.1.356/64bit/claude.exe
@@ -71,9 +71,9 @@ eb40731df0c046657e269a554acbeb1c4d3dd78f218561cad02b079be4e2dd43  Firefox-Develo
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-d986bed26cdfa0e2354f9b5fb932b0759bf3ef761e9c6e92667e4c5a15f27230  Firefox-Nightly@164.0a1.20261222095517/32bit/firefox-164.0a1.en-US.win32.installer.exe
-3326659c5cb7a8d1a83c857fcc4dbceb6fbe3753e6dd9edcddbf1afda1347b25  Firefox-Nightly@164.0a1.20261222095517/64bit/firefox-164.0a1.en-US.win64.installer.exe
-dbcee18de09e6f89382a4066511a4b3c6c7b9a30ecfb5c15322f6b4ace5c5179  Firefox-Nightly@164.0a1.20261222095517/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+eb41979ae5c8b54d48cba2feaa37211e80d7c31d59d2140ec72af405ee65daf1  Firefox-Nightly@164.0a1.20261223093633/32bit/firefox-164.0a1.en-US.win32.installer.exe
+87ca333c90425200c2229a0f5df9da329c56e62a672cbb39522669e333776b41  Firefox-Nightly@164.0a1.20261223093633/64bit/firefox-164.0a1.en-US.win64.installer.exe
+2dbc8d7671d481589526c3e6e14fa03273cb896b2853ac4b15140fc4e6eca93e  Firefox-Nightly@164.0a1.20261223093633/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 93c91c32a4597e9386dec03d918c31cbd92536f14f16320d63c751a348e7a2a3  Firefox@162.0.1/32bit/Firefox Setup 162.0.1.exe
 bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9  Firefox@162.0.1/64bit/Firefox Setup 162.0.1.exe
 55f6094fa5cc7a6cb8b565ed26860abfb405c4e8a1a8e62d399450d2eb6afcba  Firefox@162.0.1/arm64/Firefox Setup 162.0.1.exe
@@ -95,8 +95,8 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  Google-Chrome-
 a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  Google-Chrome@159.0.8154.108/64bit/159.0.8154.108_chrome_installer_uncompressed.exe
 a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  Google-Chrome@159.0.8154.108/arm64/159.0.8154.108_chrome_installer_uncompressed.exe
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
-dab8f819956ae0d1e556fb494ede733ff5adb984dfb21d168be7eda4d88605c8  Horizon-Launcher@0.2.112/64bit/horizon-launcher-windows-x64.zip
-52351b0ef6b73c4027affa92a4be67e8868f6307fed50b64039d2c30d1df5014  Horizon-Launcher@0.2.112/arm64/horizon-launcher-windows-arm64.zip
+429beeb098f810c092453b9a3db2240ce5f007b3488fa08ff4d1ca4911fea20a  Horizon-Launcher@0.2.117/64bit/horizon-launcher-windows-x64.zip
+a370d263a2d0d8b39a648cbc64cb86f2ffc37cc83a68961b9fa1658f933c6d44  Horizon-Launcher@0.2.117/arm64/horizon-launcher-windows-arm64.zip
 e43e3eb688df47307f3b769cac460cb743d8709368f4f8bb27d93afe7dc731aa  iloader@2.4.3/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
@@ -116,14 +116,14 @@ bd6262dea93aae2533b69c35b2a06eca9334ff9d4db965f0533ba1ad9a4619e3  LibreWolf@162.
 4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc  LightCraft@0.22.0/arm64/lightcraft-0.22.0-windows-arm64-portable.zip
 1b131a225e30bb46c7b4ffee23577716b2d0605108aded27899375033ff69abc  LocalSend@1.19.0/64bit/LocalSend-1.19.0-windows-x86-64.zip
 581f4daa9bc2a8ae1015abd0090d0b3f434a805ce7bf578eae67265866678309  LocalSend@1.19.0/arm64/LocalSend-1.19.0-windows-arm-64.zip
-c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa  Loyalsoldier-GeoIP@202612111518/Country.mmdb
-aa97ebc01b3cf53cffc12d1de222f6f6ddb699da209f64c573a105a7c9a22a6c  Loyalsoldier-GeoIP@202612111518/Country-without-asn.mmdb
-0b91cbaf9efae27d0c3ce71fc1a77b7a25bd95d1a2e7cfb130f9ec3fa6558fd3  Loyalsoldier-GeoIP@202612111518/Country-only-cn-private.mmdb
-362bba1a3b6e9daef94a15ae329252ca095dd7ca66d8a02b9da36a69a9a3286a  Loyalsoldier-GeoIP@202612111518/Country-asn.mmdb
-51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013  Loyalsoldier-GeoIP@202612111518/geoip.dat
-e0c0f181e5ecea6e9d8cdf35ed555d30ee0da1d80502e5ee69c89c814d5b9da5  Loyalsoldier-GeoIP@202612111518/geoip-only-cn-private.dat
-63da4242892f2f5d382869135e406df5fa03ff8ef5c76ccfa3487f5ef8c91d64  Loyalsoldier-GeoIP@202612111518/geoip-asn.dat
-bdcfe36efdf0c81545f306274e4b86b809ead31014e0022c3c1bbd074bf2726c  Loyalsoldier-GeoIP@202612111518/cn.dat
+5f1f154a7e42033876932006ecec6439569d021de000c7e00a6d32a7b7514cd9  Loyalsoldier-GeoIP@202612170015/Country.mmdb
+7b8ffce8e656ca9dbdce14829454b151bff9dc18e0d8a758a0e2688bbf04d052  Loyalsoldier-GeoIP@202612170015/Country-without-asn.mmdb
+d28d0a21711b55d2452c59afbc544acf71f303b1f3abf4ebf05d694c57405718  Loyalsoldier-GeoIP@202612170015/Country-only-cn-private.mmdb
+f0569c35c777f7dacdcaed957d107623a508e46f13f92cdf174ed898d71a2bc9  Loyalsoldier-GeoIP@202612170015/Country-asn.mmdb
+ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef  Loyalsoldier-GeoIP@202612170015/geoip.dat
+8925adb05d5a1be26ddf057197806bc805c12c46d87ebf304ee808cffd9e8bc7  Loyalsoldier-GeoIP@202612170015/geoip-only-cn-private.dat
+9f0a3df60e1e382b3e0d17de1cc0fb76c9723cec6f4577dc5aa277b062e189ff  Loyalsoldier-GeoIP@202612170015/geoip-asn.dat
+4064cc58855d525b7f6b6bb0f9dbda5ec3776f5963b18bfe3d5ee28ef7248c16  Loyalsoldier-GeoIP@202612170015/cn.dat
 51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013  Loyalsoldier-v2ray-rules-dat@202612162203/geoip.dat
 a5cb3b92ad037a8dd2c7e92e6e73ee108113df53a31ef40dd1fbe4dacb84c376  Loyalsoldier-v2ray-rules-dat@202612212203/geosite.dat
 6d58e0d2de9a860f93dd61a26a93e80bad02baeaaf1397395ccbe275d5de6067  MeshMonitor-rc@4.18.4-rc2/64bit/MeshMonitor-Desktop-4.18.4-rc2-x64-setup.exe
@@ -144,7 +144,7 @@ facd06d85ff7375a14e8f32a0b32295357a8325500090b7768ab3d3b05dbda7d  Ollama-ROCm@0.
 fa46cd6045b468e234568fd4ee2c445a87d3dc52beeacc981e1ea77d075093ad  Ollama-ROCm@0.40.24/64bit/ollama-windows-amd64-rocm.zip
 facd06d85ff7375a14e8f32a0b32295357a8325500090b7768ab3d3b05dbda7d  Ollama@0.40.24/64bit/ollama-windows-amd64.zip
 e10e01b07c6d50cd744e3e4c8d0cd9e03ffc0b5e4c3c0ef810d82c6f072b7e6e  Ollama@0.40.24/arm64/ollama-windows-arm64.zip
-0dc3808d51e1c26e860c32fd763b9449fc14f8e951e683141c6cdd188a17f663  OpenClaw@2026.12.17/openclaw-2026.12.17.tgz
+b5f116157a080c65cbf73c8ab851c421a118b673bbbcbcf75bac1b43235af350  OpenClaw@2026.12.18/openclaw-2026.12.18.tgz
 695356f591ef62c6f92768e17309e6caa5fca137bcc8ccf6834f80d175804267  OpenCode-Desktop@2.6.6/64bit/opencode-desktop-win-x64.exe
 8fc00c73bad48487f96d99503695ac821c143b8a301ae474f2989ccd7658550f  OpenCode-Desktop@2.6.6/arm64/opencode-desktop-win-arm64.exe
 4197093059d2dc0201da380a6f62b5485b67d2add8a6bfec0d0ca5543a63d16c  opencode@2.6.6/64bit/cli-windows-x64-2.6.6.tgz
