@@ -15,6 +15,8 @@ fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e  ArtCraft-Launc
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 0d002ac1f13643d7ac165939b9690604e09dcfbcfc4a4512bdfc97d93d72c2db  Chocolate4U-Iran-v2ray-rules@202612221201/geoip.dat
+f4b18464bda8059a2459e6defcf90fbd1e2f733416a95d01461ad88fd411d0eb  Chocolate4U-Iran-v2ray-rules@202612221201/geosite-lite.dat
+eafecfad746859fc146d641bf66ad7b789d333f273c65c0e8a56490d723e11a3  Chocolate4U-Iran-v2ray-rules@202612221201/geoip-services.dat
 499c9b47add3c9f3e42cf7883858d1fc699640170aca389f084bad4571a5bb6a  Chocolate4U-Iran-v2ray-rules@202612221201/security.dat
 84f01e7750ee2595e583533f9132aca4e95fa17752cc913a8e00c736fef6c388  Chocolate4U-Iran-v2ray-rules@202612221201/security-ip.dat
 3be41f39b0d7ebc12afd722fa02b2c4f649ced92969dc58661ae64ea4d7dd2a9  Chocolate4U-Iran-v2ray-rules@202612221201/Country.mmdb
@@ -23,8 +25,6 @@ fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e  ArtCraft-Launc
 129dfb595c706e683bd76870440d78a234fb663e1de5b79ca61c53c3e7d44aed  Chocolate4U-Iran-v2ray-rules@202612221201/Security-ip.mmdb
 14f34aa15d69e0a513171857d27911c38d822f43cf4f3844e87a6d309c34f31a  Chocolate4U-Iran-v2ray-rules@202612221201/geosite.dat
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612221201/geoip-lite.dat
-f4b18464bda8059a2459e6defcf90fbd1e2f733416a95d01461ad88fd411d0eb  Chocolate4U-Iran-v2ray-rules@202612221201/geosite-lite.dat
-eafecfad746859fc146d641bf66ad7b789d333f273c65c0e8a56490d723e11a3  Chocolate4U-Iran-v2ray-rules@202612221201/geoip-services.dat
 7aa06b95be667bb062dc471d828fbc5f3a566f672e80ef233a49aea80dd4a889  CircuitPython-Community-Bundle@20261222/circuitpython-community-bundle-11.x-mpy-20261222.zip
 1c49a14faf5ae122092b3b08e4ccf72109aa2ee4af97ebf97fae95d184ca2c62  CircuitPython-Library-Bundle@20261219/adafruit-circuitpython-bundle-11.x-mpy-20261219.zip
 3b0d13887fd48acda609da307745b241e334b613016ac55eb976f87202e48bd5  Claude-Code@2.1.356/64bit/claude.exe
@@ -95,8 +95,8 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  Google-Chrome-
 a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  Google-Chrome@159.0.8154.108/64bit/159.0.8154.108_chrome_installer_uncompressed.exe
 a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  Google-Chrome@159.0.8154.108/arm64/159.0.8154.108_chrome_installer_uncompressed.exe
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
-429beeb098f810c092453b9a3db2240ce5f007b3488fa08ff4d1ca4911fea20a  Horizon-Launcher@0.2.117/64bit/horizon-launcher-windows-x64.zip
-a370d263a2d0d8b39a648cbc64cb86f2ffc37cc83a68961b9fa1658f933c6d44  Horizon-Launcher@0.2.117/arm64/horizon-launcher-windows-arm64.zip
+cd6d91d1c9507810247af71c98192faaad9f83f1bd10af13eb4cd0fd5151b432  Horizon-Launcher@0.2.118/64bit/horizon-launcher-windows-x64.zip
+478b23cf2db243bbd4fcba89537b3ec8dd02d8ea93b814461db71513f3ef03b7  Horizon-Launcher@0.2.118/arm64/horizon-launcher-windows-arm64.zip
 e43e3eb688df47307f3b769cac460cb743d8709368f4f8bb27d93afe7dc731aa  iloader@2.4.3/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
@@ -157,8 +157,8 @@ c09a9f04955e1b711424ec5b0236b064ce53bd20cd8c9ca7de1c9687ec8bd850  OpenSSL-Light@
 c8c78294710f7dced49f125d5f2d9b9892789c8dbab44aa41b32de9c9793b968  OpenSSL-Light@4.1.0/arm64/Win64ARMOpenSSL_Light-4_1_0.exe
 b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2  OrcaSlicer@2.5.3/64bit/OrcaSlicer_Windows_V2.5.3_x64_portable.zip
 a5ec688b22de39c0e5b1a5147a03e9adf4a8404c490ba1fe486759364b29e785  OrcaSlicer@2.5.3/arm64/OrcaSlicer_Windows_V2.5.3_arm64_portable.zip
-2587ca03648557752a28871c49f61e777ab655033d773c212cdc5c18db8ff463  PixelFlasher@12.3.2.0/64bit/PixelFlasher.exe
-ebbb5f92d1133508d9ea833ac2a04f71adba09243afdf28fc2bf9023193eab46  PixelFlasher@12.3.2.0/arm64/PixelFlasher-arm64.exe
+03a3cc16f340bd1c9d6f3b3a45e51688b02e8bcccb0eef52acf2355b63673235  PixelFlasher@12.3.3.0/64bit/PixelFlasher.exe
+b3a1a265df79e559705cbb7c4a97a6eabf0e850021e23bb18dd9dfa093170cbf  PixelFlasher@12.3.3.0/arm64/PixelFlasher-arm64.exe
 a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-LaunchPad@2026.05.26/PS2_setup.exe
 89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d  platform-tools@37.0.3/platform-tools_r37.0.3-win.zip
 86dabb27900ec7731a7321c8ac2364114c9fa99d241e9ee874566480ab9e3870  Pomme@0.2.15/64bit/pomme-client-windows-x64.zip
@@ -166,8 +166,8 @@ a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-L
 9a0370da82dd156b88421e74bc87deebdb13601a79b67ef3de0b64e2baae876d  Pumpkin@0.2.2/64bit/pumpkin-X64-Windows.exe
 38748e5f211ef4a6e3191056b1c7b2663d549a978291b34708b49634f4990bf1  Pumpkin@0.2.2/arm64/pumpkin-ARM64-Windows.exe
 a8c0995b745777559e93bd9c41b38bd94f3ca16ca8c149855ed0669607857988  Qwen-Code@0.30.9/64bit/qwen-code-win-x64.zip
-74b6112d0042e72fd891cce5d11d4b9fe77f3b16c6fd29ad777e25670d43eb3f  runetfreedom-russia-v2ray-rules-dat@202612221039/geoip.dat
-0c8837526f96ba2245f3ab8b25038f719a49d2e47919ea5de3955b17ac24fd91  runetfreedom-russia-v2ray-rules-dat@202612221039/geosite.dat
+ce709bd5c41820a69b8b5d89585e681e79c70d10a74f84a9b4e46308b220d653  runetfreedom-russia-v2ray-rules-dat@202612232051/geoip.dat
+34f68feb04ec135e3a9da9f48c5509684ab250da607f0672fabcce8e34e74eb1  runetfreedom-russia-v2ray-rules-dat@202612232051/geosite.dat
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk-Service@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
 284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c  RustDesk-Service@1.5.4/arm64/rustdesk-1.5.4-aarch64.msi
 5601b408dc8a9daedcd576cab65ba824c9ae1d4835d38143827a7b3a1e6b5de1  RustDesk@1.5.4/32bit/rustdesk-1.5.4-x86-sciter.exe

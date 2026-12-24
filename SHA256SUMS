@@ -58,6 +58,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 f1fc2cb75ceaa04cbcf1ced25cd9ebb2d289450b73a5bc61895cfbdfe7e5bbbc  Chocolate4U-Iran-v2ray-rules@202612231147/geoip.dat
+62d1e556591fc48bf0a96ecc545c9bf440f5c1ea66ec8e8e8b8bfc9458e581aa  Chocolate4U-Iran-v2ray-rules@202612231147/security.dat
+24476f2d2d48729dac11e1cd4366ff6f67839877ea5a250a1c84872ba5558084  Chocolate4U-Iran-v2ray-rules@202612231147/security-ip.dat
 500879b5948b331773e3af42bc69b7c8c12365553f6e31a8b785347f159757ba  Chocolate4U-Iran-v2ray-rules@202612231147/Country.mmdb
 3286230d286a29c4b7b0b02b18c68f46f8959e0e74f453525c6fbaa17b284553  Chocolate4U-Iran-v2ray-rules@202612231147/Country-lite.mmdb
 8c26c846e06a7164b469c3e6dbc5b3da2e5f7f41f2a5de40937532de6fa58d85  Chocolate4U-Iran-v2ray-rules@202612231147/Services.mmdb
@@ -66,8 +68,6 @@ f1fc2cb75ceaa04cbcf1ced25cd9ebb2d289450b73a5bc61895cfbdfe7e5bbbc  Chocolate4U-Ir
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612231147/geoip-lite.dat
 22f31e26e6c30d50806c56567c9b3f942354d686fa96905fb422ec3ac0453f55  Chocolate4U-Iran-v2ray-rules@202612231147/geosite-lite.dat
 f9b04d4207e756346c4fbfe1f5d9df746ab183f3d6e77bd5aba3f630af46f69f  Chocolate4U-Iran-v2ray-rules@202612231147/geoip-services.dat
-62d1e556591fc48bf0a96ecc545c9bf440f5c1ea66ec8e8e8b8bfc9458e581aa  Chocolate4U-Iran-v2ray-rules@202612231147/security.dat
-24476f2d2d48729dac11e1cd4366ff6f67839877ea5a250a1c84872ba5558084  Chocolate4U-Iran-v2ray-rules@202612231147/security-ip.dat
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 82b52c4409d8b63f3fdb90478af3a1806c40a651f6c882765aa74c367974dd97  CircuitPython-Library-Bundle@20261222/adafruit-circuitpython-bundle-11.x-mpy-20261222.zip
@@ -337,8 +337,8 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-WiFi-Kit-32-V3-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V1.1-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V2-USB-Driver@1.0/LICENSE
-cd6d91d1c9507810247af71c98192faaad9f83f1bd10af13eb4cd0fd5151b432  Horizon-Launcher@0.2.118/64bit/horizon-launcher-windows-x64.zip
-478b23cf2db243bbd4fcba89537b3ec8dd02d8ea93b814461db71513f3ef03b7  Horizon-Launcher@0.2.118/arm64/horizon-launcher-windows-arm64.zip
+591887c6c973a6c17941540bd68cbd435fd8a9a417b4cb345018c59dfc9520fb  Horizon-Launcher@0.2.120/64bit/horizon-launcher-windows-x64.zip
+aa7f97440c754255528fb0862c7e9c58881f4d2ccb9dff2bfbfb3f0733f82729  Horizon-Launcher@0.2.120/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
 5aa357186a9dee86d3e52e876f38e1d33fd1f17add33aa4780129abdc221e833  iloader@2.4.5/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
@@ -647,8 +647,8 @@ adc18d2a21a74a29946361da4896e414f5a6d1a2e0fe41e9c862962a666a13b2  Penumbra@2.0.0
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  PhysX-All@1.0/LICENSE
 2b78df4a9004f5c4220d62c363709e5ac5e2e58df9f2284df0254cbfa4970d91  PhysX-Legacy@9.13.0604/PhysX-9.13.0604-SystemSoftware-Legacy.msi
 84b606d047b350b050b55e10993039c9fb0d3f8a2d01d3519872e80c1da109f8  PhysX@9.26.0703/PhysX_9.26.0703_SystemSoftware.exe
-03a3cc16f340bd1c9d6f3b3a45e51688b02e8bcccb0eef52acf2355b63673235  PixelFlasher@12.3.3.0/64bit/PixelFlasher.exe
-b3a1a265df79e559705cbb7c4a97a6eabf0e850021e23bb18dd9dfa093170cbf  PixelFlasher@12.3.3.0/arm64/PixelFlasher-arm64.exe
+fc19a4f2460011d4f3e364bea2ac7ada6f62f575e1fde2dc92a5ffba4401b689  PixelFlasher@12.4.0.0/64bit/PixelFlasher.exe
+25fbb02c5c3dd2750bebdfee400f03adba0b2cf4ac5228fb15b19562134f210f  PixelFlasher@12.4.0.0/arm64/PixelFlasher-arm64.exe
 a201a152e9628ac6aedee23333e8d1bc0e6df9172900f97dded301ffef7c6944  PlanetSide-2-LaunchPad@2026.11.24/PS2_setup.exe
 514bf6124ba776525355cf39a2d530614c107eed1fff8149d4d29c5888f9b0ff  PlanetSide-2@steam/PlanetSide-2.cmd
 03970b47fa3fa4115287c1ed1a47226bbee4d7af467abf42b31ddcdbac02722a  platform-tools@37.0.4/platform-tools_r37.0.4-win.zip
@@ -704,8 +704,8 @@ ba0e3a24947a40c84edf9b7706ad42ee95b17b985749612018fe7c4425377f83  Reset-WSUS-Cli
 98ed754c049becdb1c2abf676fc9fb99b0e3adc96cb19991e8413be000f93a00  RTLSDR-Scanner@1.3.0/64bit/rtlsdr_scan-windows-64bit.exe
 efa494d6aa671b15ffb73644894b80fa20cf5daee8f6e677ba00ccc920ea05ed  Ruffle@0.8.0/32bit/ruffle-0.8.0-windows-x86_32.zip
 7833834077b76700dd69e01c0dbd8e7fce735235da555a59f9e83f27793bcf82  Ruffle@0.8.0/64bit/ruffle-0.8.0-windows-x86_64.zip
-ce709bd5c41820a69b8b5d89585e681e79c70d10a74f84a9b4e46308b220d653  runetfreedom-russia-v2ray-rules-dat@202612232051/geoip.dat
-34f68feb04ec135e3a9da9f48c5509684ab250da607f0672fabcce8e34e74eb1  runetfreedom-russia-v2ray-rules-dat@202612232051/geosite.dat
+fc44c0773d99d70db008905a1b2de50d8741deb0a9d070b71995d4b30213a865  runetfreedom-russia-v2ray-rules-dat@202612240143/geoip.dat
+9e09aeb1cb4968bf68c14b28aa723b009788ef468b702185d666ad672b4cd4d2  runetfreedom-russia-v2ray-rules-dat@202612240143/geosite.dat
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-All@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-Current@1.0/LICENSE
 b865a3a62fc8755b45480c508f1c4871c3338590408dda8c58c7e9c373b7adb0  RustDesk-Server-Service@1.1.16/64bit/rustdesk-server-windows-x86_64-unsigned.zip
