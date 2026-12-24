@@ -4,7 +4,9 @@
 .DESCRIPTION
   The stable channel uses the first line of version.txt; Beta uses the last.
   Fixed older series use their own build directory. Never return an older build.
-  Third-party archives are not authoritative for an unknown release.
+  Third-party archives are not authoritative for an unknown release. If a
+  forced rehash of the current build cannot reach either official payload,
+  seed Scoop's official-URL cache entry with a hash-verified mirror copy.
 #>
 [CmdletBinding()]
 param(
@@ -18,6 +20,8 @@ $ErrorActionPreference = 'Stop'
 $hosts = @('www.byond.com', 'secure.byond.com')
 $series = $App.Substring(6)
 $errors = @()
+$knownVersionSeen = $false
+$newerSeen = $false
 
 # The Scoop manifest schema validates autoupdate.url as a URI. A
 # placeholder in the host is invalid. The checkver script shares the manifest
@@ -26,6 +30,38 @@ function Write-Build([string] $Version, [string] $DownloadHost) {
   if ($DownloadHost -notin $hosts) { throw 'Unexpected BYOND download host.' }
   $Manifest.autoupdate.url = 'https://' + $DownloadHost + '/download/build/$majorVersion/$version_byond.zip'
   "build $Version host $DownloadHost"
+}
+
+# Scoop's get_hash_for_app uses Invoke-CachedDownload with caching enabled,
+# then hashes cache_path. Seed that exact entry with the verified bytes so
+# Scoop neither downloads a second unverified copy nor changes the official URL.
+function Cache-KnownMirror([string] $Version, [string] $DownloadHost) {
+  if (-not $ProbeCurrent -or $Version -ne $CurrentVersion -or $DownloadHost -notin $hosts) {
+    throw 'Only the current known build may use a mirror.'
+  }
+  $expected = $Manifest.hash
+  if ($expected -isnot [string] -or $expected -notmatch '^[a-fA-F0-9]{64}$') {
+    throw 'A pinned SHA-256 is required for a mirror download.'
+  }
+  $major = $Version.Split('.')[0]
+  $officialUrl = "https://$DownloadHost/download/build/$major/${Version}_byond.zip"
+  $mirrorUrl = "https://byond-builds.dm-lang.org/$major/${Version}_byond.zip"
+  $cache = cache_path $App $Version $officialUrl
+  $folder = Split-Path -Parent $cache
+  New-Item -ItemType Directory -Path $folder -Force | Out-Null
+  $temp = Join-Path $folder ('.byond-' + [guid]::NewGuid().ToString('N') + '.download')
+
+  try {
+    Invoke-WebRequest -Uri $mirrorUrl -OutFile $temp -UseBasicParsing -TimeoutSec 60 | Out-Null
+    $actual = (Get-FileHash -LiteralPath $temp -Algorithm SHA256).Hash
+    if ($actual -ne $expected) {
+      throw 'DM-Lang archive SHA-256 does not match the pinned manifest hash.'
+    }
+    Move-Item -LiteralPath $temp -Destination $cache -Force
+  } finally {
+    if (Test-Path -LiteralPath $temp) { Remove-Item -LiteralPath $temp -Force }
+  }
+  Write-Warning "$($App): official payload unavailable; using DM-Lang copy of $Version verified against the pinned SHA-256."
 }
 
 foreach ($source in $hosts) {
@@ -51,6 +87,12 @@ foreach ($source in $hosts) {
       if (-not $build) { throw "No ZIP builds found for $series." }
     }
     if ([version]$build -lt [version]$CurrentVersion) { throw "Stale build $build (current: $CurrentVersion)." }
+    if ($build -eq $CurrentVersion) {
+      $knownVersionSeen = $true
+      if ($newerSeen) { throw 'An official host advertised a newer build; refusing to fall back to the current one.' }
+    } else {
+      $newerSeen = $true
+    }
     if ($build -eq $CurrentVersion -and -not $ProbeCurrent) {
       Write-Build $build $source
       return
@@ -77,6 +119,24 @@ foreach ($source in $hosts) {
     throw "No official ZIP available for $build."
   } catch {
     $errors += "$($source) metadata: $($_.Exception.Message)"
+  }
+}
+
+# Only use the mirror after an official source confirmed the current build,
+# both official payload probes failed, and neither source advertised a newer
+# build. Preserve the committed URL and never take a new hash from a mirror.
+if ($ProbeCurrent -and $knownVersionSeen -and -not $newerSeen) {
+  try {
+    $major = $CurrentVersion.Split('.')[0]
+    $cacheHost = $hosts | Where-Object {
+      $Manifest.url -ceq "https://$_/download/build/$major/${CurrentVersion}_byond.zip"
+    } | Select-Object -First 1
+    if (-not $cacheHost) { throw 'The current manifest does not have a recognized official URL.' }
+    Cache-KnownMirror $CurrentVersion $cacheHost
+    Write-Build $CurrentVersion $cacheHost
+    return
+  } catch {
+    $errors += "DM-Lang payload: $($_.Exception.Message)"
   }
 }
 

@@ -109,8 +109,10 @@ Directory entries are discovery evidence, not proof that each advertised file ca
 
 The Scoop schema requires a literal URI host in `autoupdate.url`. The BYOND checkver therefore selects an allowlisted official host and sets the concrete template on the in-memory manifest before Scoop hashes the download; committed templates remain schema-valid. The default template uses `www.byond.com`.
 
+[Forced Excavator run 51457024592](https://github.com/ges4/bucket/actions/runs/51457024592) confirmed that legacy checkver failures no longer occur, but both official payload hosts returned HTTP 403 for the current 516.1694 build. The current-version forced-rehash fallback downloads the full portable ZIP from DM-Lang, verifies it against the pinned manifest SHA-256, and writes the verified bytes to Scoop's cache entry for the official URL. Scoop hashes that same cached file; neither the canonical URL nor the expected hash is replaced by mirror metadata. An unknown version, unavailable official metadata, an advertised newer official build, or a hash mismatch cannot trigger this fallback. The mirror is used only after both official payload probes fail.
+
 ### Remaining validation
 
-- [ ] Confirm the shared stable and beta BYOND checkver and official-host fallback in the next scheduled Excavator run in each applicable tier; confirm 512–515 are skipped and validate a new build without accepting a stale index or an unverified third-party release.
+- [ ] Confirm the shared stable and beta BYOND checkver, official-host fallback, and hash-verified current-version mirror cache in the next applicable forced Excavator run; validate a new build without accepting a stale index or an unverified third-party release. Legacy checkver was skipped successfully in run 51457024592.
 - [ ] Verify ordinary Scoop install, update and uninstall on Windows; no lifecycle test has been performed for these files.
 - [ ] Decide whether a separate BYONDexe package is useful given the game-specific key requirement. Do not treat Setup ZIP as a portable mirror.

@@ -67,6 +67,8 @@ Paths point to `current`, so they survive updates. `scoop uninstall` removes the
 
 ## Updates
 
+If a forced rehash of the current build cannot download from either official host, checkver can use the DM-Lang portable ZIP only if official metadata confirms the current version and its full SHA-256 matches the existing manifest hash. The verified bytes are passed to Scoop through its download cache; the manifest's official URL is retained. New builds still require an official download.
+
 The [BYOND mirror and format research](../research/games.md#byond-mirror-and-format-research) records verified alternate downloads. Use [`Use-Mirror.ps1`](../mirrors.md) to populate Scoop's cache with a hash-verified matching ZIP if the manifest download fails.
 
 Update with `scoop update BYOND-516`. The pager's own *Pending Updates* runs `dreamdeploy.exe`, which writes into BYOND's program folder; with Scoop that is the version folder, which the next `scoop update` replaces. `scoop update` and `scoop uninstall` stop while BYOND runs (the pager often sits in the tray), see [Programs that are running](../conventions.md#programs-that-are-running-or-have-files-open).
