@@ -1,5 +1,5 @@
 {
-    "version": "18.35363.2",
+    "version": "20.3155.1",
     "description": "Claude Desktop: Anthropic's Claude app for Windows (chat, Claude Code, Cowork, MCP servers and desktop extensions). Official MSIX package, provisioned for all users.",
     "homepage": "https://claude.com/download",
     "license": {
@@ -17,12 +17,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://downloads.claude.ai/releases/win32/x64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.msix#/Claude.msix",
-            "hash": "ba462ca52f1640a028cece1ee4fe4dc6f2dbcd8c9ca364a6aa421e77abb19766"
+            "url": "https://downloads.claude.ai/releases/win32/x64/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.msix#/Claude.msix",
+            "hash": "e15bd89b5847bfb37f310eea81508a768a30c9156756bf9a1e3d44b93942b6d9"
         },
         "arm64": {
-            "url": "https://downloads.claude.ai/releases/win32/arm64/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.msix#/Claude.msix",
-            "hash": "1c82aaa02cd933748b019aba6062c4df3e18d7f2cf16458fcb8940c059fb665a"
+            "url": "https://downloads.claude.ai/releases/win32/arm64/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.msix#/Claude.msix",
+            "hash": "4b02372e57c490e92c93e740d3adfaca8da1da72ea2616fc9579dcd4993efd3e"
         }
     },
     "pre_install": [
