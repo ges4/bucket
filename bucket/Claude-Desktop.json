@@ -74,17 +74,40 @@
         ]
     ],
     "checkver": {
-        "url": "https://claude.ai/api/desktop/win32/x64/msix/latest/redirect",
-        "useHeadRequest": true,
-        "regex": "/releases/win32/x64/(?<version>[\\d.]+)/Claude-(?<commit>[0-9a-f]+)\\.msix"
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    Add-Type -AssemblyName System.Net.Http",
+            "    $handler = [System.Net.Http.HttpClientHandler]::new()",
+            "    $handler.AllowAutoRedirect = $false",
+            "    $client = [System.Net.Http.HttpClient]::new($handler)",
+            "    $client.Timeout = [TimeSpan]::FromSeconds(30)",
+            "    try {",
+            "        $releases = @{}",
+            "        foreach ($arch in @(\"x64\", \"arm64\")) {",
+            "            $response = $client.GetAsync(\"https://claude.ai/api/desktop/win32/$arch/msix/latest/redirect\", [System.Net.Http.HttpCompletionOption]::ResponseHeadersRead).GetAwaiter().GetResult()",
+            "            try {",
+            "                if ([int]$response.StatusCode -notin 301, 302, 303, 307, 308) { throw \"Expected an MSIX redirect for $arch; got HTTP $([int]$response.StatusCode).\" }",
+            "                $location = $response.Headers.Location.AbsoluteUri",
+            "                if ($location -notmatch \"^https://downloads\\.claude\\.ai/releases/win32/$arch/(?<version>[\\d.]+)/Claude-(?<commit>[0-9a-f]{40})\\.msix$\") { throw \"Unexpected MSIX redirect for $arch.\" }",
+            "                $releases[$arch] = @{ version = $Matches.version; commit = $Matches.commit }",
+            "            } finally { $response.Dispose() }",
+            "        }",
+            "        if ($releases.x64.version -ne $releases.arm64.version) { throw \"Claude Desktop architecture releases are out of sync.\" }",
+            "        Write-Output \"$($releases.x64.version) $($releases.x64.commit) $($releases.arm64.commit)\"",
+            "    } finally { $client.Dispose() }",
+            "} catch { Write-Warning \"Claude-Desktop: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Claude-Desktop: $($_.Exception.Message)\" } }"
+        ],
+        "regex": "^(?<version>[\\d.]+) (?<x64>[0-9a-f]{40}) (?<arm64>[0-9a-f]{40})$"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://downloads.claude.ai/releases/win32/x64/$version/Claude-$matchCommit.msix#/Claude.msix"
+                "url": "https://downloads.claude.ai/releases/win32/x64/$version/Claude-$matchX64.msix#/Claude.msix"
             },
             "arm64": {
-                "url": "https://downloads.claude.ai/releases/win32/arm64/$version/Claude-$matchCommit.msix#/Claude.msix"
+                "url": "https://downloads.claude.ai/releases/win32/arm64/$version/Claude-$matchArm64.msix#/Claude.msix"
             }
         }
     }
