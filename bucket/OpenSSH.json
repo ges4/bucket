@@ -104,20 +104,20 @@
     ],
     "checkver": {
         "github": "https://github.com/PowerShell/Win32-OpenSSH",
-        "regex": "/releases/tag/v?([\\d.]+p\\d+)-Preview"
+        "regex": "^(?<tag>v?(?<version>[\\d.]+p\\d+)-Preview)$"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$version-Preview/OpenSSH-Win64.zip",
+                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$matchTag/OpenSSH-Win64.zip",
                 "extract_dir": "OpenSSH-Win64"
             },
             "32bit": {
-                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$version-Preview/OpenSSH-Win32.zip",
+                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$matchTag/OpenSSH-Win32.zip",
                 "extract_dir": "OpenSSH-Win32"
             },
             "arm64": {
-                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$version-Preview/OpenSSH-ARM64.zip",
+                "url": "https://github.com/PowerShell/Win32-OpenSSH/releases/download/$matchTag/OpenSSH-ARM64.zip",
                 "extract_dir": "OpenSSH-ARM64"
             }
         }
