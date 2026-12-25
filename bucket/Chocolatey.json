@@ -79,8 +79,27 @@
         ]
     ],
     "checkver": {
-        "url": "https://community.chocolatey.org/api/v2/FindPackagesById()?id='chocolatey'&$filter=IsLatestVersion",
-        "regex": "<d:Version>([\\d.]+)</d:Version>"
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    Add-Type -AssemblyName System.Net.Http",
+            "    $handler = [System.Net.Http.HttpClientHandler]::new()",
+            "    $handler.AllowAutoRedirect = $false",
+            "    $client = [System.Net.Http.HttpClient]::new($handler)",
+            "    $client.Timeout = [TimeSpan]::FromSeconds(30)",
+            "    try {",
+            "        $response = $client.GetAsync(\"https://community.chocolatey.org/api/v2/package/chocolatey\", [System.Net.Http.HttpCompletionOption]::ResponseHeadersRead).GetAwaiter().GetResult()",
+            "        try {",
+            "            if ([int]$response.StatusCode -notin 301, 302, 303, 307, 308) { throw \"Expected a package redirect; got HTTP $([int]$response.StatusCode).\" }",
+            "            $location = $response.Headers.Location.AbsoluteUri",
+            "            if ($location -notmatch '^https://packages\\.chocolatey\\.org/chocolatey\\.([\\d.]+)\\.nupkg$') { throw 'Unexpected package redirect.' }",
+            "            Write-Output $Matches[1]",
+            "        } finally { $response.Dispose() }",
+            "    } finally { $client.Dispose() }",
+            "} catch { Write-Warning \"Chocolatey: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Chocolatey: $($_.Exception.Message)\" } }"
+        ],
+        "regex": "^([\\d.]+)$"
     },
     "autoupdate": {
         "url": "https://community.chocolatey.org/api/v2/package/chocolatey/$version#/chocolatey.zip"
