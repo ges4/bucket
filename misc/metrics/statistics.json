@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "8babf7f863bf73edf9d83262e9f53bf47cffd890ccfa6b37bc3200c1a24abbe3",
-  "manifests": 640,
-  "applications": 527,
+  "snapshot_sha256": "1da2b43239d8d54110055b4a1b80f41f6cf8eb7828641d3329e683911bd277a0",
+  "manifests": 641,
+  "applications": 528,
   "aliases": 113,
   "deprecated": 3,
-  "eligible": 527,
+  "eligible": 528,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,12 +13,13 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 585,
-      "applications": 472,
+      "manifests": 586,
+      "applications": 473,
       "aliases": 113,
       "application_names": [
         "3X-UI",
         "7zip",
+        "ADB-Explorer",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Americas-Launcher",
@@ -685,7 +686,7 @@
     "x86": {
       "declared": 120,
       "unknown": 254,
-      "not_declared": 153,
+      "not_declared": 154,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1066,6 +1067,7 @@
       ],
       "not_declared_names": [
         "3X-UI",
+        "ADB-Explorer",
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
@@ -1221,12 +1223,13 @@
       ]
     },
     "x64": {
-      "declared": 275,
+      "declared": 276,
       "unknown": 252,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
         "7zip",
+        "ADB-Explorer",
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
@@ -1758,11 +1761,12 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 146,
+      "declared": 147,
       "unknown": 262,
       "not_declared": 119,
       "declared_names": [
         "7zip",
+        "ADB-Explorer",
         "AniCraft",
         "ArtCraft-Launcher",
         "Bulk-Crap-Uninstaller",
@@ -2299,13 +2303,14 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 378,
+    "floss": 379,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
     "unknown": 43,
     "floss_names": [
       "3X-UI",
+      "ADB-Explorer",
       "Americas-Launcher",
       "AniCraft",
       "Apple-Mobile-Drivers-Installer",
@@ -2839,10 +2844,11 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.7,
+    "floss_percent": 71.8,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
+      "ADB-Explorer": "MIT",
       "Adafruit-Drivers-All": "Unknown",
       "Ahwoo": "Proprietary",
       "Americas-Launcher": "GPL-3.0-only",
@@ -3370,10 +3376,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 430,
-  "autoupdate": 426,
+  "checkver": 431,
+  "autoupdate": 427,
   "checkver_percent": 81.6,
-  "autoupdate_percent": 80.8,
+  "autoupdate_percent": 80.9,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
