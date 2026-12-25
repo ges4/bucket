@@ -67,9 +67,7 @@
     ],
     "persist": "options.vnc",
     "uninstaller": {
-        "script": [
-            "if ($cmd -eq 'uninstall' -and (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\")) { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
-        ]
+        "script": "if ($cmd -eq 'uninstall' -and (Test-Path -LiteralPath \"$dir\\uninstall-associations.reg\")) { reg import \"$dir\\uninstall-associations.reg\" *> $null }"
     },
     "checkver": {
         "url": "https://uvnc.com/downloads/ultravnc.html",
