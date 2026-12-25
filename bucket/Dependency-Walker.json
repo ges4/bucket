@@ -55,7 +55,15 @@
     },
     "checkver": {
         "url": "https://www.dependencywalker.com/",
-        "regex": "Version ([\\d.]+) for x86"
+        "regex": "Version ([\\d.]+)\\s+for x86",
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw \"The upstream page could not be retrieved.\" }",
+            "    Write-Output ($page -replace '<[^>]+>', '')",
+            "} catch { Write-Warning \"Dependency-Walker: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Dependency-Walker: $($_.Exception.Message)\" } }"
+        ]
     },
     "autoupdate": {
         "architecture": {
