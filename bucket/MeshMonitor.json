@@ -1,5 +1,5 @@
 {
-    "version": "4.18.3",
+    "version": "4.18.4",
     "description": "Mesh network monitoring dashboard with a Windows tray launcher and bundled server.",
     "homepage": "https://meshmonitor.org/",
     "license": {
@@ -17,8 +17,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Yeraze/meshmonitor/releases/download/v4.18.3/MeshMonitor-Desktop-4.18.3-x64-setup.exe#/dl.7z",
-            "hash": "db5b1619c0b9515ba3767f8a58929959bacfc730604ba46ddaf5ea042450936b"
+            "url": "https://github.com/Yeraze/meshmonitor/releases/download/v4.18.4/MeshMonitor-Desktop-4.18.4-x64-setup.exe#/dl.7z",
+            "hash": "72f376a392731f51340b9f43f76699bacaef0d58a36e148d31fb6ecb62ccf493"
         }
     },
     "pre_install": [
