@@ -1,5 +1,5 @@
 {
-    "version": "162.0.8237.0",
+    "version": "162.0.8238.0",
     "description": "Google Chrome Canary: Google's web browser, canary channel. Unpacked from Google's offline installer, profile in Scoop's persist folder.",
     "homepage": "https://github.com/ges4/bucket/blob/HEAD/docs/packages/google-chrome-canary.md",
     "license": {
@@ -25,12 +25,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://dl.google.com/release2/chrome/amrrzuf6kuggfigatlzpigi4ku_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "4273bf4f2868802e94e23ebd6836c3e83493c953f1ed82d87f45f22190912572"
+            "url": "https://dl.google.com/release2/chrome/acu3jgljndi3wzyonwx3llw67ioq_162.0.8238.0/162.0.8238.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "d48a909bc1215a72ba710ea86823b3683820f12ad619585ce68411a863f15d9f"
         },
         "arm64": {
-            "url": "https://dl.google.com/release2/chrome/ioozso4kegls3q7nq4gp3hvpme_162.0.8237.0/162.0.8237.0_chrome_installer_uncompressed.exe#/dl.7z",
-            "hash": "8303c9b2fda05348575835eb1d396bd1b1956cce59f91982f821983247715f92"
+            "url": "https://dl.google.com/release2/chrome/kwectwkkdjv2rwqlq3iculnqh4_162.0.8238.0/162.0.8238.0_chrome_installer_uncompressed.exe#/dl.7z",
+            "hash": "699d7cd3a35f9c0959659e0116c5ce3d85d21d975195206154e830bcabd588d2"
         }
     },
     "extract_dir": "Chrome-bin",
