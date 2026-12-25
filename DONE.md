@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 25 Dec 2026
+
+- [x] **ADB Explorer**: prepared [ADB-Explorer](docs/packages/adb-explorer.md) 1.1.26120, verified native x64/ARM64 archives and official SHA-256; Windows lifecycle and VirusTotal checks remain in [research](docs/research/android-tools.md#remaining-tasks).
+
 ## 23 Dec 2026
 
 - [x] **Launcher**: prepared 103 separate official firmware images, [Launcher-All](docs/packages/launcher-all.md) and [bmorcelli-Launcher](docs/packages/bmorcelli-launcher.md); all downloads matched published SHA-256 and size. Validation remains in [research](docs/research/mesh-radio/development.md#launcher-and-multi-boot).

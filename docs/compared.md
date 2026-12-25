@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`ADB-Explorer`](packages/adb-explorer.md) | [`lemon/adb-explorer`](https://github.com/hoilc/scoop-lemon/blob/HEAD/bucket/adb-explorer.json) | Same official x64/ARM64 archives and SHA-256; adds .NET prerequisite check, Platform Tools dependency and real-ADB launcher; preserves shared AppData even with purge | Direct EXE shortcut; purge can remove shared AppData |
 | [`Launcher-*`](packages/launcher-all.md) | No matching package found in Scoop.sh index, Main or Extras (23 Dec 2026) | 103 independently versioned official board-specific firmware assets; SHA-256 verified; aggregate and alias; no automatic flashing | No matching package to compare |
 | [`Firestorm-Viewer`](packages/firestorm-viewer.md) | [`biscuitvixen/biscuit-scoop-bucket/firestorm`](https://github.com/biscuitvixen/biscuit-scoop-bucket/blob/HEAD/bucket/firestorm.json) | Same official AVX2 x64 installer and SHA-256; adds CPU and standalone/running viewer checks, exact release tags with CDN asset gate, separates Second Life from OpenSim | Also offers a separately named beta package; helper selects releases with a delay |
 | [`SQLite`](packages/sqlite.md) | `main/sqlite` | Same official x64/ARM64 archives and tools; adds usage shortcut, command conflict checks and data guidance (18 Dec 2026) | No additional bundled tool |

@@ -289,6 +289,7 @@ scoop install gesu/Impactor
 
 | Package | Upstream | About |
 |---|---|---|
+| [`ADB-Explorer`](docs/packages/adb-explorer.md) | [Alex4SSB/ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) (MIT) | Android file browser over ADB, native x64 and ARM64; requires .NET Desktop 10 |
 | [`Android-CLI`](docs/packages/android-cli.md) | [developer.android.com](https://developer.android.com/tools/agents/android-cli) (Google, proprietary) | Google's `android` command: projects, builds, SDK, devices, skills for coding agents |
 | [`EDLClient`](docs/packages/edlclient.md) | [bkerler/edl](https://github.com/bkerler/edl) | Qualcomm EDL client (Sahara/Firehose): read, write, erase; tracks upstream master |
 | [`Mi-Unlock`](docs/packages/mi-unlock.md)[`-7`](docs/packages/mi-unlock-7.md)[`.6.727.43-EN`](docs/packages/mi-unlock-7.6.727.43-en.md) | [miui.com/unlock](https://www.miui.com/unlock/) (Xiaomi, freeware) | Xiaomi bootloader unlock tool, newest build, English; also [`Mi-Unlock-7-EN`](docs/packages/mi-unlock-7-en.md) |
@@ -315,6 +316,7 @@ scoop install gesu/Impactor
 | [`XiaoMiTool-V2`](docs/packages/xiaomitool-v2.md) | [francescotescari/XiaoMiToolV2](https://github.com/francescotescari/XiaoMiToolV2) (Francesco Tescari) | Xiaomi modding tool: unlock, ROMs, TWRP, root; abandoned upstream |
 
 ```powershell
+scoop install gesu/ADB-Explorer         # requires .NET Desktop Runtime 10
 scoop install gesu/Android-CLI         # without Google's self-updating launcher; sets no ANDROID_HOME
 scoop install gesu/EDLClient           # builds with uv, needs internet; installs the loaders
 scoop install gesu/Mi-Unlock                  # alias: newest build, English (7.6.727.43)
