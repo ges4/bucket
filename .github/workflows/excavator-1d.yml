@@ -35,74 +35,46 @@ jobs:
         with:
           # Full history: the tier of a manifest comes from when its version last changed
           fetch-depth: 0
-      - name: Keep only the Daily tier
-        # Sparse checkout takes every other manifest out of the working copy: checkver does not see them,
-        # and git reports no change for them, so auto-pr neither checks nor commits them.
-        shell: pwsh
-        run: ./bin/Watch-Tiers.ps1 -Hide -Tier Daily
-      - name: Set up the list of skipped checkver scripts
-        # Checkver scripts record a skipped package in this file; the last step fails the run if there is any.
-        # Set through GITHUB_ENV: the runner context is not available in a job-level env.
-        shell: pwsh
-        run: '"CHECKVER_FAILURES=$(Join-Path $env:RUNNER_TEMP checkver-failures.txt)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8'
-      - name: Remember where this run starts
-        # The SHA256SUMS step below updates the manifests that changed since this commit.
-        shell: pwsh
-        run: '"EXCAVATOR_START=$(git rev-parse HEAD)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8'
-      - name: Excavate Launcher from a shared release snapshot
+      - name: Initialize Excavator diagnostics
+        id: diagnostics
         shell: pwsh
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if ([string]::IsNullOrWhiteSpace($env:GITHUB_TOKEN)) { throw 'GitHub API authentication is required.' }
-          python ./bin/launcher_snapshot.py bucket --excavate
-          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          "CHECKVER_FAILURES=$(Join-Path $env:RUNNER_TEMP checkver-failures.txt)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          "EXCAVATOR_START=$(git rev-parse HEAD)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          python ./bin/excavator_report.py init
+      - name: Keep only the Daily tier
+        id: tier
+        shell: pwsh
+        run: python ./bin/excavator_report.py run tier pwsh -NoProfile -NonInteractive -File ./bin/Watch-Tiers.ps1 -Hide -Tier Daily
+      - name: Excavate Launcher from a shared release snapshot
+        id: launcher
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python ./bin/excavator_report.py run launcher python ./bin/launcher_snapshot.py bucket --excavate
       - name: Pick manifests to re-hash
-        # Every manifest of this tier whose autoupdate takes the hash from upstream (bin/Test-Hashes.ps1) is forced:
-        # a file replaced under the same version gets its new hash within one run. That costs one small request
-        # each, and a manifest whose hash did not change gets no commit. The force input adds more manifests.
-        # See docs/automation.md#checking-hashes.
+        id: rehash
         shell: pwsh
         env:
-          # Through env, not ${{ }} in the script, so the input cannot inject code
           FORCE: ${{ inputs.force }}
-        run: |
-          $names = @(./bin/Test-Hashes.ps1 -Source Upstream -ListOnly) + @($env:FORCE -split '\s*,\s*' | Where-Object { $_ })
-          $names = @($names | Where-Object { $_ -notlike 'Launcher-*' } | Select-Object -Unique)
-          Write-Host "Re-hashing $($names.Count): $($names -join ', ')"
-          "SPECIAL_SNOWFLAKES=$($names -join ',')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+        run: python ./bin/excavator_report.py run rehash pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 Prepare
       - name: Excavate
-        uses: ScoopInstaller/GithubActions@5bceeda181721d9d10a18fdcc3ddca6f33467ae6 # v3.0.0
+        id: stock
+        shell: pwsh
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           SKIP_UPDATED: 1
-          # SPECIAL_SNOWFLAKES comes from the previous step through GITHUB_ENV: a value set here would override it
+          # SPECIAL_SNOWFLAKES comes from GITHUB_ENV.
+        run: python ./bin/excavator_report.py run stock pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 Stock
       - name: Update SHA256SUMS
-        # The SHA-256 of each file of the manifests this run changed (new versions, new hashes), with the old
-        # hash kept in SHA256SUMS.previous (docs/automation.md#sha256sums). Manifests that store SHA-256 need no
-        # download; the few with SHA-1 or SHA-512 are downloaded and checked against it first.
+        id: checksums
         shell: pwsh
-        run: |
-          $changed = @(git diff --name-only $env:EXCAVATOR_START HEAD -- bucket |
-            Where-Object { $_ -like '*.json' -and (Test-Path $_) } |
-            ForEach-Object { [IO.Path]::GetFileNameWithoutExtension($_) })
-          if ($changed.Count -eq 0) { Write-Host 'No manifest changed.'; return }
-          ./bin/Test-Hashes.ps1 -App $changed -UpdateSums
-          if (-not (git status --porcelain -- SHA256SUMS SHA256SUMS.previous)) { Write-Host 'SHA256SUMS unchanged.'; return }
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add SHA256SUMS SHA256SUMS.previous
-          git commit -m '(chore): Update SHA256SUMS' -m "For: $($changed -join ', ')"
-          git pull --rebase origin $env:GITHUB_REF_NAME
-          git push origin "HEAD:$env:GITHUB_REF_NAME"
-          if ($LASTEXITCODE) { exit $LASTEXITCODE }
-      - name: Fail if a checkver script was skipped
-        # Checkver scripts catch their own errors so that one broken source does not stop the run: the updates
-        # found are pushed above. Each skipped package is recorded in CHECKVER_FAILURES; this step turns the run
-        # red afterwards, so a skip is still noticed (docs/automation.md#failing-checkver-scripts).
+        run: python ./bin/excavator_report.py run checksums pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 Checksums
+      - name: Publish Excavator report and fail on incomplete checks
+        if: always() && steps.diagnostics.outcome != 'skipped'
         shell: pwsh
-        run: |
-          if (-not (Test-Path -LiteralPath $env:CHECKVER_FAILURES)) { Write-Host 'No checkver script failed.'; return }
-          $failures = @(Get-Content -LiteralPath $env:CHECKVER_FAILURES)
-          $failures | ForEach-Object { Write-Host "::error title=checkver skipped::$_" }
-          "### Skipped by a failing checkver script`n" + (($failures | ForEach-Object { "- $_" }) -join "`n") | Out-File $env:GITHUB_STEP_SUMMARY -Append -Encoding utf8
-          exit 1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python ./bin/excavator_report.py report init=${{ steps.diagnostics.outcome }} tier=${{ steps.tier.outcome }} rehash=${{ steps.rehash.outcome }} launcher=${{ steps.launcher.outcome }} stock=${{ steps.stock.outcome }} checksums=${{ steps.checksums.outcome }}

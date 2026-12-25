@@ -45,3 +45,7 @@ jobs:
         run: |
           $env:SCOOP_HOME="$(Convert-Path '.\scoop_core')"
           .\my_bucket\bin\test.ps1
+      - name: Test Excavator diagnostics
+        if: matrix.shell == 'pwsh'
+        working-directory: my_bucket
+        run: python -m unittest discover -s bin -p test_excavator_report.py -v

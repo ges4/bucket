@@ -42,41 +42,39 @@ jobs:
         with:
           repository: ScoopInstaller/Scoop
           path: 'scoop_core'
+      - name: Initialize Excavator diagnostics
+        id: diagnostics
+        shell: pwsh
+        working-directory: my_bucket
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          "CHECKVER_FAILURES=$(Join-Path $env:RUNNER_TEMP checkver-failures.txt)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+          python ./bin/excavator_report.py init
       - name: Check and re-sort EOL packages
         id: eol
         shell: pwsh
         working-directory: my_bucket
         env:
           GH_TOKEN: ${{ github.token }}
-          # GitHub API requests of checkver (github checkver type)
           SCOOP_GH_TOKEN: ${{ github.token }}
           GITHUB_TOKEN: ${{ github.token }}
-          # Through env, not ${{ }} in the script, so the input cannot inject code
+          EXCAVATOR_DIAGNOSTICS: '1'
           DRY_RUN: ${{ inputs.dry_run }}
-        # Table in the log and the run summary; checkver errors as warnings. Outputs: changed, promoted.
-        run: |
-          if ([string]::IsNullOrWhiteSpace($env:SCOOP_GH_TOKEN)) { throw 'GitHub API authentication is required.' }
-          $env:SCOOP_HOME = Convert-Path '..\scoop_core'
-          $dryRun = $env:DRY_RUN -eq 'true'
-          $changes = @(./bin/Watch-Tiers.ps1 -Check -Demote -OpenIssues:(-not $dryRun) -WhatIf:$dryRun)
-          $changes | Format-Table -AutoSize -Wrap
-          if ($dryRun -or -not (git status --porcelain -- update-tiers.json)) { return }
-
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          $body = $changes | Where-Object Action -In 'promoted', 'demoted', 'dropped' | ForEach-Object { "- $($_.Name): $($_.Action), $($_.Detail)" }
-          git add update-tiers.json
-          git commit -m 'update-tiers.json: monthly EOL check' -m ($body -join "`n")
-          git pull --rebase origin $env:GITHUB_REF_NAME
-          git push origin "HEAD:$env:GITHUB_REF_NAME"
-          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        run: python ./bin/excavator_report.py run eol pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 EOL
       - name: Hand updates over to Excavator 1d
+        id: handoff
         if: steps.eol.outputs.promoted != '' && inputs.dry_run != true
         shell: pwsh
+        working-directory: my_bucket
         env:
           GH_TOKEN: ${{ github.token }}
           PROMOTED: ${{ steps.eol.outputs.promoted }}
-        # workflow_dispatch is the one event a GITHUB_TOKEN may start other workflows with
-        run: |
-          Write-Host "Back to the Daily tier: $env:PROMOTED"
-          gh workflow run excavator-1d.yml --repo $env:GITHUB_REPOSITORY --ref $env:GITHUB_REF_NAME
+        run: python ./bin/excavator_report.py run handoff gh workflow run excavator-1d.yml --repo $env:GITHUB_REPOSITORY --ref $env:GITHUB_REF_NAME
+      - name: Publish Excavator report and fail on incomplete checks
+        if: always() && steps.diagnostics.outcome != 'skipped'
+        shell: pwsh
+        working-directory: my_bucket
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python ./bin/excavator_report.py report --monthly init=${{ steps.diagnostics.outcome }} eol=${{ steps.eol.outcome }} handoff=${{ steps.handoff.outcome }}

@@ -287,7 +287,21 @@ function Invoke-Checkver([string] $Name, $Manifest) {
   # -WhatIf is for update-tiers.json only; checkver must still clean up its own download events.
   $WhatIfPreference = $false
   # checkver prints with Write-Host only: collect the information stream (6) as text.
-  $text = (& $checkver -App $Name -Dir $BucketDir 6>&1 2>&1 | ForEach-Object { "$_" }) -join ''
+  if ($env:EXCAVATOR_DIAGNOSTICS) {
+    $records = @(& $checkver -App $Name -Dir $BucketDir 6>&1 2>&1 3>&1)
+    $text = ($records | Where-Object { $_ -isnot [System.Management.Automation.WarningRecord] } | ForEach-Object { "$_" }) -join ''
+    Write-Host "EXCAVATOR_CHECKVER_BEGIN $Name"
+    $diagnostic = foreach ($record in $records) {
+      if ($record -is [System.Management.Automation.InformationRecord] -and $record.MessageData.NoNewLine) { "$record" }
+      elseif ($record -is [System.Management.Automation.WarningRecord]) { "WARNING: $record`n" }
+      elseif ($record -is [System.Management.Automation.ErrorRecord]) { "ERROR $record`n" }
+      else { "$record`n" }
+    }
+    Write-Host ($diagnostic -join '')
+    Write-Host 'EXCAVATOR_CHECKVER_END'
+  } else {
+    $text = (& $checkver -App $Name -Dir $BucketDir 6>&1 2>&1 | ForEach-Object { "$_" }) -join ''
+  }
   $prefix = [regex]::Escape("${Name}: ")
 
   if ($text -match "$prefix(?<latest>\S+) \(scoop version is (?<current>[^)]+)\)") {
@@ -464,6 +478,11 @@ function Publish-ChangeReport($Changes) {
   if ($env:GITHUB_OUTPUT) {
     Add-Content $env:GITHUB_OUTPUT "changed=$($listChanged.ToString().ToLowerInvariant())" -WhatIf:$false
     Add-Content $env:GITHUB_OUTPUT "promoted=$($promoted -join ',')" -WhatIf:$false
+  }
+  if ($env:EXCAVATOR_DIAGNOSTICS) {
+    $reportPath = Join-Path $env:RUNNER_TEMP 'excavator-diagnostics/eol-changes.json'
+    ConvertTo-Json -InputObject @($Changes) -Depth 4 -Compress | Set-Content -LiteralPath $reportPath -Encoding utf8 -WhatIf:$false
+    return
   }
   if (-not $env:GITHUB_STEP_SUMMARY) { return }
   $rows = $Changes | ForEach-Object { "| ``$($_.Name)`` | $($_.Action) | $($_.Detail -replace '\|', '\|') |" }
