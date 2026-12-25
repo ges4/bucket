@@ -1,5 +1,5 @@
 {
-    "version": "0.2.127",
+    "version": "0.2.131",
     "description": "Launcher for Horizon, a Rust rewrite of Minecraft: Java Edition 26.3 aiming at one-to-one vanilla parity. Installs and updates the game, builds it from your own copy of Minecraft.",
     "homepage": "https://github.com/horizon-rust/horizon",
     "license": {
@@ -23,12 +23,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.127/horizon-launcher-windows-x64.zip",
-            "hash": "10085163c3b9ec5e37b58187d295d78d292feab95fb2957e28124e04eb504a4b"
+            "url": "https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.131/horizon-launcher-windows-x64.zip",
+            "hash": "fb3e23a449379f4161740e0210e4f11622b6b470488d9159a81a13b093b2dc22"
         },
         "arm64": {
-            "url": "https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.127/horizon-launcher-windows-arm64.zip",
-            "hash": "94f2522b34026f1d8d49304540027715c4438ef4caad2a02b8fdaba4dea15169"
+            "url": "https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.131/horizon-launcher-windows-arm64.zip",
+            "hash": "85e8ddbfdb9367cb0da644621294a019e0d499364503b555c8dff86a109215a5"
         }
     },
     "pre_install": [
