@@ -1,5 +1,5 @@
 {
-    "version": "4.1.3",
+    "version": "4.1.7",
     "description": "auxtools: debugger, instruction profiler, experimental hot reloader, static bug checker and command-line launcher for BYOND worlds (auxtools.exe and debug_server.dll).",
     "homepage": "https://github.com/auxtools/auxtools",
     "license": {
@@ -13,12 +13,12 @@
         "More: https://github.com/ges4/bucket/blob/HEAD/docs/packages/auxtools.md"
     ],
     "url": [
-        "https://github.com/auxtools/auxtools/releases/download/v4.1.3/auxtools.exe",
-        "https://github.com/auxtools/auxtools/releases/download/v4.1.3/debug_server.dll"
+        "https://github.com/auxtools/auxtools/releases/download/v4.1.7/auxtools.exe",
+        "https://github.com/auxtools/auxtools/releases/download/v4.1.7/debug_server.dll"
     ],
     "hash": [
-        "9f6ad86a777676097610c8f9938cc413f991553ede0c5ce8482b30d7c10fa22c",
-        "ae0fa65a05316bfd14e2696d2a4816531d9cac9eadab3156a53085ceee6ba0ca"
+        "5514d9f636b58821c357c365273b618fafc0fef937dde63935e8f22902d5ab40",
+        "8fe0fc9ee968b67379b45f9cb8e2e435ae62a581ba52fe355e7553e3e1c234d4"
     ],
     "suggest": {
         "BYOND": "gesu/BYOND"
