@@ -1,5 +1,5 @@
 {
-    "version": "2.7.5",
+    "version": "2.8.0",
     "description": "Chocolatey: package manager for Windows (choco install, upgrade, uninstall) from the Community Repository. Installs or updates the regular machine-wide Chocolatey in %ProgramData%\\chocolatey.",
     "homepage": "https://chocolatey.org",
     "license": {
@@ -14,8 +14,8 @@
         "choco also updates itself (choco upgrade chocolatey); Scoop never downgrades it.",
         "'scoop uninstall' leaves Chocolatey and its packages in place: see https://docs.chocolatey.org/en-us/choco/uninstallation/"
     ],
-    "url": "https://community.chocolatey.org/api/v2/package/chocolatey/2.7.5#/chocolatey.zip",
-    "hash": "f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839",
+    "url": "https://community.chocolatey.org/api/v2/package/chocolatey/2.8.0#/chocolatey.zip",
+    "hash": "ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93",
     "pre_install": [
         "if (!(is_admin)) { error \"$app installs Chocolatey for the whole machine: run this from an elevated shell.\"; break }",
         "if (!$global) { error \"Chocolatey is installed for the whole machine; install it globally: scoop install -g $app\"; break }"
