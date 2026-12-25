@@ -45,3 +45,18 @@ jobs:
         run: |
           $env:SCOOP_HOME="$(Convert-Path '.\scoop_core')"
           .\my_bucket\bin\test.ps1
+
+  virustotal-offline:
+    name: VirusTotal (offline)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Bucket
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test report lookup and cache
+        run: python3 bin/test-check-virustotal.py
+      - name: Test submission
+        run: python3 bin/test-submit-virustotal.py
+      - name: Test coverage
+        run: python3 bin/test-vt-coverage.py
