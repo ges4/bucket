@@ -44,11 +44,16 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/Yeraze/meshmonitor/releases/latest",
+        "github": "https://api.github.com/repos/Yeraze/meshmonitor/releases/latest",
         "script": [
-            "$release = $page | ConvertFrom-Json",
-            "$asset = 'MeshMonitor-Desktop-' + $release.tag_name.TrimStart('v') + '-x64-setup.exe'",
-            "if (!$release.draft -and !$release.prerelease -and $release.assets.name -contains $asset) { $release.tag_name }"
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw 'The upstream checkver page could not be retrieved.' }",
+            "    $release = $page | ConvertFrom-Json",
+            "    $asset = 'MeshMonitor-Desktop-' + $release.tag_name.TrimStart('v') + '-x64-setup.exe'",
+            "    if (!$release.draft -and !$release.prerelease -and $release.assets.name -contains $asset) { $release.tag_name }",
+            "} catch { Write-Warning \"MeshMonitor: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"MeshMonitor: $($_.Exception.Message)\" } }"
         ],
         "regex": "^v([\\d.]+)$"
     },

@@ -74,15 +74,20 @@
     "checkver": {
         "url": "https://uvnc.com/downloads/ultravnc.html",
         "script": [
-            "$page -match 'Latest release version: UltraVNC (?<version>[\\d.]+)'",
-            "$version = $matches.version",
-            "$cleanVersion = $version -replace '\\.'",
-            "$page -match 'href=\"(?<url>https://forum\\.uvnc\\.com/viewtopic\\.php\\?t=\\d+)\"'",
-            "$url = $matches.url",
-            "$page = Invoke-WebRequest -Uri $url -UseBasicParsing | Select-Object -ExpandProperty Content",
-            "$page -match \"href=`\"(?<url>https://uvnc\\.eu/download/.*/UltraVNC_$cleanVersion\\.zip)`\"\"",
-            "$url = $matches.url",
-            "Write-Output \"$version $url\""
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw 'The upstream checkver page could not be retrieved.' }",
+            "    if (!($page -match 'Latest release version: UltraVNC (?<version>[\\d.]+)')) { throw 'The expected upstream version or download link was not found.' }",
+            "    $version = $matches.version",
+            "    $cleanVersion = $version -replace '\\.'",
+            "    if (!($page -match 'href=\"(?<url>https://forum\\.uvnc\\.com/viewtopic\\.php\\?t=\\d+)\"')) { throw 'The expected upstream version or download link was not found.' }",
+            "    $url = $matches.url",
+            "    $page = Invoke-WebRequest -Uri $url -UseBasicParsing | Select-Object -ExpandProperty Content",
+            "    if (!($page -match \"href=`\"(?<url>https://uvnc\\.eu/download/.*/UltraVNC_$cleanVersion\\.zip)`\"\")) { throw 'The expected upstream version or download link was not found.' }",
+            "    $url = $matches.url",
+            "    Write-Output \"$version $url\"",
+            "} catch { Write-Warning \"UltraVNC-Viewer: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"UltraVNC-Viewer: $($_.Exception.Message)\" } }"
         ],
         "regex": "(?<version>\\d+(?:\\.\\d+)+) https://uvnc\\.eu/download/(?<url>[^/]*)/"
     },

@@ -1,9 +1,10 @@
 import json
+import os
 import tempfile
 import unittest
 import io
 import subprocess
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from urllib.error import HTTPError
 from pathlib import Path
 from launcher_snapshot import API, BASE, plan, fetch, rewrite, hide, build_plan, git
@@ -15,7 +16,7 @@ class PlannerTests(unittest.TestCase):
     self.addCleanup(self.tmp.cleanup)
     self.root = Path(self.tmp.name)
     self.name = 'Launcher-Phantom_S024R.bin'
-    self.manifest = {'version': '3.1.0', 'url': BASE + '3.1.0/' + self.name, 'hash': 'a'*64, 'checkver': {'url': API}, 'autoupdate': {'url': BASE + '$version/' + self.name, 'hash': {'url': API.replace('latest', 'tags/$version')}}}
+    self.manifest = {'version': '3.1.0', 'url': BASE + '3.1.0/' + self.name, 'hash': 'a'*64, 'checkver': {'github': API}, 'autoupdate': {'url': BASE + '$version/' + self.name, 'hash': {'url': API.replace('latest', 'tags/$version')}}}
     self.path = self.root / 'Launcher-Phantom-S024R.json'
     self.path.write_text(json.dumps(self.manifest))
     self.release = {'tag_name': '3.1.0', 'draft': False, 'prerelease': False, 'assets': [{'name': self.name, 'digest': 'sha256:'+'a'*64, 'browser_download_url': self.manifest['url']}]}
@@ -110,6 +111,18 @@ class SparseTests(unittest.TestCase):
 
 
 class FetchTests(unittest.TestCase):
+  def setUp(self):
+    env = patch.dict(os.environ, {'GITHUB_TOKEN': 'fake-token', 'GH_TOKEN': '', 'SCOOP_GH_TOKEN': ''})
+    env.start()
+    self.addCleanup(env.stop)
+
+  def test_missing_token_never_contacts_api(self):
+    with patch.dict(os.environ, {'GITHUB_TOKEN': ''}):
+      opener = Mock()
+      with self.assertRaisesRegex(ValueError, 'authentication is required'):
+        fetch(opener=opener)
+      opener.open.assert_not_called()
+
   def check_fetch(self, errors, expected_delays, succeeds=True):
     opener = Mock()
     opener.open.side_effect = errors + [io.BytesIO(b'{"ok": true}')]
@@ -121,6 +134,7 @@ class FetchTests(unittest.TestCase):
         fetch(opener=opener, sleep=sleep, clock=lambda: 1000)
     self.assertEqual([x.args[0] for x in sleep.call_args_list], expected_delays)
     self.assertEqual(opener.open.call_count, len(expected_delays) + 1)
+    self.assertTrue(all(call.args[0].get_header('Authorization') == 'Bearer fake-token' for call in opener.open.call_args_list))
 
   def error(self, code, headers):
     return HTTPError(API, code, 'test', headers, io.BytesIO())

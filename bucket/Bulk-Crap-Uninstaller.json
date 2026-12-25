@@ -53,7 +53,7 @@
         "}"
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/BCUninstaller/Bulk-Crap-Uninstaller/releases/latest",
+        "github": "https://api.github.com/repos/BCUninstaller/Bulk-Crap-Uninstaller/releases/latest",
         "jsonpath": "$.assets[*].browser_download_url",
         "regex": "download/v(?<tag>[\\d.]+)/BCUninstaller_([\\d.]+)_portable\\.7z"
     },

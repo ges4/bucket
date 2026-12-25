@@ -67,14 +67,18 @@
     ],
     "checkver": {
         "script": [
-            "$request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
-            "$request.Method = 'HEAD'",
-            "try { $response = $request.GetResponse() } catch {",
-            "  if ($_.Exception.Response) { $_.Exception.Response.Dispose() }",
-            "  $request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
-            "  $response = $request.GetResponse()",
-            "}",
-            "try { Write-Output $response.ResponseUri.AbsoluteUri } finally { $response.Dispose() }"
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    $request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
+            "    $request.Method = 'HEAD'",
+            "    try { $response = $request.GetResponse() } catch {",
+            "      if ($_.Exception.Response) { $_.Exception.Response.Dispose() }",
+            "      $request = [System.Net.HttpWebRequest]::Create('https://www.mathworks.com/mpm/win64/mpm')",
+            "      $response = $request.GetResponse()",
+            "    }",
+            "    try { Write-Output $response.ResponseUri.AbsoluteUri } finally { $response.Dispose() }",
+            "} catch { Write-Warning \"MATLAB-Package-Manager: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"MATLAB-Package-Manager: $($_.Exception.Message)\" } }"
         ],
         "regex": "/downloads/mpm/([\\d.]+)/win64/mpm\\.exe(?:[?#]|$)"
     },

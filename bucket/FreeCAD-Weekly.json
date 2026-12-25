@@ -112,9 +112,11 @@
     ],
     "persist": "profile",
     "checkver": {
-        "url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
+        "github": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
         "script": [
             "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw 'The upstream checkver page could not be retrieved.' }",
             "    $current = [version]$expected_ver",
             "    $releases = $page | ConvertFrom-Json -ErrorAction Stop",
             "    $eligible = foreach ($release in $releases) {",

@@ -43,9 +43,10 @@ def retry_delay(error, attempt, now):
 
 def fetch(*, sleep=time.sleep, clock=time.time, opener=None):
   headers = {'Accept': 'application/vnd.github+json', 'User-Agent': 'gesu-release-planner'}
-  token = os.environ.get('GITHUB_TOKEN')
-  if token:
-    headers['Authorization'] = 'Bearer ' + token
+  token = os.environ.get('SCOOP_GH_TOKEN') or os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+  if not token or not token.strip():
+    raise ValueError('GitHub API authentication is required.')
+  headers['Authorization'] = 'Bearer ' + token
   # Do not forward credentials through redirects.
   class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *args, **kwargs):
@@ -88,7 +89,7 @@ def plan(bucket, release, apps=None):
       if not re.fullmatch(r'Launcher-[A-Za-z0-9_.-]+\.bin', name):
         raise ValueError('Unexpected asset name')
       expected = BASE + tag + '/' + name
-      if manifest['checkver']['url'] != API or manifest['autoupdate']['url'] != BASE + '$version/' + name:
+      if manifest['checkver']['github'] != API or manifest['autoupdate']['url'] != BASE + '$version/' + name:
         raise ValueError('Unexpected manifest update configuration')
       if manifest['autoupdate']['hash']['url'] != 'https://api.github.com/repos/bmorcelli/Launcher/releases/tags/$version':
         raise ValueError('Unexpected hash source')

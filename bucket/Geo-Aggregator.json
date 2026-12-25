@@ -49,7 +49,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/Ground-Zerro/Geo-Aggregator/releases/latest",
+        "github": "https://api.github.com/repos/Ground-Zerro/Geo-Aggregator/releases/latest",
         "jsonpath": "$.tag_name",
         "regex": "^geodat-(\\d{8}-\\d{4})$"
     },

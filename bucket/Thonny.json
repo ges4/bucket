@@ -37,7 +37,7 @@
     ],
     "persist": "user_data",
     "checkver": {
-        "url": "https://api.github.com/repos/thonny/thonny/releases/latest",
+        "github": "https://api.github.com/repos/thonny/thonny/releases/latest",
         "jsonpath": "$.assets[*].browser_download_url",
         "regex": "thonny-([\\d.]+)-windows-portable-x64\\.zip"
     },

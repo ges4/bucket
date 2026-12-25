@@ -92,8 +92,9 @@ class ApiRedirect(HTTPRedirectHandler):
 
 def lookup(name, token, opener):
   headers = {'Accept': 'application/vnd.github+json', 'User-Agent': 'ges4-bucket-upstream-archive'}
-  if token:
-    headers['Authorization'] = f'Bearer {token}'
+  if not token or not token.strip():
+    return 'unknown', 'GitHub API authentication is required', True
+  headers['Authorization'] = f'Bearer {token}'
   req = Request(f'https://api.github.com/repos/{name}', headers=headers)
   try:
     with opener.open(req, timeout=15) as response:
@@ -186,7 +187,9 @@ def main():
   parser.add_argument('--app', default='*', help='Case-insensitive manifest name or wildcard')
   parser.add_argument('--output', type=Path, default=Path('upstream-archives.json'))
   args = parser.parse_args()
-  token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+  token = os.environ.get('SCOOP_GH_TOKEN') or os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+  if not token or not token.strip():
+    parser.error('GitHub API authentication is required.')
   opener = build_opener(ApiRedirect())
   report = scan(ROOT, args.app, lambda name: lookup(name, token, opener))
   args.output.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')

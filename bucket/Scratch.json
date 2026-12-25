@@ -44,10 +44,14 @@
     ],
     "checkver": {
         "script": [
-            "# The unversioned link redirects to the current setup, e.g. 'Scratch%203.32.1%20Setup.exe'.",
-            "$request = [System.Net.HttpWebRequest]::Create('https://downloads.scratch.mit.edu/desktop/Scratch%20Setup.exe')",
-            "$request.Method = 'HEAD'",
-            "$request.GetResponse().ResponseUri.Segments[-1]"
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    # The unversioned link redirects to the current setup, e.g. 'Scratch%203.32.1%20Setup.exe'.",
+            "    $request = [System.Net.HttpWebRequest]::Create('https://downloads.scratch.mit.edu/desktop/Scratch%20Setup.exe')",
+            "    $request.Method = 'HEAD'",
+            "    $request.GetResponse().ResponseUri.Segments[-1]",
+            "} catch { Write-Warning \"Scratch: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Scratch: $($_.Exception.Message)\" } }"
         ],
         "regex": "\\AScratch%20([\\d.]+)%20Setup\\.exe\\Z"
     },

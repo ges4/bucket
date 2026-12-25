@@ -43,6 +43,11 @@ class ArchiveTests(unittest.TestCase):
              'url': 'https://raw.githubusercontent.com/ges4/bucket/abc/LICENSE', 'depends': 'gesu/Python-3'}
     self.assertEqual(archives.sources(alias), {})
 
+  def test_lookup_without_token_never_contacts_api(self):
+    opener = Mock()
+    self.assertEqual(archives.lookup('owner/repo', '', opener), ('unknown', 'GitHub API authentication is required', True))
+    opener.open.assert_not_called()
+
   def test_lookup_boolean_and_errors(self):
     opener = Mock()
     for value, expected in ((True, 'archived'), (False, 'not_archived'), ('true', 'unknown'), (None, 'unknown')):
@@ -51,9 +56,9 @@ class ArchiveTests(unittest.TestCase):
     for code, headers, stop in ((404, {}, False), (500, {}, False), (401, {}, True),
                                 (429, {}, True), (403, {'X-RateLimit-Remaining': '0'}, True)):
       opener.open.side_effect = HTTPError('https://api.github.com/repos/owner/repo', code, '', headers, None)
-      self.assertEqual(archives.lookup('owner/repo', '', opener), ('unknown', f'HTTP {code}', stop))
+      self.assertEqual(archives.lookup('owner/repo', 'fake-token', opener), ('unknown', f'HTTP {code}', stop))
     opener.open.side_effect = URLError('offline')
-    self.assertEqual(archives.lookup('owner/repo', '', opener)[0], 'unknown')
+    self.assertEqual(archives.lookup('owner/repo', 'fake-token', opener)[0], 'unknown')
 
   def test_scan_deduplicates_and_acknowledges_per_package(self):
     with tempfile.TemporaryDirectory() as temp:

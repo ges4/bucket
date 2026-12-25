@@ -46,8 +46,16 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/isaac-btw/AmericasLauncher/releases/latest",
-        "regex": "\"tag_name\"\\s*:\\s*\"v([\\d.]+)\""
+        "github": "https://api.github.com/repos/isaac-btw/AmericasLauncher/releases/latest",
+        "regex": "\"tag_name\"\\s*:\\s*\"v([\\d.]+)\"",
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw 'The upstream checkver page could not be retrieved.' }",
+            "    $page",
+            "} catch { Write-Warning \"Americas-Launcher: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Americas-Launcher: $($_.Exception.Message)\" } }"
+        ]
     },
     "autoupdate": {
         "architecture": {
@@ -55,7 +63,7 @@
                 "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v$version/AmericasLauncher-v$version-win-x64.zip",
                 "hash": {
                     "url": "https://api.github.com/repos/isaac-btw/AmericasLauncher/releases/tags/v$version",
-                    "regex": "\"name\"\\s*:\\s*\"AmericasLauncher-v[\\d.]+-win-x64\\.zip\"[\\s\\S]*?\"digest\"\\s*:\\s*\"sha256:($sha256)\""
+                    "jsonpath": "$.assets[?(@.name == '$basename')].digest"
                 }
             }
         }

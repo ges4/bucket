@@ -488,7 +488,12 @@ if (-not ($Check -or $Demote)) {
 }
 
 $changes = @()
-if ($Check) { $changes += @(Invoke-Check $list) }
+if ($Check) {
+  $scoopHome = $env:SCOOP_HOME
+  if (!$scoopHome) { $scoopHome = Convert-Path (scoop prefix scoop) }
+  & (Join-Path $PSScriptRoot 'Assert-GitHubAuthentication.ps1') -ScoopHome $scoopHome
+  $changes += @(Invoke-Check $list)
+}
 if ($Demote) { $changes += @(Invoke-Demote $list) }
 $changes = @($changes | Where-Object { $_ })
 

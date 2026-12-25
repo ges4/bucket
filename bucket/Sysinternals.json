@@ -905,6 +905,7 @@
         "script": [
             "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
             "try {",
+            "    $ErrorActionPreference = 'Stop'",
             "    # The suite has no version of its own: use the date the zip was last changed (UTC).",
             "    $response = Invoke-WebRequest -Uri 'https://download.sysinternals.com/files/SysinternalsSuite.zip' -Method Head -UseBasicParsing",
             "    $modified = [DateTimeOffset]::Parse(@($response.Headers['Last-Modified'])[0], [Globalization.CultureInfo]::InvariantCulture)",

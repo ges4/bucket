@@ -55,6 +55,7 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
         # Table in the log and the run summary; checkver errors as warnings. Outputs: changed, promoted.
         run: |
+          if ([string]::IsNullOrWhiteSpace($env:SCOOP_GH_TOKEN)) { throw 'GitHub API authentication is required.' }
           $env:SCOOP_HOME = Convert-Path '..\scoop_core'
           $dryRun = $env:DRY_RUN -eq 'true'
           $changes = @(./bin/Watch-Tiers.ps1 -Check -Demote -OpenIssues:(-not $dryRun) -WhatIf:$dryRun)

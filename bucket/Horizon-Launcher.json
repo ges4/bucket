@@ -54,8 +54,16 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/horizon-rust/horizon/releases?per_page=100",
-        "regex": "\"tag_name\":\\s*\"launcher@([\\d.]+)\""
+        "github": "https://api.github.com/repos/horizon-rust/horizon/releases?per_page=100",
+        "regex": "\"tag_name\":\\s*\"launcher@([\\d.]+)\"",
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw 'The upstream checkver page could not be retrieved.' }",
+            "    $page",
+            "} catch { Write-Warning \"Horizon-Launcher: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Horizon-Launcher: $($_.Exception.Message)\" } }"
+        ]
     },
     "autoupdate": {
         "architecture": {

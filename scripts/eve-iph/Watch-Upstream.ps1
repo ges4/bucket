@@ -88,8 +88,10 @@ function Get-Upstream([string] $Pinned) {
   $commit = $Pinned
   if (!$commit) {
     $headers = @{ Accept = 'application/vnd.github+json' }
-    if ($env:GITHUB_TOKEN) { $headers.Authorization = "Bearer $env:GITHUB_TOKEN" }
-    $commit = @(Invoke-RestMethod -Headers $headers "https://api.github.com/repos/$repo/commits?path=LatestVersionIPH.xml&per_page=1")[0].sha
+    $token = @($env:SCOOP_GH_TOKEN, $env:GH_TOKEN, $env:GITHUB_TOKEN) | Where-Object { ![string]::IsNullOrWhiteSpace($_) } | Select-Object -First 1
+    if (!$token) { throw 'GitHub API authentication is required.' }
+    $headers.Authorization = "Bearer $token"
+    $commit = @(Invoke-RestMethod -Headers $headers -MaximumRedirection 0 -ErrorAction Stop "https://api.github.com/repos/$repo/commits?path=LatestVersionIPH.xml&per_page=1")[0].sha
   }
   $list = [xml](Invoke-WebRequest (Get-RawUrl $commit 'LatestVersionIPH.xml')).Content
   $row = $list.SelectSingleNode("//row[@Name='$mainExe']")

@@ -1,0 +1,5 @@
+Describe 'Checkver safety' {
+  It 'isolates failures and requires authenticated GitHub API requests' {
+    { & (Join-Path $PSScriptRoot 'bin/Test-CheckverSafety.ps1') } | Should -Not -Throw
+  }
+}

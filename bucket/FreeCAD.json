@@ -112,7 +112,7 @@
     ],
     "persist": "profile",
     "checkver": {
-        "url": "https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest",
+        "github": "https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest",
         "jsonpath": "$.tag_name",
         "regex": "^([\\d.]+)$"
     },

@@ -44,7 +44,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/storytold/artcraft/releases/latest",
+        "github": "https://api.github.com/repos/storytold/artcraft/releases/latest",
         "jsonpath": "$.tag_name",
         "regex": "^artcraft-v([\\d.]+)$"
     },

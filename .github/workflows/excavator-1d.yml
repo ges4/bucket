@@ -54,6 +54,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
+          if ([string]::IsNullOrWhiteSpace($env:GITHUB_TOKEN)) { throw 'GitHub API authentication is required.' }
           python ./bin/launcher_snapshot.py bucket --excavate
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
       - name: Pick manifests to re-hash

@@ -72,8 +72,8 @@ These names belong to repository maintenance, not package installation. Prefer t
 |---|---|---|---|
 | `VIRUSTOTAL_API_KEY` | Repository Actions secret (or process environment for authorized local use) | Required for live API requests | [vt-get](../.github/workflows/vt-get.yml), [vt-add](../.github/workflows/vt-add.yml), [checker](../bin/check-virustotal.py) |
 | `VIRUSTOTAL_USER_ID` | Optional repository Actions secret | If absent, the quota endpoint uses the existing API key as the account ID | VirusTotal quota checks |
-| `GH_TOKEN`, `GITHUB_TOKEN` | Job environment, populated from `github.token` in the relevant workflows | Automatically supplied by Actions; permissions depend on the job | GitHub CLI and API operations, including the Launcher release snapshot in all three Excavator tiers |
-| `SCOOP_GH_TOKEN` | Job environment populated from `github.token` | Automatically supplied in the monthly Excavator workflow | Scoop GitHub requests |
+| `GH_TOKEN`, `GITHUB_TOKEN` | Job environment, populated from `github.token` in the relevant workflows | One authenticated token is required for live API requests; supplied by Actions, permissions depend on the job | GitHub CLI and API operations, including Launcher snapshots, upstream archive checks and EVE-IPH watch |
+| `SCOOP_GH_TOKEN` | Job environment populated from `github.token` | Required for authenticated Scoop maintenance (Scoop also accepts its `GH_TOKEN` config or `GH_TOKEN` / `GITHUB_TOKEN`); supplied by Actions | Scoop GitHub requests |
 
 Never put credentials into manifests, example commands, commits, package notes or logs. Workflow mappings show variable names, not secret values. See [VirusTotal configuration](automation.md#checking-virustotal).
 

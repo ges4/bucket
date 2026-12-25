@@ -86,18 +86,22 @@
     "persist": "PABCWork.NET",
     "checkver": {
         "script": [
-            "# The download URL has no version and upstream rebuilds it in place, and no page states the build",
-            "# number (Release/pabcversion.txt in the repository lags behind the published build), so read it",
-            "# from PascalABCNET.exe inside the setup.",
-            "$work = Join-Path ([System.IO.Path]::GetTempPath()) ('pabcnet-' + [guid]::NewGuid())",
-            "New-Item -ItemType Directory -Path $work | Out-Null",
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
             "try {",
-            "    Invoke-WebRequest -Uri 'https://pascalabc.net/downloads/PascalABCNETSetup.exe' -OutFile \"$work\\setup.exe\" -UseBasicParsing",
-            "    & (Get-HelperPath -Helper 7zip) e \"$work\\setup.exe\" \"-o$work\" PascalABCNET.exe -y | Out-Null",
-            "    'version ' + (Get-Item -LiteralPath \"$work\\PascalABCNET.exe\").VersionInfo.FileVersion",
-            "} finally {",
-            "    Remove-Item -LiteralPath $work -Recurse -Force -ErrorAction SilentlyContinue",
-            "}"
+            "    $ErrorActionPreference = 'Stop'",
+            "    # The download URL has no version and upstream rebuilds it in place, and no page states the build",
+            "    # number (Release/pabcversion.txt in the repository lags behind the published build), so read it",
+            "    # from PascalABCNET.exe inside the setup.",
+            "    $work = Join-Path ([System.IO.Path]::GetTempPath()) ('pabcnet-' + [guid]::NewGuid())",
+            "    New-Item -ItemType Directory -Path $work | Out-Null",
+            "    try {",
+            "        Invoke-WebRequest -Uri 'https://pascalabc.net/downloads/PascalABCNETSetup.exe' -OutFile \"$work\\setup.exe\" -UseBasicParsing",
+            "        & (Get-HelperPath -Helper 7zip) e \"$work\\setup.exe\" \"-o$work\" PascalABCNET.exe -y | Out-Null",
+            "        'version ' + (Get-Item -LiteralPath \"$work\\PascalABCNET.exe\").VersionInfo.FileVersion",
+            "    } finally {",
+            "        Remove-Item -LiteralPath $work -Recurse -Force -ErrorAction SilentlyContinue",
+            "    }",
+            "} catch { Write-Warning \"PascalABCNET: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"PascalABCNET: $($_.Exception.Message)\" } }"
         ],
         "regex": "version ([\\d.]+)"
     },
