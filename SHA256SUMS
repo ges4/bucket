@@ -58,6 +58,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 00c758cc7ba79085312a5c58dd9901ceee302afae53168c1ef48bde276d07aa0  Chocolate4U-Iran-v2ray-rules@202612241154/geoip.dat
+40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
+0fda15e38ff562d5febdea8fae0e902c5250e62638b5064edf6642706208de47  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-services.dat
 207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
 3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ce225d9ee54261e39c1c6f5796be37046889186178567e84bffe38e623590216  Chocolate4U-Iran-v2ray-rules@202612241154/Country.mmdb
@@ -66,8 +68,6 @@ dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Ir
 f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Iran-v2ray-rules@202612241154/Security-ip.mmdb
 1188679bddb1fdd65c684769669ae1673398408b8eb5a967909dc8c96b4b109c  Chocolate4U-Iran-v2ray-rules@202612241154/geosite.dat
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
-40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
-0fda15e38ff562d5febdea8fae0e902c5250e62638b5064edf6642706208de47  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-services.dat
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -307,8 +307,8 @@ f7f4918b24b39b3d430ac0067b00a0575576a0cdc46b8c9440a26b0435a1b676  gitoxide-max-p
 d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.0/arm64/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip
 de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  Google-Chrome-Beta@161.0.8219.4/32bit/161.0.8219.4_chrome_installer_uncompressed.exe
 8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  Google-Chrome-Beta@161.0.8219.4/64bit/161.0.8219.4_chrome_installer_uncompressed.exe
-d48a909bc1215a72ba710ea86823b3683820f12ad619585ce68411a863f15d9f  Google-Chrome-Canary@162.0.8238.0/64bit/162.0.8238.0_chrome_installer_uncompressed.exe
-699d7cd3a35f9c0959659e0116c5ce3d85d21d975195206154e830bcabd588d2  Google-Chrome-Canary@162.0.8238.0/arm64/162.0.8238.0_chrome_installer_uncompressed.exe
+bbc968fcdd0463a454194b1fe773a1be35835eb596ebd94b51811f3c536d07d2  Google-Chrome-Canary@162.0.8239.0/64bit/162.0.8239.0_chrome_installer_uncompressed.exe
+6c42a6e6a30991441e4bd21c96870a22813cb9dcafd4744ae27a1d06a6d47452  Google-Chrome-Canary@162.0.8239.0/arm64/162.0.8239.0_chrome_installer_uncompressed.exe
 295d8a8362f5f2d0a66f86b69f828391356255bc0c8a8eda8185411efe9a64f1  Google-Chrome-Dev@162.0.8222.0/32bit/162.0.8222.0_chrome_installer_uncompressed.exe
 d23e2e9431c8432f8007e50d3bad88b35467fd06b1aafe33695d4182d3b7fec9  Google-Chrome-Dev@162.0.8222.0/64bit/162.0.8222.0_chrome_installer_uncompressed.exe
 32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7  Google-Chrome@159.0.8154.113/32bit/159.0.8154.113_chrome_installer_uncompressed.exe
