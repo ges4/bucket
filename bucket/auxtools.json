@@ -82,7 +82,7 @@
     ],
     "checkver": {
         "github": "https://github.com/auxtools/auxtools",
-        "regex": "/releases/tag/v([\\d.]+)"
+        "regex": "^v([\\d.]+)$"
     },
     "autoupdate": {
         "url": [
