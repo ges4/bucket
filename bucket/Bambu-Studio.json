@@ -50,9 +50,21 @@
     ],
     "persist": "configuration",
     "checkver": {
-        "github": "https://api.github.com/repos/bambulab/BambuStudio/releases/latest",
-        "jsonpath": "$..assets[?(@.browser_download_url =~ /Bambu_Studio_win-.*\\.zip/i)].browser_download_url",
-        "regex": "download/(?<tag>v(?<version>[\\d.]+))/(?<filename>Bambu_Studio_win-[^/]+\\.zip)"
+        "github": "https://github.com/bambulab/BambuStudio",
+        "script": [
+            "# A failure is skipped and recorded, so it does not abort the whole Excavator run (docs/automation.md#failing-checkver-scripts).",
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    if ([string]::IsNullOrWhiteSpace($page)) { throw \"GitHub release metadata unavailable.\" }",
+            "    $release = $page | ConvertFrom-Json",
+            "    if ($release.draft -or $release.prerelease -or $release.tag_name -notmatch \"^v[\\d.]+$\") { throw \"Expected a stable Bambu Studio release.\" }",
+            "    $tag = [regex]::Escape($release.tag_name)",
+            "    $assets = @($release.assets | Where-Object { $_.name -match \"^Bambu_Studio_(?:win[-_])?${tag}-[0-9]+\\.zip$\" })",
+            "    if ($assets.Count -ne 1) { throw \"Expected exactly one Windows portable ZIP for $($release.tag_name).\" }",
+            "    Write-Output $assets[0].browser_download_url",
+            "} catch { Write-Warning \"Bambu-Studio: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"Bambu-Studio: $($_.Exception.Message)\" } }"
+        ],
+        "regex": "/releases/download/(?<tag>v(?<version>[\\d.]+))/(?<filename>Bambu_Studio_(?:win[-_])?v[\\d.]+-\\d+\\.zip)$"
     },
     "autoupdate": {
         "architecture": {
