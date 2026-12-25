@@ -47,7 +47,7 @@ Only the exact package-owned service path is stopped/removed by the hooks; a for
 
 ## Updates and checks
 
-Same release archive, SHA-256, version-check recipe and update URL as Viewer. The maintainer's download hash matches the official release page; its listing confirms the files. The archive has not been uploaded for independent binary or signature inspection. The analysis environment cannot resolve uvnc.eu. Source review used a pinned upstream commit, not a verified reproducible build of the ZIP. Live checkver/autoupdate, VirusTotal, Windows install, persisted INI behavior, secure ACLs, listeners and service lifecycle remain untested. No independently verified mirror.
+Same release archive, SHA-256, version-check recipe and update URL as Viewer. The maintainer's download hash matches the official release page; its listing confirms the files. The archive has not been uploaded for independent binary or signature inspection. Source review used a pinned upstream commit, not a verified reproducible build of the ZIP. Live checkver/autoupdate, VirusTotal, Windows install, persisted INI behavior, secure ACLs, listeners and service lifecycle remain untested. No independently verified mirror.
 
 [Extras' ultravnc](https://github.com/ScoopInstaller/Extras/blob/master/bucket/ultravnc.json) combines viewer and server and provides generic shims. This package separates the server, uses a dedicated shim and portable configuration marker, and does not automatically register or activate a service or driver.
 

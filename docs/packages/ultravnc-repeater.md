@@ -27,6 +27,6 @@ Close the Repeater completely, including its tray process, before updating or un
 
 ## Verification
 
-Same official release URL, maintainer-verified SHA-256 and version-check recipe as Viewer. The ZIP itself has not been uploaded for independent inspection, and the analysis environment cannot resolve uvnc.eu. Source review used a pinned upstream commit, not a verified reproducible build of the ZIP. Live checkver/autoupdate, VirusTotal, executable dependencies, first launch, snapshot restore, network restrictions and Windows installation/uninstallation remain untested. No independently verified mirror. Extras' combined ultravnc package retains repeater.exe in its extracted archive but does not expose a dedicated repeater shortcut or preserve these files.
+Same official release URL, maintainer-verified SHA-256 and version-check recipe as Viewer. The ZIP itself has not been uploaded for independent inspection. Source review used a pinned upstream commit, not a verified reproducible build of the ZIP. Live checkver/autoupdate, VirusTotal, executable dependencies, first launch, snapshot restore, network restrictions and Windows installation/uninstallation remain untested. No independently verified mirror. Extras' combined ultravnc package retains repeater.exe in its extracted archive but does not expose a dedicated repeater shortcut or preserve these files.
 
 [All packages](../../README.md#packages)
