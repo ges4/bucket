@@ -154,6 +154,20 @@ class DiagnosticTests(unittest.TestCase):
         self.assertEqual(report.report(path, {'eol': 'success'}, True), 1)
         self.assertIn('Checkver script skipped', summary.read_text(encoding='utf-8'))
 
+  def test_rate_window_change_and_stock_measurement(self):
+    before = {'limit': 5000, 'remaining': 5000, 'used': 0, 'reset': 1}
+    after = {'limit': 5000, 'remaining': 4750, 'used': 250, 'reset': 2}
+    self.assertIsNone(report.quota_delta(before, after))
+    stock_before = {'limit': 5000, 'remaining': 4999, 'used': 1, 'reset': 2}
+    self.assertEqual(report.quota_delta(stock_before, after), 249)
+    self.assertIsNone(report.quota_delta(after, stock_before))
+    with tempfile.TemporaryDirectory() as tmp:
+      log = Path(tmp) / 'stock.log'
+      log.write_text('GITHUB API RATE LIMIT: ' + json.dumps(stock_before) + '\n'
+                     + 'GITHUB API RATE LIMIT: invalid\n'
+                     + 'GITHUB API RATE LIMIT: ' + json.dumps(after) + '\n')
+      self.assertEqual(report.stock_rate_samples(log), [stock_before, after])
+
   def test_success_without_capture_is_not_green(self):
     with tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()), patch.dict(os.environ, {'GITHUB_STEP_SUMMARY': '', 'CHECKVER_FAILURES': ''}):
       # An absent failure-list path must not be interpreted as a file.

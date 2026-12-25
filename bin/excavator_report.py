@@ -263,6 +263,33 @@ def rate(directory, label):
   return result
 
 
+def quota_delta(before, after):
+  """Return exact quota consumption only for a comparable reset window."""
+  if not all(key in before and key in after for key in ('used', 'reset', 'limit')):
+    return None
+  if before['reset'] != after['reset'] or before['limit'] != after['limit'] or after['used'] < before['used']:
+    return None
+  return after['used'] - before['used']
+
+
+def stock_rate_samples(path):
+  """Read the pinned action's own before/after core counters, if present."""
+  if not path.is_file():
+    return []
+  samples = []
+  for line in path.read_text(encoding='utf-8').splitlines():
+    match = re.fullmatch(r'GITHUB API RATE LIMIT:\s*(\{.*\})', clean(line).strip())
+    if not match:
+      continue
+    try:
+      core = json.loads(match[1])
+      if all(type(core.get(key)) is int for key in ('limit', 'remaining', 'used', 'reset')):
+        samples.append(core)
+    except ValueError:
+      continue
+  return samples
+
+
 def markdown(value):
   # Escape HTML and Markdown control characters in arbitrary upstream data.
   return re.sub(r'([\\`*_|\[\]~])', r'\\\1', html.escape(safe_detail(value)))
@@ -335,10 +362,21 @@ def report(directory, outcomes, monthly):
     else:
       rows.append(f"- {label}: {snap['remaining']} / {snap['limit']} remaining (used {snap['used']})")
   before, after = snapshots
-  if 'used' in before and 'used' in after and before['reset'] == after['reset'] and after['used'] >= before['used']:
-    rows.append(f"- Core quota used between samples: {after['used'] - before['used']} (may include other token activity).")
+  delta = quota_delta(before, after)
+  if delta is not None:
+    rows.append(f"- Core quota used between samples: {delta} (may include other token activity).")
+  elif 'used' in before and 'used' in after:
+    rows.append('- Whole-run delta unavailable: quota window or counter changed.')
+    rows.append(f"- End-window consumption: {after['used']} units (not necessarily all used by this run).")
   else:
-    rows.append('- Delta unavailable (missing sample or quota window changed).')
+    rows.append('- Whole-run delta unavailable: missing sample.')
+  stock = stock_rate_samples(directory / 'stock.log')
+  if len(stock) >= 2:
+    delta = quota_delta(stock[0], stock[-1])
+    if delta is not None:
+      rows.append(f"- Core quota used during stock Excavate: {delta} (may include other token activity).")
+    else:
+      rows.append('- Stock Excavate delta unavailable: quota window or counter changed.')
   if monthly:
     changes_file = directory / 'eol-changes.json'
     if changes_file.is_file():
@@ -358,7 +396,7 @@ def report(directory, outcomes, monthly):
       start = start_file.read_text(encoding='utf-8').strip()
       head = git('rev-parse', 'HEAD')
       changes = [Path(p).stem for p in git('diff', '--name-only', start, head, '--', 'bucket').splitlines() if p.endswith('.json')]
-      rows.append(f'- {len(changes)} manifests differ between start and local HEAD (includes concurrent branch changes).')
+      rows.append(f'- {len(changes)} manifest(s) differ between start and local HEAD (includes concurrent branch changes).')
       rows.extend('- ' + markdown(name) for name in changes)
       rows.append(f'- {len(writes)} distinct manifests reported written by stock Scoop (including unchanged rewrites).')
       ref = os.environ['GITHUB_REF_NAME']
