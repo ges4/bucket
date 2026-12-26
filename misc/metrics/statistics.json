@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 586,
-      "applications": 473,
+      "manifests": 585,
+      "applications": 472,
       "aliases": 113,
       "application_names": [
         "3X-UI",
@@ -273,7 +273,6 @@
         "M5Stack-Drivers-All",
         "MATLAB-Experimental",
         "MATLAB-Package-Manager",
-        "MTKClient-Git",
         "MaterialCraft",
         "MediaTek-VCOM-Driver",
         "MeshApp",
@@ -606,11 +605,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.6
+      "application_percent": 89.4
     },
     "daily": {
-      "manifests": 47,
-      "applications": 47,
+      "manifests": 48,
+      "applications": 48,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -635,6 +634,7 @@
         "King-Arthurs-Gold",
         "MCHPRS",
         "MTKClient",
+        "MTKClient-Git",
         "NBT-Explorer",
         "NBT-Studio",
         "NetTime",
@@ -662,7 +662,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 8.9
+      "application_percent": 9.1
     },
     "eol": {
       "manifests": 8,
