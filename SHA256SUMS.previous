@@ -1,12 +1,12 @@
 bd5009fa0e197546d5e01b529c5479d7b01f22dce9e72087a03178363396fb7c  3X-UI@3.12.0/64bit/x-ui-windows-amd64.zip
 1e7b28cd129a0e43bc959d7acf3a9a68bffabeea63494912763f8c650e99ab60  Ahwoo@2026.12.41.1788/download
-a2d7e948cfdb416d999ad8c8351b6c3bced361d6aa5d004cb529b46e834b76ed  Americas-Launcher@3.5.9/64bit/AmericasLauncher-v3.5.9-win-x64.zip
+6ad14670805ff0b12de8e7559b9334f4b9bec0bca062f16a1a1d51842947ac62  Americas-Launcher@3.5.13/64bit/AmericasLauncher-v3.5.13-win-x64.zip
 ab6e6a17a700c377561d0e34ddfd14703ce12edc9434224033bfd544326e005b  Android-CLI@1.1.17123800/64bit/android-cli.exe
 ce3681599b02a2c917a44a9a7caf2e4e87919ba38438b3c46ee1499f6771468a  arduino-cli@1.6.0/32bit/arduino-cli_1.6.0_Windows_32bit.zip
 2769b9b282ce597db9679d8ec14d726d57004ca4205ef4d7a795bf36b6cdc9d8  arduino-cli@1.6.0/64bit/arduino-cli_1.6.0_Windows_64bit.zip
 ac31be09fcb5ca34af5450ba5a3106ea23394561d6a187cb9f4074756d18b0c6  arduino-cli@1.6.0/arm64/arduino-cli_1.6.0_Windows_ARM64.zip
-fce68d394950a1974157e790065cb7551ae673eb1e3c005a25bae2ff30941d7e  ArtCraft-Launcher@0.21.1/64bit/artcraft-launcher-0.21.1-windows-x64-portable.zip
-833cf61b8da6b803142172e76c60cb43c39bbfaed2bd2f322c71368df0d9f36c  ArtCraft-Launcher@0.21.1/arm64/artcraft-launcher-0.21.1-windows-arm64-portable.zip
+a0ff2a433ab998ae9ad59b15ede07d17416b6ff0d8a16b52bbac2c85b25a16a4  ArtCraft-Launcher@0.21.2/64bit/artcraft-launcher-0.21.2-windows-x64-portable.zip
+ba4f5d6898b9952ad5825a0048423fae529b20a63b5e35c0f4dba5be69f98e46  ArtCraft-Launcher@0.21.2/arm64/artcraft-launcher-0.21.2-windows-arm64-portable.zip
 9f6ad86a777676097610c8f9938cc413f991553ede0c5ce8482b30d7c10fa22c  auxtools@4.1.3/auxtools.exe
 ae0fa65a05316bfd14e2696d2a4816531d9cac9eadab3156a53085ceee6ba0ca  auxtools@4.1.3/debug_server.dll
 e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@02.09.02.62/64bit/Bambu_Studio_win-v02.09.02.62-20261124164959.zip
@@ -18,6 +18,8 @@ e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@0
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 f1fc2cb75ceaa04cbcf1ced25cd9ebb2d289450b73a5bc61895cfbdfe7e5bbbc  Chocolate4U-Iran-v2ray-rules@202612231147/geoip.dat
+8c26c846e06a7164b469c3e6dbc5b3da2e5f7f41f2a5de40937532de6fa58d85  Chocolate4U-Iran-v2ray-rules@202612231147/Services.mmdb
+9066e7912e22ecd408be6cf7f3fddaef9227cf8c3779a7a5cd91945f49cb4836  Chocolate4U-Iran-v2ray-rules@202612231147/Security-ip.mmdb
 7a179cab45488f4f81cbfac37de04df45e6f8b9c9e8d12fb71d6cb4d339b5aab  Chocolate4U-Iran-v2ray-rules@202612231147/geosite.dat
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612231147/geoip-lite.dat
 22f31e26e6c30d50806c56567c9b3f942354d686fa96905fb422ec3ac0453f55  Chocolate4U-Iran-v2ray-rules@202612231147/geosite-lite.dat
@@ -26,8 +28,6 @@ f9b04d4207e756346c4fbfe1f5d9df746ab183f3d6e77bd5aba3f630af46f69f  Chocolate4U-Ir
 24476f2d2d48729dac11e1cd4366ff6f67839877ea5a250a1c84872ba5558084  Chocolate4U-Iran-v2ray-rules@202612231147/security-ip.dat
 500879b5948b331773e3af42bc69b7c8c12365553f6e31a8b785347f159757ba  Chocolate4U-Iran-v2ray-rules@202612231147/Country.mmdb
 3286230d286a29c4b7b0b02b18c68f46f8959e0e74f453525c6fbaa17b284553  Chocolate4U-Iran-v2ray-rules@202612231147/Country-lite.mmdb
-8c26c846e06a7164b469c3e6dbc5b3da2e5f7f41f2a5de40937532de6fa58d85  Chocolate4U-Iran-v2ray-rules@202612231147/Services.mmdb
-9066e7912e22ecd408be6cf7f3fddaef9227cf8c3779a7a5cd91945f49cb4836  Chocolate4U-Iran-v2ray-rules@202612231147/Security-ip.mmdb
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 7aa06b95be667bb062dc471d828fbc5f3a566f672e80ef233a49aea80dd4a889  CircuitPython-Community-Bundle@20261222/circuitpython-community-bundle-11.x-mpy-20261222.zip
 8090cd3daaa784b797f801bed1a00439f99d02603a3867e3e7d3b3889b45e63f  CircuitPython-Library-Bundle@20261224/adafruit-circuitpython-bundle-11.x-mpy-20261224.zip
@@ -77,9 +77,9 @@ eb40731df0c046657e269a554acbeb1c4d3dd78f218561cad02b079be4e2dd43  Firefox-Develo
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-7a0a6e07bb45303c91564f5654e1b9c50d2c190f4db6e28b01f17c903c921b7f  Firefox-Nightly@164.0a1.20261224190353/32bit/firefox-164.0a1.en-US.win32.installer.exe
-0a22634c031b38fc9db8834a97e027adced1c927c28aba167acaee5ccdd6ebb7  Firefox-Nightly@164.0a1.20261224190353/64bit/firefox-164.0a1.en-US.win64.installer.exe
-5bf1e81045280bdd4c52ef951da02b8b39e1f6f520835f346a25dd31a3b983d6  Firefox-Nightly@164.0a1.20261224190353/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+556e522db56ea85620a123c7bb2e9644b15e4ef3a9d9c462991b62aba1a1e3df  Firefox-Nightly@164.0a1.20261225093654/32bit/firefox-164.0a1.en-US.win32.installer.exe
+ed2668ff9c90bdbdadba13eae66ab9dfc8a6a3cced8ee7c7e66e951d84a0b3fb  Firefox-Nightly@164.0a1.20261225093654/64bit/firefox-164.0a1.en-US.win64.installer.exe
+ef7792d992cac098c2d282189784db1fd8a9bbe2f5e5af86018efb8be6a6fac5  Firefox-Nightly@164.0a1.20261225093654/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 93c91c32a4597e9386dec03d918c31cbd92536f14f16320d63c751a348e7a2a3  Firefox@162.0.1/32bit/Firefox Setup 162.0.1.exe
 bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9  Firefox@162.0.1/64bit/Firefox Setup 162.0.1.exe
 55f6094fa5cc7a6cb8b565ed26860abfb405c4e8a1a8e62d399450d2eb6afcba  Firefox@162.0.1/arm64/Firefox Setup 162.0.1.exe
@@ -101,9 +101,9 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  Google-Chrome-
 a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  Google-Chrome@159.0.8154.108/64bit/159.0.8154.108_chrome_installer_uncompressed.exe
 a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  Google-Chrome@159.0.8154.108/arm64/159.0.8154.108_chrome_installer_uncompressed.exe
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
-10085163c3b9ec5e37b58187d295d78d292feab95fb2957e28124e04eb504a4b  Horizon-Launcher@0.2.127/64bit/horizon-launcher-windows-x64.zip
-94f2522b34026f1d8d49304540027715c4438ef4caad2a02b8fdaba4dea15169  Horizon-Launcher@0.2.127/arm64/horizon-launcher-windows-arm64.zip
-e43e3eb688df47307f3b769cac460cb743d8709368f4f8bb27d93afe7dc731aa  iloader@2.4.3/64bit/iloader-windows-x64.exe
+fb3e23a449379f4161740e0210e4f11622b6b470488d9159a81a13b093b2dc22  Horizon-Launcher@0.2.131/64bit/horizon-launcher-windows-x64.zip
+85e8ddbfdb9367cb0da644621294a019e0d499364503b555c8dff86a109215a5  Horizon-Launcher@0.2.131/arm64/horizon-launcher-windows-arm64.zip
+5aa357186a9dee86d3e52e876f38e1d33fd1f17add33aa4780129abdc221e833  iloader@2.4.5/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
 b67478eb22fedff149c37e7dd4512d716c5e1dbe7425a591ae8cf8eb773da158  ILSpyCmd@11.2.0.10050/64bit/ilspycmd.win-x64.11.2.0.10050.nupkg
@@ -131,7 +131,7 @@ ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef  Loyalsoldier-G
 9f0a3df60e1e382b3e0d17de1cc0fb76c9723cec6f4577dc5aa277b062e189ff  Loyalsoldier-GeoIP@202612170015/geoip-asn.dat
 4064cc58855d525b7f6b6bb0f9dbda5ec3776f5963b18bfe3d5ee28ef7248c16  Loyalsoldier-GeoIP@202612170015/cn.dat
 ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef  Loyalsoldier-v2ray-rules-dat@202612232203/geoip.dat
-16a96bd00f83a2cae965dbc43ead9bbfee4849f50780775878f92feb975b9330  Loyalsoldier-v2ray-rules-dat@202612242203/geosite.dat
+6e1aba1934b5871b3279639f865c25cfbbb7948391620a43eccaa74130dbef99  Loyalsoldier-v2ray-rules-dat@202612250714/geosite.dat
 6d58e0d2de9a860f93dd61a26a93e80bad02baeaaf1397395ccbe275d5de6067  MeshMonitor-rc@4.18.4-rc2/64bit/MeshMonitor-Desktop-4.18.4-rc2-x64-setup.exe
 db5b1619c0b9515ba3767f8a58929959bacfc730604ba46ddaf5ea042450936b  MeshMonitor@4.18.3/64bit/MeshMonitor-Desktop-4.18.3-x64-setup.exe
 cdfa10d7ad1f6b1182e04c1da5f866bd4fa4ab3599fd7ee57ebe1a74eea85165  Microsoft-Teams-Provisioned@26334.1703.5459.7547/32bit/MSTeams-x86.msix
@@ -177,7 +177,7 @@ ad006e79c42ce080fab60cf88704b7a740981d85ad6c57e56ba91a7e26d022d2  Pumpkin@0.3.0/
 c9cda62736b3d4a3e99f0f7a048dde1f44c67ee0c2072fb344eca20442329172  Pumpkin@0.3.0/arm64/pumpkin-ARM64-Windows.exe
 45ecd1a5781fedff4598706b9622da060c1585f4c968c2678154535020cf414d  Qwen-Code@0.31.0/64bit/qwen-code-win-x64.zip
 a60c87570bc047aa981be9123e4eb06965641e35b766374de261cedfd661a156  runetfreedom-russia-v2ray-rules-dat@202612242047/geoip.dat
-967fd272da0ae18c37583b0a8c60fce67ef6318a1e54e824cbc613d35656678a  runetfreedom-russia-v2ray-rules-dat@202612251057/geosite.dat
+79f418c309f932d58ee797d0c6f88242959fdb9bb340a5b0ce5ba1f6067130c9  runetfreedom-russia-v2ray-rules-dat@202612252046/geosite.dat
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk-Service@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
 284a34cd94820fe75474612745d25032bcc1ce056edc0ef4d8e626a17052d77c  RustDesk-Service@1.5.4/arm64/rustdesk-1.5.4-aarch64.msi
 5601b408dc8a9daedcd576cab65ba824c9ae1d4835d38143827a7b3a1e6b5de1  RustDesk@1.5.4/32bit/rustdesk-1.5.4-x86-sciter.exe
