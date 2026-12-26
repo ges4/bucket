@@ -1,6 +1,6 @@
 {
   "source": "SHA256SUMS",
-  "snapshot_sha256": "49d997b9e656416cbc7f0c9e717d53d5883e8d32aef84de151c92cbb24227cb0",
+  "snapshot_sha256": "ccafd61b69536a9cdab959accd0c3b5aad09f26c6c4abc1d91d5e75465f53260",
   "total": 727,
   "covered": 477,
   "coverage_percent": 65.6,
