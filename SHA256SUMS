@@ -60,6 +60,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 00c758cc7ba79085312a5c58dd9901ceee302afae53168c1ef48bde276d07aa0  Chocolate4U-Iran-v2ray-rules@202612241154/geoip.dat
+207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
+3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ce225d9ee54261e39c1c6f5796be37046889186178567e84bffe38e623590216  Chocolate4U-Iran-v2ray-rules@202612241154/Country.mmdb
 a6e25b7c8a9480d2fb33afd72d9e0262041fa888847ad009c560b629ac1d52ce  Chocolate4U-Iran-v2ray-rules@202612241154/Country-lite.mmdb
 dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Iran-v2ray-rules@202612241154/Services.mmdb
@@ -68,8 +70,6 @@ f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Ir
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
 40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
 0fda15e38ff562d5febdea8fae0e902c5250e62638b5064edf6642706208de47  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-services.dat
-207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
-3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -339,8 +339,8 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-WiFi-Kit-32-V3-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V1.1-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V2-USB-Driver@1.0/LICENSE
-0db282ad8142b263850b6b68dfc1f77e1c6dbb60a8e9d405da5abf023e231fec  Horizon-Launcher@0.2.134/64bit/horizon-launcher-windows-x64.zip
-9f532696330d99cafc30be73b754d4523cdf6bc0a040f267a7ec00aae6deb2ab  Horizon-Launcher@0.2.134/arm64/horizon-launcher-windows-arm64.zip
+783d98664ee05ba373122da2b7b895c5b74efc97a174878ae25e78d9bef253ed  Horizon-Launcher@0.2.136/64bit/horizon-launcher-windows-x64.zip
+b1b4ba348dc567ab8ab3a6216fe56696798c5558e2fcd512c56cdd95390c8e82  Horizon-Launcher@0.2.136/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
 43f7f3ced0d79221527a3731ce8330ffc245b450874a9b6d5e477ccc9c01e2ad  iloader@2.4.6/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
@@ -677,7 +677,7 @@ c548555f41f8d11653672c2e9be38a29bbb1d66cead70e80c4c8a38da5b8b5fc  Python-3@3.15.
 5fdc8adffe46cc4a9f37dbbe91a8c91d0cc26befb3fe67f9609046a254a471d6  QDL@2.9.1/64bit/qdl-binary-windows-x64-v2.9.1.zip
 e3c243aa922eadc3a690ce693c596d773802e7e76e8b767b7a58454114b8a6df  Qualcomm-QDLoader-Driver@2.1.2.2/32bit/fe241eb3-d71f-4f86-9143-c6935c203e12_fba473728483260906ba044af3c063e309e6259d.cab
 e3c243aa922eadc3a690ce693c596d773802e7e76e8b767b7a58454114b8a6df  Qualcomm-QDLoader-Driver@2.1.2.2/64bit/fe241eb3-d71f-4f86-9143-c6935c203e12_fba473728483260906ba044af3c063e309e6259d.cab
-af1005b14b1b4f7110f6bd00d95b43a3702ebe25d600bb49187849cd550dfcfe  Qwen-Code@0.31.1/64bit/qwen-code-win-x64.zip
+9a4a3e797eb23f89f5904880d33d5c46c8a67187678a79638dfa533e1091ba40  Qwen-Code@0.32.0/64bit/qwen-code-win-x64.zip
 717a87141fd703bb58bb730d3282e31055bf4ea9c319177ade9b793974a7d5a4  Radmin-VPN@2.1.4952.2/Radmin_VPN_2.1.4952.2.exe
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  RAK-WisMesh-Pocket-V2-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  RAK-WisMesh-Pocket-V3-USB-Driver@1.0/LICENSE
