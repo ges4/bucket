@@ -65,6 +65,16 @@ class DiagnosticTests(unittest.TestCase):
     )
     self.assertEqual([(e.app, e.category) for e in events], [('Example', 'Version lookup failed')])
 
+  def test_retry_is_visible_without_failing_successful_check(self):
+    events = self.parse('EXCAVATOR_HTTP_RETRY api.github.com 503 2/3 2s', 'Example: 1.0')
+    self.assertEqual([(e.category, e.severity) for e in events], [('HTTP retry', 'warning')])
+
+  def test_http_skip_is_not_duplicated_or_unattributed(self):
+    warning = 'WARNING: EVEMon: checkver failed, skipped: Response status code does not indicate success: 503 (Backend.max_conn reached).'
+    self.assertFalse(self.parse(warning, "EVEMon: couldn't retrieve content from the output of script", skipped={'EVEMon'}))
+    event, = self.parse(warning)
+    self.assertEqual((event.app, event.severity), ('EVEMon', 'error'))
+
   def test_missing_skip_file_still_detected(self):
     event, = self.parse('WARNING: Script: checkver failed, skipped: bad result')
     self.assertEqual(event.app, 'Script')

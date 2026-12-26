@@ -20,7 +20,7 @@ switch ($Stage) {
     if ((git -C $source rev-parse HEAD) -ne $revision) { throw 'Unexpected Excavator action revision.' }
     # Separate scope/process: the upstream action has its own error policy and exit code.
     $PSNativeCommandUseErrorActionPreference = $false
-    & pwsh -NoProfile -NonInteractive -File (Join-Path $source 'action.ps1')
+    & pwsh -NoProfile -NonInteractive -File (Join-Path $PSScriptRoot 'Invoke-StockExcavator.ps1') -ActionPath (Join-Path $source 'action.ps1')
     exit $LASTEXITCODE
   }
   'Prepare' {
@@ -44,6 +44,7 @@ switch ($Stage) {
     git push origin "HEAD:$env:GITHUB_REF_NAME"
   }
   'EOL' {
+    Import-Module (Join-Path $PSScriptRoot 'HttpRetry.psm1') -Scope Local
     if ([string]::IsNullOrWhiteSpace($env:SCOOP_GH_TOKEN)) { throw 'GitHub API authentication is required.' }
     $env:SCOOP_HOME = Convert-Path '..\scoop_core'
     $dryRun = $env:DRY_RUN -eq 'true'

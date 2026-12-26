@@ -166,6 +166,16 @@ def parse(stage, lines, sources, skipped):
           add('warning' if fallback and not critical(category) else 'error', category, full, name)
         continue
       add('error', http_category(detail), detail, name or app)
+    retry = re.fullmatch(r'EXCAVATOR_HTTP_RETRY ([\w.:-]+) (403|429|502|503|504) ([23]/3) ([\d.]+)s', line)
+    if retry:
+      add('warning', 'HTTP retry', f'{retry[1]}: HTTP {retry[2]}, attempt {retry[3]} after {retry[4]}s', app)
+      continue
+    # A recorded checkver skip is authoritative even when its reason contains HTTP status.
+    skip = re.search(r'(' + APP + r'): checkver failed, skipped: (.*)', line)
+    if skip:
+      if skip[1] not in skipped:
+        add('error', http_category(skip[2]) or 'Checkver script skipped', skip[2], skip[1])
+      continue
     category = http_category(body)
     if category and ('returned an error' in body or 'Response status code' in body) and not URL.search(body):
       pending_http = (body, named)
@@ -177,11 +187,6 @@ def parse(stage, lines, sources, skipped):
     elif stage == 'eol' and named and body.startswith('error '):
       reason = body[6:].strip()
       add('warning' if reason == 'the manifest has no checkver' else 'error', category or 'EOL check failed', reason, named)
-    elif 'checkver failed, skipped:' in line:
-      # CHECKVER_FAILURES is authoritative; keep log-only skips when the file was not written.
-      match = re.search(r'(' + APP + r'): checkver failed, skipped: (.*)', line)
-      if match and match[1] not in skipped:
-        add('error', category or 'Checkver script skipped', match[2], match[1])
     elif category:
       add('error', category, body, named or app)
     elif body.startswith('URL ') and ' is not valid' in body:

@@ -23,11 +23,11 @@ def version(value):
 
 
 def retry_delay(error, attempt, now):
-  # Only retry throttling, not ordinary authorization failures.
+  # Retry temporary service failures and throttling, not ordinary authorization failures.
   headers = error.headers
   retry = headers.get('Retry-After')
   remaining = headers.get('X-RateLimit-Remaining')
-  if error.code != 429 and not (error.code == 403 and (retry or remaining == '0')):
+  if error.code not in (429, 502, 503, 504) and not (error.code == 403 and (retry or remaining == '0')):
     return None
   try:
     if retry:
@@ -35,7 +35,7 @@ def retry_delay(error, attempt, now):
     elif remaining == '0' and headers.get('X-RateLimit-Reset'):
       delay = int(headers['X-RateLimit-Reset']) - now
     else:
-      delay = 60 * (2 ** attempt)
+      delay = (2 if error.code in (502, 503, 504) else 60) * (2 ** attempt)
   except (ValueError, TypeError, OverflowError):
     return None
   return max(1, delay)
@@ -62,6 +62,7 @@ def fetch(*, sleep=time.sleep, clock=time.time, opener=None):
       if attempt == 2 or delay is None or delay > budget:
         raise
       error.close()
+      print(f'EXCAVATOR_HTTP_RETRY api.github.com {error.code} {attempt + 2}/3 {delay:g}s', flush=True)
       sleep(delay)
       budget -= delay
 

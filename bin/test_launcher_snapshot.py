@@ -145,6 +145,20 @@ class FetchTests(unittest.TestCase):
   def test_429(self):
     self.check_fetch([self.error(429, {'Retry-After': '5'})], [5])
 
+  def test_temporary_server_errors(self):
+    for status in (502, 503, 504):
+      with self.subTest(status=status):
+        self.check_fetch([self.error(status, {}), self.error(status, {})], [2, 4])
+
+  def test_temporary_retry_after(self):
+    self.check_fetch([self.error(503, {'Retry-After': '8'})], [8])
+    self.check_fetch([self.error(503, {'Retry-After': '121'})], [], False)
+
+  def test_permanent_errors(self):
+    for status in (400, 401, 404):
+      with self.subTest(status=status):
+        self.check_fetch([self.error(status, {})], [], False)
+
   def test_primary_limit(self):
     self.check_fetch([self.error(403, {'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1030'})], [30])
 
