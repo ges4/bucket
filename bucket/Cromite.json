@@ -79,7 +79,7 @@
     },
     "checkver": {
         "github": "https://github.com/uazo/cromite",
-        "regex": "/releases/tag/v([\\d.]+)-(?<sha>[0-9a-f]{40})"
+        "regex": "^v([\\d.]+)-(?<sha>[0-9a-f]{40})$"
     },
     "autoupdate": {
         "architecture": {

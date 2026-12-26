@@ -46,6 +46,20 @@ try {
   Assert-Source 'OpenSSH' 'v9.8.3.0p2-Preview' '9.8.3.0p2'
   Assert-Source 'SpacemanDMM' 'suite-1.12' '1.12'
   Assert-Source 'StrongDMM' 'v2.18.0.alpha' '2.18.0.alpha'
+  $cromite = Get-Content -LiteralPath (Join-Path $root 'bucket/Cromite.json') -Raw | ConvertFrom-Json
+  $tag = 'v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a'
+  Assert-Source 'Cromite' $tag '153.0.8010.37'
+  if ($tag -notmatch $cromite.checkver.regex) { throw 'Cromite tag did not match.' }
+  $download = $cromite.autoupdate.architecture.'64bit'.url.Replace('$version', $Matches[1]).Replace('$matchSha', $Matches.sha)
+  if ($download -cne "https://github.com/uazo/cromite/releases/download/$tag/chrome-win.zip") { throw 'Cromite download URL did not preserve the release tag.' }
+
+  # Authenticated GitHub checkver defaults to the JSON tag_name, not a release link.
+  foreach ($file in Get-ChildItem -LiteralPath (Join-Path $root 'bucket') -Filter '*.json') {
+    $rule = (Get-Content -LiteralPath $file.FullName -Raw | ConvertFrom-Json).checkver
+    if ($rule.github -and !$rule.script -and !$rule.jsonpath -and !$rule.jp -and $rule.regex -like '*/releases/tag/*') {
+      throw "$($file.Name) expects a release URL instead of the GitHub API tag."
+    }
+  }
   Assert-Source 'Dependency-Walker' 'Download Version 2.2</b><b><font size="2">.6000<font size="4"> for x86' '2.2.6000'
 
   foreach ($filename in @('Bambu_Studio_win-v02.09.02.65-20261207204539.zip', 'Bambu_Studio_v02.09.02.65-20261207204539.zip')) {
