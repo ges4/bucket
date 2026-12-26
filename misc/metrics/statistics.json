@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "173fbb5615e38b2e4de74c9c87933ed6a7eadfed07e77eb9d3d98837e7e1a15a",
-  "manifests": 641,
-  "applications": 528,
+  "snapshot_sha256": "2301fe25a259e14fca837c91d383d903b04b5517d02f502afbf8efd9d85c057d",
+  "manifests": 642,
+  "applications": 529,
   "aliases": 113,
   "deprecated": 3,
-  "eligible": 528,
+  "eligible": 529,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 585,
-      "applications": 472,
+      "manifests": 586,
+      "applications": 473,
       "aliases": 113,
       "application_names": [
         "3X-UI",
@@ -277,6 +277,7 @@
         "MediaTek-VCOM-Driver",
         "MeshApp",
         "MeshApp-Unstable",
+        "MeshCore-CLI",
         "MeshMonitor",
         "MeshMonitor-rc",
         "Meshtastic-CLI",
@@ -685,7 +686,7 @@
   "architectures": {
     "x86": {
       "declared": 120,
-      "unknown": 254,
+      "unknown": 255,
       "not_declared": 154,
       "declared_names": [
         "7zip",
@@ -981,6 +982,7 @@
         "Launcher-xueersi-xiaomiao",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "MeshCore-CLI",
         "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
@@ -1224,7 +1226,7 @@
     },
     "x64": {
       "declared": 276,
-      "unknown": 252,
+      "unknown": 253,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1676,6 +1678,7 @@
         "Launcher-xueersi-xiaomiao",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "MeshCore-CLI",
         "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
@@ -1762,7 +1765,7 @@
     },
     "arm64": {
       "declared": 147,
-      "unknown": 262,
+      "unknown": 263,
       "not_declared": 119,
       "declared_names": [
         "7zip",
@@ -2088,6 +2091,7 @@
         "Launcher-xueersi-xiaomiao",
         "Loyalsoldier-GeoIP",
         "Loyalsoldier-v2ray-rules-dat",
+        "MeshCore-CLI",
         "Meshtastic-CLI",
         "Mi-Unlock-5.5.224.55-EN",
         "Mi-Unlock-6.5.406.31-EN",
@@ -2303,7 +2307,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 379,
+    "floss": 380,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2533,6 +2537,7 @@
       "MaterialCraft",
       "MeshApp",
       "MeshApp-Unstable",
+      "MeshCore-CLI",
       "MeshMonitor",
       "MeshMonitor-rc",
       "Meshtastic-CLI",
@@ -3131,6 +3136,7 @@
       "MediaTek-VCOM-Driver": "Proprietary",
       "MeshApp": "AGPL-3.0-only",
       "MeshApp-Unstable": "AGPL-3.0-only",
+      "MeshCore-CLI": "MIT",
       "MeshMonitor": "BSD-3-Clause",
       "MeshMonitor-rc": "BSD-3-Clause",
       "Meshtastic-CLI": "GPL-3.0-only",
@@ -3376,9 +3382,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 431,
-  "autoupdate": 427,
-  "checkver_percent": 81.6,
+  "checkver": 432,
+  "autoupdate": 428,
+  "checkver_percent": 81.7,
   "autoupdate_percent": 80.9,
   "alias_names": [
     "Android-Drivers-All",
