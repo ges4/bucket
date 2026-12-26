@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "2301fe25a259e14fca837c91d383d903b04b5517d02f502afbf8efd9d85c057d",
-  "manifests": 642,
-  "applications": 529,
-  "aliases": 113,
+  "snapshot_sha256": "328624595c451c45b8c8a9a1557cf45332dff570551be2df54b2f371af1b1aba",
+  "manifests": 644,
+  "applications": 530,
+  "aliases": 114,
   "deprecated": 3,
-  "eligible": 529,
+  "eligible": 530,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,9 +13,9 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 586,
-      "applications": 473,
-      "aliases": 113,
+      "manifests": 588,
+      "applications": 474,
+      "aliases": 114,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -133,6 +133,7 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
+        "GLFW",
         "Geo-Aggregator",
         "Git",
         "Google-Chrome",
@@ -517,6 +518,7 @@
         "Elecrow-ThinkNode-M3-USB-Driver",
         "FTDI-D2XX-Driver",
         "FTDI-VCP-Driver",
+        "Graphics-Library-Framework",
         "Heltec-Drivers-All",
         "Heltec-Mesh-Node-T096-USB-Driver",
         "Heltec-Mesh-Node-T1-USB-Driver",
@@ -685,7 +687,7 @@
   },
   "architectures": {
     "x86": {
-      "declared": 120,
+      "declared": 121,
       "unknown": 255,
       "not_declared": 154,
       "declared_names": [
@@ -720,6 +722,7 @@
         "Firefox-ESR",
         "Firefox-Nightly",
         "Fopnu",
+        "GLFW",
         "Google-Chrome",
         "Google-Chrome-Beta",
         "Google-Chrome-Dev",
@@ -1225,7 +1228,7 @@
       ]
     },
     "x64": {
-      "declared": 276,
+      "declared": 277,
       "unknown": 253,
       "not_declared": 0,
       "declared_names": [
@@ -1307,6 +1310,7 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
+        "GLFW",
         "Gale",
         "Ghidra",
         "Git",
@@ -1766,7 +1770,7 @@
     "arm64": {
       "declared": 147,
       "unknown": 263,
-      "not_declared": 119,
+      "not_declared": 120,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2212,6 +2216,7 @@
         "FerrumC",
         "Firestorm-Viewer",
         "Fopnu",
+        "GLFW",
         "Gale",
         "Ghidra",
         "Google-Chrome-Beta",
@@ -2307,7 +2312,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 380,
+    "floss": 381,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2404,6 +2409,7 @@
       "FreeCAD",
       "FreeCAD-Weekly",
       "Freesm-Launcher",
+      "GLFW",
       "Gale",
       "Geo-Aggregator",
       "Ghidra",
@@ -2849,7 +2855,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.8,
+    "floss_percent": 71.9,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2981,6 +2987,7 @@
       "FreeCAD": "LGPL-2.1-or-later",
       "FreeCAD-Weekly": "LGPL-2.1-or-later",
       "Freesm-Launcher": "GPL-3.0-only",
+      "GLFW": "Zlib",
       "Gale": "GPL-3.0-only",
       "Geo-Aggregator": "GPL-3.0-only",
       "Ghidra": "Apache-2.0",
@@ -3382,8 +3389,8 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 432,
-  "autoupdate": 428,
+  "checkver": 433,
+  "autoupdate": 429,
   "checkver_percent": 81.7,
   "autoupdate_percent": 80.9,
   "alias_names": [
@@ -3412,6 +3419,7 @@
     "Elecrow-ThinkNode-M3-USB-Driver",
     "FTDI-D2XX-Driver",
     "FTDI-VCP-Driver",
+    "Graphics-Library-Framework",
     "Heltec-Drivers-All",
     "Heltec-Mesh-Node-T096-USB-Driver",
     "Heltec-Mesh-Node-T1-USB-Driver",
