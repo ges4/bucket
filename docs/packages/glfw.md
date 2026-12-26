@@ -7,6 +7,8 @@
 | Install | `scoop install gesu/GLFW` |
 | UniGetUI | [Open in UniGetUI](https://ges4.github.io/open/unigetui?s=gesu&i=GLFW) (`unigetui://package?manager=scoop&source=gesu&id=GLFW`) |
 
+Also available under the search alias [Graphics-Library-Framework](graphics-library-framework.md).
+
 Official GLFW library for OpenGL, OpenGL ES and Vulkan windowing and input. Official Windows binaries for x64 and x86.
 
 The complete official binary archive is retained, including headers and compiler-specific libraries. The DLL built with the static UCRT is copied intact from `lib-static-ucrt\glfw3.dll` to the app root in `pre_install`. No separate Visual C++ redistributable is needed for that DLL. No native ARM64 archive is published for this release.
