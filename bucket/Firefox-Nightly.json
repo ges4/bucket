@@ -1,5 +1,5 @@
 {
-    "version": "164.0a1.20261225213827",
+    "version": "164.0a1.20261226094350",
     "description": "Firefox Nightly: Mozilla's web browser, daily builds. English (en-US); profile in Scoop's persist folder.",
     "homepage": "https://github.com/ges4/bucket/blob/HEAD/docs/packages/firefox-nightly.md",
     "license": "MPL-2.0",
@@ -23,16 +23,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-25-21-38-27-mozilla-central/firefox-164.0a1.en-US.win64.installer.exe#/dl.7z",
-            "hash": "sha512:3ad03dbee72727e33227c1b65f6c7a27961708a717ead7903d0bc6ed746f3a8ea8b664479ae4dc627a93d62c216055d6a038b883a697b32fdf990e88b5f3fb71"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-26-09-43-50-mozilla-central/firefox-164.0a1.en-US.win64.installer.exe#/dl.7z",
+            "hash": "sha512:0cf45885954ddecb8ea8942c54fd815190184c5fabdc1ff324e43ccee4205a3e1b6741b2c8a29fc98b30ea89f4fc4d629c684eda7a8c737a8aa37fa24ff7a4e3"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-25-21-38-27-mozilla-central/firefox-164.0a1.en-US.win32.installer.exe#/dl.7z",
-            "hash": "sha512:e1bd2c55e06eb7458b94b1a2260534f408905661c2703ccb05f9e4369ea58ee45e9eb96c70bde02dbbdf91a673caef147b62417f0c7da32a22a2e2c03302ae13"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-26-09-43-50-mozilla-central/firefox-164.0a1.en-US.win32.installer.exe#/dl.7z",
+            "hash": "sha512:40db7179637fa8bd439737d6c9a5c2c6fcc7a96d1bf6ba803f6a838a53406dad8c01feaf953bf784e833504c6fbf6d983b2ca22d5534d894dd0f836e6d8ed3f1"
         },
         "arm64": {
-            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-25-21-38-27-mozilla-central/firefox-164.0a1.en-US.win64-aarch64.installer.exe#/dl.7z",
-            "hash": "sha512:f2c14912d02f634c7c325a066177bebbdc0f8cc54d7d2b2efbf9b77c2437c729614e362105a8fd01aa6233f06598d6b3662c307b4940b93cb6e925781fc66542"
+            "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-26-09-43-50-mozilla-central/firefox-164.0a1.en-US.win64-aarch64.installer.exe#/dl.7z",
+            "hash": "sha512:e53732cd4969b8d820b0638c81ef073d7a1bca752229953aec6650453d0e3a3e08e337b8af40e98b8b0207af9bb1652189844d476b5056d3738d0233c2299960"
         }
     },
     "extract_dir": "core",
