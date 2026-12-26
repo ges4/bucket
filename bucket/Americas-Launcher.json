@@ -1,5 +1,5 @@
 {
-    "version": "3.6.0",
+    "version": "3.6.2",
     "description": "Launcher for Xbox Series X|S GDK compatibility runners on Windows: set up, build, update and launch runners for your own game files.",
     "homepage": "https://github.com/isaac-btw/AmericasLauncher",
     "license": {
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v3.6.0/AmericasLauncher-v3.6.0-win-x64.zip",
-            "hash": "d53f40cb21d6203b51ddeabbe7859556406c4419ba1c36adfd184578cacea8ea"
+            "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v3.6.2/AmericasLauncher-v3.6.2-win-x64.zip",
+            "hash": "e17e150f5943a3ea49940f3bf3b44e7e535a8184b3f9083443f429b18d98c69f"
         }
     },
     "pre_install": [
