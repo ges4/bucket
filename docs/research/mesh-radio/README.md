@@ -27,6 +27,9 @@ Related bucket material: [mesh node USB drivers](../mesh-node-usb-drivers.md), [
 
 ### Mesh radio clients
 
+- [x] **MeshCore CLI packaging**: prepared [MeshCore-CLI](../../packages/meshcore-cli.md) 1.6.18, verified the official PyPI wheel SHA-256, both entry points and Linux smoke tests; private uv-managed Python.
+- [ ] **MeshCore CLI validation**: clean Windows unattended install, both shims and shortcut, serial/TCP/BLE and raw repeater console, data preservation, conflict checks, forced autoupdate, update/uninstall and VirusTotal. No UniGetUI icon requested.
+
 - [x] **MeshMonitor packaging**: added [MeshMonitor](../../packages/meshmonitor.md) 4.18.3, extracted official Windows x64 NSIS, bundled Node/Apprise, verified GitHub SHA-256, stable asset-gated checkver and digest autoupdate.
 - [x] **MeshMonitor RC packaging**: prepared [MeshMonitor-rc](../../packages/meshmonitor-rc.md) 4.18.3-rc8; official NSIS extraction and SHA-256 verified; numeric RC selection, shared installation checks and mutual channel conflicts. Both channels suggest the optional global WebView2 runtime.
 - [ ] **MeshMonitor RC validation**: clean Windows installation, WebView2 prerequisite and suggestion, tray/children, shared data and channel conflicts, backup/restore across versions, forced autoupdate, update/uninstall and VirusTotal.

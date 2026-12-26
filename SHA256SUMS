@@ -518,6 +518,7 @@ ce72e97c07582ad41debfaeee6f6284ecd28285df5f9caa05193653fb236561f  MediaTek-VCOM-
 ce72e97c07582ad41debfaeee6f6284ecd28285df5f9caa05193653fb236561f  MediaTek-VCOM-Driver@3.0.1504.0/64bit/20896845_fdc6bb5aa9a9bac99adf85d931d6c21d1130a96e.cab
 62ad16fc96ee6c532f8576a041cc98c683a080750fec3d2709f5c037ad300e5b  MeshApp-Unstable@2.4.2-unstable.34/64bit/MeshApp-v2.4.2-unstable.34-windows-x86_64.msi
 15c59d29d45e39fcd12cc7279fc35566cf94678dd23c418b14888136e8e23062  MeshApp@2.4.1+build.25/64bit/MeshApp-v2.4.1+build.25-windows-x86_64.msi
+22dd8ec46cabafa5b6eeb5b966394cd8078cdefaaa34d54dcee1952694f867ba  MeshCore-CLI@1.6.18/meshcore_cli-1.6.18-py3-none-any.whl
 854785cbe10da69feddc985093e107fc34712c036d90b5e8eb94683588d328ab  MeshMonitor-rc@4.18.4-rc3/64bit/MeshMonitor-Desktop-4.18.4-rc3-x64-setup.exe
 72f376a392731f51340b9f43f76699bacaef0d58a36e148d31fb6ecb62ccf493  MeshMonitor@4.18.4/64bit/MeshMonitor-Desktop-4.18.4-x64-setup.exe
 adb020f2cd7ace53896c6bf487f2d2136498dd88052c41a2aa6fb7a4634971b5  Meshtastic-CLI@2.7.11/meshtastic-2.7.11-py3-none-any.whl

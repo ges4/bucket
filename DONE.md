@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 26 Dec 2026
+
+- [x] **MeshCore CLI**: prepared [MeshCore-CLI](docs/packages/meshcore-cli.md) 1.6.18, verified the PyPI wheel and SHA-256, both entry points and Linux smoke tests; Windows lifecycle and VirusTotal remain in [research](docs/research/mesh-radio/README.md#remaining-tasks).
+
 ## 25 Dec 2026
 
 - [x] **ADB Explorer**: prepared [ADB-Explorer](docs/packages/adb-explorer.md) 1.1.26120, verified native x64/ARM64 archives and official SHA-256; Windows lifecycle and VirusTotal checks remain in [research](docs/research/android-tools.md#remaining-tasks).
