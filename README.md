@@ -1496,6 +1496,7 @@ Every other runtime; [`Runtimes-All`](docs/packages/runtimes-all.md) installs al
 | [`VSTOR`](docs/packages/vstor.md)[`-4`](docs/packages/vstor-4.md) | [Microsoft](https://learn.microsoft.com/visualstudio/vsto/visual-studio-tools-for-office-runtime) (proprietary) | Visual Studio Tools for Office runtime, for Office add-ins; old name `VSTOR-2010` |
 | [`OpenAL`](docs/packages/openal.md) | [openal.org](https://www.openal.org/downloads/) (Creative Labs, freeware) | OpenAL 1.1 runtime (router `OpenAL32.dll`, last release), installed only where Windows lacks it; for games
 | [`OpenAL-Soft`](docs/packages/openal-soft.md) | [kcat/openal-soft](https://github.com/kcat/openal-soft) (LGPL-2.0 or later) | Software OpenAL with HRTF and surround, added to the system router; `openal-info`, `alsoft-config`
+| [`GLFW`](docs/packages/glfw.md) | [glfw/glfw](https://github.com/glfw/glfw) (Zlib) | Official GLFW library for OpenGL, OpenGL ES and Vulkan windowing and input. x64 and x86; portable DLL |
 | [`Cygwin-Runtime`](docs/packages/cygwin-runtime.md) | [cygwin.com](https://cygwin.com) (LGPL-3.0 or later) | `cygwin1.dll` without installing Cygwin; for zapret's `winws` |
 | [`WebView2-Runtime`](docs/packages/webview2-runtime.md) | [Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/) (proprietary) | Edge WebView2 Runtime (Fixed Version, unchanged) updated by Scoop instead of MicrosoftEdgeUpdate; every WebView2 app on the machine gets it through Microsoft's policy, sandboxed apps such as Teams included; Evergreen stays, overridden |
 | [`WebView2-Runtime-Debloated`](docs/packages/webview2-runtime-debloated.md) | [Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/) (proprietary) | The same without Copilot, telemetry clients, crash reports, unused Edge parts and other languages (en-US plus the machine's and user's), and with Microsoft's experimentation service off; only one of the two |
@@ -1516,6 +1517,7 @@ scoop install -g gesu/DirectX-June2010
 scoop install -g gesu/VSTOR-4
 scoop install -g gesu/OpenAL                              # global, elevated shell
 scoop install -g gesu/OpenAL-Soft                         # global, elevated shell; installs OpenAL
+scoop install gesu/GLFW                                  # portable glfw3.dll
 scoop install gesu/Cygwin-Runtime
 scoop install -g gesu/WebView2-Runtime                    # global, elevated shell; replaces Evergreen for apps
 scoop install -g gesu/WebView2-Runtime-Debloated          # global, elevated shell; or this one

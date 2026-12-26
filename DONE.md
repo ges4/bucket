@@ -4,6 +4,8 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 26 Dec 2026
 
+- [x] **GLFW**: prepared [GLFW](docs/packages/glfw.md) 3.5.1; official binaries, SHA-256 and PE architectures verified; remaining Windows and VirusTotal checks in [research](docs/research/game-development.md#remaining-tasks).
+
 - [x] **MeshCore CLI**: prepared [MeshCore-CLI](docs/packages/meshcore-cli.md) 1.6.18, verified the PyPI wheel and SHA-256, both entry points and Linux smoke tests; Windows lifecycle and VirusTotal remain in [research](docs/research/mesh-radio/README.md#remaining-tasks).
 
 ## 25 Dec 2026

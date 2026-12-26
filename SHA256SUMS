@@ -307,6 +307,8 @@ f7f4918b24b39b3d430ac0067b00a0575576a0cdc46b8c9440a26b0435a1b676  gitoxide-max-p
 9380bdf991bf57109ab54bcc42df9b8a914610932d5702323646f0ce8a6d1e79  gitoxide@0.62.0/32bit/gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip
 8e808d647f69346d91cc9c6c405febd5b34723f71ccdcfa2020d8192d48836f7  gitoxide@0.62.0/64bit/gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip
 d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.0/arm64/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip
+47ee7ce5307e11f8515a2bb2d6ace6d88ffd6dbcd614b87da21969261f3d0ffe  GLFW@3.5.1/32bit/glfw-3.5.1.bin.WIN32.zip
+34c6766043e09ad9c6e88b5636a5f34d1f2857aae828768c5bf2016dc8821a93  GLFW@3.5.1/64bit/glfw-3.5.1.bin.WIN64.zip
 de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  Google-Chrome-Beta@161.0.8219.4/32bit/161.0.8219.4_chrome_installer_uncompressed.exe
 8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  Google-Chrome-Beta@161.0.8219.4/64bit/161.0.8219.4_chrome_installer_uncompressed.exe
 bbc968fcdd0463a454194b1fe773a1be35835eb596ebd94b51811f3c536d07d2  Google-Chrome-Canary@162.0.8239.0/64bit/162.0.8239.0_chrome_installer_uncompressed.exe

@@ -1,0 +1,64 @@
+{
+    "version": "3.5.1",
+    "description": "Official GLFW library for OpenGL, OpenGL ES and Vulkan windowing and input.",
+    "homepage": "https://www.glfw.org",
+    "license": {
+        "identifier": "Zlib",
+        "url": "https://github.com/glfw/glfw/blob/HEAD/LICENSE.md"
+    },
+    "notes": [
+        "Library path: %USERPROFILE%\\scoop\\apps\\GLFW\\current\\glfw3.dll",
+        "Global install: %ProgramData%\\scoop\\apps\\GLFW\\current\\glfw3.dll",
+        "Select this DLL explicitly in applications that support a custom library path. Match the application architecture.",
+        "No system DLLs or PATH entries are changed."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/glfw/glfw/releases/download/3.5.1/glfw-3.5.1.bin.WIN64.zip",
+            "hash": "34c6766043e09ad9c6e88b5636a5f34d1f2857aae828768c5bf2016dc8821a93",
+            "extract_dir": "glfw-3.5.1.bin.WIN64"
+        },
+        "32bit": {
+            "url": "https://github.com/glfw/glfw/releases/download/3.5.1/glfw-3.5.1.bin.WIN32.zip",
+            "hash": "47ee7ce5307e11f8515a2bb2d6ace6d88ffd6dbcd614b87da21969261f3d0ffe",
+            "extract_dir": "glfw-3.5.1.bin.WIN32"
+        }
+    },
+    "pre_install": [
+        "Copy-Item -LiteralPath \"$dir\\lib-static-ucrt\\glfw3.dll\" -Destination \"$dir\\glfw3.dll\" -ErrorAction Stop",
+        "$lines = @(",
+        "  '@ECHO OFF',",
+        "  ':: GLFW: displays the installed library path.',",
+        "  ('ECHO GLFW ' + $version),",
+        "  'ECHO %~dp0glfw3.dll',",
+        "  'PAUSE',",
+        "  ''",
+        ")",
+        "[IO.File]::WriteAllText(\"$dir\\GLFW.cmd\", ($lines -join \"`r`n\") + \"`r`n\", [Text.Encoding]::ASCII)"
+    ],
+    "shortcuts": [
+        [
+            "GLFW.cmd",
+            "GLFW"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/glfw/glfw/releases/latest",
+        "regex": "\"tag_name\"\\s*:\\s*\"([\\d.]+)\""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/glfw/glfw/releases/download/$version/glfw-$version.bin.WIN64.zip",
+                "extract_dir": "glfw-$version.bin.WIN64"
+            },
+            "32bit": {
+                "url": "https://github.com/glfw/glfw/releases/download/$version/glfw-$version.bin.WIN32.zip",
+                "extract_dir": "glfw-$version.bin.WIN32"
+            }
+        },
+        "hash": {
+            "mode": "github"
+        }
+    }
+}
