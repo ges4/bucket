@@ -60,6 +60,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 00c758cc7ba79085312a5c58dd9901ceee302afae53168c1ef48bde276d07aa0  Chocolate4U-Iran-v2ray-rules@202612241154/geoip.dat
+dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Iran-v2ray-rules@202612241154/Services.mmdb
+f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Iran-v2ray-rules@202612241154/Security-ip.mmdb
 1188679bddb1fdd65c684769669ae1673398408b8eb5a967909dc8c96b4b109c  Chocolate4U-Iran-v2ray-rules@202612241154/geosite.dat
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
 40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
@@ -68,8 +70,6 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ce225d9ee54261e39c1c6f5796be37046889186178567e84bffe38e623590216  Chocolate4U-Iran-v2ray-rules@202612241154/Country.mmdb
 a6e25b7c8a9480d2fb33afd72d9e0262041fa888847ad009c560b629ac1d52ce  Chocolate4U-Iran-v2ray-rules@202612241154/Country-lite.mmdb
-dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Iran-v2ray-rules@202612241154/Services.mmdb
-f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Iran-v2ray-rules@202612241154/Security-ip.mmdb
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -311,8 +311,8 @@ d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.
 34c6766043e09ad9c6e88b5636a5f34d1f2857aae828768c5bf2016dc8821a93  GLFW@3.5.1/64bit/glfw-3.5.1.bin.WIN64.zip
 de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  Google-Chrome-Beta@161.0.8219.4/32bit/161.0.8219.4_chrome_installer_uncompressed.exe
 8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  Google-Chrome-Beta@161.0.8219.4/64bit/161.0.8219.4_chrome_installer_uncompressed.exe
-cdf7164691686b63dc4a54e2db726f90a952f0f160fab89a06f20f3efd793e0a  Google-Chrome-Canary@162.0.8240.0/64bit/162.0.8240.0_chrome_installer_uncompressed.exe
-d1252673edda9864e504c1d3688f4d95e8d1c6b8387b5d343e8c287e9c01f57b  Google-Chrome-Canary@162.0.8240.0/arm64/162.0.8240.0_chrome_installer_uncompressed.exe
+b4bd7b258e431403cd6272f9c6781a8e2a2908bc50dedab0d1166f0f0396acc7  Google-Chrome-Canary@162.0.8241.0/64bit/162.0.8241.0_chrome_installer_uncompressed.exe
+dc9f1fbc43e34e9625c3272519f7654d2614e28a90a4805f184ad145aa4761aa  Google-Chrome-Canary@162.0.8241.0/arm64/162.0.8241.0_chrome_installer_uncompressed.exe
 295d8a8362f5f2d0a66f86b69f828391356255bc0c8a8eda8185411efe9a64f1  Google-Chrome-Dev@162.0.8222.0/32bit/162.0.8222.0_chrome_installer_uncompressed.exe
 d23e2e9431c8432f8007e50d3bad88b35467fd06b1aafe33695d4182d3b7fec9  Google-Chrome-Dev@162.0.8222.0/64bit/162.0.8222.0_chrome_installer_uncompressed.exe
 32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7  Google-Chrome@159.0.8154.113/32bit/159.0.8154.113_chrome_installer_uncompressed.exe
@@ -345,7 +345,7 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 aaccd786b2a12bd4568ca8ddb3e586b064c4321dd90599f43aa8a0bd11efbde6  Horizon-Launcher@0.2.139/64bit/horizon-launcher-windows-x64.zip
 78f3af120ee6367ea18203cdc4086c166fe855f01af23eae80ef4cbb6557e906  Horizon-Launcher@0.2.139/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
-8705af0b010c50fcdaf2198af03382b69d61511d08c2637b48ec7973ebdb6711  iloader@2.4.7/64bit/iloader-windows-x64.exe
+86ecaf74112a3bc210c49b129a01978edc20e93dc00f2e28081bc8cc3346ecb6  iloader@2.4.8/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
 1561bee4d168e677850ac9f45ad920b37f0435fa19b57c3e17a663f9815032f8  ILSpy@11.3.0.10298/arm64/ILSpy_windows_11.3.0.10298-arm64.zip
 c4ba6a51bbf3cea9d5411622b845a5506267e91e8da6ec2620ee3f60fbacb8c9  ILSpyCmd@11.3.0.10298/64bit/ilspycmd.win-x64.11.3.0.10298.nupkg
@@ -503,8 +503,8 @@ c80012ba388298cf159ca01f288135140134bda769a28d0f847638d0f183434c  Loyalsoldier-G
 8a9dd33982d5389ec96dabcf27c576018ef393de7a849dd6ddd509d4ed9f543a  Loyalsoldier-GeoIP@202612240016/geoip-asn.dat
 6bdb9ca0369c09ddd57d8cd0fd7c0022078fb2b201c67cfe05fbfe7c06faefe1  Loyalsoldier-GeoIP@202612240016/cn.dat
 4acc277c0425871bf1171a06302a60fec1d7ced5db204bb5b4090a5b6e0efe99  Loyalsoldier-GeoIP@202612240016/private.dat
-ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc  Loyalsoldier-v2ray-rules-dat@202612252203/geoip.dat
-97d21e2974f5003e82a87371094a6c4250c17ea532e20037abfca982071b31b6  Loyalsoldier-v2ray-rules-dat@202612252203/geosite.dat
+ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc  Loyalsoldier-v2ray-rules-dat@202612262203/geoip.dat
+93eaac495191bcde81800f0de78d5f48615fb40f5c3aa4a7b1e7d27a26e9f6c2  Loyalsoldier-v2ray-rules-dat@202612262203/geosite.dat
 45b5ed1e91912477a2a63d8da32a2ddecf79639aa9265c91a7bfe5c17b662ea8  Lua@5.5.0/32bit/lua-5.5.0_Win32_bin.zip
 08ecda9d283e395a06b6862f136bcf360a4522d74c6dfb27193d9e79cd6faa3c  Lua@5.5.0/32bit/lua-5.5.0_Win32_dllw6_lib.zip
 7825cb261d0dc61cb0e1511d451ceaf10bf72d2bba1855bfd3350add190e0024  Lua@5.5.0/64bit/lua-5.5.0_Win64_bin.zip
