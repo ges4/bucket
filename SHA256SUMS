@@ -60,6 +60,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 00c758cc7ba79085312a5c58dd9901ceee302afae53168c1ef48bde276d07aa0  Chocolate4U-Iran-v2ray-rules@202612241154/geoip.dat
+207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
+3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ce225d9ee54261e39c1c6f5796be37046889186178567e84bffe38e623590216  Chocolate4U-Iran-v2ray-rules@202612241154/Country.mmdb
 a6e25b7c8a9480d2fb33afd72d9e0262041fa888847ad009c560b629ac1d52ce  Chocolate4U-Iran-v2ray-rules@202612241154/Country-lite.mmdb
 dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Iran-v2ray-rules@202612241154/Services.mmdb
@@ -68,8 +70,6 @@ f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Ir
 693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
 40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
 0fda15e38ff562d5febdea8fae0e902c5250e62638b5064edf6642706208de47  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-services.dat
-207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
-3332f578adb046328e0e79b8f7b69e81d83c2dd4d0f772d4cd518f3d221e8606  Chocolate4U-Iran-v2ray-rules@202612241154/security-ip.dat
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -290,8 +290,8 @@ a1db1476615326e9d03033f918f4a0762913e2eba4c1fbeec466d99112fb0c79  FTDI-CDM-Drive
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  FTDI-D2XX-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  FTDI-VCP-Driver@1.0/LICENSE
 3e721f6f6b03e318a5b72730290c4e4d11752bff9c7ddafbe5553f7bae7742bc  Gale@1.24.0/64bit/Gale_1.24.0_x64_en-US.msi
-1b0876156ccb2eae9aacedca58652b4ceaf1296fb4c34eaf5114d1a86fb77f8e  Geo-Aggregator@20261226-0927/geoip_GA.dat
-e06f1b8e4e4ffd8b571573adfade9cbbf5bcf944531932f43355c5d477a78937  Geo-Aggregator@20261226-0927/geosite_GA.dat
+b8a7377aac0c7661bb122249a6861fa2edaffdb062fae4a00ab244a7b277dc4f  Geo-Aggregator@20261227-0950/geoip_GA.dat
+57f1003e52bb52b3e2e2e4aac7b24bdfe2683f1cd362e43677abb4f018844507  Geo-Aggregator@20261227-0950/geosite_GA.dat
 2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67  Ghidra@12.2/64bit/ghidra_12.2_PUBLIC_20261016.zip
 61c3b2828a05e801c8b0f70abfd6df3d8af8c25dfd117d96aadb28f6f326f391  Git@2.56.1.2/64bit/PortableGit-2.56.1.2-64-bit.7z.exe
 6f417e0941afd7fb2db81ffea2984bb77b8df23e595cb183bc38fb3b6d43e30e  Git@2.56.1.2/arm64/PortableGit-2.56.1.2-arm64.7z.exe
@@ -311,8 +311,8 @@ d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432  gitoxide@0.62.
 34c6766043e09ad9c6e88b5636a5f34d1f2857aae828768c5bf2016dc8821a93  GLFW@3.5.1/64bit/glfw-3.5.1.bin.WIN64.zip
 de099d5d2476ed9f08df7c5f76551e80b64c7882eca28ab677423c7e1d686435  Google-Chrome-Beta@161.0.8219.4/32bit/161.0.8219.4_chrome_installer_uncompressed.exe
 8347776ac4eaecac89982d21245ec8b181401c77f99a45338d2b6dc25eb297d0  Google-Chrome-Beta@161.0.8219.4/64bit/161.0.8219.4_chrome_installer_uncompressed.exe
-b4bd7b258e431403cd6272f9c6781a8e2a2908bc50dedab0d1166f0f0396acc7  Google-Chrome-Canary@162.0.8241.0/64bit/162.0.8241.0_chrome_installer_uncompressed.exe
-dc9f1fbc43e34e9625c3272519f7654d2614e28a90a4805f184ad145aa4761aa  Google-Chrome-Canary@162.0.8241.0/arm64/162.0.8241.0_chrome_installer_uncompressed.exe
+12ff5196673169c3896733f8140e831e1fc232968e3166d6b952d95c87f24417  Google-Chrome-Canary@162.0.8242.0/64bit/162.0.8242.0_chrome_installer_uncompressed.exe
+666a19417f047dc3c56cb559cc3e75c938f61d4c07ef5bf72f6f23e09524de7f  Google-Chrome-Canary@162.0.8242.0/arm64/162.0.8242.0_chrome_installer_uncompressed.exe
 295d8a8362f5f2d0a66f86b69f828391356255bc0c8a8eda8185411efe9a64f1  Google-Chrome-Dev@162.0.8222.0/32bit/162.0.8222.0_chrome_installer_uncompressed.exe
 d23e2e9431c8432f8007e50d3bad88b35467fd06b1aafe33695d4182d3b7fec9  Google-Chrome-Dev@162.0.8222.0/64bit/162.0.8222.0_chrome_installer_uncompressed.exe
 32d1b88b206344a779ed6f92032ed16ac9280516eca733bbc22467513c2531f7  Google-Chrome@159.0.8154.113/32bit/159.0.8154.113_chrome_installer_uncompressed.exe
@@ -342,8 +342,8 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-WiFi-Kit-32-V3-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V1.1-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V2-USB-Driver@1.0/LICENSE
-aaccd786b2a12bd4568ca8ddb3e586b064c4321dd90599f43aa8a0bd11efbde6  Horizon-Launcher@0.2.139/64bit/horizon-launcher-windows-x64.zip
-78f3af120ee6367ea18203cdc4086c166fe855f01af23eae80ef4cbb6557e906  Horizon-Launcher@0.2.139/arm64/horizon-launcher-windows-arm64.zip
+3919e60eb19e883cf91a81ac5ce5c91fa607717b68451bfde777178395db1b26  Horizon-Launcher@0.2.140/64bit/horizon-launcher-windows-x64.zip
+a0f87f1f83824fca5809cedda53c30ea263e220ac99b034d32c41a11b22a4503  Horizon-Launcher@0.2.140/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
 86ecaf74112a3bc210c49b129a01978edc20e93dc00f2e28081bc8cc3346ecb6  iloader@2.4.8/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
@@ -710,8 +710,8 @@ ba0e3a24947a40c84edf9b7706ad42ee95b17b985749612018fe7c4425377f83  Reset-WSUS-Cli
 98ed754c049becdb1c2abf676fc9fb99b0e3adc96cb19991e8413be000f93a00  RTLSDR-Scanner@1.3.0/64bit/rtlsdr_scan-windows-64bit.exe
 efa494d6aa671b15ffb73644894b80fa20cf5daee8f6e677ba00ccc920ea05ed  Ruffle@0.8.0/32bit/ruffle-0.8.0-windows-x86_32.zip
 7833834077b76700dd69e01c0dbd8e7fce735235da555a59f9e83f27793bcf82  Ruffle@0.8.0/64bit/ruffle-0.8.0-windows-x86_64.zip
-0ec8859645b4b2efa281dd709e1b759c3997617dd3c1b8682759e04cf699fa3d  runetfreedom-russia-v2ray-rules-dat@202612261936/geoip.dat
-5bc22b8c6259c5ef320bf4db95b9980c8f1a108a41a7ac247428d85f78f7255e  runetfreedom-russia-v2ray-rules-dat@202612261936/geosite.dat
+14389cea37c3b348e32a4ae1abe8d80ca44a1e1c8ec5fc00ea8d717aac717aa6  runetfreedom-russia-v2ray-rules-dat@202612271038/geoip.dat
+6c67d7ef7e91c2f71c2609e67a82df7e7a50884e1925d604da92788adcd914ee  runetfreedom-russia-v2ray-rules-dat@202612271038/geosite.dat
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-All@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Runtimes-Current@1.0/LICENSE
 b865a3a62fc8755b45480c508f1c4871c3338590408dda8c58c7e9c373b7adb0  RustDesk-Server-Service@1.1.16/64bit/rustdesk-server-windows-x86_64-unsigned.zip
