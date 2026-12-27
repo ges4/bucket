@@ -60,6 +60,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 3ef12e3e098c8f92746bda929b2534b2b1a9f08883019df3aeccf19218673b63  Chocolate4U-Iran-v2ray-rules@202612271124/geoip.dat
+3f63f42e384dda4c6b3165e6ec9e9962c7f0f4655a10d7efa1f9375bf4c16124  Chocolate4U-Iran-v2ray-rules@202612271124/Country.mmdb
+6147f87b0cdbcb404b5afcab0910a3ca1378dd5a3186f58d9b2a29ddc24ff444  Chocolate4U-Iran-v2ray-rules@202612271124/Country-lite.mmdb
 e0c9ce23ab5e0acb37091e37f8ad5462f815fcda6163110cee5d16fc9883d449  Chocolate4U-Iran-v2ray-rules@202612271124/Services.mmdb
 c782353d06ffc953b0f7de9af418df85f8464f798d0ad1ad2524cb5d761626b2  Chocolate4U-Iran-v2ray-rules@202612271124/Security-ip.mmdb
 c86ef07d1c95714614b2ff84aa3a43604ea3c2aa5ec7897cc6cc40a4ff4a261e  Chocolate4U-Iran-v2ray-rules@202612271124/geosite.dat
@@ -68,8 +70,6 @@ c86ef07d1c95714614b2ff84aa3a43604ea3c2aa5ec7897cc6cc40a4ff4a261e  Chocolate4U-Ir
 84f59e27db9fc3d6d48d7e4765a55f5e4c5f3ea28a0678d1c4e350a6e2cd86d1  Chocolate4U-Iran-v2ray-rules@202612271124/geoip-services.dat
 caae6552dfdfe273b7b31580ec1b27ca0d1f5ac69720a97e5b223f4f3c7aa5a3  Chocolate4U-Iran-v2ray-rules@202612271124/security.dat
 c54188f5220be0011cd844c760bc8d8a927bc9159f4eb821719b2cd1ab5fc4d9  Chocolate4U-Iran-v2ray-rules@202612271124/security-ip.dat
-3f63f42e384dda4c6b3165e6ec9e9962c7f0f4655a10d7efa1f9375bf4c16124  Chocolate4U-Iran-v2ray-rules@202612271124/Country.mmdb
-6147f87b0cdbcb404b5afcab0910a3ca1378dd5a3186f58d9b2a29ddc24ff444  Chocolate4U-Iran-v2ray-rules@202612271124/Country-lite.mmdb
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 2c66ce240d4ec67223aa919e05fa46339596b7783367a92017cbaee95d7fe277  CircuitPython-Community-Bundle@20261223/circuitpython-community-bundle-11.x-mpy-20261223.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -100,8 +100,8 @@ c95d1c679142a421df7de2cab090539ccb4158f69410dc1878735fb8f60e0fab  Cromite@153.0.
 0cb37316ed5ed1de6139f64a37a6633b88a2eaa7b9aee61d8dabc5e3d1e8f95e  curl-impersonate@2.5.0/32bit/curl-impersonate-v2.5.0.i686-win32.tar.gz
 795f10b4aa1aac893966124aaeae769e5746bf838a0aeb9604646a998d53ccfa  curl-impersonate@2.5.0/64bit/curl-impersonate-v2.5.0.x86_64-win32.tar.gz
 2ee3c6cd86d0b2948eb7a7bdfda530c1e0dd96de5261a3af900dfede3e672d53  curl-impersonate@2.5.0/arm64/curl-impersonate-v2.5.0.arm64-win32.tar.gz
-0dde57adcdb805c3eb0a1200d944527c19c16bddc84c5465ce3efdad7b4e4064  curl@8.24.0_4/64bit/curl-8.24.0_4-win64-mingw.zip
-9dd5a3caeb2cebcd59163bb2d9e485861abf11e78b9900ac853a23d30072cb6a  curl@8.24.0_4/arm64/curl-8.24.0_4-win64a-mingw.zip
+601c5d07538d7dfe3350f4c73c6ed6a49b21a6cf2c8d072fb609fb1cb8340042  curl@8.24.0_5/64bit/curl-8.24.0_5-win64-mingw.zip
+f9811a3961161c2265bdacc403ea09b52148dfc7e5c73c49882dbf8fade5d0ac  curl@8.24.0_5/arm64/curl-8.24.0_5-win64a-mingw.zip
 358bfa0992d0e9e1a7ae93104bf9b71db448ea0a2c4d0aacb4e47dff4099745a  Cursor@3.36.4/64bit/CursorUserSetup-x64-3.36.4.exe
 1730cda48d9f20fe3d0f711eb64b202fcc2f19476f69126035afd8c96f0949ea  Cursor@3.36.4/arm64/CursorUserSetup-arm64-3.36.4.exe
 b5115799f46d4b10864aaff7a8a1b5e3e7b1bce03727c774f94d678c8dd69275  Cygwin-Runtime@3.6.12-1/64bit/cygwin-3.6.12-1-x86_64.tar.xz
@@ -117,8 +117,8 @@ e596785f62cff5b634258f31b09bb13dc4ed5d545e8a6daad387d48821ca009f  Deno@2.9.10/ar
 35db68a613874a2e8c1422eb0ea7861f825fc71717d46dabf1f249ce9634b4f1  Dependency-Walker@2.2.6000/64bit/depends22_x64.zip
 e03b9799bfb778c29c17e7fa39c3763095597701bc243fd988bfda85900a0f47  DesignCraft@0.23.0/64bit/designcraft-0.23.0-windows-x64-portable.zip
 ad6470e9e3d35bf55ab3f0e5b17f9cb631ef3885b40b7274517811b0e7a2adf0  DesignCraft@0.23.0/arm64/designcraft-0.23.0-windows-arm64-portable.zip
-429fb322a3e15f204a6ce84bc9f0450bb78a38075c089dffe55b5fd9c6c95055  DesktopOK@12.89/32bit/DesktopOK.zip
-1e8f8d8157a782c91f4bb6908af12d61eea474856ef7ed2441b1408c668c05b9  DesktopOK@12.89/64bit/DesktopOK_x64.zip
+bb949f08dc491d3fadb78ee99bfe66009adc16c98fa190d8f03d640a5ecf4a22  DesktopOK@12.91/32bit/DesktopOK.zip
+44793852674e8e53b6f51c7bb70764922b03162fd2217f4da422da196ab8d28e  DesktopOK@12.91/64bit/DesktopOK_x64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  DFRobot-Drivers-All@1.0/LICENSE
 053f76dcbb28802e23341b6a787e3b0791c0fa5c8d4d011b1044172dbf89c73b  DirectX-June2010@9.29.1974/directx_Jun2010_redist.exe
 5bbab96d60704854efd8246a7d9371688b9102261544827fc8884126d70bcb3b  DismPP@10.1.1002.1B/Dism++10.1.1002.1B.zip
@@ -253,9 +253,9 @@ a51793f7b6795ac450c8bcc13abb13877a89a598ad69f08fcc071c82855cc7a2  Everything-bet
 ae9118f0fe76d192405331828382a0ef5ac32a681ef02ccd1eb20c3d93d5b5d9  Extwee@2.4.3/extwee-2.4.3.tgz
 685282a063b91daf4388b84be9e0daf3c5feed4073651137eb9fe9421cf39439  FastStone-Image-Viewer@8.5/FSViewer85.zip
 78cec47b2a691f040017db7ea10fef8b360d76ef17032968ca062c4d8b693413  FerrumC@0.1.0-rc2/64bit/ferrumc-v0.1.0-rc2-x86_64-pc-windows-msvc.zip
-27626b2721f49453728b1d8c3c68eb400c8ecd2a841c7eda487c399dac44cf0d  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/32bit/ffmpeg-N-130957-gd1fe912794-win32-gpl-shared.zip
-db0bf514196576c0276b0db4d187c20b364160d827e0218433e0838cd6111b24  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/64bit/ffmpeg-N-130957-gd1fe912794-win64-gpl-shared.zip
-ea065cf71a244bb949761644efb47026bb57f7ed4094196f516ae8ffa3adf519  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/arm64/ffmpeg-N-130957-gd1fe912794-winarm64-gpl-shared.zip
+0a4805a2617a6e58542cdb8f33fab39827a02716e54dce19aee46e5ed2a9596e  FFmpeg-yt-dlp@20261227-130994-gbce9601cf5/32bit/ffmpeg-N-130994-gbce9601cf5-win32-gpl-shared.zip
+6ff2448b7a4b3612cce567f63214897251f933766757de4f021fed2db4a14797  FFmpeg-yt-dlp@20261227-130994-gbce9601cf5/64bit/ffmpeg-N-130994-gbce9601cf5-win64-gpl-shared.zip
+3afeb2768ad2a06e3ec9d187d12d7adf5b031b558af0823a47338c8a3dffcf71  FFmpeg-yt-dlp@20261227-130994-gbce9601cf5/arm64/ffmpeg-N-130994-gbce9601cf5-winarm64-gpl-shared.zip
 a0ba90562c0c6da8fed9af85f46ecf089701b22d29655f084de6756af457b109  FigCraft@0.21.0/64bit/figcraft-0.21.0-windows-x64-portable.zip
 a8750976bcbec70f668fe59d2e666ce3a68b09e589c1ee3d655f72ce1f3afcd9  FigCraft@0.21.0/arm64/figcraft-0.21.0-windows-arm64-portable.zip
 b2f058831a72a522b1230c5e2230ff4dc5cc107bd1d00bf89babf55e00a840e5  FileZilla@3.72.1/filezilla.3.72.1.nupkg
@@ -342,8 +342,8 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-WiFi-Kit-32-V3-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V1.1-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V2-USB-Driver@1.0/LICENSE
-3919e60eb19e883cf91a81ac5ce5c91fa607717b68451bfde777178395db1b26  Horizon-Launcher@0.2.140/64bit/horizon-launcher-windows-x64.zip
-a0f87f1f83824fca5809cedda53c30ea263e220ac99b034d32c41a11b22a4503  Horizon-Launcher@0.2.140/arm64/horizon-launcher-windows-arm64.zip
+031549efaed65ec61559a316dbe9f67cf6d40e3d28d2a4f780d10f41f48b7600  Horizon-Launcher@0.2.142/64bit/horizon-launcher-windows-x64.zip
+8f82c22ad7e65b83cd9cec564208108857a75531bca043ca256158bcd45451a2  Horizon-Launcher@0.2.142/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
 86ecaf74112a3bc210c49b129a01978edc20e93dc00f2e28081bc8cc3346ecb6  iloader@2.4.8/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
@@ -624,8 +624,8 @@ a1c01f9824289eab1dbf34abcf0baf4c96d2bfcca121eb4f81ae53109b0c120c  OpenCode-Deskt
 fa41f9ba7a8499cf438d10b076385dc5bbfb844d85cc0f32c9332f2af3a8616e  opencode@2.6.7/64bit/cli-windows-x64-2.6.7.tgz
 c96c8f455e6f76f35f77d25646889222e6a874ed9e4bcf037516d8fc6d9f7478  opencode@2.6.7/64bit/cli-windows-x64-baseline-2.6.7.tgz
 38d4146b3ac3e123cccf62ad43a3b7509c752881688bf54777e5295bf60de061  opencode@2.6.7/arm64/cli-windows-arm64-2.6.7.tgz
-898f83ac2a4488921df1023d064cb63de1e061af37da8177ef9efc382d0190f2  OpenDream-Compiler@20261223.2111/64bit/DMCompiler_win-x64.tar.gz
-485d151bca8e418fae968f371703bebd4d3edc15ab857120c43f648711bc3aa5  OpenDream-Server@20261223.2111/64bit/OpenDreamServer_win-x64.tar.gz
+13e85871f341b51c5466059ab8a407efa51b9bc4128ae2c8ec1eb4ebf7f2c3fd  OpenDream-Compiler@20261227.1917/64bit/DMCompiler_win-x64.tar.gz
+55c62b1f8ae07da662ae4a7ca97b41fc47a8c312082bcf10cda2aa60d00543f2  OpenDream-Server@20261227.1917/64bit/OpenDreamServer_win-x64.tar.gz
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  OpenDream@1.0/LICENSE
 4f7218ec8f1df9217ed17fbfaf16057d7d40559a04eeae710ce234feabbd618b  OpenSSH@10.4.0.0p1/32bit/OpenSSH-Win32.zip
 b67ff8becd203502190ec42ac7787c24c2cd3325ed7700485fe7a1c83d2a7957  OpenSSH@10.4.0.0p1/64bit/OpenSSH-Win64.zip
@@ -644,7 +644,7 @@ a7b5a19694318ee40aa2544f544ded7e52487e917063ed5e7971d806616ae802  Paint.NET-3@3.
 1796ca08747513530982f6f6a8bca05327f399268253557604abbe56f80abb40  Paint.NET-5@5.2.1/64bit/paint.net.5.2.1.portable.x64.zip
 1f66de3669f8b15ad6807edd804fbbf47d8c435f96dc55e9b09ab335d32386f5  Paint.NET-5@5.2.1/arm64/paint.net.5.2.1.portable.arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Paint.NET@1.0/LICENSE
-d4702730d5a354fffca6829e2f934fb77b199764b932f8a73f027f930a846c5f  PascalABCNET@4.2.1.4013/PascalABCNETSetup.exe
+2ee791f5b95c1e7ea7edf716b30b07869ca44e3a057eb4f95c4423278620d3fe  PascalABCNET@4.2.1.4014/PascalABCNETSetup.exe
 8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d  PdfCraft@0.23.2/64bit/pdfcraft-0.23.2-windows-x64-portable.zip
 2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162  PdfCraft@0.23.2/arm64/pdfcraft-0.23.2-windows-arm64-portable.zip
 adc18d2a21a74a29946361da4896e414f5a6d1a2e0fe41e9c862962a666a13b2  Penumbra@2.0.0/64bit/antumbra.exe
@@ -653,8 +653,8 @@ adc18d2a21a74a29946361da4896e414f5a6d1a2e0fe41e9c862962a666a13b2  Penumbra@2.0.0
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  PhysX-All@1.0/LICENSE
 2b78df4a9004f5c4220d62c363709e5ac5e2e58df9f2284df0254cbfa4970d91  PhysX-Legacy@9.13.0604/PhysX-9.13.0604-SystemSoftware-Legacy.msi
 84b606d047b350b050b55e10993039c9fb0d3f8a2d01d3519872e80c1da109f8  PhysX@9.26.0703/PhysX_9.26.0703_SystemSoftware.exe
-fc19a4f2460011d4f3e364bea2ac7ada6f62f575e1fde2dc92a5ffba4401b689  PixelFlasher@12.4.0.0/64bit/PixelFlasher.exe
-25fbb02c5c3dd2750bebdfee400f03adba0b2cf4ac5228fb15b19562134f210f  PixelFlasher@12.4.0.0/arm64/PixelFlasher-arm64.exe
+e80ab6d8171c1a7cf2d2b1cdd5c763637adf21a0851722b30047e25b5a86571f  PixelFlasher@12.5.0.0/64bit/PixelFlasher.exe
+a677f199749975811815b580629004439874180a71480201e5c49324795f7158  PixelFlasher@12.5.0.0/arm64/PixelFlasher-arm64.exe
 a201a152e9628ac6aedee23333e8d1bc0e6df9172900f97dded301ffef7c6944  PlanetSide-2-LaunchPad@2026.11.24/PS2_setup.exe
 514bf6124ba776525355cf39a2d530614c107eed1fff8149d4d29c5888f9b0ff  PlanetSide-2@steam/PlanetSide-2.cmd
 03970b47fa3fa4115287c1ed1a47226bbee4d7af467abf42b31ddcdbac02722a  platform-tools@37.0.4/platform-tools_r37.0.4-win.zip

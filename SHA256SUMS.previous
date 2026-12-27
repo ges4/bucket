@@ -18,6 +18,8 @@ e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@0
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 00c758cc7ba79085312a5c58dd9901ceee302afae53168c1ef48bde276d07aa0  Chocolate4U-Iran-v2ray-rules@202612241154/geoip.dat
+1188679bddb1fdd65c684769669ae1673398408b8eb5a967909dc8c96b4b109c  Chocolate4U-Iran-v2ray-rules@202612241154/geosite.dat
+693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
 40921a65268bd93f9a966cb0db80fa71cb3f33d9d0759b5018a8ac9b227e22e7  Chocolate4U-Iran-v2ray-rules@202612241154/geosite-lite.dat
 0fda15e38ff562d5febdea8fae0e902c5250e62638b5064edf6642706208de47  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-services.dat
 207ce0a0b98a133d1fd13537e17a4420b5b0b3a66ac7d168b8a98e847809e13d  Chocolate4U-Iran-v2ray-rules@202612241154/security.dat
@@ -26,8 +28,6 @@ ce225d9ee54261e39c1c6f5796be37046889186178567e84bffe38e623590216  Chocolate4U-Ir
 a6e25b7c8a9480d2fb33afd72d9e0262041fa888847ad009c560b629ac1d52ce  Chocolate4U-Iran-v2ray-rules@202612241154/Country-lite.mmdb
 dec913192541f6691d20d0cbda44a57b3acccc26275ac755ace1b5d093f42909  Chocolate4U-Iran-v2ray-rules@202612241154/Services.mmdb
 f81cc8fd661a9e62d572f333ce55c96d4af787eac7daab889623363b04c814c1  Chocolate4U-Iran-v2ray-rules@202612241154/Security-ip.mmdb
-1188679bddb1fdd65c684769669ae1673398408b8eb5a967909dc8c96b4b109c  Chocolate4U-Iran-v2ray-rules@202612241154/geosite.dat
-693fb171ceba32da6552e793ea62c96ef155540e0f6b2c9a59bf9857b2bab4aa  Chocolate4U-Iran-v2ray-rules@202612241154/geoip-lite.dat
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 7aa06b95be667bb062dc471d828fbc5f3a566f672e80ef233a49aea80dd4a889  CircuitPython-Community-Bundle@20261222/circuitpython-community-bundle-11.x-mpy-20261222.zip
 8090cd3daaa784b797f801bed1a00439f99d02603a3867e3e7d3b3889b45e63f  CircuitPython-Library-Bundle@20261224/adafruit-circuitpython-bundle-11.x-mpy-20261224.zip
@@ -45,8 +45,8 @@ a452a98100902479a8f36eda9c2b5f99556784127799609b01bb4cffc345efe0  cosmocc@5.0.0/
 b977420f0006304e054efa2391f6adc4567f859fd6462b50633c67567483e5f2  curl-impersonate@2.4.2/32bit/curl-impersonate-v2.4.2.i686-win32.tar.gz
 298626c1a8658012e3c33941dca5602a2ea544677f505e349c5777693ea8425c  curl-impersonate@2.4.2/64bit/curl-impersonate-v2.4.2.x86_64-win32.tar.gz
 4eb0af3ae2dcfe3cc524f10f9534355a6990e3c9208078cebdcaa8cb10ab7374  curl-impersonate@2.4.2/arm64/curl-impersonate-v2.4.2.arm64-win32.tar.gz
-bb0c8b1cfd86738ec66486a307f03b3cdeb0ec22483136e108816a391d5840a5  curl@8.24.0_3/64bit/curl-8.24.0_3-win64-mingw.zip
-de86e1a70460eebc7880f913d1e278c42cc277924452709d57531c6b4a3b7793  curl@8.24.0_3/arm64/curl-8.24.0_3-win64a-mingw.zip
+0dde57adcdb805c3eb0a1200d944527c19c16bddc84c5465ce3efdad7b4e4064  curl@8.24.0_4/64bit/curl-8.24.0_4-win64-mingw.zip
+9dd5a3caeb2cebcd59163bb2d9e485861abf11e78b9900ac853a23d30072cb6a  curl@8.24.0_4/arm64/curl-8.24.0_4-win64a-mingw.zip
 0ddcae271d2080a0f57a4764bdbbdfd2862078389bd015592ce48519e2861daf  Cursor@3.35.11/64bit/CursorUserSetup-x64-3.35.11.exe
 28540b114787e6fed8a97c4be6f6ac37c2313fec86ed88b54cbd1f0a74f7f2bd  Cursor@3.35.11/arm64/CursorUserSetup-arm64-3.35.11.exe
 742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5  DeckCraft@0.20.0/64bit/deckcraft-0.20.0-windows-x64-portable.zip
@@ -55,6 +55,8 @@ efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade  Deno@2.9.9/64b
 ff26a561821d20dde72a982a69d5db2dfc70cec75abdfdf620666f4f076d9d41  Deno@2.9.9/arm64/deno-aarch64-pc-windows-msvc.zip
 975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c  DesignCraft@0.22.0/64bit/designcraft-0.22.0-windows-x64-portable.zip
 81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2  DesignCraft@0.22.0/arm64/designcraft-0.22.0-windows-arm64-portable.zip
+429fb322a3e15f204a6ce84bc9f0450bb78a38075c089dffe55b5fd9c6c95055  DesktopOK@12.89/32bit/DesktopOK.zip
+1e8f8d8157a782c91f4bb6908af12d61eea474856ef7ed2441b1408c668c05b9  DesktopOK@12.89/64bit/DesktopOK_x64.zip
 68fcd8b8d0bd6ce88f60660446ec71ebdbfe9a3e2890e3454511a5dc02c1f49b  doggo@1.4.2/32bit/doggo-windows-i386.zip
 d3dcf3e3ff233acca443027f4cf072be6b331f0301f0ac3674d4de8802438791  doggo@1.4.2/64bit/doggo-windows-x86_64.zip
 6f1a452909d8ae6be1e92bbcad509cfac3545219f5232d11a12fe716cee6644b  DotNet-SDK-10@10.0.404/32bit/dotnet-sdk-10.0.404-win-x86.exe
@@ -68,9 +70,9 @@ f644a1b66f91051e338f01370fb05932f6115dbfefb197f82d8fa6afa5bea20d  EffectCraft@0.
 0335516c9f539c9d5c5c51e3375a8d3d2a71d7072e4a207283e1e608aab43b23  Everything-beta@1.5.0.1424b/32bit/Everything-1.5.0.1424b.x86.zip
 f8e5d907305fc1aff288ad4d722548f36a1ef8c3389933b1fbc935dba7083084  Everything-beta@1.5.0.1424b/64bit/Everything-1.5.0.1424b.x64.zip
 4df0d7fe64273aba99282d4897f6b1b51fca58deb82e2c12ac07617261b45fed  Everything-beta@1.5.0.1424b/arm64/Everything-1.5.0.1424b.ARM64.zip
-76c78c86703116fc0e71fbcd17a46f25a36d07e72d2c18e0c8d29cac07c4fe57  FFmpeg-yt-dlp@20261225-130785-g19653953bc/32bit/ffmpeg-N-130785-g19653953bc-win32-gpl-shared.zip
-00be90edbed81c61ada64cfe20edfdfd0d971cbccc23bbd733e4c00f927d0249  FFmpeg-yt-dlp@20261225-130785-g19653953bc/64bit/ffmpeg-N-130785-g19653953bc-win64-gpl-shared.zip
-e402b361ba5bc321b5e21ea1d765792b9822eab9537db39888fac5ea497e9354  FFmpeg-yt-dlp@20261225-130785-g19653953bc/arm64/ffmpeg-N-130785-g19653953bc-winarm64-gpl-shared.zip
+27626b2721f49453728b1d8c3c68eb400c8ecd2a841c7eda487c399dac44cf0d  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/32bit/ffmpeg-N-130957-gd1fe912794-win32-gpl-shared.zip
+db0bf514196576c0276b0db4d187c20b364160d827e0218433e0838cd6111b24  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/64bit/ffmpeg-N-130957-gd1fe912794-win64-gpl-shared.zip
+ea065cf71a244bb949761644efb47026bb57f7ed4094196f516ae8ffa3adf519  FFmpeg-yt-dlp@20261226-130957-gd1fe912794/arm64/ffmpeg-N-130957-gd1fe912794-winarm64-gpl-shared.zip
 c7e8b6b2b9e8ba8696b2411c9e11d826f36d41b6d200939b9d97127013d095c6  FigCraft@0.20.0/64bit/figcraft-0.20.0-windows-x64-portable.zip
 0931078af687307c1cdd28795846dca92c156ec4a9b7f38a7d25d9aab93a46f4  FigCraft@0.20.0/arm64/figcraft-0.20.0-windows-arm64-portable.zip
 4f7eec7733c9912646dc6fb5ee448ebd8aa778f7404f36bd00478260d0dab99a  Firefox-Developer@163.0b6/32bit/Firefox Setup 163.0b6.exe
@@ -103,8 +105,8 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  Google-Chrome-
 a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  Google-Chrome@159.0.8154.108/64bit/159.0.8154.108_chrome_installer_uncompressed.exe
 a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  Google-Chrome@159.0.8154.108/arm64/159.0.8154.108_chrome_installer_uncompressed.exe
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
-aaccd786b2a12bd4568ca8ddb3e586b064c4321dd90599f43aa8a0bd11efbde6  Horizon-Launcher@0.2.139/64bit/horizon-launcher-windows-x64.zip
-78f3af120ee6367ea18203cdc4086c166fe855f01af23eae80ef4cbb6557e906  Horizon-Launcher@0.2.139/arm64/horizon-launcher-windows-arm64.zip
+3919e60eb19e883cf91a81ac5ce5c91fa607717b68451bfde777178395db1b26  Horizon-Launcher@0.2.140/64bit/horizon-launcher-windows-x64.zip
+a0f87f1f83824fca5809cedda53c30ea263e220ac99b034d32c41a11b22a4503  Horizon-Launcher@0.2.140/arm64/horizon-launcher-windows-arm64.zip
 8705af0b010c50fcdaf2198af03382b69d61511d08c2637b48ec7973ebdb6711  iloader@2.4.7/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
@@ -162,16 +164,16 @@ de4f506e8d3b5377493e4a5bf1e2976df55b5b89b1c2f34edf2a320243cc124b  OpenClaw@2026.
 4197093059d2dc0201da380a6f62b5485b67d2add8a6bfec0d0ca5543a63d16c  opencode@2.6.6/64bit/cli-windows-x64-2.6.6.tgz
 61fa4649b60f62fba2ebb28c1f02a97f7ce9abb6ee8cb6b902571325e1a5e293  opencode@2.6.6/64bit/cli-windows-x64-baseline-2.6.6.tgz
 9affc626f7ae37d063598d9de59b93c6ff162f1c34cbc6fbad910e8485493d41  opencode@2.6.6/arm64/cli-windows-arm64-2.6.6.tgz
-ae9182ab7cd53d938da76d8ba4424e77a7d40faf95d4bbd5b9ada506fe097838  OpenDream-Compiler@20261221.2236/64bit/DMCompiler_win-x64.tar.gz
-5169e16d4c050116b0dff278e9fd1b929aa9cc4d51304b76faf9e3e62b2192b3  OpenDream-Server@20261221.2236/64bit/OpenDreamServer_win-x64.tar.gz
+898f83ac2a4488921df1023d064cb63de1e061af37da8177ef9efc382d0190f2  OpenDream-Compiler@20261223.2111/64bit/DMCompiler_win-x64.tar.gz
+485d151bca8e418fae968f371703bebd4d3edc15ab857120c43f648711bc3aa5  OpenDream-Server@20261223.2111/64bit/OpenDreamServer_win-x64.tar.gz
 c09a9f04955e1b711424ec5b0236b064ce53bd20cd8c9ca7de1c9687ec8bd850  OpenSSL-Light@4.1.0/32bit/Win32OpenSSL_Light-4_1_0.exe
 7d1d4022eea9b89c5c6b691b01145f2e0f69aeaf6668635c8010a5f3f1c8c25d  OpenSSL-Light@4.1.0/64bit/Win64OpenSSL_Light-4_1_0.exe
 c8c78294710f7dced49f125d5f2d9b9892789c8dbab44aa41b32de9c9793b968  OpenSSL-Light@4.1.0/arm64/Win64ARMOpenSSL_Light-4_1_0.exe
 8378dc73f1915dd7bb7dae8fcb6c660e6e8aa875e47cdc4ba5340d344bebcf2d  OrcaSlicer@2.5.4/64bit/OrcaSlicer_Windows_V2.5.4_x64_portable.zip
 c13b13607daa02bdd0bfb7bd3a339eb5735e88a92214e63c4b6afa5118631fd1  OrcaSlicer@2.5.4/arm64/OrcaSlicer_Windows_V2.5.4_arm64_portable.zip
-9becad62ba95656f416f91be5e2a985df89a11434eeb95171f6c7526cd3d8eb2  PascalABCNET@4.2.0.3992/PascalABCNETSetup.exe
-03a3cc16f340bd1c9d6f3b3a45e51688b02e8bcccb0eef52acf2355b63673235  PixelFlasher@12.3.3.0/64bit/PixelFlasher.exe
-b3a1a265df79e559705cbb7c4a97a6eabf0e850021e23bb18dd9dfa093170cbf  PixelFlasher@12.3.3.0/arm64/PixelFlasher-arm64.exe
+d4702730d5a354fffca6829e2f934fb77b199764b932f8a73f027f930a846c5f  PascalABCNET@4.2.1.4013/PascalABCNETSetup.exe
+fc19a4f2460011d4f3e364bea2ac7ada6f62f575e1fde2dc92a5ffba4401b689  PixelFlasher@12.4.0.0/64bit/PixelFlasher.exe
+25fbb02c5c3dd2750bebdfee400f03adba0b2cf4ac5228fb15b19562134f210f  PixelFlasher@12.4.0.0/arm64/PixelFlasher-arm64.exe
 a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-LaunchPad@2026.05.26/PS2_setup.exe
 89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d  platform-tools@37.0.3/platform-tools_r37.0.3-win.zip
 86dabb27900ec7731a7321c8ac2364114c9fa99d241e9ee874566480ab9e3870  Pomme@0.2.15/64bit/pomme-client-windows-x64.zip
