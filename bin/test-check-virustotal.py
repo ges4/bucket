@@ -276,6 +276,21 @@ class CacheTests(unittest.TestCase):
         self.assertEqual(vt.exit_code([{'status': status}]), int(status not in ('NO_DETECTIONS', 'NO_REPORT')))
     self.assertEqual(vt.exit_code([]), 1)
 
+  def test_scheduled_exit_codes(self):
+    expected = [
+      {'status': 'DETECTED'},
+      {'status': 'NOT_CHECKED', 'note': 'Request limit reached'},
+      {'status': 'NOT_CHECKED', 'note': 'Shared quota reserve reached'},
+    ]
+    self.assertEqual(vt.exit_code(expected, scheduled=True), 0)
+    for row in (
+        {'status': 'ERROR'},
+        {'status': 'INCOMPLETE'},
+        {'status': 'NOT_CHECKED', 'note': 'API stopped'},
+        {'status': 'NOT_CHECKED', 'note': 'Quota check failed'}):
+      with self.subTest(row=row):
+        self.assertEqual(vt.exit_code(expected + [row], scheduled=True), 1)
+
   def test_api_404_and_429(self):
     for code, status, stop in ((404, 'NO_REPORT', False), (429, 'ERROR', True)):
       with patch('urllib.request.OpenerDirector.open', side_effect=HTTPError(vt.API, code, '', {}, None)):

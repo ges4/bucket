@@ -337,7 +337,7 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
       checked = cache[digest]['checked_at']
       source = 'cache'
     elif stop or requests >= limit:
-      report = {'status': 'NOT_CHECKED', 'note': 'API stopped or request limit reached'}
+      report = {'status': 'NOT_CHECKED', 'note': 'API stopped' if stop else 'Request limit reached'}
       source = 'none'
     else:
       if quota is not None and quota.remaining != 0 and requests % QUOTA_INTERVAL == 0:
@@ -372,10 +372,18 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
   return results
 
 
-def exit_code(results):
-  """Unknown hashes are warnings; detections and failed checks remain errors."""
-  return 0 if results and all(row['status'] in ('NO_DETECTIONS', 'NO_REPORT')
-                              for row in results) else 1
+def exit_code(results, scheduled=False):
+  """Fail on lookup errors and keep manual checks strict."""
+  for row in results:
+    if row['status'] in ('NO_DETECTIONS', 'NO_REPORT'):
+      continue
+    if scheduled and row['status'] == 'DETECTED':
+      continue
+    if scheduled and row['status'] == 'NOT_CHECKED' and row.get('note') in (
+        'Request limit reached', 'Shared quota reserve reached'):
+      continue
+    return 1
+  return 0 if results else 1
 
 
 def main():
@@ -387,6 +395,7 @@ def main():
   parser.add_argument('--max-requests', type=int, default=480)
   parser.add_argument('--output', type=Path, default=Path('virustotal-results.json'))
   parser.add_argument('--cache', type=Path, help='Optional persistent JSON report cache')
+  parser.add_argument('--scheduled', action='store_true', help='Report detections and expected budget skips without failing')
   parser.add_argument('--refresh', action='store_true', help='Ignore cache freshness for selected hashes')
   parser.add_argument('--validate-index', action='store_true', help='Skip stale or missing manifest index entries')
   args = parser.parse_args()
@@ -456,9 +465,11 @@ def main():
   if os.environ.get('GITHUB_STEP_SUMMARY'):
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as stream:
       stream.write('\n'.join(summary))
+  if args.scheduled and counts['DETECTED']:
+    print(f"::warning title=VirusTotal detections::{counts['DETECTED']} unique hashes have detections. Review the run report.")
   if issues:
     return 1
-  return exit_code(results) if results else 0
+  return exit_code(results, scheduled=args.scheduled) if results else 0
 
 
 if __name__ == '__main__':
