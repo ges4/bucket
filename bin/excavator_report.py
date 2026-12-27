@@ -93,6 +93,7 @@ def parse(stage, lines, sources, skipped):
   events = []
   app = ''
   pending_http = None
+  deferred = set()
   fallbacks = []
   hash_http = []
   writes = set()
@@ -170,6 +171,11 @@ def parse(stage, lines, sources, skipped):
     if retry:
       add('warning', 'HTTP retry', f'{retry[1]}: HTTP {retry[2]}, attempt {retry[3]} after {retry[4]}s', app)
       continue
+    defer = re.fullmatch(r'WARNING: (' + APP + r'): checkver deferred: (.*)', line)
+    if defer:
+      deferred.add(defer[1])
+      add('warning', 'Version lookup deferred', defer[2], defer[1])
+      continue
     # A recorded checkver skip is authoritative even when its reason contains HTTP status.
     skip = re.search(r'(' + APP + r'): checkver failed, skipped: (.*)', line)
     if skip:
@@ -181,8 +187,10 @@ def parse(stage, lines, sources, skipped):
       pending_http = (body, named)
       continue
     if body.startswith("couldn't ") or body.startswith('invalid version ') or body.startswith("'replace' requires"):
-      if named not in skipped or not body.startswith("couldn't retrieve content from the output of script"):
+      empty_script = body.startswith("couldn't retrieve content from the output of script")
+      if not empty_script or (named not in skipped and named not in deferred):
         add('error', 'Version lookup failed', body, named or app)
+      deferred.discard(named)
       app = ''
     elif stage == 'eol' and named and body.startswith('error '):
       reason = body[6:].strip()

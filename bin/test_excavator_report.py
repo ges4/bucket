@@ -65,6 +65,18 @@ class DiagnosticTests(unittest.TestCase):
     )
     self.assertEqual([(e.app, e.category) for e in events], [('Example', 'Version lookup failed')])
 
+  def test_checkver_deferral_only_covers_its_empty_result(self):
+    empty_result = "couldn't retrieve content from the output of script"
+    events = self.parse(
+      'WARNING: Canary: checkver deferred: architectures disagree',
+      f'Other: {empty_result}',
+      f'Canary: {empty_result}',
+      f'Canary: {empty_result}',
+    )
+    self.assertEqual([(e.app, e.severity) for e in events], [
+      ('Canary', 'warning'), ('Other', 'error'), ('Canary', 'error'),
+    ])
+
   def test_retry_is_visible_without_failing_successful_check(self):
     events = self.parse('EXCAVATOR_HTTP_RETRY api.github.com 503 2/3 2s', 'Example: 1.0')
     self.assertEqual([(e.category, e.severity) for e in events], [('HTTP retry', 'warning')])
