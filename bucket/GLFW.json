@@ -43,8 +43,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/glfw/glfw/releases/latest",
-        "regex": "\"tag_name\"\\s*:\\s*\"([\\d.]+)\""
+        "github": "https://github.com/glfw/glfw"
     },
     "autoupdate": {
         "architecture": {
