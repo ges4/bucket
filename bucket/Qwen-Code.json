@@ -1,5 +1,5 @@
 {
-    "version": "0.32.0",
+    "version": "0.33.1",
     "description": "Qwen Code: open-source AI coding agent for the terminal, with Qwen and third-party or local model providers. Official standalone x64 build.",
     "homepage": "https://github.com/QwenLM/qwen-code",
     "license": {
@@ -15,8 +15,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/releases/qwen-code/v0.32.0/qwen-code-win-x64.zip",
-            "hash": "9a4a3e797eb23f89f5904880d33d5c46c8a67187678a79638dfa533e1091ba40"
+            "url": "https://qwen-code-assets.oss-cn-hangzhou.aliyuncs.com/releases/qwen-code/v0.33.1/qwen-code-win-x64.zip",
+            "hash": "46c5563ee9d14a4df4c48b93e6c01224dab1f075c198aea77110c3097d281168"
         }
     },
     "extract_dir": "qwen-code",
