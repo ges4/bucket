@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "cb265a4fe58481f2d7b6e93196c6f3cc19789882d107c2adccb20409f40b5041",
+  "snapshot_sha256": "198b952c206cd9946c3783919b837135244ef4c33ade2811cbe069dc46d2ace9",
   "manifests": 644,
   "applications": 530,
   "aliases": 114,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 588,
-      "applications": 474,
+      "manifests": 586,
+      "applications": 472,
       "aliases": 114,
       "application_names": [
         "3X-UI",
@@ -306,12 +306,10 @@
         "MonoTorrent-Samples",
         "NetFx-3.5",
         "Netinstall",
-        "Nmap",
         "NodeJS",
         "NodeJS-LTS",
         "Notepad3",
         "NotepadPP",
-        "Npcap",
         "OCCT",
         "OS-Debloater",
         "Ollama",
@@ -608,11 +606,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.4
+      "application_percent": 89.1
     },
     "daily": {
-      "manifests": 48,
-      "applications": 48,
+      "manifests": 50,
+      "applications": 50,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -641,6 +639,8 @@
         "NBT-Explorer",
         "NBT-Studio",
         "NetTime",
+        "Nmap",
+        "Npcap",
         "PlanetSide-2",
         "Privoxy",
         "PuTTY",
@@ -665,7 +665,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.1
+      "application_percent": 9.4
     },
     "eol": {
       "manifests": 8,
