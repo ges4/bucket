@@ -4,6 +4,12 @@ Breaking changes in this bucket: packages renamed, removed or split, settings th
 
 Newest first. Each entry says what changed, whom it affects and what to do.
 
+## 2026-12-29: Split the Nmap suite
+
+[`Nmap`](docs/packages/nmap.md) is now a dependency-only metapackage at version 1.0. Do not rely on an in-place update from 7.993. Remove the old bundle first with `scoop uninstall Nmap`, then run `scoop install gesu/Nmap` for the full suite or install individual packages. Keep Npcap. The Zenmap profile and history in `%USERPROFILE%\.zenmap` stay in place.
+
+The new packages are `Nmap-CLI`, `Zenmap`, `Ncat`, `Nping` and `Ndiff`. Zenmap pulls in Nmap-CLI and Ndiff. Ndiff pulls in Python-3. Adjust hard-coded scanner paths from `Nmap\current` to `Nmap-CLI\current`. Removing the metapackage leaves its dependencies installed.
+
 ## 2026-12-15: Separate the experimental MATLAB wrapper
 
 The unvalidated `MATLAB` wrapper is renamed to [`MATLAB-Experimental`](docs/packages/matlab-experimental.md). Selecting this package is sufficient; no additional environment-variable opt-in is required. The plain `MATLAB` name is reserved for a future validated package, not an alias to the experimental wrapper. The old manifest is retired in `deprecated/`. The underlying MathWorks release, installation directory, licence requirements and safeguards are unchanged.
