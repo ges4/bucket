@@ -1,5 +1,7 @@
 # Research
 
+- [`panzoid.md`](panzoid.md): Windows launcher options, browser requirements and editor shortcut validation.
+
 - [`second-life-viewer.md`](second-life-viewer.md): Default and release-line prerelease packages, third-party viewer candidates, OpenSimulator/Hypergrid research and packaging gates.
 
 - [`unity-assets-explorer.md`](unity-assets-explorer.md): preserved test build, provenance, compatibility and packaging validation.

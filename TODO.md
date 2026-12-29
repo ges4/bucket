@@ -30,6 +30,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Package and ecosystem work
 
+- [ ] Evaluate the [Panzoid web launcher](docs/research/panzoid.md#remaining-tasks).
+
 - [ ] Complete [Unity Assets Explorer validation and provenance research](docs/research/unity-assets-explorer.md#remaining-tasks).
 
 - [ ] Complete [Battlelog Web Plugins research](docs/research/battlelog-web-plugins.md#remaining-tasks).
