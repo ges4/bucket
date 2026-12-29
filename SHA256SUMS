@@ -602,6 +602,7 @@ fc69c6b5919c7c28396dc8056843816dbef7b144af2f849315c105cb0c60ce09  Netinstall@7.2
 5e3a5cd4e7ce99c8a5701cbe50344cd0516bc9984681de56f15abde414d9dbde  NetTime@3.14/NetTimeSetup-314.exe
 22e5928d1738a1b94ffd3643014f52cb87d467dbec4cff9e5f721fe0b3782f1b  Nmap-CLI@7.993/nmap-7.993-setup.exe
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Nmap@1.0/LICENSE
+915d543f0db1dc9a0adbbec103f2b9ef29a3dfb00883572b143257c474defbbb  No-IP-Client@5.7.0/64bit/No-IP_Client_5.7.0_x64_en-US.msi
 0e54595ee179efcb624860f4f8c5bbca033a02ee457695e9fdaa927d160caf28  NodeJS-LTS@26.15.1/64bit/node-v26.15.1-win-x64.7z
 f6c1adc1717466adad4e8aec46af0aeb5ee1cd4f882b02a41d2661ce357cb65d  NodeJS-LTS@26.15.1/arm64/node-v26.15.1-win-arm64.7z
 0e54595ee179efcb624860f4f8c5bbca033a02ee457695e9fdaa927d160caf28  NodeJS@26.15.1/64bit/node-v26.15.1-win-x64.7z

@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`No-IP-Client`](packages/no-ip-client.md) | No match in Scoop.sh search, Main, Extras or Nonportable (29 Dec 2026) | Dynamic DNS client with a Windows service and web-based hostname management. | No counterpart identified |
 | [`AyuGram`](packages/ayugram.md) | [`extras/ayugram`](https://github.com/ScoopInstaller/Extras/blob/HEAD/bucket/ayugram.json) | Same ZIP and `tdata` layout. Restricts installation to per-user x64, checks for open files, removes the updater and reads the GitHub digest. | Keeps Updater.exe and allows global installation without an architecture restriction. |
 | [`GLFW`](packages/glfw.md) | [`main/glfw`](https://github.com/ScoopInstaller/Main/blob/HEAD/bucket/glfw.json), [`Deide/glfw`](https://github.com/Deide/deide-bucket/blob/HEAD/bucket/glfw.json) | Same official archives; root static-UCRT DLL, usage shortcut, GitHub asset digest | Main sets GLFW_ROOT; both retain compiler-specific libraries |
 | [`ADB-Explorer`](packages/adb-explorer.md) | [`lemon/adb-explorer`](https://github.com/hoilc/scoop-lemon/blob/HEAD/bucket/adb-explorer.json) | Same official x64/ARM64 archives and SHA-256; adds .NET prerequisite check, Platform Tools dependency and real-ADB launcher; preserves shared AppData even with purge | Direct EXE shortcut; purge can remove shared AppData |
