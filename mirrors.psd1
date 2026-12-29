@@ -9,6 +9,28 @@
 #                with the manifest's version, '$majorVersion' with its first component, and '$tag' with the release tag from the manifest's GitHub URL
 #                (keep such URLs in single quotes).
 @{
+  'AyuGram' = @(
+    @{
+      name        = 'sourceforge'
+      description = 'SourceForge mirror (automatic server selection). The Windows x64 ZIP matched the GitHub SHA-256 for 7.2.9.'
+      '64bit'     = 'https://downloads.sourceforge.net/project/ayugram-desktop.mirror/$tag/AyuGram.zip'
+    }
+    @{
+      name        = 'netix'
+      description = 'SourceForge mirror (NetIX). The Windows x64 ZIP matched the GitHub SHA-256 for 7.2.9.'
+      '64bit'     = 'https://netix.dl.sourceforge.net/project/ayugram-desktop.mirror/$tag/AyuGram.zip'
+    }
+    @{
+      name        = 'pilotfiber'
+      description = 'SourceForge mirror (Pilot Fiber). The Windows x64 ZIP matched the GitHub SHA-256 for 7.2.9.'
+      '64bit'     = 'https://pilotfiber.dl.sourceforge.net/project/ayugram-desktop.mirror/$tag/AyuGram.zip'
+    }
+    @{
+      name        = 'phoenixnap'
+      description = 'SourceForge mirror (phoenixNAP). The Windows x64 ZIP matched the GitHub SHA-256 for 7.2.9.'
+      '64bit'     = 'https://phoenixnap.dl.sourceforge.net/project/ayugram-desktop.mirror/$tag/AyuGram.zip'
+    }
+  )
   'BYOND-512' = @(
     @{
       name        = 'secure.byond.com'
