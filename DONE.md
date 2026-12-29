@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 29 Dec 2026
+
+- [x] Prepared [ositools](docs/packages/ositools.md) updater v5 for Steam and GOG. [Windows and VirusTotal checks](docs/research/game-launchers.md#remaining-tasks) remain open.
+
 ## 26 Dec 2026
 
 - [x] **GLFW**: prepared [GLFW](docs/packages/glfw.md) 3.5.1; official binaries, SHA-256 and PE architectures verified; remaining Windows and VirusTotal checks in [research](docs/research/game-development.md#remaining-tasks).

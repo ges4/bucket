@@ -6,6 +6,8 @@ Planned work migrated from the [bucket TODO](../../TODO.md). This is a task inve
 
 ### Launchers and tools
 
+- [ ] [ositools](../packages/ositools.md) — verify unattended install, update and removal on Windows for Steam and GOG, including a secondary library, locked files, conflicting DLLs and multiple installations. Check the [v5 ZIP report](https://www.virustotal.com/gui/file/4fc709ff3474e28349d0696f9524fa59c203531364ff14c42b205694e365223f).
+
 - [ ] **Epic Games Launcher**: (proprietary) MSI, machine-wide, updates itself. To check: package that runs the MSI with `uninstaller`, or only a detection/shortcut package.
 - [ ] **Legendary**: open-source CLI client for the Epic Games Store ([legendary-gl/legendary](https://github.com/legendary-gl/legendary), GPL-3.0), alternative to Epic Games Launcher. To check: Windows exe in releases, config folder `%USERPROFILE%\.config\legendary` for `persist`, whether the project is still maintained (Heroic ships its own build); Extras has `legendary`?
 - [ ] **Heroic-Games-Launcher**: GUI for Epic, GOG and Amazon games ([Heroic-Games-Launcher/HeroicGamesLauncher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher), GPL-3.0); bundles Legendary, gogdl, Nile and comet. To check: portable build in releases, settings folder for `persist`, its updater; Extras has `heroic-games-launcher`?
