@@ -6,6 +6,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 - [x] Prepared [AQtion](docs/packages/aqtion.md) 1.3.8. [Validation](docs/research/quake.md#remaining-tasks) remains open.
 - [x] Prepared [Action-Quake-2](docs/packages/action-quake-2.md) 1.0. [Validation](docs/research/quake.md#remaining-tasks) remains open.
+- [x] Prepared [AQtion-Steam](docs/packages/aqtion-steam.md) steam. [Validation](docs/research/steam-games.md#remaining-tasks) remains open.
 - [x] Added [qBittorrent Enhanced Edition](docs/packages/qbittorrent-enhanced-edition.md) 5.3.2.10 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Added [qBittorrent](docs/packages/qbittorrent.md) 5.3.2 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Prepared [Urban-Terror](docs/packages/urban-terror.md) 4.3.4 from the official ZIP. [Windows and VirusTotal checks](docs/research/games.md#remaining-tasks) remain open.

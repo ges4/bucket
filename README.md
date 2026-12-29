@@ -217,6 +217,7 @@ scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; need
 | [`Rodina-Demo`](docs/packages/rodina-demo.md) | [raptormeat.itch.io/rodina](https://raptormeat.itch.io/rodina) (demo free) | Rodina 1.4 demo: seamless solar system, ship and on-foot combat; downloaded from itch.io with a pinned hash |
 | [`PlanetSide-2-LaunchPad`](docs/packages/planetside-2-launchpad.md) | [planetside2.com](https://www.planetside2.com) (Daybreak Game Company) | PlanetSide 2 through Daybreak's own launcher |
 | [`AQtion`](docs/packages/aqtion.md) | [actionquake/distrib](https://github.com/actionquake/distrib) | Standalone Action Quake 2 shooter for Windows x64. Alias [`Action-Quake-2`](docs/packages/action-quake-2.md) |
+| [`AQtion-Steam`](docs/packages/aqtion-steam.md) | [Steam app 1978800](https://store.steampowered.com/app/1978800/AQtion/) | AQtion launcher for Steam |
 | [`Urban-Terror`](docs/packages/urban-terror.md) | [urbanterror.info](https://www.urbanterror.info/) | Standalone multiplayer shooter, full ZIP |
 | [`UrTUpdater`](docs/packages/urtupdater.md) | [FrozenSand/UrTUpdater](https://github.com/FrozenSand/UrTUpdater) | Official updater for gesu/Urban-Terror |
 | [`King-Arthurs-Gold`](docs/packages/king-arthurs-gold.md) | [kag2d.com](https://kag2d.com) (Transhuman Design, free to play; [Steam app 219830](https://store.steampowered.com/app/219830/King_Arthurs_Gold/)) | King Arthur's Gold, through Steam or standalone |
@@ -232,6 +233,7 @@ scoop install gesu/Rodina-Demo              # needs DirectX June 2010 and VC++ 2
 scoop install gesu/PlanetSide-2-LaunchPad   # standalone, elevated shell
 scoop install gesu/AQtion                   # standalone Windows x64
 # scoop install gesu/Action-Quake-2        # alias of AQtion
+scoop install gesu/AQtion-Steam             # Steam launcher
 scoop install gesu/Urban-Terror             # Standalone multiplayer shooter, full ZIP
 scoop install gesu/UrTUpdater               # Official updater for gesu/Urban-Terror
 scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
