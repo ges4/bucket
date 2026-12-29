@@ -1,0 +1,55 @@
+{
+    "version": "7.2.9",
+    "description": "Unofficial Telegram Desktop client with ghost mode, local message history and custom fonts.",
+    "homepage": "https://github.com/AyuGram/AyuGramDesktop",
+    "license": {
+        "identifier": "GPL-3.0-only",
+        "url": "https://github.com/AyuGram/AyuGramDesktop/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Your session, settings and local message history stay in %USERPROFILE%\\scoop\\persist\\AyuGram\\tdata.",
+        "Close AyuGram in the system tray before updating. The bundled updater is removed. Use 'scoop update AyuGram'."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v7.2.9/AyuGram.zip",
+            "hash": "69aab831164169a6713314bb06792314d4e3af8fba6f1cfbdf2cdcbf44364684"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error 'Install AyuGram without -g to keep Telegram sessions private to each Windows user.'; break }",
+        "if ($cmd -eq 'install') {",
+        "  $busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "  if (!(Test-Path -LiteralPath $busyCheck)) { error \"Cannot check whether $app is in use: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; break }",
+        "  $busy = @(& $busyCheck -ProcessName 'AyuGram' -Path $persist_dir)",
+        "  if ($busy) { error \"$app is in use. Close it (and anything holding its files open) and try again:`n  $($busy -join \"`n  \")\"; break }",
+        "}",
+        "Remove-Item -LiteralPath (Join-Path $dir 'Updater.exe') -Force -ErrorAction Stop"
+    ],
+    "pre_uninstall": [
+        "$busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "# Without the helper (e.g. the bucket was removed) only warn: uninstalling must stay possible.",
+        "if (!(Test-Path -LiteralPath $busyCheck)) { warn \"Cannot check whether $app is in use: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; return }",
+        "$busy = @(& $busyCheck -ProcessName 'AyuGram' -Path $persist_dir)",
+        "if ($busy) { error \"$app is in use. Close it (and anything holding its files open) and try again:`n  $($busy -join \"`n  \")\"; break }"
+    ],
+    "shortcuts": [
+        [
+            "AyuGram.exe",
+            "AyuGram",
+            "-noupdate"
+        ]
+    ],
+    "persist": "tdata",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AyuGram/AyuGramDesktop/releases/download/v$version/AyuGram.zip"
+            }
+        },
+        "hash": {
+            "mode": "github"
+        }
+    }
+}

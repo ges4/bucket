@@ -4,6 +4,7 @@
 
 | File | Size | Notes |
 |---|---|---|
+| [`ayugram-192.png`](../icons/ayugram-192.png) | 192×192 | [AyuGram 7.2.9 logo](https://github.com/AyuGram/AyuGramDesktop/blob/v7.2.9/.github/AyuGram.png), scaled from 128×128 with Lanczos. [Project license](https://github.com/AyuGram/AyuGramDesktop/blob/v7.2.9/LICENSE) (GPL-3.0), no separate logo license identified. |
 | [`qbittorrent-enhanced-edition-192.png`](../icons/qbittorrent-enhanced-edition-192.png) | 192×192 | Icon resource 6 from [`c0re100/qBittorrent-Enhanced-Edition` 5.3.2.10](https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/tag/release-5.3.2.10) x64 `qbittorrent.exe`, scaled from 256×256 with Lanczos. [GPL-3.0-or-later](https://github.com/c0re100/qBittorrent-Enhanced-Edition/blob/release-5.3.2.10/COPYING) |
 | [`qbittorrent-192.png`](../icons/qbittorrent-192.png) | 192×192 | Icon resource 6 from [`qbittorrent/qBittorrent` 5.3.2](https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2) x64 `qbittorrent.exe`, scaled from 256×256 with Lanczos. [GPL-3.0-or-later](https://github.com/qbittorrent/qBittorrent/blob/release-5.3.2/COPYING) |
 | [`unity-assets-explorer-test-192.png`](../icons/unity-assets-explorer-test-192.png) | 192×192 | Embedded icon from the [preserved 1.5 test executable](https://archive.org/details/unity-assets-explorer), rendered at 192×192; license and primary icon resource not confirmed. |
