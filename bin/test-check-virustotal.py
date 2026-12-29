@@ -276,8 +276,22 @@ class CacheTests(unittest.TestCase):
         self.assertEqual(vt.exit_code([{'status': status}]), int(status not in ('NO_DETECTIONS', 'NO_REPORT')))
     self.assertEqual(vt.exit_code([]), 1)
 
+  def test_incomplete_report_is_retried_and_manual_check_stays_strict(self):
+    groups = {A: ['A'], B: ['B']}
+    rows, calls, _ = self.check(groups, {}, [({'status': 'INCOMPLETE'}, False), (CLEAN, False)])
+    self.assertEqual(calls, [A, B])
+    self.assertEqual(rows[0]['status'], 'INCOMPLETE')
+    self.assertEqual(vt.exit_code(rows, scheduled=True), 0)
+    self.assertEqual(vt.exit_code(rows), 1)
+    cache = vt.load_cache(self.path)
+    self.assertEqual(set(cache), {B})
+    rows, calls, _ = self.check(groups, cache, [(CLEAN, False)])
+    self.assertEqual(calls, [A])
+    self.assertEqual(vt.exit_code(rows), 0)
+
   def test_scheduled_exit_codes(self):
     expected = [
+      {'status': 'INCOMPLETE'},
       {'status': 'DETECTED'},
       {'status': 'NOT_CHECKED', 'note': 'Request limit reached'},
       {'status': 'NOT_CHECKED', 'note': 'Shared quota reserve reached'},
@@ -285,7 +299,6 @@ class CacheTests(unittest.TestCase):
     self.assertEqual(vt.exit_code(expected, scheduled=True), 0)
     for row in (
         {'status': 'ERROR'},
-        {'status': 'INCOMPLETE'},
         {'status': 'NOT_CHECKED', 'note': 'API stopped'},
         {'status': 'NOT_CHECKED', 'note': 'Quota check failed'}):
       with self.subTest(row=row):
