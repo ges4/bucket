@@ -7,6 +7,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 - [x] Added [qBittorrent Enhanced Edition](docs/packages/qbittorrent-enhanced-edition.md) 5.3.2.10 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Added [qBittorrent](docs/packages/qbittorrent.md) 5.3.2 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Prepared [Urban-Terror](docs/packages/urban-terror.md) 4.3.4 from the official ZIP. [Windows and VirusTotal checks](docs/research/games.md#remaining-tasks) remain open.
+- [x] Prepared [UrTUpdater](docs/packages/urtupdater.md) 4.0.3 from the official ZIP. [Windows and VirusTotal checks](docs/research/games.md#remaining-tasks) remain open.
 - [x] Prepared [ositools](docs/packages/ositools.md) updater v5 for Steam and GOG. [Windows and VirusTotal checks](docs/research/game-launchers.md#remaining-tasks) remain open.
 
 ## 26 Dec 2026

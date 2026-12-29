@@ -15,7 +15,9 @@ Use **Urban Terror** in Scoop Apps. The shortcut sets `fs_homepath` to the persi
 
 The [Games manifest](https://github.com/ScoopInstaller/Games/blob/HEAD/bucket/urbanterror.json) uses the same shortcut and persists the entire game data directory. Back up personal files, uninstall `urbanterror` without purging and copy only personal settings, maps and demos into the new profile. No files are imported automatically. Registered standalone copies remain separate.
 
-Close both clients, the dedicated server and the updater before changes. Ordinary uninstall keeps persisted files. `scoop uninstall -p Urban-Terror` removes them. No file or URL associations are registered.
+The optional [UrTUpdater](urtupdater.md) uses this same per-user installation. Remove the updater first when uninstalling the game.
+
+Close the client, the dedicated server and the updater before changes. Ordinary uninstall keeps persisted files. `scoop uninstall -p Urban-Terror` removes them. No file or URL associations are registered.
 
 ## Verification
 

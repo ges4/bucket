@@ -7,6 +7,7 @@ Planned work migrated from the [bucket TODO](../../TODO.md). This is a task inve
 ### Other games
 
 - [ ] [Urban-Terror](../packages/urban-terror.md) 4.3.4 — check VirusTotal and test unattended install, shortcut launch, update, uninstall and reinstall on Windows. Verify profile retention and the games/urbanterror conflict.
+- [ ] [UrTUpdater](../packages/urtupdater.md) 4.0.3 — check VirusTotal and test unattended install, shortcut launch, update, uninstall and reinstall on Windows. Verify detection of the existing q3ut4 folder, updater restoration after game updates and preservation of the game after updater removal.
 - [ ] **The-Powder-Toy** and **OpenTTD**: both are open source with standalone builds ([powdertoy.co.uk](https://powdertoy.co.uk/), GPL-3.0; [openttd.org](https://www.openttd.org/), GPL-2.0): standalone packages, or Steam-launcher packages like [`PlanetSide-2`](../packages/planetside-2.md)?
 - [ ] **RPG Maker**: Proprietary and paid (Gotcha Gotcha Games / Kadokawa). To check: whether the official free trial of RPG Maker MZ (rpgmakerweb.com) can be packaged, the old free RTP packages (RPG Maker 2000/2003/XP/VX/VX Ace RTP, needed to play games made with them: likely the best fit), and the Steam versions as launcher packages.
 - [ ] **INCorporated TechDemo (2005-10-04)**: Galahan Games' free tech demo. To check: an official or archived download, licence, whether it still runs.
