@@ -665,7 +665,7 @@ scoop install gesu/WordCraft # conflicts with extras/wordcraft
 | Package | Upstream | About |
 |---|---|---|
 | [`FFmpeg-yt-dlp`](docs/packages/ffmpeg-yt-dlp.md) | [yt-dlp/FFmpeg-Builds](https://github.com/yt-dlp/FFmpeg-Builds) (GPL) | FFmpeg (ffmpeg, ffprobe, ffplay) built by the yt-dlp team, daily builds of master, shared libraries |
-| [`FastStone-Image-Viewer`](docs/packages/faststone-image-viewer.md) | [faststone.org](https://www.faststone.org/FSViewerDetail.htm) (freeware for personal and educational use) | Fast image browser, viewer and batch converter; portable, settings in persist |
+| [`FastStone-Image-Viewer`](docs/packages/faststone-image-viewer.md) | [faststone.org](https://www.faststone.org/FSViewerDetail.htm) (freeware for personal and educational use) | Fast image browser, viewer and batch converter; portable, settings in persist; alias [`fs-viewer`](docs/packages/fs-viewer.md) |
 | [`FileBot`](docs/packages/filebot.md) | [filebot.net](https://www.filebot.net/) (shareware) | Rename and organize movies and TV shows, fetch subtitles. Portable x64 with Java |
 | [`Inkscape`](docs/packages/inkscape.md) | [inkscape.org](https://inkscape.org/) (GPL-3.0-or-later) | Vector graphics editor, native SVG; x64 and ARM64, separate portable profile |
 | [`Paint.NET`](docs/packages/paint.net.md)[`-5`](docs/packages/paint.net-5.md) | [getpaint.net](https://www.getpaint.net) (freeware) | Image and photo editor with layers, effects and plugins; portable, settings and plugins in persist; Windows 10+ |
