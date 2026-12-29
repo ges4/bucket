@@ -1,8 +1,8 @@
 {
-  "snapshot_sha256": "198129ad64d9e7ed1c292ec6181d895fbde6a12c9248246cfa8f5c2f8671708f",
-  "manifests": 658,
+  "snapshot_sha256": "e8c90bf0268ee400317f7176cdab4b25f105cfb0190204aff7e517c350f56d6d",
+  "manifests": 659,
   "applications": 542,
-  "aliases": 116,
+  "aliases": 117,
   "deprecated": 3,
   "eligible": 542,
   "deprecated_names": [
@@ -13,9 +13,9 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 600,
+      "manifests": 601,
       "applications": 484,
-      "aliases": 116,
+      "aliases": 117,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -539,6 +539,7 @@
         "Heltec-RadioCore-RC52-USB-Driver",
         "Heltec-USB-Driver",
         "Heltec-V4-USB-JTAG-Driver",
+        "KSP-Mod-Manager",
         "LILYGO-T-Echo-Plus-USB-Driver",
         "LILYGO-T-Echo-USB-Driver",
         "Launcher-All",
@@ -3504,6 +3505,7 @@
     "Heltec-RadioCore-RC52-USB-Driver",
     "Heltec-USB-Driver",
     "Heltec-V4-USB-JTAG-Driver",
+    "KSP-Mod-Manager",
     "LILYGO-T-Echo-Plus-USB-Driver",
     "LILYGO-T-Echo-USB-Driver",
     "Launcher-All",
