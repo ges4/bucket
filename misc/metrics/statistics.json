@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "5bc34148b525d797bdf7cc526f357398f1814b5633277605a53fc6ea6e9dac56",
-  "manifests": 650,
-  "applications": 535,
+  "snapshot_sha256": "b098dd53190b7b8f1bfb658a37a2150745627ff5ac23d2b37c77408655dc62a7",
+  "manifests": 652,
+  "applications": 537,
   "aliases": 115,
   "deprecated": 3,
-  "eligible": 535,
+  "eligible": 537,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 592,
-      "applications": 477,
+      "manifests": 594,
+      "applications": 479,
       "aliases": 115,
       "application_names": [
         "3X-UI",
@@ -482,6 +482,8 @@
         "ositools",
         "osmo-fl2k",
         "platform-tools",
+        "qBittorrent",
+        "qBittorrent-Enhanced-Edition",
         "runetfreedom-russia-v2ray-rules-dat",
         "scoop-search",
         "simplewall",
@@ -695,7 +697,7 @@
     "x86": {
       "declared": 121,
       "unknown": 259,
-      "not_declared": 155,
+      "not_declared": 157,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1229,6 +1231,8 @@
         "opencode",
         "ositools",
         "q-DNS",
+        "qBittorrent",
+        "qBittorrent-Enhanced-Edition",
         "scoop-search",
         "yt-dlp",
         "yt-dlp-nightly",
@@ -1239,7 +1243,7 @@
       ]
     },
     "x64": {
-      "declared": 278,
+      "declared": 280,
       "unknown": 257,
       "not_declared": 0,
       "declared_names": [
@@ -1511,6 +1515,8 @@
         "ositools",
         "osmo-fl2k",
         "q-DNS",
+        "qBittorrent",
+        "qBittorrent-Enhanced-Edition",
         "scoop-search",
         "simplewall",
         "simplewall-beta",
@@ -1786,7 +1792,7 @@
     "arm64": {
       "declared": 147,
       "unknown": 267,
-      "not_declared": 121,
+      "not_declared": 123,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2322,6 +2328,8 @@
         "mtk_uartboot",
         "ositools",
         "osmo-fl2k",
+        "qBittorrent",
+        "qBittorrent-Enhanced-Edition",
         "scoop-search",
         "zapret",
         "zapret-discord-youtube-1",
@@ -2333,7 +2341,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 382,
+    "floss": 384,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2707,6 +2715,8 @@
       "ositools",
       "osmo-fl2k",
       "q-DNS",
+      "qBittorrent",
+      "qBittorrent-Enhanced-Edition",
       "runetfreedom-russia-v2ray-rules-dat",
       "scoop-search",
       "simplewall",
@@ -2881,7 +2891,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.4,
+    "floss_percent": 71.5,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3404,6 +3414,8 @@
       "osmo-fl2k": "GPL-2.0-or-later",
       "platform-tools": "Proprietary",
       "q-DNS": "GPL-3.0-only",
+      "qBittorrent": "GPL-3.0-or-later",
+      "qBittorrent-Enhanced-Edition": "GPL-3.0-or-later",
       "runetfreedom-russia-v2ray-rules-dat": "GPL-3.0-only",
       "scoop-search": "MIT",
       "simplewall": "GPL-3.0-only",
@@ -3420,10 +3432,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 438,
-  "autoupdate": 434,
+  "checkver": 440,
+  "autoupdate": 436,
   "checkver_percent": 81.9,
-  "autoupdate_percent": 81.1,
+  "autoupdate_percent": 81.2,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
