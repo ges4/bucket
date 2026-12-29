@@ -4,6 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 29 Dec 2026
 
+- [x] Added [FileBot](docs/packages/filebot.md) 5.3.1 for Windows x64 with its bundled Java runtime and persistent data.
 - [x] Added [AyuGram](docs/packages/ayugram.md) 7.2.9 for Windows x64 with a persistent profile and a UniGetUI icon.
 - [x] Prepared [AQtion](docs/packages/aqtion.md) 1.3.8. [Validation](docs/research/quake.md#remaining-tasks) remains open.
 - [x] Prepared [Action-Quake-2](docs/packages/action-quake-2.md) 1.0. [Validation](docs/research/quake.md#remaining-tasks) remains open.

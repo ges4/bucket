@@ -1,0 +1,62 @@
+{
+    "version": "5.3.1",
+    "description": "Organize and rename movies, TV shows and anime, match episodes and download subtitles.",
+    "homepage": "https://www.filebot.net/",
+    "license": {
+        "identifier": "Shareware",
+        "url": "https://www.filebot.net/eula.html"
+    },
+    "notes": [
+        "FileBot includes Java. Continued use after evaluation requires a FileBot license.",
+        "Close FileBot before updating. Scoop preserves the portable data folder, including settings.properties."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://get.filebot.net/filebot/FileBot_5.3.1/FileBot_5.3.1-portable.zip",
+            "hash": "15b615c740d744b033c885e790bf6f85a895374c44e17a20006bc8f1cccf1c3b"
+        }
+    },
+    "pre_install": [
+        "if ($cmd -eq 'install') {",
+        "  $busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "  if (!(Test-Path -LiteralPath $busyCheck)) { error \"Cannot check whether $app is in use: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; break }",
+        "  $busy = @(& $busyCheck -ProcessName 'filebot', 'filebot.launcher' -Path $persist_dir)",
+        "  if ($busy) { error \"$app is in use. Close it (and anything holding its files open) and try again:`n  $($busy -join \"`n  \")\"; break }",
+        "  $finder = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Find-CommandConflict.ps1'",
+        "  if (!(Test-Path -LiteralPath $finder)) { error 'Missing command conflict helper. Update the bucket first.'; break }",
+        "  $copies = @(& $finder -App $app -Command 'filebot' -ShimDir \"$scoopdir\\shims\", \"$globaldir\\shims\")",
+        "  $owners = @($copies | Where-Object Kind -eq 'Scoop' | ForEach-Object Owner | Select-Object -Unique)",
+        "  if ($owners) { error \"The filebot command belongs to $($owners -join ', '). Remove the conflicting package before retrying. Scoop has already unpacked $app and will clean up on retry.\"; break }",
+        "  if ($copies | Where-Object Kind -eq 'Outside') { warn 'Another filebot command is on PATH. Use Get-Command filebot -All to check precedence.' }",
+        "}"
+    ],
+    "pre_uninstall": [
+        "$busyCheck = Join-Path (Find-BucketDirectory -Name $bucket -Root) 'scripts\\common\\Test-AppBusy.ps1'",
+        "# Without the helper (e.g. the bucket was removed) only warn: uninstalling must stay possible.",
+        "if (!(Test-Path -LiteralPath $busyCheck)) { warn \"Cannot check whether $app is in use: '$($busyCheck -replace [regex]::Escape($env:USERPROFILE), '%USERPROFILE%')' is missing.\"; return }",
+        "$busy = @(& $busyCheck -ProcessName 'filebot', 'filebot.launcher' -Path $persist_dir)",
+        "if ($busy) { error \"$app is in use. Close it (and anything holding its files open) and try again:`n  $($busy -join \"`n  \")\"; break }"
+    ],
+    "bin": "filebot.exe",
+    "shortcuts": [
+        [
+            "filebot.launcher.exe",
+            "FileBot"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "url": "https://www.filebot.net/download.html",
+        "regex": "FileBot_([\\d.]+)-portable\\.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://get.filebot.net/filebot/FileBot_$version/FileBot_$version-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
