@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "b098dd53190b7b8f1bfb658a37a2150745627ff5ac23d2b37c77408655dc62a7",
-  "manifests": 652,
-  "applications": 537,
+  "snapshot_sha256": "d335f5dc59732cb75b903a0743dac81100c6bd3b9c14c13bae0822d5074fefac",
+  "manifests": 654,
+  "applications": 539,
   "aliases": 115,
   "deprecated": 3,
-  "eligible": 537,
+  "eligible": 539,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 594,
-      "applications": 479,
+      "manifests": 596,
+      "applications": 481,
       "aliases": 115,
       "application_names": [
         "3X-UI",
@@ -421,6 +421,8 @@
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "Unity-Assets-Explorer-Test",
+        "UrTUpdater",
+        "Urban-Terror",
         "VCRedist-10",
         "VCRedist-11",
         "VCRedist-12",
@@ -696,7 +698,7 @@
   "architectures": {
     "x86": {
       "declared": 121,
-      "unknown": 259,
+      "unknown": 261,
       "not_declared": 157,
       "declared_names": [
         "7zip",
@@ -1055,6 +1057,8 @@
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
         "Unity-Assets-Explorer-Test",
+        "UrTUpdater",
+        "Urban-Terror",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1244,7 +1248,7 @@
     },
     "x64": {
       "declared": 280,
-      "unknown": 257,
+      "unknown": 259,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1761,6 +1765,8 @@
         "Twine-1",
         "USB-Serial-Drivers-All-With-FTDI",
         "Unity-Assets-Explorer-Test",
+        "UrTUpdater",
+        "Urban-Terror",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -1791,7 +1797,7 @@
     },
     "arm64": {
       "declared": 147,
-      "unknown": 267,
+      "unknown": 269,
       "not_declared": 123,
       "declared_names": [
         "7zip",
@@ -2184,6 +2190,8 @@
         "UltraVNC-Server",
         "UltraVNC-Viewer",
         "Unity-Assets-Explorer-Test",
+        "UrTUpdater",
+        "Urban-Terror",
         "VCRedist-7.0",
         "VCRedist-7.1",
         "VSTOR-4",
@@ -2341,11 +2349,11 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 384,
+    "floss": 385,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 47,
+    "unknown": 48,
     "floss_names": [
       "3X-UI",
       "ADB-Explorer",
@@ -2673,6 +2681,7 @@
       "UltraVNC-Repeater",
       "UltraVNC-Server",
       "UltraVNC-Viewer",
+      "UrTUpdater",
       "UsbDk",
       "VCRedist-AIO",
       "VectorCraft",
@@ -2879,6 +2888,7 @@
       "Seeed-Drivers-All",
       "SumatraPDF",
       "Unity-Assets-Explorer-Test",
+      "Urban-Terror",
       "Vulkan-SDK",
       "WEMOS-Drivers-All",
       "WinDivert",
@@ -2891,7 +2901,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.5,
+    "floss_percent": 71.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3341,6 +3351,8 @@
       "UltraVNC-Server": "GPL-3.0-or-later",
       "UltraVNC-Viewer": "GPL-3.0-or-later",
       "Unity-Assets-Explorer-Test": "Unknown",
+      "UrTUpdater": "LGPL-2.1-or-later",
+      "Urban-Terror": "LicenseRef-Urban-Terror",
       "UsbDk": "Apache-2.0",
       "VCRedist-10": "Proprietary",
       "VCRedist-11": "Proprietary",
@@ -3432,10 +3444,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 440,
-  "autoupdate": 436,
-  "checkver_percent": 81.9,
-  "autoupdate_percent": 81.2,
+  "checkver": 442,
+  "autoupdate": 438,
+  "checkver_percent": 82.0,
+  "autoupdate_percent": 81.3,
   "alias_names": [
     "Android-Drivers-All",
     "Arduino-IDE",
