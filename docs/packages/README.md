@@ -150,6 +150,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`NBT-Explorer`](nbt-explorer.md)
 - [`NBT-Studio`](nbt-studio.md)
 - [`Ncat`](ncat.md)
+- [`Ndiff`](ndiff.md)
 - [`NetFx`](netfx.md)
 - [`NetFx-3`](netfx-3.md)
 - [`NetFx-3.5`](netfx-3.5.md)
