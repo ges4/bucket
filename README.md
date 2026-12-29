@@ -254,7 +254,7 @@ scoop install gesu/Firestorm-Viewer        # third-party Second Life viewer
 | [`CKAN-NetFx-Dev`](docs/packages/ckan-netfx-dev.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Development channel, .NET Framework 4.8.1 |
 | [`CKAN-Dev`](docs/packages/ckan-dev.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Development channel, self-contained .NET 10 x64 |
 | [`KML`](docs/packages/kml.md) | [my-th-os/KML](https://github.com/my-th-os/KML) | Save file editor for Kerbal Space Program (Kerbal Markup Lister) |
-| [`KSP-Mod-Admin`](docs/packages/ksp-mod-admin.md) | [MacTee/KSP-Mod-Admin-aOS](https://github.com/MacTee/KSP-Mod-Admin-aOS) (CC BY-NC-SA 3.0 DE) | Mod manager for Kerbal Space Program from archives and URLs (abandoned since 2019) |
+| [`KSP-Mod-Admin`](docs/packages/ksp-mod-admin.md) | [MacTee/KSP-Mod-Admin-aOS](https://github.com/MacTee/KSP-Mod-Admin-aOS) (CC BY-NC-SA 3.0 DE) | Mod manager for Kerbal Space Program from archives and URLs (abandoned since 2019). Search alias [`KSP-Mod-Manager`](docs/packages/ksp-mod-manager.md) |
 | [`KSP-Retooled-Launcher`](docs/packages/ksp-retooled-launcher.md) | [KSP1Retooled/launcher](https://github.com/KSP1Retooled/launcher) | Installs KSP Retooled, the community continuation of Kerbal Space Program 1, by patching a stock KSP 1.12.5 |
 | [`ositools`](docs/packages/ositools.md) | [Norbyte/ositools](https://github.com/Norbyte/ositools) (MIT) | Script Extender updater for Divinity: Original Sin 2 Definitive Edition (Steam or GOG) |
 | [`Americas-Launcher`](docs/packages/americas-launcher.md) | [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) | Xbox Series X/S GDK compatibility runner launcher for your own game files |
@@ -275,6 +275,7 @@ scoop install gesu/CKAN            # KSP mod manager, .NET 10 build
 scoop install gesu/CKAN-NetFx      # KSP mod manager, .NET Framework build; one of the two
 scoop install gesu/KML             # KSP save file editor
 scoop install gesu/KSP-Mod-Admin   # KSP mod manager, abandoned
+scoop install gesu/KSP-Mod-Manager # alias of KSP-Mod-Admin
 scoop install gesu/KSP-Retooled-Launcher   # KSP Retooled, needs a stock KSP 1.12.5
 scoop install gesu/ositools                # Divinity Script Extender updater
 scoop install gesu/Americas-Launcher       # Xbox GDK runners, needs your own game files
