@@ -164,6 +164,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Notepad3`](notepad3.md)
 - [`NotepadPP`](notepadpp.md)
 - [`Npcap`](npcap.md)
+- [`Nping`](nping.md)
 - [`OCCT`](occt.md)
 - [`Ollama`](ollama.md)
 - [`Ollama-App`](ollama-app.md)

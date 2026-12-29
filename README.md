@@ -573,6 +573,7 @@ scoop install gesu/Mono.Nat   # built at install; needs the .NET SDK (gesu/DotNe
 | [`Nmap`](docs/packages/nmap.md) | [nmap.org](https://nmap.org) | Network scanner with the Zenmap GUI, Ncat, Nping and Ndiff |
 | [`Nmap-CLI`](docs/packages/nmap-cli.md) | [nmap.org](https://nmap.org) | Nmap command-line scanner with scripts and data files |
 | [`Ncat`](docs/packages/ncat.md) | [nmap.org](https://nmap.org) | Command-line networking utility with TLS support |
+| [`Nping`](docs/packages/nping.md) | [nmap.org](https://nmap.org) | Command-line packet generator and response analyzer |
 | [`Wireshark`](docs/packages/wireshark.md) | [wireshark.org](https://www.wireshark.org) | Protocol analyzer with TShark and the other command-line tools; settings in persist |
 
 ```powershell
@@ -580,6 +581,7 @@ scoop install gesu/Nmap        # conflicts with main/nmap; capturing needs gesu/
 # Or choose components individually
 scoop install gesu/Nmap-CLI
 scoop install gesu/Ncat
+scoop install gesu/Nping
 scoop install gesu/Wireshark   # conflicts with extras/wireshark; capturing needs gesu/Npcap
 ```
 
