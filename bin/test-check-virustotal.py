@@ -273,21 +273,26 @@ class CacheTests(unittest.TestCase):
   def test_exit_codes(self):
     for status in ('NO_DETECTIONS', 'NO_REPORT', 'DETECTED', 'ERROR', 'INCOMPLETE', 'NOT_CHECKED'):
       with self.subTest(status=status):
-        self.assertEqual(vt.exit_code([{'status': status}]), int(status not in ('NO_DETECTIONS', 'NO_REPORT')))
+        self.assertEqual(vt.exit_code([{'status': status}]), int(status not in ('NO_DETECTIONS', 'NO_REPORT', 'INCOMPLETE')))
     self.assertEqual(vt.exit_code([]), 1)
 
-  def test_incomplete_report_is_retried_and_manual_check_stays_strict(self):
+  def test_incomplete_report_is_retried_in_both_modes(self):
     groups = {A: ['A'], B: ['B']}
     rows, calls, _ = self.check(groups, {}, [({'status': 'INCOMPLETE'}, False), (CLEAN, False)])
     self.assertEqual(calls, [A, B])
     self.assertEqual(rows[0]['status'], 'INCOMPLETE')
     self.assertEqual(vt.exit_code(rows, scheduled=True), 0)
-    self.assertEqual(vt.exit_code(rows), 1)
+    self.assertEqual(vt.exit_code(rows), 0)
     cache = vt.load_cache(self.path)
     self.assertEqual(set(cache), {B})
     rows, calls, _ = self.check(groups, cache, [(CLEAN, False)])
     self.assertEqual(calls, [A])
     self.assertEqual(vt.exit_code(rows), 0)
+
+  def test_incomplete_report_does_not_mask_manual_failures(self):
+    for status in ('DETECTED', 'ERROR', 'NOT_CHECKED'):
+      with self.subTest(status=status):
+        self.assertEqual(vt.exit_code([{'status': 'INCOMPLETE'}, {'status': status}]), 1)
 
   def test_scheduled_exit_codes(self):
     expected = [

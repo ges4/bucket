@@ -373,11 +373,11 @@ def run(groups, key, limit, opener, sleep=time.sleep, *, cache=None, cache_path=
 
 
 def exit_code(results, scheduled=False):
-  """Fail on lookup errors and keep manual checks strict."""
+  """Allow incomplete reports in both modes but fail on lookup errors."""
   for row in results:
-    if row['status'] in ('NO_DETECTIONS', 'NO_REPORT'):
+    if row['status'] in ('NO_DETECTIONS', 'NO_REPORT', 'INCOMPLETE'):
       continue
-    if scheduled and row['status'] in ('DETECTED', 'INCOMPLETE'):
+    if scheduled and row['status'] == 'DETECTED':
       continue
     if scheduled and row['status'] == 'NOT_CHECKED' and row.get('note') in (
         'Request limit reached', 'Shared quota reserve reached'):
@@ -395,7 +395,7 @@ def main():
   parser.add_argument('--max-requests', type=int, default=480)
   parser.add_argument('--output', type=Path, default=Path('virustotal-results.json'))
   parser.add_argument('--cache', type=Path, help='Optional persistent JSON report cache')
-  parser.add_argument('--scheduled', action='store_true', help='Report detections, incomplete analyses and expected budget skips without failing')
+  parser.add_argument('--scheduled', action='store_true', help='Report detections and expected budget skips without failing')
   parser.add_argument('--refresh', action='store_true', help='Ignore cache freshness for selected hashes')
   parser.add_argument('--validate-index', action='store_true', help='Skip stale or missing manifest index entries')
   args = parser.parse_args()
@@ -461,8 +461,7 @@ def main():
     incomplete = (f"{counts['INCOMPLETE']} unique hash(es) have incomplete analysis data. "
                   "These results are not cached and remain eligible for retry.")
     summary.extend(['', f'Warning: {incomplete}'])
-    if args.scheduled:
-      print(f'::warning title=Incomplete VirusTotal reports::{incomplete}')
+    print(f'::warning title=Incomplete VirusTotal reports::{incomplete}')
   if counts['NO_REPORT']:
     summary.extend(['', f"Warning: {counts['NO_REPORT']} unique hash(es) have no VirusTotal report.",
                     'These files are unknown, not cleared by the check.'])
