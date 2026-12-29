@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "1fe671cc96d7c2ac0ac5622899dd7ee264c5947595f1480237b0adb466ed1b14",
-  "manifests": 649,
-  "applications": 534,
+  "snapshot_sha256": "5bc34148b525d797bdf7cc526f357398f1814b5633277605a53fc6ea6e9dac56",
+  "manifests": 650,
+  "applications": 535,
   "aliases": 115,
   "deprecated": 3,
-  "eligible": 534,
+  "eligible": 535,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 591,
-      "applications": 476,
+      "manifests": 592,
+      "applications": 477,
       "aliases": 115,
       "application_names": [
         "3X-UI",
@@ -479,6 +479,7 @@
         "mpv",
         "mpv-chapterskip",
         "opencode",
+        "ositools",
         "osmo-fl2k",
         "platform-tools",
         "runetfreedom-russia-v2ray-rules-dat",
@@ -611,7 +612,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.1
+      "application_percent": 89.2
     },
     "daily": {
       "manifests": 50,
@@ -670,7 +671,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.4
+      "application_percent": 9.3
     },
     "eol": {
       "manifests": 8,
@@ -694,7 +695,7 @@
     "x86": {
       "declared": 121,
       "unknown": 259,
-      "not_declared": 154,
+      "not_declared": 155,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1226,6 +1227,7 @@
         "innoextract-crazy-max",
         "mtk_uartboot",
         "opencode",
+        "ositools",
         "q-DNS",
         "scoop-search",
         "yt-dlp",
@@ -1237,7 +1239,7 @@
       ]
     },
     "x64": {
-      "declared": 277,
+      "declared": 278,
       "unknown": 257,
       "not_declared": 0,
       "declared_names": [
@@ -1506,6 +1508,7 @@
         "mtg-multi",
         "mtk_uartboot",
         "opencode",
+        "ositools",
         "osmo-fl2k",
         "q-DNS",
         "scoop-search",
@@ -1783,7 +1786,7 @@
     "arm64": {
       "declared": 147,
       "unknown": 267,
-      "not_declared": 120,
+      "not_declared": 121,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2317,6 +2320,7 @@
         "iloader",
         "innoextract-crazy-max",
         "mtk_uartboot",
+        "ositools",
         "osmo-fl2k",
         "scoop-search",
         "zapret",
@@ -2329,7 +2333,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 381,
+    "floss": 382,
     "proprietary": 106,
     "source_available": 0,
     "mixed": 0,
@@ -2700,6 +2704,7 @@
       "mtg-multi",
       "mtk_uartboot",
       "opencode",
+      "ositools",
       "osmo-fl2k",
       "q-DNS",
       "runetfreedom-russia-v2ray-rules-dat",
@@ -2876,7 +2881,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.3,
+    "floss_percent": 71.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3395,6 +3400,7 @@
       "mtg-multi": "MIT",
       "mtk_uartboot": "AGPL-3.0-only",
       "opencode": "MIT",
+      "ositools": "MIT",
       "osmo-fl2k": "GPL-2.0-or-later",
       "platform-tools": "Proprietary",
       "q-DNS": "GPL-3.0-only",
@@ -3414,9 +3420,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 437,
-  "autoupdate": 433,
-  "checkver_percent": 81.8,
+  "checkver": 438,
+  "autoupdate": 434,
+  "checkver_percent": 81.9,
   "autoupdate_percent": 81.1,
   "alias_names": [
     "Android-Drivers-All",
