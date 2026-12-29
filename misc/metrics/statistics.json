@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "c16b332f60e7937faacdd43f0765d5e113a5443c6effa827cedc73a5ce4c5628",
-  "manifests": 657,
-  "applications": 541,
+  "snapshot_sha256": "198129ad64d9e7ed1c292ec6181d895fbde6a12c9248246cfa8f5c2f8671708f",
+  "manifests": 658,
+  "applications": 542,
   "aliases": 116,
   "deprecated": 3,
-  "eligible": 541,
+  "eligible": 542,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 599,
-      "applications": 483,
+      "manifests": 600,
+      "applications": 484,
       "aliases": 116,
       "application_names": [
         "3X-UI",
@@ -34,6 +34,7 @@
         "ArtCraft",
         "ArtCraft-Launcher",
         "AspNet-4",
+        "AyuGram",
         "BOSSA-Seeeduino",
         "BYOND-512",
         "BYOND-513",
@@ -702,7 +703,7 @@
     "x86": {
       "declared": 121,
       "unknown": 262,
-      "not_declared": 158,
+      "not_declared": 159,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1101,6 +1102,7 @@
         "Arduino-Lab-for-MicroPython",
         "ArtCraft",
         "ArtCraft-Launcher",
+        "AyuGram",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -1252,7 +1254,7 @@
       ]
     },
     "x64": {
-      "declared": 281,
+      "declared": 282,
       "unknown": 260,
       "not_declared": 0,
       "declared_names": [
@@ -1267,6 +1269,7 @@
         "Arduino-Lab-for-MicroPython",
         "ArtCraft",
         "ArtCraft-Launcher",
+        "AyuGram",
         "Bambu-Studio",
         "Bulk-Crap-Uninstaller",
         "Bun",
@@ -1805,7 +1808,7 @@
     "arm64": {
       "declared": 147,
       "unknown": 270,
-      "not_declared": 124,
+      "not_declared": 125,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2235,6 +2238,7 @@
         "Arduino-IDE-2",
         "Arduino-Lab-for-MicroPython",
         "ArtCraft",
+        "AyuGram",
         "Bambu-Studio",
         "CKAN",
         "CKAN-Dev",
@@ -2358,7 +2362,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 386,
+    "floss": 387,
     "proprietary": 107,
     "source_available": 0,
     "mixed": 0,
@@ -2375,6 +2379,7 @@
       "Arduino-Lab-for-MicroPython",
       "ArtCraft",
       "ArtCraft-Launcher",
+      "AyuGram",
       "BOSSA-Seeeduino",
       "Bambu-Studio",
       "Borderless-Gaming",
@@ -2912,7 +2917,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.3,
+    "floss_percent": 71.4,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -2933,6 +2938,7 @@
       "ArtCraft": "MIT OR Apache-2.0",
       "ArtCraft-Launcher": "MIT OR Apache-2.0",
       "AspNet-4": "Proprietary",
+      "AyuGram": "GPL-3.0-only",
       "BOSSA-Seeeduino": "BSD-3-Clause",
       "BYOND-512": "Freeware",
       "BYOND-513": "Freeware",
@@ -3457,10 +3463,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 443,
-  "autoupdate": 439,
+  "checkver": 444,
+  "autoupdate": 440,
   "checkver_percent": 81.9,
-  "autoupdate_percent": 81.1,
+  "autoupdate_percent": 81.2,
   "alias_names": [
     "Action-Quake-2",
     "Android-Drivers-All",
