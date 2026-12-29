@@ -1,8 +1,8 @@
 {
-  "snapshot_sha256": "eeb4ad5fb856e460195c04cb9d67e50ae5d25fa9e35d63336957302a7e91a333",
-  "manifests": 663,
+  "snapshot_sha256": "c6ee83804fbe9e2c1bdc5e5c39003c0b670525a3eb2201753ca0088fddc9f204",
+  "manifests": 664,
   "applications": 546,
-  "aliases": 117,
+  "aliases": 118,
   "deprecated": 3,
   "eligible": 546,
   "deprecated_names": [
@@ -13,9 +13,9 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 605,
+      "manifests": 606,
       "applications": 488,
-      "aliases": 117,
+      "aliases": 118,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -616,6 +616,7 @@
         "XNA-3",
         "XNA-All",
         "bmorcelli-Launcher",
+        "fs-viewer",
         "wureset",
         "wureset-exe",
         "wureset-lite",
@@ -3602,6 +3603,7 @@
     "XNA-All",
     "XNA",
     "bmorcelli-Launcher",
+    "fs-viewer",
     "wureset-exe",
     "wureset-lite",
     "wureset-script",
