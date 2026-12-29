@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "d335f5dc59732cb75b903a0743dac81100c6bd3b9c14c13bae0822d5074fefac",
-  "manifests": 654,
-  "applications": 539,
-  "aliases": 115,
+  "snapshot_sha256": "c16b332f60e7937faacdd43f0765d5e113a5443c6effa827cedc73a5ce4c5628",
+  "manifests": 657,
+  "applications": 541,
+  "aliases": 116,
   "deprecated": 3,
-  "eligible": 539,
+  "eligible": 541,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,13 +13,15 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 596,
-      "applications": 481,
-      "aliases": 115,
+      "manifests": 599,
+      "applications": 483,
+      "aliases": 116,
       "application_names": [
         "3X-UI",
         "7zip",
         "ADB-Explorer",
+        "AQtion",
+        "AQtion-Steam",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Americas-Launcher",
@@ -500,6 +502,7 @@
         "zapret2"
       ],
       "alias_names": [
+        "Action-Quake-2",
         "Android-Drivers-All",
         "Arduino-IDE",
         "AspNet",
@@ -616,7 +619,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.2
+      "application_percent": 89.3
     },
     "daily": {
       "manifests": 50,
@@ -675,7 +678,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.3
+      "application_percent": 9.2
     },
     "eol": {
       "manifests": 8,
@@ -698,8 +701,8 @@
   "architectures": {
     "x86": {
       "declared": 121,
-      "unknown": 261,
-      "not_declared": 157,
+      "unknown": 262,
+      "not_declared": 158,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -824,6 +827,7 @@
         "x64dbg"
       ],
       "unknown_names": [
+        "AQtion-Steam",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -1089,6 +1093,7 @@
       "not_declared_names": [
         "3X-UI",
         "ADB-Explorer",
+        "AQtion",
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
@@ -1247,13 +1252,14 @@
       ]
     },
     "x64": {
-      "declared": 280,
-      "unknown": 259,
+      "declared": 281,
+      "unknown": 260,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
         "7zip",
         "ADB-Explorer",
+        "AQtion",
         "Americas-Launcher",
         "Android-CLI",
         "AniCraft",
@@ -1533,6 +1539,7 @@
         "zapret2"
       ],
       "unknown_names": [
+        "AQtion-Steam",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -1797,8 +1804,8 @@
     },
     "arm64": {
       "declared": 147,
-      "unknown": 269,
-      "not_declared": 123,
+      "unknown": 270,
+      "not_declared": 124,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -1949,6 +1956,7 @@
         "yt-dlp-nightly"
       ],
       "unknown_names": [
+        "AQtion-Steam",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -2221,6 +2229,7 @@
       ],
       "not_declared_names": [
         "3X-UI",
+        "AQtion",
         "Americas-Launcher",
         "Android-CLI",
         "Arduino-IDE-2",
@@ -2349,14 +2358,15 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 385,
-    "proprietary": 106,
+    "floss": 386,
+    "proprietary": 107,
     "source_available": 0,
     "mixed": 0,
     "unknown": 48,
     "floss_names": [
       "3X-UI",
       "ADB-Explorer",
+      "AQtion",
       "Americas-Launcher",
       "AniCraft",
       "Apple-Mobile-Drivers-Installer",
@@ -2742,6 +2752,7 @@
       "zapret2"
     ],
     "proprietary_names": [
+      "AQtion-Steam",
       "Ahwoo",
       "Android-CLI",
       "Apple-Mobile-Device-Support",
@@ -2901,11 +2912,13 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.4,
+    "floss_percent": 71.3,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
       "ADB-Explorer": "MIT",
+      "AQtion": "GPL-2.0-only",
+      "AQtion-Steam": "Freeware",
       "Adafruit-Drivers-All": "Unknown",
       "Ahwoo": "Proprietary",
       "Americas-Launcher": "GPL-3.0-only",
@@ -3444,11 +3457,12 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 442,
-  "autoupdate": 438,
-  "checkver_percent": 82.0,
-  "autoupdate_percent": 81.3,
+  "checkver": 443,
+  "autoupdate": 439,
+  "checkver_percent": 81.9,
+  "autoupdate_percent": 81.1,
   "alias_names": [
+    "Action-Quake-2",
     "Android-Drivers-All",
     "Arduino-IDE",
     "AspNet-4.8",
@@ -3566,6 +3580,7 @@
     "zapret-discord-youtube"
   ],
   "missing_checkver": [
+    "AQtion-Steam",
     "Adafruit-Drivers-All",
     "Arduino-Drivers-All",
     "Arduino-IDE-1",
@@ -3665,6 +3680,7 @@
     "osmo-fl2k"
   ],
   "missing_autoupdate": [
+    "AQtion-Steam",
     "Adafruit-Drivers-All",
     "Arduino-Drivers-All",
     "Arduino-IDE-1",
