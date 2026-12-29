@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 586,
-      "applications": 472,
+      "manifests": 585,
+      "applications": 471,
       "aliases": 114,
       "application_names": [
         "3X-UI",
@@ -473,7 +473,6 @@
         "libusb",
         "mpv",
         "mpv-chapterskip",
-        "mtg-multi",
         "opencode",
         "osmo-fl2k",
         "platform-tools",
@@ -606,11 +605,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.1
+      "application_percent": 88.9
     },
     "daily": {
-      "manifests": 50,
-      "applications": 50,
+      "manifests": 51,
+      "applications": 51,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -659,13 +658,14 @@
         "Zadig",
         "dnSpyEx",
         "dnslookup",
+        "mtg-multi",
         "mtk_uartboot",
         "q-DNS",
         "x64dbg",
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.4
+      "application_percent": 9.6
     },
     "eol": {
       "manifests": 8,
