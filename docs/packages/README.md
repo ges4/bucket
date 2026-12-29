@@ -157,6 +157,7 @@ One page per package. The [main README](../../README.md#packages) has the same l
 - [`Netinstall`](netinstall.md)
 - [`NetTime`](nettime.md)
 - [`Nmap`](nmap.md)
+- [`Nmap-CLI`](nmap-cli.md)
 - [`NodeJS`](nodejs.md)
 - [`NodeJS-LTS`](nodejs-lts.md)
 - [`Notepad3`](notepad3.md)
