@@ -1,20 +1,20 @@
 {
-  "snapshot_sha256": "642dbf93afa95e4164d3999012a7107651969355eaeec9e37170bd83b945f799",
-  "manifests": 660,
-  "applications": 543,
+  "snapshot_sha256": "eeb4ad5fb856e460195c04cb9d67e50ae5d25fa9e35d63336957302a7e91a333",
+  "manifests": 663,
+  "applications": 546,
   "aliases": 117,
   "deprecated": 3,
-  "eligible": 543,
+  "eligible": 546,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
     "Universal-ADB-Driver"
   ],
-  "deprecated_percent": 0.6,
+  "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 602,
-      "applications": 485,
+      "manifests": 605,
+      "applications": 488,
       "aliases": 117,
       "application_names": [
         "3X-UI",
@@ -313,6 +313,8 @@
         "NetFx-3.5",
         "Netinstall",
         "Nmap-CLI",
+        "No-IP-Client",
+        "No-IP-DUC",
         "NodeJS",
         "NodeJS-LTS",
         "Notepad3",
@@ -340,6 +342,7 @@
         "Paint.NET-5",
         "PascalABCNET",
         "PdfCraft",
+        "PeerBlock",
         "Penumbra",
         "PhotoCraft",
         "PhysX",
@@ -622,7 +625,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.3
+      "application_percent": 89.4
     },
     "daily": {
       "manifests": 50,
@@ -703,9 +706,9 @@
   },
   "architectures": {
     "x86": {
-      "declared": 121,
-      "unknown": 262,
-      "not_declared": 160,
+      "declared": 122,
+      "unknown": 263,
+      "not_declared": 161,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -756,6 +759,7 @@
         "OpenAL-Soft",
         "OpenSSH",
         "OpenSSL-Light",
+        "PeerBlock",
         "PowerShell",
         "PuTTY",
         "Python-2",
@@ -1029,6 +1033,7 @@
         "NetFx-4",
         "NetTime",
         "Nmap-CLI",
+        "No-IP-DUC",
         "Npcap",
         "Nping",
         "OCCT",
@@ -1176,6 +1181,7 @@
         "Meshtastic-Network-Management-Client",
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
+        "No-IP-Client",
         "NodeJS",
         "NodeJS-LTS",
         "Ollama",
@@ -1257,8 +1263,8 @@
       ]
     },
     "x64": {
-      "declared": 283,
-      "unknown": 260,
+      "declared": 285,
+      "unknown": 261,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1387,6 +1393,7 @@
         "Microsoft-Teams-Provisioned",
         "NBT-Studio",
         "Netinstall",
+        "No-IP-Client",
         "NodeJS",
         "NodeJS-LTS",
         "Notepad3",
@@ -1404,6 +1411,7 @@
         "OrcaSlicer",
         "Paint.NET-5",
         "PdfCraft",
+        "PeerBlock",
         "Penumbra",
         "PhotoCraft",
         "PixelFlasher",
@@ -1745,6 +1753,7 @@
         "NetFx-4",
         "NetTime",
         "Nmap-CLI",
+        "No-IP-DUC",
         "Npcap",
         "Nping",
         "OCCT",
@@ -1811,8 +1820,8 @@
     },
     "arm64": {
       "declared": 147,
-      "unknown": 270,
-      "not_declared": 126,
+      "unknown": 271,
+      "not_declared": 128,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2165,6 +2174,7 @@
         "NetFx-4",
         "NetTime",
         "Nmap-CLI",
+        "No-IP-DUC",
         "Npcap",
         "Nping",
         "OCCT",
@@ -2289,10 +2299,12 @@
         "Meshtastic-Network-Management-Client-Pre",
         "NBT-Studio",
         "Netinstall",
+        "No-IP-Client",
         "Notepad3",
         "Ollama-ROCm",
         "OpenDream-Compiler",
         "OpenDream-Server",
+        "PeerBlock",
         "Penumbra",
         "Pomme",
         "Portmaster",
@@ -2367,11 +2379,11 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 387,
+    "floss": 388,
     "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 48,
+    "unknown": 50,
     "floss_names": [
       "3X-UI",
       "ADB-Explorer",
@@ -2637,6 +2649,7 @@
       "Otto-Blockly",
       "PascalABCNET",
       "PdfCraft",
+      "PeerBlock",
       "Penumbra",
       "PhotoCraft",
       "Pomme",
@@ -2899,6 +2912,8 @@
       "Ndiff",
       "NetTime",
       "Nmap-CLI",
+      "No-IP-Client",
+      "No-IP-DUC",
       "Npcap",
       "Nping",
       "OpenSSH",
@@ -2923,7 +2938,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.3,
+    "floss_percent": 71.1,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3250,6 +3265,8 @@
       "NetTime": "LicenseRef-NetTime",
       "Netinstall": "Proprietary",
       "Nmap-CLI": "LicenseRef-NPSL",
+      "No-IP-Client": "LicenseRef-No-IP-Client",
+      "No-IP-DUC": "LicenseRef-No-IP-DUC",
       "NodeJS": "MIT",
       "NodeJS-LTS": "MIT",
       "Notepad3": "BSD-3-Clause",
@@ -3278,6 +3295,7 @@
       "Paint.NET-5": "Freeware",
       "PascalABCNET": "LGPL-3.0-only",
       "PdfCraft": "MIT OR Apache-2.0",
+      "PeerBlock": "Zlib",
       "Penumbra": "AGPL-3.0-or-later",
       "PhotoCraft": "MIT OR Apache-2.0",
       "PhysX": "Proprietary",
@@ -3470,10 +3488,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 445,
-  "autoupdate": 441,
-  "checkver_percent": 82.0,
-  "autoupdate_percent": 81.2,
+  "checkver": 447,
+  "autoupdate": 443,
+  "checkver_percent": 81.9,
+  "autoupdate_percent": 81.1,
   "alias_names": [
     "Action-Quake-2",
     "Android-Drivers-All",
@@ -3655,6 +3673,7 @@
     "OS-Debloater",
     "OpenAL",
     "Paint.NET-3",
+    "PeerBlock",
     "PhysX-Legacy",
     "PlanetSide-2",
     "Python-2",
@@ -3757,6 +3776,7 @@
     "OS-Debloater",
     "OpenAL",
     "Paint.NET-3",
+    "PeerBlock",
     "PhysX-Legacy",
     "PlanetSide-2",
     "Python-2",
