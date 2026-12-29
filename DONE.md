@@ -4,6 +4,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 ## 29 Dec 2026
 
+- [x] Added [qBittorrent Enhanced Edition](docs/packages/qbittorrent-enhanced-edition.md) 5.3.2.10 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Added [qBittorrent](docs/packages/qbittorrent.md) 5.3.2 with a portable profile. [Validation](docs/research/network-tools.md#network) remains open.
 - [x] Prepared [ositools](docs/packages/ositools.md) updater v5 for Steam and GOG. [Windows and VirusTotal checks](docs/research/game-launchers.md#remaining-tasks) remain open.
 

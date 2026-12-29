@@ -372,6 +372,7 @@ scoop install gesu/TrueConf
 | Package | Upstream | About |
 |---|---|---|
 | [`qBittorrent`](docs/packages/qbittorrent.md) | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) (GPL-3.0-or-later) | BitTorrent client with magnet links, RSS feeds and a web interface |
+| [`qBittorrent-Enhanced-Edition`](docs/packages/qbittorrent-enhanced-edition.md) | [c0re100/qBittorrent-Enhanced-Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition) (GPL-3.0-or-later) | BitTorrent client with additional peer filtering and automatic tracker updates |
 | [`Tixati`](docs/packages/tixati.md) | [tixati.com](https://tixati.com) (Tixati Software, freeware) | BitTorrent client |
 | [`Fopnu`](docs/packages/fopnu.md) | [fopnu.com](https://www.fopnu.com) (Tixati Software, freeware) | Decentralized file sharing from Tixati's author |
 | [`DarkMX`](docs/packages/darkmx.md) | [darkmx.app](https://darkmx.app) (Tixati Software, freeware) | Anonymous file sharing and chat over Tor |
@@ -381,6 +382,7 @@ scoop install gesu/TrueConf
 
 ```powershell
 scoop install gesu/qBittorrent
+scoop install gesu/qBittorrent-Enhanced-Edition
 scoop install gesu/Tixati
 scoop install gesu/Fopnu
 scoop install gesu/DarkMX
