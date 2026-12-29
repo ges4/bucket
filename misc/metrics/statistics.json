@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "e8c90bf0268ee400317f7176cdab4b25f105cfb0190204aff7e517c350f56d6d",
-  "manifests": 659,
-  "applications": 542,
+  "snapshot_sha256": "642dbf93afa95e4164d3999012a7107651969355eaeec9e37170bd83b945f799",
+  "manifests": 660,
+  "applications": 543,
   "aliases": 117,
   "deprecated": 3,
-  "eligible": 542,
+  "eligible": 543,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.6,
   "tiers": {
     "frequent": {
-      "manifests": 601,
-      "applications": 484,
+      "manifests": 602,
+      "applications": 485,
       "aliases": 117,
       "application_names": [
         "3X-UI",
@@ -125,6 +125,7 @@
         "FTDI-CDM-Driver",
         "FastStone-Image-Viewer",
         "FigCraft",
+        "FileBot",
         "FileZilla",
         "FilmCraft",
         "Firefox",
@@ -704,7 +705,7 @@
     "x86": {
       "declared": 121,
       "unknown": 262,
-      "not_declared": 159,
+      "not_declared": 160,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1136,6 +1137,7 @@
         "Espressif-ESP32-S2-Driver",
         "FerrumC",
         "FigCraft",
+        "FileBot",
         "FilmCraft",
         "Firestorm-Viewer",
         "Fort-Firewall",
@@ -1255,7 +1257,7 @@
       ]
     },
     "x64": {
-      "declared": 282,
+      "declared": 283,
       "unknown": 260,
       "not_declared": 0,
       "declared_names": [
@@ -1327,6 +1329,7 @@
         "FTDI-CDM-Driver",
         "FerrumC",
         "FigCraft",
+        "FileBot",
         "FileZilla",
         "FilmCraft",
         "Firefox",
@@ -1809,7 +1812,7 @@
     "arm64": {
       "declared": 147,
       "unknown": 270,
-      "not_declared": 125,
+      "not_declared": 126,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2262,6 +2265,7 @@
         "Espressif-ESP32-S2-Driver",
         "Espressif-USB-JTAG-Driver",
         "FerrumC",
+        "FileBot",
         "Firestorm-Viewer",
         "Fopnu",
         "GLFW",
@@ -2364,7 +2368,7 @@
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
     "floss": 387,
-    "proprietary": 107,
+    "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
     "unknown": 48,
@@ -2785,6 +2789,7 @@
       "Embedded-Drivers-All",
       "Explorer-Suite",
       "FTDI-CDM-Driver",
+      "FileBot",
       "Fopnu",
       "Google-Chrome",
       "Google-Chrome-Beta",
@@ -2918,7 +2923,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.4,
+    "floss_percent": 71.3,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3041,6 +3046,7 @@
       "FastStone-Image-Viewer": "LicenseRef-FastStone",
       "FerrumC": "MIT",
       "FigCraft": "MIT OR Apache-2.0",
+      "FileBot": "Shareware",
       "FileZilla": "GPL-2.0-or-later",
       "FilmCraft": "MIT OR Apache-2.0",
       "Firefox": "MPL-2.0",
@@ -3464,9 +3470,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 444,
-  "autoupdate": 440,
-  "checkver_percent": 81.9,
+  "checkver": 445,
+  "autoupdate": 441,
+  "checkver_percent": 82.0,
   "autoupdate_percent": 81.2,
   "alias_names": [
     "Action-Quake-2",
