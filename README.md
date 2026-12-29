@@ -371,6 +371,7 @@ scoop install gesu/TrueConf
 
 | Package | Upstream | About |
 |---|---|---|
+| [`qBittorrent`](docs/packages/qbittorrent.md) | [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) (GPL-3.0-or-later) | BitTorrent client with magnet links, RSS feeds and a web interface |
 | [`Tixati`](docs/packages/tixati.md) | [tixati.com](https://tixati.com) (Tixati Software, freeware) | BitTorrent client |
 | [`Fopnu`](docs/packages/fopnu.md) | [fopnu.com](https://www.fopnu.com) (Tixati Software, freeware) | Decentralized file sharing from Tixati's author |
 | [`DarkMX`](docs/packages/darkmx.md) | [darkmx.app](https://darkmx.app) (Tixati Software, freeware) | Anonymous file sharing and chat over Tor |
@@ -379,6 +380,7 @@ scoop install gesu/TrueConf
 | [`LocalSend`](docs/packages/localsend.md) | [localsend.org](https://localsend.org/) ([localsend/localsend](https://github.com/localsend/localsend), Apache-2.0) | Send files and text to nearby devices over the LAN, an open-source AirDrop; portable, settings in persist |
 
 ```powershell
+scoop install gesu/qBittorrent
 scoop install gesu/Tixati
 scoop install gesu/Fopnu
 scoop install gesu/DarkMX
