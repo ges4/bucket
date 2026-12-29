@@ -122,6 +122,7 @@ Research behind some manifests, kept as data where it fits:
 - [Windows validation](windows-validation.md)
 - [Upstream fixes](upstream-fixes.md)
 - [CI architecture and implementation roadmap](ci/README.md)
+- [CI email alerts and incident recovery](ci/email-alerts.md)
 - [Shared check results cache](ci/shared-cache.md)
 - [Renovate integration](ci/renovate.md)
 - [Authenticode checks](ci/authenticode.md)

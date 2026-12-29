@@ -71,6 +71,7 @@ flowchart TD
 
 ## Work plans
 
+- [CI email alerts and incident recovery](email-alerts.md)
 - [Shared check results cache](shared-cache.md)
 - [Renovate integration](renovate.md)
 - [Authenticode checks](authenticode.md)

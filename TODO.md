@@ -15,6 +15,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 - [ ] Implement [CI architecture and implementation roadmap](docs/research/ci/README.md#remaining-tasks). <a id="bucket-automation-and-readme-badges"></a> <a id="implementation-order"></a> <a id="proposed-automation-architecture"></a>
 - [ ] Implement [Shared check results cache](docs/research/ci/shared-cache.md#remaining-tasks).
 - [ ] Implement [Supply-chain checks](docs/research/ci/supply-chain.md#remaining-tasks).
+- [ ] Implement [CI email alerts and incident recovery](docs/research/ci/email-alerts.md#remaining-tasks).
+
 - [ ] Implement [VirusTotal reporting and durable storage](docs/research/ci/virustotal.md#remaining-tasks).
 - [ ] Complete [VirusTotal archive batch scanning](docs/research/virustotal-batch-scanning.md#remaining-tasks).
 - [ ] Implement [Package lifecycle checks](docs/research/ci/package-lifecycle.md#remaining-tasks).
