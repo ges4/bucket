@@ -216,6 +216,7 @@ scoop install gesu/OpenDream     # OpenDream-Compiler and OpenDream-Server; need
 | [`Spacewar`](docs/packages/spacewar.md) | [Steam app 480](https://steamdb.info/app/480/) | Spacewar, Valve's free Steamworks example game, through Steam |
 | [`Rodina-Demo`](docs/packages/rodina-demo.md) | [raptormeat.itch.io/rodina](https://raptormeat.itch.io/rodina) (demo free) | Rodina 1.4 demo: seamless solar system, ship and on-foot combat; downloaded from itch.io with a pinned hash |
 | [`PlanetSide-2-LaunchPad`](docs/packages/planetside-2-launchpad.md) | [planetside2.com](https://www.planetside2.com) (Daybreak Game Company) | PlanetSide 2 through Daybreak's own launcher |
+| [`Urban-Terror`](docs/packages/urban-terror.md) | [urbanterror.info](https://www.urbanterror.info/) | Standalone multiplayer shooter, full ZIP |
 | [`King-Arthurs-Gold`](docs/packages/king-arthurs-gold.md) | [kag2d.com](https://kag2d.com) (Transhuman Design, free to play; [Steam app 219830](https://store.steampowered.com/app/219830/King_Arthurs_Gold/)) | King Arthur's Gold, through Steam or standalone |
 | [`Second-Life-Viewer`](docs/packages/second-life-viewer.md) | [secondlife/viewer](https://github.com/secondlife/viewer) | Official Second Life virtual world client, Default release, portable x64 |
 | [`Second-Life-Viewer-RC`](docs/packages/second-life-viewer-rc.md) | [secondlife/viewer](https://github.com/secondlife/viewer) | Official release-line prerelease, portable x64; choose one Viewer variant |
@@ -227,6 +228,7 @@ scoop install gesu/PlanetSide-2             # through Steam
 scoop install gesu/Spacewar                 # through Steam (app 480)
 scoop install gesu/Rodina-Demo              # needs DirectX June 2010 and VC++ 2013
 scoop install gesu/PlanetSide-2-LaunchPad   # standalone, elevated shell
+scoop install gesu/Urban-Terror             # Standalone multiplayer shooter, full ZIP
 scoop install gesu/King-Arthurs-Gold        # asks: Steam or standalone
 scoop install gesu/Second-Life-Viewer      # stable Default
 # scoop install gesu/Second-Life-Viewer-RC  # alternative prerelease; one variant at a time

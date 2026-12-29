@@ -336,6 +336,13 @@
       arm64       = 'https://downloads.sourceforge.net/project/tg-ws-proxy.mirror/$tag/TgWsProxy_windows_arm64.exe#/TgWsProxy.exe'
     }
   )
+  'Urban-Terror' = @(
+    @{
+      name        = 'urbanterror-mirror2'
+      description = 'Official mirror for 4.3.4 only, verified against the CDN ZIP'
+      url         = 'https://mirror2.urbanterror.info/UrbanTerror434_full.zip'
+    }
+  )
   'UAD-ng' = @(
     @{
       name        = 'sourceforge'
