@@ -6,6 +6,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 
 - [x] Packaged [PeerBlock](docs/packages/peerblock.md) 1.2.0.693 with the original x86 and x64 ZIPs and UniGetUI icon.
 - [x] Added [No-IP-Client](docs/packages/no-ip-client.md) 5.7.0 from the official Windows download.
+- [x] Added [No-IP-DUC](docs/packages/no-ip-duc.md) 4.1.1 from the official Windows download.
 - [x] Added [FileBot](docs/packages/filebot.md) 5.3.1 for Windows x64 with its bundled Java runtime and persistent data.
 - [x] Added [AyuGram](docs/packages/ayugram.md) 7.2.9 for Windows x64 with a persistent profile and a UniGetUI icon.
 - [x] Prepared [AQtion](docs/packages/aqtion.md) 1.3.8. [Validation](docs/research/quake.md#remaining-tasks) remains open.

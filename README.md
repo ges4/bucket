@@ -505,6 +505,7 @@ scoop install gesu/TG-WS-Proxy
 | Package | Upstream | About |
 |---|---|---|
 | [`No-IP-Client`](docs/packages/no-ip-client.md) | [No-IP](https://www.noip.com/download?page=windows) | Dynamic DNS client with a Windows service and web-based hostname management. |
+| [`No-IP-DUC`](docs/packages/no-ip-duc.md) | [No-IP](https://www.noip.com/download?page=windows) | Classic Windows Dynamic Update Client for No-IP hostnames, with local settings. |
 | [`NetTime`](docs/packages/nettime.md) | [timesynctool.com](https://www.timesynctool.com) ([SourceForge](https://sourceforge.net/projects/nettime/)) | SNTP time sync service |
 | [`Tftpd64`](docs/packages/tftpd64.md) | [pjo2.github.io/tftpd64](https://pjo2.github.io/tftpd64/) ([PJO2/tftpd64](https://github.com/PJO2/tftpd64), Philippe Jounin) | TFTP, DHCP, DNS, SNTP and Syslog servers |
 | [`Netinstall`](docs/packages/netinstall.md) | [mikrotik.com](https://mikrotik.com/download) (proprietary) | MikroTik's RouterOS reinstall tool over Ethernet (Etherboot) |
@@ -513,6 +514,7 @@ scoop install gesu/TG-WS-Proxy
 
 ```powershell
 scoop install -g gesu/No-IP-Client   # elevated shell
+scoop install -g gesu/No-IP-DUC   # elevated shell
 scoop install -g gesu/NetTime   # global, from an elevated shell
 scoop install gesu/Tftpd64
 scoop install gesu/Netinstall      # run as administrator; RouterOS .npk files separately
