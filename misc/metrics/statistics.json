@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "b3ea60efcf403f4dded5e426e7ae558b701b47a2c423a6b7ab85fccbb4cb4d97",
+  "snapshot_sha256": "1fffe81422edc25820d5f51c93996be2c5be9b96c0ae8dd53bc128933d608d9c",
   "manifests": 664,
   "applications": 546,
   "aliases": 118,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 606,
-      "applications": 488,
+      "manifests": 605,
+      "applications": 487,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -377,7 +377,6 @@
         "SP-Flash-Tool-6",
         "SQLite",
         "ST-LINK-USB-Driver",
-        "STM32CubeIDE",
         "Samsung-Magician",
         "Samsung-USB-Driver",
         "Scratch",
@@ -626,11 +625,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 89.4
+      "application_percent": 89.2
     },
     "daily": {
-      "manifests": 50,
-      "applications": 50,
+      "manifests": 51,
+      "applications": 51,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -666,6 +665,7 @@
         "Radmin-VPN",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
+        "STM32CubeIDE",
         "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
@@ -685,7 +685,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.2
+      "application_percent": 9.3
     },
     "eol": {
       "manifests": 8,
