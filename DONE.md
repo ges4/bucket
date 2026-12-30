@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 30 Dec 2026
+
+- [x] Added [AssetRipper](docs/packages/assetripper.md) 2.1.0 for Windows x64 and ARM64.
+
 ## 29 Dec 2026
 
 - [x] Packaged [PeerBlock](docs/packages/peerblock.md) 1.2.0.693 with the original x86 and x64 ZIPs and UniGetUI icon.
