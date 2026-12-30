@@ -1,5 +1,7 @@
 # Research
 
+- [`minstall.md`](minstall.md) tracks standalone MInstAll releases and the 1.0.2.4 shell distributed with software collections.
+
 - [`jinnsliveusb.md`](jinnsliveusb.md) covers the 11.8 release and standalone USB builder requirements.
 
 - [`panzoid.md`](panzoid.md): Windows launcher options, browser requirements and editor shortcut validation.
