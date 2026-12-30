@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "6fbb67a7b75668567e11c0a68e4788dbcbaa61bdb826f4e83a292c196478a06d",
-  "manifests": 666,
-  "applications": 548,
+  "snapshot_sha256": "a9a8316786cbf2cebecf4286847a8a80f74311fb18c4177b9c8677080a3bbb36",
+  "manifests": 667,
+  "applications": 549,
   "aliases": 118,
   "deprecated": 3,
-  "eligible": 548,
+  "eligible": 549,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 604,
-      "applications": 486,
+      "manifests": 605,
+      "applications": 487,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -374,6 +374,7 @@
         "RustDesk-Server-Service",
         "RustDesk-Service",
         "Rustup",
+        "SCMD-Workshop-Downloader",
         "SEGGER-J-Link",
         "SP-Flash-Tool-5",
         "SP-Flash-Tool-6",
@@ -687,7 +688,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.9
+      "application_percent": 9.8
     },
     "eol": {
       "manifests": 8,
@@ -711,7 +712,7 @@
     "x86": {
       "declared": 122,
       "unknown": 263,
-      "not_declared": 163,
+      "not_declared": 164,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1215,6 +1216,7 @@
         "RustDesk-Server",
         "RustDesk-Server-Service",
         "RustDesk-Service",
+        "SCMD-Workshop-Downloader",
         "SEGGER-J-Link",
         "SQLite",
         "STM32CubeIDE",
@@ -1268,7 +1270,7 @@
       ]
     },
     "x64": {
-      "declared": 287,
+      "declared": 288,
       "unknown": 261,
       "not_declared": 0,
       "declared_names": [
@@ -1447,6 +1449,7 @@
         "RustDesk-Server-Service",
         "RustDesk-Service",
         "Rustup",
+        "SCMD-Workshop-Downloader",
         "SEGGER-J-Link",
         "SQLite",
         "ST-LINK-USB-Driver",
@@ -1828,7 +1831,7 @@
     "arm64": {
       "declared": 149,
       "unknown": 271,
-      "not_declared": 128,
+      "not_declared": 129,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2331,6 +2334,7 @@
         "Ruffle",
         "RustDesk-Server",
         "RustDesk-Server-Service",
+        "SCMD-Workshop-Downloader",
         "ST-LINK-USB-Driver",
         "STM32CubeIDE",
         "Second-Life-Viewer",
@@ -2388,7 +2392,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 390,
+    "floss": 391,
     "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
@@ -2690,6 +2694,7 @@
       "RustDesk-Server",
       "RustDesk-Server-Service",
       "RustDesk-Service",
+      "SCMD-Workshop-Downloader",
       "Scratch",
       "Second-Life-Viewer",
       "Second-Life-Viewer-RC",
@@ -3347,6 +3352,7 @@
       "RustDesk-Server-Service": "AGPL-3.0-only",
       "RustDesk-Service": "AGPL-3.0-only",
       "Rustup": "MIT|Apache-2.0",
+      "SCMD-Workshop-Downloader": "MIT",
       "SEGGER-J-Link": "Proprietary",
       "SP-Flash-Tool-5": "Unknown",
       "SP-Flash-Tool-6": "Unknown",
@@ -3501,9 +3507,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 449,
-  "autoupdate": 445,
-  "checkver_percent": 81.9,
+  "checkver": 450,
+  "autoupdate": 446,
+  "checkver_percent": 82.0,
   "autoupdate_percent": 81.2,
   "alias_names": [
     "Action-Quake-2",
