@@ -1,5 +1,5 @@
 {
-    "version": "26.06",
+    "version": "26.07",
     "description": "7-Zip: file archiver with high compression (7z, zip, rar, tar, iso and more): 7z, 7-Zip File Manager and the Explorer menu. Scoop itself uses it to unpack downloads.",
     "homepage": "https://www.7-zip.org",
     "license": {
@@ -20,23 +20,23 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi",
-            "hash": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f",
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi",
+            "hash": "0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b",
             "extract_dir": "Files\\7-Zip"
         },
         "32bit": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi",
-            "hash": "1b3694f6f1449fb5ee98cbdae5b3dcce4a86e7f4929e8543dc28b89b55b89187",
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607.msi",
+            "hash": "003ecddbc16b91045c670c18fd1f1653b9f4e53d9b5eebb10e4c25f41aae8986",
             "extract_dir": "Files\\7-Zip"
         },
         "arm64": {
             "url": [
-                "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
-                "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe"
+                "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe",
+                "https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe"
             ],
             "hash": [
-                "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
-                "e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc"
+                "bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178",
+                "62eaefc9b69b9e9946438f552ba465521988c10611ed5e703e6bbb15747f2beb"
             ],
             "pre_install": [
                 "# The ARM64 build is only an installer exe (7-Zip archive): unpack it with 7zr.exe from the same release,",
