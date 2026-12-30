@@ -52,3 +52,55 @@ Discovery references: [terminal agent comparison](https://agentpedia.codes/blog/
 - [ ] Validate unattended installation, launch, update, uninstall, conflict handling and user-data preservation on Windows.
 
 No new binaries, hashes, Windows tests or package manifests were produced in this research pass.
+
+### Desktop AI clients and subscription-backed agents (2026-12-30)
+
+Research scope: FLOSS Windows clients for OpenAI and Anthropic, especially
+those that can use an existing subscription rather than a separately billed
+API key. This is a candidate inventory, not an installation or billing test.
+
+| Candidate | Upstream / license reported by project | Authentication and packaging leads |
+| --- | --- | --- |
+| Cherry Studio Community | [Source](https://github.com/CherryHQ/cherry-studio), AGPL-3.0 | Multi-provider chat and local agents; [local agent documentation](https://github.com/CherryHQ/cherry-studio-website/blob/main/docs-site/content/i18n/english/advanced-basic/agent-workspace/local-agents.md) documents Codex account sign-in and Claude Code integration. Do not infer subscription access for ordinary API-based chat. Check Windows release assets, portable mode, data and updater. |
+| Goddard | [Source](https://github.com/goddard-ai/goddard), GPL-3.0 reported | Local Codex and Claude Code orchestration; upstream documents Windows x64/ARM64 installers and a portable ZIP option in its [wiki](https://github.com/goddard-ai/goddard/blob/main/WIKI.md). Check exact assets, worktree isolation and agent dependencies. |
+| Happy Desktop | [Source](https://github.com/slopus/happy-desktop), MIT | [Desktop documentation](https://github.com/slopus/slopus.github.io/blob/main/content/desktop/desktop-app.mdx) describes subscription-backed agents; distinguish its own runtime from the optional original Codex CLI harness. Check Windows distributions, credential storage, remote execution and billing per harness. |
+| Nimbalyst | [Source](https://github.com/nimbalyst/nimbalyst), MIT | Windows 10+ visual workspace for Codex, Claude Code and other agents. Check installer, self-updater, Git worktrees and optional sync components. |
+| Caprock | [Source](https://github.com/dspv/caprock), Apache-2.0 | GUI for installed coding agents, session and quota tracking. Upstream reports unsigned Windows installer; verify hashes and signatures without disabling Windows security checks. |
+| Hydor | [Site](https://hydor.app/), Apache-2.0 reported | [Windows installation](https://hydor.app/docs/install) documents a per-user x64 installer and versioned copies under LocalAppData; Git for Windows is a prerequisite. [Account setup](https://hydor.app/docs/start) describes agent sign-in. Resolve canonical source and updater ownership; upstream reports an unsigned installer. |
+| Ferdium | [Source](https://github.com/ferdium/ferdium-app), Apache-2.0 | Web-service container rather than an inference client. Check ChatGPT/Claude recipes, browser authentication compatibility, Electron security and profile isolation. |
+
+#### Provider boundaries
+
+- [OpenAI Sign in with ChatGPT](https://developers.openai.com/siwc) and its [open-source integration guide](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt) document eligible plan-backed Responses API requests after user authorization. Identity sign-in alone is insufficient. Ordinary API-key usage is separately billed; plan-backed requests do not grant access to native ChatGPT conversations or account context.
+- [Claude Code legal and compliance](https://code.claude.com/docs/en/legal-and-compliance) and [setup](https://code.claude.com/docs/en/setup): prefer the original, unmodified Claude Code with its supported sign-in flow. Do not treat third-party reuse of Claude OAuth tokens or undocumented endpoints as an approved integration. Verify the terms and billing behavior of each harness; an open-source frontend is not evidence that the underlying agent is FLOSS.
+- Web wrappers use the original service UI and are a separate category. Do not equate imported history, local memory, or CLI session continuation with synchronized native account history and projects.
+
+#### Related Android discovery leads (not Scoop package targets)
+
+[RikkaHub](https://github.com/rikkahub/rikkahub),
+[Agora](https://github.com/newo-ether/Agora),
+[GPT Mobile](https://github.com/Taewan-P/gpt_mobile),
+[ChatterUI](https://github.com/aelcode/chatterui),
+[AntiGem](https://antigem.github.io/),
+[Blorple](https://github.com/blorpleapp/blorple),
+[Happy](https://github.com/slopus/happy),
+[RikkaHub Agent](https://github.com/ExTV/rikkahub-agent),
+[Kelivo](https://github.com/Chevey339/kelivo) and
+[Native Alpha](https://github.com/cylonid/NativeAlphaForAndroid).
+These are discovery leads from the earlier mobile-client inventory, not a
+fresh license or authentication audit. They are relevant for desktop/mobile
+continuity, not for packaging Android APKs in Scoop.
+
+#### Remaining checks
+
+- [ ] Check existing bucket and other Scoop manifests, canonical upstreams, license files and current stable Windows x64/ARM64 assets; distinguish community and proprietary editions.
+- [ ] Prioritize Goddard, Cherry Studio Community and Happy Desktop for investigation, then Nimbalyst, Caprock, Hydor and Ferdium. Review overlap with existing Codex and OpenCode Desktop packages.
+- [ ] Verify ordinary chat versus original CLI versus custom OAuth harness; test authorized sign-in and plan quota behavior separately for each provider, without exposing credentials or enabling automatic paid fallback.
+- [ ] Verify credential protection, optional telemetry, local storage, remote-control pairing, approval defaults and sandbox behavior. Do not persist tokens in plaintext or copy credentials from existing installations.
+- [ ] Inspect installers and archive layout, upstream SHA256 and signatures, VirusTotal, dependencies, persistence, updater ownership and checkver/autoupdate. Prefer standalone official assets and safe unattended installation; authentication remains a separate user-consent step.
+- [ ] Test Windows install, launch, update and uninstall; document conflicts, data preservation, optional agent dependencies and any limitations before adding manifests.
+
+Desktop upstream documentation and provider policy references were reviewed
+on 30 Dec 2026. Exact release inventories, hashes, existing Scoop coverage,
+Windows execution, account authorization and billing were not tested.
+No new manifests or binaries were produced.
