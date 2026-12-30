@@ -248,6 +248,7 @@ scoop install gesu/Firestorm-Viewer        # third-party Second Life viewer
 |---|---|---|
 | [`Gale`](docs/packages/gale.md) | [Kesomannen/gale](https://github.com/Kesomannen/gale) | Mod manager for Thunderstore games |
 | [`AssetRipper`](docs/packages/assetripper.md) | [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) | Analyze Unity game files and export assets to Unity projects |
+| [`AssetRipper-Nightly`](docs/packages/assetripper-nightly.md) | [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) | Analyze Unity game files and export assets to Unity projects (nightly build) |
 | [`Unity-Assets-Explorer-Test`](docs/packages/unity-assets-explorer-test.md) | [Internet Archive](https://archive.org/details/unity-assets-explorer) | Legacy Unity asset exploration and extraction utility, 2015 test build |
 | [`RimSort`](docs/packages/rimsort.md) | [RimSort/RimSort](https://github.com/RimSort/RimSort) (GPL-3.0-or-later) | Mod manager for RimWorld: load order, Workshop mods through SteamCMD |
 | [`CKAN`](docs/packages/ckan.md) | [KSP-CKAN/CKAN](https://github.com/KSP-CKAN/CKAN) | Mod manager for Kerbal Space Program, self-contained .NET 10 build |
@@ -269,6 +270,7 @@ scoop install gesu/Firestorm-Viewer        # third-party Second Life viewer
 scoop install gesu/Ahwoo        # beta; runs the official installer for your account
 scoop install gesu/Gale            # Thunderstore mod manager
 scoop install gesu/AssetRipper  # Unity asset analysis
+scoop install gesu/AssetRipper-Nightly  # Unity asset analysis (nightly)
 scoop install gesu/Unity-Assets-Explorer-Test  # legacy Unity asset utility
 scoop install gesu/RimSort         # RimWorld mod manager; conflicts with games/rimsort
 scoop install gesu/CKAN-Dev      # development channel; choose one CKAN variant
