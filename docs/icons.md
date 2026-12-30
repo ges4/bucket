@@ -4,6 +4,7 @@
 
 | File | Size | Notes |
 |---|---|---|
+| [`scmd-workshop-downloader-192.png`](../icons/scmd-workshop-downloader-192.png) | 192×192 | [SCMD Workshop Downloader 2 1.1.1-beta](https://github.com/BerdyAlexei/SCMD-Workshop-Downloader-2/releases/download/SCMDWorkshopDownloader2v1.1.1-beta/SCMD.Workshop.Downloader.2.v1.1.1.zip), `resources/scmdwd.ico`, Lanczos from 255×255. [MIT](https://github.com/BerdyAlexei/SCMD-Workshop-Downloader-2/blob/HEAD/LICENSE). No separate artwork license identified. |
 | [`assetripper-192.png`](../icons/assetripper-192.png) | 192×192 | AssetRipper and AssetRipper-Nightly share the [transparent logo](https://github.com/AssetRipper/AssetRipper/blob/bdc37dc01742d28b6c5d3d37fbc70f06e933dba8/Media/Images/2D_Logo/AssetRipperLogoTransparent.png), scaled from 1000×1000 with Lanczos. [GPL v3](https://github.com/AssetRipper/AssetRipper/blob/HEAD/LICENSE.md). No separate artwork license identified. |
 | [`peerblock-192.png`](../icons/peerblock-192.png) | 192×192 | PeerBlock r693 x64 main icon (resource 106), nearest-neighbor scaling from 32×32. [Project license](https://github.com/PeerBlock/peerblock/blob/HEAD/license.txt). No separate icon license identified. |
 | [`ayugram-192.png`](../icons/ayugram-192.png) | 192×192 | [AyuGram 7.2.9 logo](https://github.com/AyuGram/AyuGramDesktop/blob/v7.2.9/.github/AyuGram.png), scaled from 128×128 with Lanczos. [Project license](https://github.com/AyuGram/AyuGramDesktop/blob/v7.2.9/LICENSE) (GPL-3.0), no separate logo license identified. |
