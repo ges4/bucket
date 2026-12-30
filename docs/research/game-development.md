@@ -30,3 +30,30 @@ Native libraries from the [BRUTAL](https://github.com/ahwootech/BRUTAL) framewor
 - [ ] **X-Ray CoP SDK 0.7**: S.T.A.L.K.E.R.: Call of Pripyat SDK, released free by GSC Game World. To check: an official or authoritative download (GSC's site is gone), licence.
 - [ ] **Autodesk FBX SDK**: Free download from Autodesk (licence accepted on the site). To check: a direct link, whether the licence allows unattended install by a package manager, versioned packages.
 - [ ] **NVIDIA Cg Toolkit**: Cg compiler (last is 3.1, 2012), needed by old games and tools. To check: NVIDIA's download page, licence.
+
+### Entropier and Source engine compression
+
+Research snapshot, 2026-12-30. The description of izzywizard's
+[ENTROPIER: The Source Engine Tool Nobody Remembers](https://www.youtube.com/watch?v=TQ9NU2hNOZw)
+identifies the story as a fictional ARG. The credits at 10:14–10:36 list
+Source SDK 2013 and a SourceMod plugin among the production tools.
+Neither the credits nor the on-screen forum posts establish that a working
+Entropier 0.7 compressor existed in 2011. No independently verifiable
+prototype, Windows release or licence was located. Revisit Entropier only
+if an attributable implementation or distribution surfaces.
+
+The following tools cover distinct parts of the premise. No evidence
+connects them to the production of the video.
+
+| Candidate | Scope and packaging evidence |
+|---|---|
+| [CompactGUI](https://github.com/IridiumIO/CompactGUI) | Transparent Windows filesystem compression for game folders. Applications read the original bytes. [GPL v3](https://github.com/IridiumIO/CompactGUI/blob/HEAD/LICENSE). The [v4.0.0-beta.12 release](https://github.com/IridiumIO/CompactGUI/releases/tag/v4.0.0-beta.12) is marked as a regular GitHub release despite its beta tag. [v3.8.0](https://github.com/IridiumIO/CompactGUI/releases/tag/v3.8.0) is the most recent non-preview tag found in the release list. |
+| [BSPZIP](https://gmod.facepunch.com/news/september-2026-update) | Facepunch enabled `-repack` compression in the September 2026 Garry's Mod update. Treat the game-supplied executable as a local prerequisite unless a separately licensed distribution is found. |
+| [BspZipGUI](https://github.com/Moltard/BspZipGUI/releases/tag/v4.0.fix) | Windows front end for BSP map packing and repacking. The release provides `BspZipGUI_v4_0_fix.zip` and adds BSPZIP++ support. No licence file was visible in the repository root. |
+| [Packer++](https://ficool2.github.io/HammerPlusPlus-Website/tools.html) | Multithreaded BSP compression with exclusions for audio, animation and shader files. The changelog warns against compression on SDK 2013 single-player engines. Its older GMod limitation predates the capability documented by Facepunch. Standalone distribution rights remain unverified. |
+
+#### Open checks
+
+- [ ] **CompactGUI** — filter preview tags explicitly in stable version checks. Verify architecture, runtime requirements and checksums for each selected asset. Compare allocated disk space and file hashes before compression, after compression and after decompression on a disposable game folder.
+- [ ] **BspZipGUI and Packer++** — confirm licensing, archive contents, executable names and supported tool combinations. Test discovery of an existing game installation without modifying it. Repack a copy of a BSP and verify map loading, materials and audio in each supported engine branch.
+- [ ] **Packaging** — compare existing Scoop manifests, verify publisher downloads and VirusTotal reports, and test unattended install, update and removal on Windows before promoting any candidate. Keep user game data outside the package lifecycle.

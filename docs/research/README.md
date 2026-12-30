@@ -109,7 +109,7 @@ Research behind some manifests, kept as data where it fits:
 - [Microcontroller tools](microcontrollers.md)
 - [esptool.js packaging](esptool-js/README.md)
 - [Miles Sound System](miles-sound-system.md)
-- [Game development tools](game-development.md)
+- [Game development tools](game-development.md), including [Entropier and Source engine compression](game-development.md#entropier-and-source-engine-compression).
 - [SDR applications](sdr.md)
 - [Reticulum ecosystem](reticulum.md)
 - [Frida ecosystem](frida.md)
