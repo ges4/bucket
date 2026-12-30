@@ -9,6 +9,23 @@
 #                with the manifest's version, '$majorVersion' with its first component, and '$tag' with the release tag from the manifest's GitHub URL
 #                (keep such URLs in single quotes).
 @{
+  'OP-Auto-Clicker' = @(
+    @{
+      name        = 'netix'
+      description = 'SourceForge mirror. The 4.2 x64 executable matched the upstream SHA-256.'
+      '64bit'     = 'https://netix.dl.sourceforge.net/project/orphamielautoclicker/Windows/OPAutoClicker-$version.exe'
+    }
+    @{
+      name        = 'pilotfiber'
+      description = 'SourceForge mirror. The 4.2 x64 executable matched the upstream SHA-256.'
+      '64bit'     = 'https://pilotfiber.dl.sourceforge.net/project/orphamielautoclicker/Windows/OPAutoClicker-$version.exe'
+    }
+    @{
+      name        = 'phoenixnap'
+      description = 'SourceForge mirror. The 4.2 x64 executable matched the upstream SHA-256.'
+      '64bit'     = 'https://phoenixnap.dl.sourceforge.net/project/orphamielautoclicker/Windows/OPAutoClicker-$version.exe'
+    }
+  )
   'AyuGram' = @(
     @{
       name        = 'sourceforge'

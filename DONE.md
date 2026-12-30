@@ -5,6 +5,7 @@ Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries
 ## 30 Dec 2026
 
 - [x] Added [`SCMD-Workshop-Downloader`](docs/packages/scmd-workshop-downloader.md) 1.1.1-beta with SteamCMD integration and a UniGetUI icon.
+- [x] Added [OP Auto Clicker](docs/packages/op-auto-clicker.md) 4.2 for Windows x64 with ACLib persistence.
 - [x] Added [AssetRipper](docs/packages/assetripper.md) 2.1.0 for Windows x64 and ARM64.
 - [x] Added [AssetRipper-Nightly](docs/packages/assetripper-nightly.md) 52477671423 for Windows x64 and ARM64.
 

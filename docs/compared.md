@@ -10,6 +10,7 @@ Checked on 2026-12-03 against Main `fb6015a`, Extras `0344177`, Games `60086b1`,
 
 | Package | Other bucket | What this package does differently | What the other one has |
 |---|---|---|---|
+| [`OP-Auto-Clicker`](packages/op-auto-clicker.md) | [extras/autoclicker](https://github.com/ScoopInstaller/Extras/blob/HEAD/bucket/autoclicker.json) | Windows 4.2, upstream SHA-256, full ACLib persistence and shortcut conflict checks. | 4.1 with SHA-1 and only ACA_conf.ini persisted (30 Dec 2026). |
 | [`No-IP-Client`](packages/no-ip-client.md) | No match in Scoop.sh search, Main, Extras or Nonportable (29 Dec 2026) | Dynamic DNS client with a Windows service and web-based hostname management. | No counterpart identified |
 | [`No-IP-DUC`](packages/no-ip-duc.md) | No match in Scoop.sh search, Main, Extras or Nonportable (29 Dec 2026) | Classic Windows Dynamic Update Client for No-IP hostnames, with local settings. | No counterpart identified |
 | [`AyuGram`](packages/ayugram.md) | [`extras/ayugram`](https://github.com/ScoopInstaller/Extras/blob/HEAD/bucket/ayugram.json) | Same ZIP and `tdata` layout. Restricts installation to per-user x64, checks for open files, removes the updater and reads the GitHub digest. | Keeps Updater.exe and allows global installation without an architecture restriction. |

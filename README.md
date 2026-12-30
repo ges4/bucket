@@ -735,6 +735,7 @@ scoop install gesu/ArtCraft # conflicts with extras/artcraft; needs WebView2
 | [`Ollama`](docs/packages/ollama.md) | [ollama/ollama](https://github.com/ollama/ollama) ([ollama.com](https://ollama.com), MIT) | Runs large language models locally with an API; CLI and server, NVIDIA CUDA, Vulkan, CPU |
 | [`Ollama-ROCm`](docs/packages/ollama-rocm.md) | [ollama/ollama](https://github.com/ollama/ollama) ([ollama.com](https://ollama.com), MIT) | Ollama plus upstream's ROCm libraries for AMD Radeon GPUs |
 | [`Ollama-App`](docs/packages/ollama-app.md) | [ollama/ollama](https://github.com/ollama/ollama) ([ollama.com](https://ollama.com), MIT) | Ollama with its official tray app and chat window, unpacked from the setup |
+| [`OP-Auto-Clicker`](docs/packages/op-auto-clicker.md) | [opautoclicker.com](https://www.opautoclicker.com/) (CC-BY-NC-2.0) | Repeat clicks at the cursor or a fixed point and replay mouse actions. |
 | 📌 [`CopyQ`](docs/packages/copyq.md) | [hluk.github.io/CopyQ](https://hluk.github.io/CopyQ/) ([hluk/CopyQ](https://github.com/hluk/CopyQ), GPL-3.0 or later) | Clipboard manager with tabs, editable and searchable history and scripting (`copyq`); portable, history in persist |
 | [`Win11-Toggle-Rounded-Corners`](docs/packages/win11-toggle-rounded-corners.md) | [rich-ayr/win11-toggle-rounded-corners](https://github.com/rich-ayr/win11-toggle-rounded-corners) (MIT) | Square (or smaller) window corners on Windows 11, re-applied at every logon by a scheduled task |
 | [`7zip`](docs/packages/7zip.md) | [ip7z/7zip](https://github.com/ip7z/7zip) (LGPL-2.1-or-later, BSD, unRAR) | 7-Zip archiver, File Manager and Explorer menu; the name Scoop uses for its helper |
@@ -752,6 +753,7 @@ scoop install gesu/ArtCraft # conflicts with extras/artcraft; needs WebView2
 
 ```powershell
 scoop install gesu/ShareX   # conflicts with extras/sharex; per user only
+scoop install gesu/OP-Auto-Clicker    # conflicts with extras/autoclicker
 scoop install gesu/CopyQ    # conflicts with extras/copyq
 scoop install gesu/7zip           # conflicts with main/7zip
 scoop install gesu/lessmsi        # conflicts with main/lessmsi
