@@ -1,5 +1,7 @@
 # Research
 
+- [`jinnsliveusb.md`](jinnsliveusb.md) covers the 11.8 release and standalone USB builder requirements.
+
 - [`panzoid.md`](panzoid.md): Windows launcher options, browser requirements and editor shortcut validation.
 
 - [`second-life-viewer.md`](second-life-viewer.md): Default and release-line prerelease packages, third-party viewer candidates, OpenSimulator/Hypergrid research and packaging gates.

@@ -30,6 +30,8 @@ Open work grouped by research topic. Detailed tasks, candidates, evidence, prior
 
 ## Package and ecosystem work
 
+- [ ] Verify [Jinn'sLiveUSB builder availability](docs/research/jinnsliveusb.md#remaining-tasks).
+
 - [ ] Evaluate the [Panzoid web launcher](docs/research/panzoid.md#remaining-tasks).
 
 - [ ] Complete [Unity Assets Explorer validation and provenance research](docs/research/unity-assets-explorer.md#remaining-tasks).
