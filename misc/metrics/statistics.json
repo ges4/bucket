@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "a9a8316786cbf2cebecf4286847a8a80f74311fb18c4177b9c8677080a3bbb36",
-  "manifests": 667,
-  "applications": 549,
+  "snapshot_sha256": "55a2e6f1a666f7b15c871a8fe291906d7aa0fd7146d74fc4f6b4bd2382eeed63",
+  "manifests": 669,
+  "applications": 551,
   "aliases": 118,
   "deprecated": 3,
-  "eligible": 549,
+  "eligible": 551,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 605,
-      "applications": 487,
+      "manifests": 607,
+      "applications": 489,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -22,6 +22,7 @@
         "ADB-Explorer",
         "AQtion",
         "AQtion-Steam",
+        "ASIO4ALL",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Americas-Launcher",
@@ -323,6 +324,7 @@
         "NotepadPP",
         "Nping",
         "OCCT",
+        "OP-Auto-Clicker",
         "OS-Debloater",
         "Ollama",
         "Ollama-App",
@@ -711,8 +713,8 @@
   "architectures": {
     "x86": {
       "declared": 122,
-      "unknown": 263,
-      "not_declared": 164,
+      "unknown": 264,
+      "not_declared": 165,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -839,6 +841,7 @@
       ],
       "unknown_names": [
         "AQtion-Steam",
+        "ASIO4ALL",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -1190,6 +1193,7 @@
         "No-IP-Client",
         "NodeJS",
         "NodeJS-LTS",
+        "OP-Auto-Clicker",
         "Ollama",
         "Ollama-ROCm",
         "OpenClaw-Hub",
@@ -1270,8 +1274,8 @@
       ]
     },
     "x64": {
-      "declared": 288,
-      "unknown": 261,
+      "declared": 289,
+      "unknown": 262,
       "not_declared": 0,
       "declared_names": [
         "3X-UI",
@@ -1407,6 +1411,7 @@
         "NodeJS-LTS",
         "Notepad3",
         "NotepadPP",
+        "OP-Auto-Clicker",
         "Ollama",
         "Ollama-App",
         "Ollama-ROCm",
@@ -1565,6 +1570,7 @@
       ],
       "unknown_names": [
         "AQtion-Steam",
+        "ASIO4ALL",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -1830,8 +1836,8 @@
     },
     "arm64": {
       "declared": 149,
-      "unknown": 271,
-      "not_declared": 129,
+      "unknown": 272,
+      "not_declared": 130,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -1985,6 +1991,7 @@
       ],
       "unknown_names": [
         "AQtion-Steam",
+        "ASIO4ALL",
         "Adafruit-Drivers-All",
         "Ahwoo",
         "Apple-Mobile-Device-Support",
@@ -2313,6 +2320,7 @@
         "Netinstall",
         "No-IP-Client",
         "Notepad3",
+        "OP-Auto-Clicker",
         "Ollama-ROCm",
         "OpenDream-Compiler",
         "OpenDream-Server",
@@ -2396,7 +2404,7 @@
     "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 50,
+    "unknown": 52,
     "floss_names": [
       "3X-UI",
       "ADB-Explorer",
@@ -2904,6 +2912,7 @@
     "mixed_names": [],
     "unknown_names": [
       "7zip",
+      "ASIO4ALL",
       "Adafruit-Drivers-All",
       "Arduino-Drivers-All",
       "DFRobot-Drivers-All",
@@ -2932,6 +2941,7 @@
       "No-IP-DUC",
       "Npcap",
       "Nping",
+      "OP-Auto-Clicker",
       "OpenSSH",
       "PixelFlasher",
       "Rustup",
@@ -2954,13 +2964,14 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.2,
+    "floss_percent": 71.0,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
       "ADB-Explorer": "MIT",
       "AQtion": "GPL-2.0-only",
       "AQtion-Steam": "Freeware",
+      "ASIO4ALL": "LicenseRef-ASIO4ALL",
       "Adafruit-Drivers-All": "Unknown",
       "Ahwoo": "Proprietary",
       "Americas-Launcher": "GPL-3.0-only",
@@ -3292,6 +3303,7 @@
       "Npcap": "LicenseRef-Npcap",
       "Nping": "LicenseRef-NPSL",
       "OCCT": "Proprietary",
+      "OP-Auto-Clicker": "CC-BY-NC-2.0",
       "OS-Debloater": "Unlicense",
       "Ollama": "MIT",
       "Ollama-App": "MIT",
@@ -3507,10 +3519,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 450,
-  "autoupdate": 446,
+  "checkver": 452,
+  "autoupdate": 448,
   "checkver_percent": 82.0,
-  "autoupdate_percent": 81.2,
+  "autoupdate_percent": 81.3,
   "alias_names": [
     "Action-Quake-2",
     "Android-Drivers-All",
