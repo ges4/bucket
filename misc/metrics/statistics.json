@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "2424e81a11b7940d173daf32f74ab113266b93e574f03f9b506963f01d88d288",
+  "snapshot_sha256": "1fed00c143808853597de73ff71331a68001585daff9e9cca0dbc1d63e7096d2",
   "manifests": 669,
   "applications": 551,
   "aliases": 118,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 602,
-      "applications": 484,
+      "manifests": 600,
+      "applications": 482,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -351,7 +351,6 @@
         "PixelFlasher",
         "PlanetSide-2-LaunchPad",
         "Pomme",
-        "Portmaster",
         "PowerShell",
         "PrusaSlicer",
         "Pumpkin",
@@ -491,7 +490,6 @@
         "qBittorrent-Enhanced-Edition",
         "runetfreedom-russia-v2ray-rules-dat",
         "scoop-search",
-        "simplewall",
         "simplewall-beta",
         "v2fly-GeoIP",
         "v2fly-domain-list-community",
@@ -622,11 +620,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 87.8
+      "application_percent": 87.5
     },
     "daily": {
-      "manifests": 59,
-      "applications": 59,
+      "manifests": 61,
+      "applications": 61,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -660,6 +658,7 @@
         "NetTime",
         "Npcap",
         "PlanetSide-2",
+        "Portmaster",
         "Privoxy",
         "PuTTY",
         "QDL",
@@ -686,11 +685,12 @@
         "mtg-multi",
         "mtk_uartboot",
         "q-DNS",
+        "simplewall",
         "x64dbg",
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 10.7
+      "application_percent": 11.1
     },
     "eol": {
       "manifests": 8,
