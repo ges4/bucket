@@ -4,14 +4,14 @@
   "total": 747,
   "covered": 500,
   "coverage_percent": 66.9,
-  "fresh_reports": 230,
-  "stale_reports": 270,
+  "fresh_reports": 259,
+  "stale_reports": 241,
   "no_detections": 419,
   "detected": 81,
   "no_report": 223,
-  "stale_no_report": 193,
+  "stale_no_report": 179,
   "not_cached": 24,
-  "last_lookup": "2026-12-30T23:55:29+00:00",
+  "last_lookup": "2026-12-31T08:07:43+00:00",
   "oldest_analysis_date": "2018-11-24T14:36:51+00:00",
   "newest_analysis_date": "2026-12-30T23:43:01+00:00"
 }
