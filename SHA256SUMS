@@ -69,6 +69,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 0f2f3c5b181e582b780c4f88913b768770efe8938a033940da125912139d0da3  Chocolate4U-Iran-v2ray-rules@202612301212/geoip.dat
+a7ef4bbef480fe2f328b610547d04129c5cc2b6eba38bb2fe071a7496e863180  Chocolate4U-Iran-v2ray-rules@202612301212/geosite-lite.dat
+3512c83c0c9e60cc4390af7b87dbbe38ad38b26db579fea7e554c8e96e462f4a  Chocolate4U-Iran-v2ray-rules@202612301212/geoip-services.dat
 dc34fdd373d49fe6658fcc1d1ca688a64edad5ecba467092cf6f20661062b838  Chocolate4U-Iran-v2ray-rules@202612301212/security.dat
 0dabe84bce45e0a6f1d6d14f719675044e403e69b1fcf053de62561075663f4f  Chocolate4U-Iran-v2ray-rules@202612301212/security-ip.dat
 f4c5bbb1c4cd72344008c4512a4a641984409951cac94cfb7ba108534431d752  Chocolate4U-Iran-v2ray-rules@202612301212/Country.mmdb
@@ -77,8 +79,6 @@ cacdd810165f2206a55a5fad6b288af05c6dd11e6b46a771adfd828bd5320762  Chocolate4U-Ir
 4e9b57c25cdcc30812cf62d425cafa5d44ab48169a1311f44eb0650ce4115927  Chocolate4U-Iran-v2ray-rules@202612301212/Security-ip.mmdb
 ce785b37dc20b5e3c29cbc742584e280d420f99d4d7ded1d0de0ab8a53f4a191  Chocolate4U-Iran-v2ray-rules@202612301212/geosite.dat
 326ef58c98967d33f7103e650a732bcf522ae875e17dc9ac1170d6911b9444ff  Chocolate4U-Iran-v2ray-rules@202612301212/geoip-lite.dat
-a7ef4bbef480fe2f328b610547d04129c5cc2b6eba38bb2fe071a7496e863180  Chocolate4U-Iran-v2ray-rules@202612301212/geosite-lite.dat
-3512c83c0c9e60cc4390af7b87dbbe38ad38b26db579fea7e554c8e96e462f4a  Chocolate4U-Iran-v2ray-rules@202612301212/geoip-services.dat
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 62aaa21a9a2c26d7df6e02f2c519088c2d47cab6ce1fde8cfec8549d3fd42341  CircuitPython-Community-Bundle@20261230/circuitpython-community-bundle-11.x-mpy-20261230.zip
 928334bc6a8232c83dd9f8dd743dbed6b48a86b2a8c2265af486fcb74732be49  CircuitPython-Library-Bundle@20261230/adafruit-circuitpython-bundle-11.x-mpy-20261230.zip
@@ -847,8 +847,8 @@ f5fcbdac89e488c976f9280fe77c8952d544899594e94b02cb7dc923c6df0380  TortoiseSVN@1.
 cc769c4baff4cd2deb2018f8415ecdb3a065bc740e954641c4d92dfdb8102000  TortoiseSVN@1.15.0.29830/64bit/TortoiseSVN-1.15.0.29830-x64-svn-1.15.0.msi
 4e20d2cbc4e7532e3e23c336919d98591a1c4bc46843eaea0718c31600581c8a  TortoiseSVN@1.15.0.29830/arm64/TortoiseSVN-1.15.0.29830-ARM64-svn-1.15.0.msi
 5462aad07aec9bc42d0b438724ed4e266f2e0b9b22b0da55113724bd7c39af0e  Total-Registry@1.4/TotalReg.exe
-128d166290565cce09afa98bf7fe552baea094e3c51902321b1b6f272e71a1b3  TrueConf@8.5.6.81/32bit/trueconf_client_x86.msi
-0e1cbce9c34c3ffa1e6210733f2ee6bcf2578e3ddab30d1daf7d474116f30818  TrueConf@8.5.6.81/64bit/trueconf_client_x64.msi
+ef8c2bf30f8e21ca3d9b5ca74c42874a6f661dad046afc40bd3e6675ebf468fa  TrueConf@8.5.7.15/32bit/trueconf_client_x86.msi
+6290c477ddc0a812e0b47e6225b6b7bca781cfde9ee0d65e3c30ddc8bd801c44  TrueConf@8.5.7.15/64bit/trueconf_client_x64.msi
 460d706a35f8f51d309f73cdeee27b8faecd93dcbe3746247c71c03f13ce9355  TurboWarp@1.17.1/32bit/TurboWarp-Setup-1.17.1-ia32.exe
 4b29a4babe131265397f5ddd38911e61be7826df950903416aa2c119a75fa2b3  TurboWarp@1.17.1/64bit/TurboWarp-Setup-1.17.1-x64.exe
 ec8fc84422535422d16e20219a8997b1818a8c89397d8b9154af99c995324785  TurboWarp@1.17.1/arm64/TurboWarp-Setup-1.17.1-arm64.exe

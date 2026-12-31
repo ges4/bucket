@@ -24,6 +24,8 @@ e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@0
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 b864fa6f4d8d0c874687063f7050525446e271b9f00ebf7904aeb8817d8f0363  Chocolate4U-Iran-v2ray-rules@202612291300/geoip.dat
+8b35101dff3d906589a016746011b3f11b433a67ae9394a990304afeaefb046b  Chocolate4U-Iran-v2ray-rules@202612291300/Services.mmdb
+fe5c2ceda8ec161b8aa19de697a77e1861dc592d1453e67b38a927c75fc41183  Chocolate4U-Iran-v2ray-rules@202612291300/Security-ip.mmdb
 9795329287b8e8b61ceb18aa42c8d49158de5443521a635ce38651e0ab6fdc3c  Chocolate4U-Iran-v2ray-rules@202612291300/geosite.dat
 326ef58c98967d33f7103e650a732bcf522ae875e17dc9ac1170d6911b9444ff  Chocolate4U-Iran-v2ray-rules@202612291300/geoip-lite.dat
 cb7e0fbae050822303e1d0e03b14962680e30f1d7b7631c170e7503e25f7cc53  Chocolate4U-Iran-v2ray-rules@202612291300/geosite-lite.dat
@@ -32,8 +34,6 @@ cb7e0fbae050822303e1d0e03b14962680e30f1d7b7631c170e7503e25f7cc53  Chocolate4U-Ir
 dec9ca3b8c01033068b9c5dadff944c5be31d70aae6d6ce07e844d2c09bd6b4d  Chocolate4U-Iran-v2ray-rules@202612291300/security-ip.dat
 a15660062abd0062f10835824f0adfda36f7c7dbfe2a608909e94eee4fb1bd12  Chocolate4U-Iran-v2ray-rules@202612291300/Country.mmdb
 5e124a6a29b2aef05acabebed112747a240dfec4b78e49a540e68a9076264e85  Chocolate4U-Iran-v2ray-rules@202612291300/Country-lite.mmdb
-8b35101dff3d906589a016746011b3f11b433a67ae9394a990304afeaefb046b  Chocolate4U-Iran-v2ray-rules@202612291300/Services.mmdb
-fe5c2ceda8ec161b8aa19de697a77e1861dc592d1453e67b38a927c75fc41183  Chocolate4U-Iran-v2ray-rules@202612291300/Security-ip.mmdb
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 e08ea65693a2f3c46da70bf357b8ab07481fb0d9174b66c48b31173f812db225  CircuitPython-Community-Bundle@20261229/circuitpython-community-bundle-11.x-mpy-20261229.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -228,6 +228,8 @@ bb3927253c26cfdff7268f28fdddaea72430c1b31ee5692e4a3c13c149094eb4  TeamViewer-Qui
 95cbffd64b58266584ab2c14db957d453a57c982e8847d0b023efbaf4b114e0f  Tixati@3.45/32bit/tixati-3.45-1.win32-standalone.zip
 5825cc164665ca0d5bcdcca1533c17c87d13fc4b7a2581e7b96735c82143c499  Tixati@3.45/64bit/tixati-3.45-1.win64-standalone.zip
 e5b603efad3138900df44735e7b430bfd1bc5e34a265c7e92c01e444e848b211  Total-Registry@0.9.8/TotalReg.exe
+128d166290565cce09afa98bf7fe552baea094e3c51902321b1b6f272e71a1b3  TrueConf@8.5.6.81/32bit/trueconf_client_x86.msi
+0e1cbce9c34c3ffa1e6210733f2ee6bcf2578e3ddab30d1daf7d474116f30818  TrueConf@8.5.6.81/64bit/trueconf_client_x64.msi
 4b7efe0498c8f82ec53506c87ab97ec0b3a3129055555cf0c2db46cb0e5a7c8c  v2fly-domain-list-community@20261230135531/dlc.dat
 7b0117e6e20e9e349029c000a8a2715a52cf37c15b6bb697b2908e8bc7066cdf  VCRedist-14@14.52.37029.0/32bit/VC_redist.x86.exe
 9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9  VCRedist-14@14.52.37029.0/64bit/VC_redist.x64.exe
