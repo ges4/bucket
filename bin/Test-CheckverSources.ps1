@@ -60,6 +60,9 @@ try {
       throw "$($file.Name) expects a release URL instead of the GitHub API tag."
     }
   }
+  # The TrueConf download label includes the client version and distribution size.
+  Assert-Source 'TrueConf' 'Version 8.5.6.81 (187.42 MB)' '8.5.6.81'
+  Assert-Source 'TrueConf' 'Version&nbsp;<span>8.5.7.12</span> (187,42 MB)' '8.5.7.12'
   Assert-Source 'Dependency-Walker' 'Download Version 2.2</b><b><font size="2">.6000<font size="4"> for x86' '2.2.6000'
 
   foreach ($filename in @('Bambu_Studio_win-v02.09.02.65-20261207204539.zip', 'Bambu_Studio_v02.09.02.65-20261207204539.zip')) {
