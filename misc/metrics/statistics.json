@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 607,
-      "applications": 489,
+      "manifests": 601,
+      "applications": 483,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -107,8 +107,6 @@
         "DotNet-Runtime-2.2",
         "DotNet-SDK-10",
         "DotNet-SDK-11",
-        "EDLClient",
-        "EDLClient-Loaders",
         "ESP-Prog-Driver",
         "ESP32-Drivers-All",
         "ESP32-S2-DFU-Driver",
@@ -299,7 +297,6 @@
         "Mi-Unlock-7.6.727.43-EN",
         "MiCommunityTool",
         "MiFlash-2020",
-        "MiFlash-2022",
         "MiTool",
         "MiUnlockTool",
         "Microsoft-Teams",
@@ -360,7 +357,6 @@
         "Pumpkin",
         "Python-2",
         "Python-3",
-        "QDL",
         "Qualcomm-QDLoader-Driver",
         "Qwen-Code",
         "RTL-SDR-Blog",
@@ -407,7 +403,6 @@
         "SunVox",
         "Syncthing-Tray",
         "Sysinternals",
-        "System-Informer",
         "System-Informer-Canary",
         "TeamViewer",
         "TeamViewer-Host",
@@ -453,7 +448,6 @@
         "WebView2-Runtime",
         "WebView2-Runtime-Debloated",
         "Win11-Toggle-Rounded-Corners",
-        "WinDirStat",
         "WinDivert-hide",
         "WinGet",
         "Windows-Calculator",
@@ -627,11 +621,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 88.7
+      "application_percent": 87.7
     },
     "daily": {
-      "manifests": 54,
-      "applications": 54,
+      "manifests": 60,
+      "applications": 60,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -644,6 +638,8 @@
         "Cygwin-Runtime",
         "DarkMX",
         "DriverStore-Explorer",
+        "EDLClient",
+        "EDLClient-Loaders",
         "EVE-IPH",
         "EVEMon",
         "FerrumC",
@@ -657,6 +653,7 @@
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
+        "MiFlash-2022",
         "NBT-Explorer",
         "NBT-Studio",
         "NetTime",
@@ -664,11 +661,13 @@
         "PlanetSide-2",
         "Privoxy",
         "PuTTY",
+        "QDL",
         "Radmin-VPN",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
         "STM32CubeIDE",
         "SumatraPDF",
+        "System-Informer",
         "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
@@ -677,6 +676,7 @@
         "UltraDefrag",
         "UsbDk",
         "Victoria",
+        "WinDirStat",
         "WinDivert",
         "WinMX",
         "Zadig",
@@ -690,7 +690,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 9.8
+      "application_percent": 10.9
     },
     "eol": {
       "manifests": 8,
