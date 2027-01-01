@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 599,
-      "applications": 481,
+      "manifests": 595,
+      "applications": 477,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -160,9 +160,6 @@
         "ILSpyCmd",
         "Inkscape",
         "KSP-Retooled-Launcher",
-        "KeePass",
-        "KeePassXC",
-        "KeePassXC-Beta",
         "Kilo-Code",
         "Kilo-Code-Extension",
         "Kontur-Talk",
@@ -458,7 +455,6 @@
         "XNA-3.1",
         "XNA-4",
         "Xray-core",
-        "YubiKey-Manager",
         "Zed",
         "Zenmap",
         "arduino-cli",
@@ -619,11 +615,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 87.3
+      "application_percent": 86.6
     },
     "daily": {
-      "manifests": 62,
-      "applications": 62,
+      "manifests": 66,
+      "applications": 66,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -647,6 +643,9 @@
         "Google-USB-Driver",
         "JkDefrag",
         "KML",
+        "KeePass",
+        "KeePassXC",
+        "KeePassXC-Beta",
         "King-Arthurs-Gold",
         "MCHPRS",
         "MTKClient",
@@ -678,6 +677,7 @@
         "WinDirStat",
         "WinDivert",
         "WinMX",
+        "YubiKey-Manager",
         "Zadig",
         "dnSpyEx",
         "dnslookup",
@@ -690,7 +690,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 11.3
+      "application_percent": 12.0
     },
     "eol": {
       "manifests": 8,
