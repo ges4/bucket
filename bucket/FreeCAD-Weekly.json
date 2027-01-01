@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.16",
+    "version": "2026.12.31",
     "description": "Free and open-source parametric 3D CAD modeler. Weekly development builds.",
     "homepage": "https://www.freecad.org/",
     "license": {
@@ -20,14 +20,14 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.16/FreeCAD_weekly-2026.12.16-Windows-x86_64.7z",
-            "hash": "afa5303468eb22810734432875941ef3d356b0bc328934107ebb371d6bf010e2",
-            "extract_dir": "FreeCAD_weekly-2026.12.16-Windows-x86_64"
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.31/FreeCAD_weekly-2026.12.31-Windows-x86_64.7z",
+            "hash": "0360dd0d19fbb822c21ff24e400fd9eb6d2b82a55976c5b2547f674faf4906b4",
+            "extract_dir": "FreeCAD_weekly-2026.12.31-Windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.16/FreeCAD_weekly-2026.12.16-Windows-arm64-experimental.7z",
-            "hash": "2bb5921e188629b0e3529e2353c91c3bdd1627c9f94924336ea8e468d0f2ad86",
-            "extract_dir": "FreeCAD_weekly-2026.12.16-Windows-arm64-experimental"
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.31/FreeCAD_weekly-2026.12.31-Windows-arm64-experimental.7z",
+            "hash": "f08d23fbe79a0305a25dba76dd700e8c89f2275b9c989afdc2ad8233377999f8",
+            "extract_dir": "FreeCAD_weekly-2026.12.31-Windows-arm64-experimental"
         }
     },
     "pre_install": [
