@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "1c12f69caee064f8a742bdec9a56a0e55787ba44e751af2e1a9be08b7bbbb5a0",
+  "snapshot_sha256": "5f5e01a575db1d29627c8691baa3a0c74d24f55706502add9f341483fa16660f",
   "manifests": 669,
   "applications": 551,
   "aliases": 118,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 592,
-      "applications": 474,
+      "manifests": 591,
+      "applications": 473,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -162,7 +162,6 @@
         "KSP-Retooled-Launcher",
         "Kilo-Code",
         "Kilo-Code-Extension",
-        "Kontur-Talk",
         "LILYGO-Drivers-All",
         "Launcher-Awok-Mini",
         "Launcher-Awok-Touch",
@@ -612,11 +611,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 86.0
+      "application_percent": 85.8
     },
     "daily": {
-      "manifests": 69,
-      "applications": 69,
+      "manifests": 70,
+      "applications": 70,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -644,6 +643,7 @@
         "KeePassXC",
         "KeePassXC-Beta",
         "King-Arthurs-Gold",
+        "Kontur-Talk",
         "MCHPRS",
         "MTKClient",
         "MTKClient-Git",
@@ -690,7 +690,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 12.5
+      "application_percent": 12.7
     },
     "eol": {
       "manifests": 8,
