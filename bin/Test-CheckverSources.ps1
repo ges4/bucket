@@ -109,6 +109,36 @@ try {
   } finally { Remove-Item -LiteralPath $fake7z -ErrorAction SilentlyContinue }
   if (Test-Path -LiteralPath $testFailures) { throw 'A valid source was reported as skipped.' }
 
+  # Both portable architectures must agree. Ignore setup files and repeated links.
+  $x64 = 'https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-portable.zip"'
+  $arm = $x64.Replace('x86_64', 'arm64')
+  $setup = $x64.Replace('portable.zip', 'setup.exe').Replace('162.0.1-1', '163.0-1')
+  & {
+    function Invoke-RestMethod {
+      param($Uri, $TimeoutSec)
+      if ($Uri -ne 'https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest') { throw "Unexpected URL: $Uri" }
+      if (!$fixture) { throw 'Simulated HTTP 403' }
+      return $fixture
+    }
+    $fixture = @{ tag_name = '162.0-2' }
+    Assert-Source 'LibreWolf' "$setup $x64 $arm $arm" '162.0.1-1'
+    Assert-Source 'LibreWolf' '' '162.0-2'
+    $rule = (Get-Content (Join-Path $root 'bucket/LibreWolf.json') -Raw | ConvertFrom-Json).checkver
+    $check = [scriptblock]::Create($rule.script -join "`n")
+    foreach ($page in @($x64, "$x64 $($arm.Replace('162.0.1-1', '163.0-1'))", '', $setup)) {
+      if ($page -eq $setup) { $fixture = $null }
+      if (!$page) { $fixture = @{ tag_name = '163.0-1'; prerelease = $true } }
+      $result = @(Invoke-Command $check -WarningAction SilentlyContinue)
+      if ($result.Count -or !(Test-Path $testFailures) -or (Get-Content $testFailures -Raw) -notmatch '^LibreWolf:') {
+        throw 'Invalid LibreWolf release was not isolated and recorded.'
+      }
+      if ($page -eq $setup -and (Get-Content $testFailures -Raw) -notmatch 'Simulated HTTP 403') {
+        throw 'Missing LibreWolf API failure detail.'
+      }
+      Remove-Item -LiteralPath $testFailures
+    }
+  }
+
   # An unexpected release asset must fail visibly, not silently emit an invented URL.
   $m = Get-Content -LiteralPath (Join-Path $root 'bucket/Bambu-Studio.json') -Raw | ConvertFrom-Json
   $page = (Release 'v02.09.02.65' @('Bambu_Studio_v02.09.02.65.dmg')) | ConvertTo-Json -Depth 6 -Compress

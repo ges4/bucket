@@ -80,8 +80,25 @@
         ]
     },
     "checkver": {
-        "url": "https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest",
-        "jsonpath": "$.tag_name"
+        "url": "https://librewolf.net/installation/windows/",
+        "script": [
+            "try {",
+            "    $ErrorActionPreference = 'Stop'",
+            "    $pattern = 'https://dl\\.librewolf\\.net/librewolf/(\\d+(?:\\.\\d+)+-\\d+)/librewolf-\\1-windows-(x86_64|arm64)-portable\\.zip[\"'']'",
+            "    $links = [regex]::Matches([string]$page, $pattern)",
+            "    if ($links.Count) {",
+            "        $versions = @($links | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)",
+            "        $arches = @($links | ForEach-Object { $_.Groups[2].Value } | Sort-Object -Unique)",
+            "        if ($versions.Count -ne 1 -or $arches.Count -ne 2) { throw 'Expected one matching x86_64 and ARM64 portable release.' }",
+            "        $versions[0]",
+            "    } else {",
+            "        $release = Invoke-RestMethod -Uri 'https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest' -TimeoutSec 30",
+            "        if ($release.draft -or $release.prerelease -or [string]$release.tag_name -notmatch '^\\d+(?:\\.\\d+)+-\\d+$') { throw 'Invalid stable release from the LibreWolf API.' }",
+            "        $release.tag_name",
+            "    }",
+            "} catch { Write-Warning \"LibreWolf: checkver failed, skipped: $($_.Exception.Message)\"; if ($env:CHECKVER_FAILURES) { Add-Content -LiteralPath $env:CHECKVER_FAILURES -Value \"LibreWolf: $($_.Exception.Message)\" } }"
+        ],
+        "regex": "^(\\d+(?:\\.\\d+)+-\\d+)$"
     },
     "autoupdate": {
         "architecture": {

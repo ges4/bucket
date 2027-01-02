@@ -11,7 +11,7 @@ Firefox fork focused on privacy: no telemetry, uBlock Origin built in, hardened 
 
 The launcher starts `librewolf.exe -profile Profiles\Default`, rewrites absolute paths stored in the profile (`extensions.json`, `addonStartup.json.lz4`, `pkcs11.txt`, `prefs.js`) when the folder has moved, and after the browser closes, removes what Windows recorded about it (recent-items and icon-cache entries, `AppUserModelId` keys, compatibility-assistant records). Because it is AutoHotkey-based, some anti-cheat software flags it (see upstream's [Issues](https://github.com/ltguillaume/librewolf-portable#anti-cheat-software)).
 
-`checkver` reads the latest release from [librewolf.dev's API](https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest); downloads come from `dl.librewolf.net`, the host the release assets link to. Upstream publishes a `.sha256sum` next to every file and a `sha256sums.txt` per release; autoupdate takes the hash from the `.sha256sum`.
+`checkver` reads the [Windows download page](https://librewolf.net/installation/windows/) and requires the x86_64 and ARM64 portable ZIP links to agree on one version. A partial or inconsistent pair fails the check. If the page is unavailable or has no matching links, the [release API](https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest) supplies the stable tag. Downloads and per-file `.sha256sum` checks stay on `dl.librewolf.net`.
 
 ## WinUpdater
 
