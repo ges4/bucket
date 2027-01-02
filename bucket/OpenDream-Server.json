@@ -1,5 +1,5 @@
 {
-    "version": "20261231.2310",
+    "version": "20270102.1838",
     "description": "OpenDream's server: runs games compiled from BYOND's DM language with OpenDream, an open-source reimplementation of BYOND on the Robust engine; players connect with the Space Station 14 launcher. Rolling build of upstream's main branch.",
     "homepage": "https://github.com/OpenDreamProject/OpenDream",
     "license": {
@@ -18,7 +18,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/OpenDreamProject/OpenDream/releases/download/latest/OpenDreamServer_win-x64.tar.gz",
-            "hash": "ee94c84fc377fc9d66822dfb671a99758c1bf4189ca6de9fb8e62a02505467ae"
+            "hash": "bff44c9a984b14d58c3e747021e16154f28d76a8a32137e69fc65e889a316472"
         }
     },
     "extract_dir": "OpenDreamServer_win-x64",
