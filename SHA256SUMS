@@ -71,6 +71,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 5bdb1a4a669e6495864f0e397fb18451af40851b90a6a1088625cca7fc627b00  Chocolate4U-Iran-v2ray-rules@202701011308/geoip.dat
+cb8f8fbb20457ee3bbd9cbd975e04398fe89d55e6a12b068abbfccaf211a294b  Chocolate4U-Iran-v2ray-rules@202701011308/geosite-lite.dat
+e3a30faad057c2999634547b9ef1c6f54949114d0c4b3a35bc9dd867aaa19e1d  Chocolate4U-Iran-v2ray-rules@202701011308/geoip-services.dat
 a4e6f95b998efbdc577f4c18db4a13c36d4ffd8a7502eed7aca18844fcb8933d  Chocolate4U-Iran-v2ray-rules@202701011308/security.dat
 eeb4f07ad49fc10be8da7865b07ff6ef7f02d9876d37516a34633fcf01454a42  Chocolate4U-Iran-v2ray-rules@202701011308/security-ip.dat
 b48e3c035ca73d3b4a0919056ab52e4e3a5e3f4b0959d2caa116b1371789b857  Chocolate4U-Iran-v2ray-rules@202701011308/Country.mmdb
@@ -79,8 +81,6 @@ eac8e23c7113ccb354b4b259607d1cbc800f1842d52c4fb9c6ad7bc7db9e7555  Chocolate4U-Ir
 68861f16d1ee9604f3898c24776aa43cb53045712572d32ff7616a18f1ac2b03  Chocolate4U-Iran-v2ray-rules@202701011308/Security-ip.mmdb
 b6ca42073ef118ce3f2507f7b7fa1d082d6a8aca737c040ea3cfdeaf2bf31e92  Chocolate4U-Iran-v2ray-rules@202701011308/geosite.dat
 326ef58c98967d33f7103e650a732bcf522ae875e17dc9ac1170d6911b9444ff  Chocolate4U-Iran-v2ray-rules@202701011308/geoip-lite.dat
-cb8f8fbb20457ee3bbd9cbd975e04398fe89d55e6a12b068abbfccaf211a294b  Chocolate4U-Iran-v2ray-rules@202701011308/geosite-lite.dat
-e3a30faad057c2999634547b9ef1c6f54949114d0c4b3a35bc9dd867aaa19e1d  Chocolate4U-Iran-v2ray-rules@202701011308/geoip-services.dat
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 45a74b10b143bc40f9c251f62b91426ff6508dcb9e9e66648038804ed7b44476  CircuitPython-Community-Bundle@20270101/circuitpython-community-bundle-11.x-mpy-20270101.zip
 928334bc6a8232c83dd9f8dd743dbed6b48a86b2a8c2265af486fcb74732be49  CircuitPython-Library-Bundle@20261230/adafruit-circuitpython-bundle-11.x-mpy-20261230.zip
@@ -950,7 +950,7 @@ d54077f554cd2c9091184320396a4264dc21507c21c5985b487287ab9840682a  WebView2-Runti
 bcbe416ca0de4d79a8ca56e9e3a14b3554920a55de8cd4e0dc625b2c7e201015  WebView2-Runtime@159.0.4402.78/arm64/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.78.arm64.cab
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  WEMOS-Drivers-All@1.0/64bit/LICENSE
 b4ba4a245b0c3532dcc378b7d99a545f186f35873d62a57d18b82641521dc736  Win11-Toggle-Rounded-Corners@1.4/win11-toggle-rounded-corners.exe
-e0509718e588ffae76e93f3db6bebaba48b93fa1b9972275de85876229806977  WinDirStat@2.9.3/WinDirStat.7z
+f8e1eb36ebcb1f3aac21f650f1439651b6bf6770adb16d9b34484ae339463538  WinDirStat@2.10.9/WinDirStat.7z
 944368b7a6eb0a97701e152a9171267db66377cc31bde415ab5da22c7a09cc43  WinDivert-hide@2.2.2-20261213.1350/64bit/WinDivert.dll
 8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2  WinDivert-hide@2.2.2-20261213.1350/64bit/Monkey64.sys
 0b07679648fa6cc0017563f2af1022c19171eb0bd736a567dad200e89704141c  WinDivert-hide@2.2.2-20261213.1350/64bit/README.txt
