@@ -1,5 +1,5 @@
 {
-    "version": "12.91",
+    "version": "12.92",
     "description": "DesktopOK: saves and restores the positions of desktop icons, per screen resolution, automatically or by hand. Portable, by SoftwareOK.",
     "homepage": "https://www.softwareok.com/?seite=Freeware/DesktopOK",
     "license": {
@@ -13,11 +13,11 @@
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/DesktopOK_x64.zip",
-            "hash": "44793852674e8e53b6f51c7bb70764922b03162fd2217f4da422da196ab8d28e"
+            "hash": "d8b26b6a1ffd4619d13ea607cd3e2bfc88b5c819f83dd7b8329ac3a7a6262829"
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/DesktopOK.zip",
-            "hash": "bb949f08dc491d3fadb78ee99bfe66009adc16c98fa190d8f03d640a5ecf4a22"
+            "hash": "15da7920b5619e654009e33afb4fd803424750c1ac71e3b7e5b82cfec11a2c7c"
         }
     },
     "pre_install": [
