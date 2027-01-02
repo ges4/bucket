@@ -10,6 +10,7 @@ $PSNativeCommandUseErrorActionPreference = $true
 
 switch ($Stage) {
   'Stock' {
+    if (!(Get-ChildItem ./bucket -File -Filter '*.json')) { Write-Host 'No stock manifests remain.'; return }
     if ([string]::IsNullOrWhiteSpace($env:GITHUB_TOKEN)) { throw 'GitHub API authentication is required.' }
     # Keep the action outside the bucket so it cannot enter a manifest commit.
     $source = Join-Path $env:RUNNER_TEMP 'excavator-upstream'
@@ -24,7 +25,17 @@ switch ($Stage) {
     exit $LASTEXITCODE
   }
   'Prepare' {
-    $names = @(./bin/Test-Hashes.ps1 -Source Upstream -ListOnly) + @($env:FORCE -split '\s*,\s*' | Where-Object { $_ })
+    $names = if ($env:FORCE -eq 'true') {
+      # Only manifests still visible after selection and Launcher processing are eligible.
+      foreach ($file in Get-ChildItem ./bucket -File -Filter '*.json') {
+        $manifest = Get-Content $file.FullName -Raw -Encoding utf8 | ConvertFrom-Json
+        if ($manifest.checkver -and $manifest.autoupdate) { $file.BaseName }
+      }
+    } elseif (!$env:FORCE -or $env:FORCE -eq 'false') {
+      ./bin/Test-Hashes.ps1 -Source Upstream -ListOnly
+    } else {
+      throw 'FORCE must be true or false. Supply manifest names in app.'
+    }
     $names = @($names | Where-Object { $_ -notlike 'Launcher-*' } | Select-Object -Unique)
     Write-Host "Re-hashing $($names.Count): $($names -join ', ')"
     "SPECIAL_SNOWFLAKES=$($names -join ',')" | Out-File $env:GITHUB_ENV -Append -Encoding utf8

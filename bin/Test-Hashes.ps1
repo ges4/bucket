@@ -351,14 +351,13 @@ function Write-GitHubReport([object[]] $Results) {
 .SYNOPSIS
   Returns the command that re-hashes a manifest, for the Excavator tier it is in.
 .DESCRIPTION
-  An Excavator sees only the manifests of its own tier (Watch-Tiers.ps1), so 'force' works only in
-  the right one. EOL manifests have no Excavator run: they are re-hashed with checkver locally.
+  Select the manifest explicitly and suggest its usual workflow. EOL manifests have no Excavator run: they are re-hashed with checkver locally.
 #>
 function Get-RehashCommand([string] $Name, [string] $Repository) {
   $tier = (& (Join-Path $PSScriptRoot 'Watch-Tiers.ps1') -Show | Where-Object Name -eq $Name).Tier
   $byTier = @{
-    Frequent = @{ Note = 'the Frequent tier, Excavator 4h'; Command = "gh workflow run excavator-4h.yml -R $Repository -f force=$Name" }
-    Daily    = @{ Note = 'the Daily tier, Excavator 1d'; Command = "gh workflow run excavator-1d.yml -R $Repository -f force=$Name" }
+    Frequent = @{ Note = 'the Frequent tier, Excavator 4h'; Command = "gh workflow run excavator-4h.yml -R $Repository -f app=$Name -f force=true" }
+    Daily    = @{ Note = 'the Daily tier, Excavator 1d'; Command = "gh workflow run excavator-1d.yml -R $Repository -f app=$Name -f force=true" }
     EOL      = @{ Note = 'EOL, no Excavator: locally, then commit and push'; Command = ".\bin\checkver.ps1 $Name -ForceUpdate" }
   }
   return [pscustomobject]$byTier[$tier]

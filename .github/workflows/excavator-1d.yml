@@ -9,11 +9,16 @@ on:
   # Manual run: Actions tab > Excavator 1d > Run workflow, or `gh workflow run excavator-1d.yml`
   workflow_dispatch:
     inputs:
-      force:
-        description: 'Manifests of this tier to re-download and re-hash even if the version did not change (comma-separated, e.g. "NetTime,Privoxy"). Leave empty for a normal run.'
-        required: false
-        default: ''
+      app:
+        description: 'Names or wildcards across Frequent and Daily, comma-separated. Use * for the scheduled tier.'
+        required: true
+        default: '*'
         type: string
+      force:
+        description: 'Force hash checks for selected updatable manifests even when versions are unchanged.'
+        required: false
+        default: false
+        type: boolean
   schedule:
     # Runs are spread over 00:00-00:50 UTC, daily ones first: TLS :00, Excavator 1d :10, Excavator 4h :20, EVE-IPH watch :30, Excavator 1mo :40, Hashes :50 (the 1st).
     - cron: '10 0 * * *'
@@ -44,8 +49,10 @@ jobs:
           "CHECKVER_FAILURES=$(Join-Path $env:RUNNER_TEMP checkver-failures.txt)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
           "EXCAVATOR_START=$(git rev-parse HEAD)" | Out-File $env:GITHUB_ENV -Append -Encoding utf8
           python ./bin/excavator_report.py init
-      - name: Keep only the Daily tier
+      - name: Select manifests (default Daily tier)
         id: tier
+        env:
+          EXCAVATOR_APP: ${{ github.event_name == 'schedule' && '*' || inputs.app }}
         shell: pwsh
         run: python ./bin/excavator_report.py run tier pwsh -NoProfile -NonInteractive -File ./bin/Watch-Tiers.ps1 -Hide -Tier Daily
       - name: Excavate Launcher from a shared release snapshot
@@ -58,7 +65,7 @@ jobs:
         id: rehash
         shell: pwsh
         env:
-          FORCE: ${{ inputs.force }}
+          FORCE: ${{ inputs.force || 'false' }}
         run: python ./bin/excavator_report.py run rehash pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 Prepare
       - name: Excavate
         id: stock

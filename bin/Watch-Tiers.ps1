@@ -33,8 +33,8 @@
   (true or false) and 'promoted' (comma-separated names).
 
 .PARAMETER Hide
-  Hide every manifest outside -Tier from the working copy (sparse checkout). Used by the Excavator
-  workflows.
+  Keep the scheduled tier by default. EXCAVATOR_APP can select non-EOL names or wildcards
+  across both active tiers. A single * keeps the scheduled tier.
 
 .PARAMETER Tier
   With -Hide: the tier to keep, Frequent (excavator-4h.yml) or Daily (excavator-1d.yml).
@@ -333,24 +333,40 @@ function Get-ChangeRecord([string] $Name, [string] $Action, [string] $Detail) {
 
 <#
 .SYNOPSIS
-  Keeps only the manifests of one tier in the working copy, with a non-cone sparse checkout.
+  Keeps only the selected manifests in the working copy, with a non-cone sparse checkout.
 #>
 function Invoke-Hide([string] $KeepTier) {
-  $tiers = @(Get-ManifestTier (Read-TierList))
-  $kept = @($tiers | Where-Object Tier -EQ $KeepTier | Select-Object -ExpandProperty Name)
-  $hidden = @($tiers | Where-Object Tier -NE $KeepTier | Select-Object -ExpandProperty Name)
-  if ($hidden.Count -eq 0) {
-    Write-Host "Every manifest is in the $KeepTier tier: nothing to hide."
-    return
+  $list = Read-TierList
+  $filter = if ($null -eq $env:EXCAVATOR_APP) { '*' } else { $env:EXCAVATOR_APP.Trim() }
+  if ($filter -eq '*') {
+    $tiers = @(Get-ManifestTier $list)
+    $kept = @($tiers | Where-Object Tier -EQ $KeepTier | Select-Object -ExpandProperty Name)
+    $hidden = @($tiers | Where-Object Tier -NE $KeepTier | Select-Object -ExpandProperty Name)
+  } else {
+    # Explicit selections only need the EOL list, not a git log per manifest.
+    $all = @(Get-ChildItem $BucketDir -File -Filter '*.json' | Select-Object -ExpandProperty BaseName)
+    $active = @($all | Where-Object { !$list.eol.Contains($_) })
+    $selected = @{}
+    foreach ($item in $filter.Split(',')) {
+      $pattern = $item.Trim()
+      if (!$pattern -or $pattern -match '^\*+$') { throw 'Use * alone or supply specific manifest names or patterns.' }
+      $found = @($active -like $pattern)
+      if (!$found.Count) { throw "No active manifest matches '$pattern'." }
+      foreach ($name in $found) { $selected[$name] = $true }
+    }
+    $kept = @($selected.Keys | Sort-Object)
+    $hidden = @($all | Where-Object { !$selected.ContainsKey($_) })
+    $KeepTier = 'Explicit selection across Frequent and Daily'
   }
+  if (!$kept.Count) { throw 'No manifests selected.' }
+  Write-Host "$KeepTier tier, checked by this run ($($kept.Count)): $($kept -join ', ')"
   # '/bucket/**' is needed: once a pattern excludes something inside bucket/, git matches each file
   # there on its own, and '/*' alone matches only top-level entries.
   $patterns = @('/*', '/bucket/**') + ($hidden | ForEach-Object { "!/bucket/$_.json" })
   # Through stdin, not as arguments: pwsh on Linux and macOS would expand '/*' as a file name pattern.
   $patterns | git -C $Root sparse-checkout set --no-cone --stdin
   if ($LASTEXITCODE) { throw "git sparse-checkout failed with exit code $LASTEXITCODE" }
-  Write-Host "$KeepTier tier, checked by this run ($($kept.Count)): $($kept -join ', ')"
-  Write-Host "Hidden ($($hidden.Count)): $($hidden -join ', ')"
+  Write-Host "Hidden: $($hidden.Count)"
 }
 
 <#

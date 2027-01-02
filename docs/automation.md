@@ -39,7 +39,7 @@ The three Excavators, TLS, Hashes, Adblock, vt-get, vt-add and CI can be started
 ```powershell
 gh workflow run excavator-4h.yml -R ges4/bucket
 gh workflow run excavator-1d.yml -R ges4/bucket
-gh workflow run excavator-4h.yml -R ges4/bucket -f force=NetTime,Privoxy
+gh workflow run excavator-4h.yml -R ges4/bucket -f app=NetTime,Privoxy -f force=true
 gh workflow run tls.yml -R ges4/bucket
 gh workflow run excavator-1mo.yml -R ges4/bucket
 gh workflow run excavator-1mo.yml -R ges4/bucket -f dry_run=true
@@ -53,7 +53,11 @@ gh workflow run vt-get.yml -R ges4/bucket -f app=MTKClient*
 gh run watch -R ges4/bucket
 ```
 
-`force` lists manifests that Excavator re-downloads and re-hashes even when the version is unchanged, for when upstream replaces a file without a new version number. `app` limits the TLS check to these manifests (comma-separated, wildcards allowed); in the Hashes run it names manifests to check whatever their hash source. `dry_run` makes the Excavator 1mo run only report: no change to `update-tiers.json`, no issues, no Excavator run. Each Excavator sees only the manifests of its own tier, so `force` works for those only: force a Daily package in Excavator 1d; for an EOL package, run Excavator 1mo or take it out of the EOL list. The issue and PR handlers have no manual run: they need the issue or PR that triggered them.
+Excavator 4h and 1d default to `app=*` and `force=false`. A single `*` selects the scheduled tier. A comma-separated list of names or wildcards (for example `ADB-Explorer,Mesh*`) selects matching manifests across Frequent and Daily, excluding EOL. Every item must match an active manifest. Use `*` only on its own. Selection happens before any upstream checks.
+
+With `force=true`, Excavator requests a same-version re-hash for selected updatable packages. With `force=false`, normal upstream hash checks still run. Launcher firmware always uses the shared snapshot. Replace old name-valued force arguments with `-f app=NAME -f force=true`. EOL packages retain their monthly review.
+
+`app` limits the TLS check to these manifests (comma-separated, wildcards allowed); in the Hashes run it names manifests to check whatever their hash source. `dry_run` makes the Excavator 1mo run only report: no change to `update-tiers.json`, no issues, no Excavator run. The issue and PR handlers have no manual run: they need the issue or PR that triggered them.
 
 ## Checking image URLs
 
@@ -195,7 +199,7 @@ Frequent and Daily are worked out from git history on every run and need no book
 | EOL → Daily | `excavator-1mo.yml` | Scoop's `checkver` runs on each EOL manifest. A new version of a manifest with `autoupdate` takes it off the list (recorded in `returned`), and the workflow starts Excavator 1d right away, which updates it; after that the package is Frequent. |
 | stays EOL | `excavator-1mo.yml` | A new version of a manifest without `autoupdate` cannot be applied by a bot: the package stays listed, and an issue titled `<name>: new version <version> (no autoupdate)` asks for a manual update (one per version; an open one is not repeated). A `checkver` error (site down, page changed) is a warning in the run summary. A listed manifest that no longer exists is dropped. |
 
-How each Excavator sees only its own tier: its first step runs `Watch-Tiers.ps1 -Hide -Tier <tier>`, which removes every other manifest from the working copy with git's sparse checkout (`/*`, `/bucket/**`, then `!/bucket/<name>.json` for each hidden one, passed through stdin). Scoop's `checkver` only sees the files that are there, and git marks the hidden ones as skipped, not deleted, so `auto-pr` neither checks nor commits them, while pulling, rebasing and pushing work as usual, also when someone changes a hidden manifest in the meantime. The two Excavators share a concurrency group, so they never run at the same time. Nothing else changes: CI, the issue and PR handlers, and the TLS and Hashes checks still see every manifest.
+How scheduled and targeted runs limit the visible manifests: its first step runs `Watch-Tiers.ps1 -Hide -Tier <tier>`, which hides unselected manifests from the working copy with git's sparse checkout (`/*`, `/bucket/**`, then `!/bucket/<name>.json` for each hidden one, passed through stdin). Scoop's `checkver` only sees the files that are there, and git marks the hidden ones as skipped, not deleted, so `auto-pr` neither checks nor commits them, while pulling, rebasing and pushing work as usual, also when someone changes a hidden manifest in the meantime. The two Excavators share a concurrency group, so they never run at the same time. Nothing else changes: CI, the issue and PR handlers, and the TLS and Hashes checks still see every manifest.
 
 `update-tiers.json` is written by Excavator 1mo (as `github-actions[bot]`, one commit per run, listing what moved) and can be edited by hand: list a package under `eol` with a note, or put its name in `keepInExcavator` to keep it on the 4-hour schedule however long it goes without a release.
 
