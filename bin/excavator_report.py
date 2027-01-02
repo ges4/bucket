@@ -248,6 +248,9 @@ def run_capture(directory, stage, command):
     if actions:
       print('::' + marker + '::', flush=True)
     (directory / (stage + '.exit')).write_text(str(code), encoding='utf-8')
+  if stage == 'tier' and code == 0:
+    selected = [p.stem for p in Path('bucket').glob('*.json')]
+    (directory / 'selected.json').write_text(json.dumps(selected), encoding='utf-8')
   return code
 
 
@@ -312,6 +315,51 @@ def annotation(event):
   detail = f'{event.app}: {event.detail}'
   detail = safe_detail(detail).replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
   return f'::{event.severity} title=Excavator {event.category}::{detail}'
+
+
+def failed_apps(errors, selected):
+  # A list of candidates inferred from a shared URL is not an exact attribution.
+  known = {name.casefold(): name for name in selected if re.fullmatch(APP, name)}
+  return sorted({known[e.app.casefold()] for e in errors
+                 if e.severity == 'error' and e.stage in ('stock', 'launcher', 'checkver')
+                 and e.app.casefold() in known}, key=str.casefold)
+
+
+def save_retry(directory, errors, rows):
+  selection = directory / 'selected.json'
+  apps = failed_apps(errors, json.loads(selection.read_text(encoding='utf-8'))) if selection.is_file() else []
+  if not apps:
+    rows += ['', 'No failed manifest could be identified for a targeted retry. Start a new run to choose the scope.']
+    return
+  attempt = os.environ['GITHUB_RUN_ATTEMPT']
+  payload = {'run': os.environ['GITHUB_RUN_ID'], 'attempt': attempt, 'apps': apps}
+  (directory / 'failed.json').write_text(json.dumps(payload), encoding='utf-8')
+  with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+    print('retry=true', file=output)
+  rows += ['', '### Retry failed manifests on latest main', '',
+           'Choose **Re-run jobs → Re-run failed jobs** after the artifact upload completes.',
+           'Every re-run of this job on main uses the previous attempt’s named failures and keeps the original force setting.',
+           '', 'Selected for retry: ' + ', '.join(f"`{name}`" for name in apps)]
+
+
+def restore_retry(directory):
+  run = os.environ['GITHUB_RUN_ID']
+  previous = str(int(os.environ['GITHUB_RUN_ATTEMPT']) - 1)
+  if os.environ['GITHUB_REF'] != 'refs/heads/main' or int(previous) < 1:
+    raise ValueError('Expected a main branch re-run.')
+  target = directory / 'previous'
+  subprocess.run(['gh', 'run', 'download', run, '--repo', os.environ['GITHUB_REPOSITORY'],
+                  '--name', 'excavator-failed-' + previous, '--dir', str(target)],
+                 check=True, timeout=90)
+  data = json.loads((target / 'failed.json').read_text(encoding='utf-8'))
+  if not isinstance(data, dict) or data.get('run') != run or data.get('attempt') != previous:
+    raise ValueError('Retry artifact belongs to another run or attempt.')
+  apps = data.get('apps')
+  if not isinstance(apps, list) or not apps or not all(isinstance(n, str) and re.fullmatch(APP, n) for n in apps):
+    raise ValueError('Expected a non-empty list of exact manifest names.')
+  # Watch-Tiers revalidates every name against the current active manifests.
+  with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as output:
+    print('EXCAVATOR_APP=' + ','.join(apps), file=output)
 
 
 def report(directory, outcomes, monthly):
@@ -407,6 +455,7 @@ def report(directory, outcomes, monthly):
     start_file = directory / 'start.txt'
     try:
       start = start_file.read_text(encoding='utf-8').strip()
+      rows.append(f'- Checked out commit: `{start}`')
       head = git('rev-parse', 'HEAD')
       changes = [Path(p).stem for p in git('diff', '--name-only', start, head, '--', 'bucket').splitlines() if p.endswith('.json')]
       rows.append(f'- {len(changes)} manifest(s) differ between start and local HEAD (includes concurrent branch changes).')
@@ -430,6 +479,8 @@ def report(directory, outcomes, monthly):
   warnings = [e for e in unique if e.severity == 'warning']
   rows += ['', f'### Diagnostics: {len(errors)} errors, {len(warnings)} warnings', '',
            'Unattributed events are marked unknown; a shared URL may identify several candidates. Log-based detection is limited to recognizable output.', '']
+  if errors and not monthly and os.environ.get('GITHUB_REF') == 'refs/heads/main' and os.environ.get('GITHUB_OUTPUT'):
+    save_retry(directory, errors, rows)
   for group, title in ((errors, 'Errors'), (warnings, 'Warnings')):
     if group:
       rows += [f'#### {title}', '']
@@ -454,6 +505,7 @@ def main():
   parser = argparse.ArgumentParser(description=__doc__)
   sub = parser.add_subparsers(dest='mode', required=True)
   sub.add_parser('init')
+  sub.add_parser('retry')
   run = sub.add_parser('run')
   run.add_argument('stage', choices=STAGES)
   run.add_argument('command', nargs=argparse.REMAINDER)
@@ -463,6 +515,13 @@ def main():
   args = parser.parse_args()
   directory = Path(os.environ['RUNNER_TEMP']) / 'excavator-diagnostics'
   directory.mkdir(exist_ok=True)
+  if args.mode == 'retry':
+    try:
+      restore_retry(directory)
+    except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+      print(f'Cannot restore failed manifests: {exc}. Start a new run with an explicit app selection.', file=sys.stderr)
+      return 1
+    return 0
   if args.mode == 'init':
     (directory / 'start.txt').write_text(git('rev-parse', 'HEAD'), encoding='utf-8')
     (directory / 'sources.json').write_text(json.dumps(manifest_sources(Path.cwd())), encoding='utf-8')

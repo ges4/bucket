@@ -59,6 +59,12 @@ With `force=true`, Excavator requests a same-version re-hash for selected updata
 
 `app` limits the TLS check to these manifests (comma-separated, wildcards allowed); in the Hashes run it names manifests to check whatever their hash source. `dry_run` makes the Excavator 1mo run only report: no change to `update-tiers.json`, no issues, no Excavator run. The issue and PR handlers have no manual run: they need the issue or PR that triggered them.
 
+### Retry failed Excavator manifests
+
+On a failed 4h or 1d run from `main`, open the summary and check the retry list. After the artifact upload completes, choose **Re-run jobs → Re-run failed jobs**. The job checks out the latest `main` and uses the previous attempt's exact failed manifest names with the original `force` setting. The report shows the checked-out commit. GitHub retains the original event SHA and workflow YAML.
+
+Every re-run of this job on `main`, including **Re-run all jobs**, uses that scope. To repeat the entire tier, start a new workflow run. Warnings, ambiguous groups and job-level errors do not select packages. The artifact `excavator-failed-<attempt>` contains only the run ID, attempt number and names. It is retained for up to 30 days. A missing or invalid artifact or a package that is no longer active stops the retry. Start a new run with an explicit `app` selection in that case.
+
 ## Checking image URLs
 
 The *Adblock* workflow runs the standard-library Python script [`bin/check-adblock.py`](../bin/check-adblock.py) on a Linux runner with network access. It checks every image shown in the bucket's Markdown and both GitHub raw URL forms of tracked icons and screenshots. A manual run also accepts one additional image URL through the optional `url` input; this can be used to check a proposed filename before committing it.

@@ -24,6 +24,7 @@ on:
     - cron: '10 0 * * *'
 
 permissions:
+  actions: read
   contents: write
 
 concurrency:
@@ -34,12 +35,22 @@ jobs:
   excavate:
     name: Excavate (Daily tier)
     runs-on: windows-latest
+    env:
+      EXCAVATOR_APP: ${{ github.event_name == 'schedule' && '*' || inputs.app }}
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Full history: the tier of a manifest comes from when its version last changed
           fetch-depth: 0
+          # Re-runs retain the original workflow definition. Refresh the checked-out code on main.
+          ref: ${{ github.run_attempt != '1' && github.ref == 'refs/heads/main' && 'main' || '' }}
+      - name: Restore failed manifests from the previous attempt
+        if: github.run_attempt != '1' && github.ref == 'refs/heads/main'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python ./bin/excavator_report.py retry
       - name: Initialize Excavator diagnostics
         id: diagnostics
         shell: pwsh
@@ -51,8 +62,6 @@ jobs:
           python ./bin/excavator_report.py init
       - name: Select manifests (default Daily tier)
         id: tier
-        env:
-          EXCAVATOR_APP: ${{ github.event_name == 'schedule' && '*' || inputs.app }}
         shell: pwsh
         run: python ./bin/excavator_report.py run tier pwsh -NoProfile -NonInteractive -File ./bin/Watch-Tiers.ps1 -Hide -Tier Daily
       - name: Excavate Launcher from a shared release snapshot
@@ -80,8 +89,17 @@ jobs:
         shell: pwsh
         run: python ./bin/excavator_report.py run checksums pwsh -NoProfile -NonInteractive -File ./bin/Invoke-ExcavatorStage.ps1 Checksums
       - name: Publish Excavator report and fail on incomplete checks
+        id: report
         if: always() && steps.diagnostics.outcome != 'skipped'
         shell: pwsh
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python ./bin/excavator_report.py report init=${{ steps.diagnostics.outcome }} tier=${{ steps.tier.outcome }} rehash=${{ steps.rehash.outcome }} launcher=${{ steps.launcher.outcome }} stock=${{ steps.stock.outcome }} checksums=${{ steps.checksums.outcome }}
+      - name: Save failed manifests for Re-run failed jobs
+        if: failure() && steps.report.outputs.retry == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: excavator-failed-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/excavator-diagnostics/failed.json
+          if-no-files-found: error
+          retention-days: 30

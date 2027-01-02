@@ -160,6 +160,59 @@ class DiagnosticTests(unittest.TestCase):
       self.assertEqual((path / 'checksums.exit').read_text(), '7')
       self.assertIn('HTTP Error 503', (path / 'checksums.log').read_text())
 
+  def test_retry_uses_only_exact_selected_failures(self):
+    errors = self.parse('LibreWolf: The remote server returned an error: (403) Forbidden.',
+                        'URL https://librewolf.dev/api/v1/repos/librewolf/bsys6/releases/latest is not valid')
+    for severity, stage, app in [('error', 'stock', 'librewolf'), ('warning', 'stock', 'Good'),
+                                 ('error', 'stock', 'Outside'), ('error', 'stock', 'Good, Other'),
+                                 ('error', 'launcher', 'Launcher-Test'), ('error', 'rate', 'Good'),
+                                 ('error', 'checkver', 'Skipped'), ('error', 'stock', '(unknown)')]:
+      errors.append(report.Event(severity, stage, app, 'test', ''))
+    selected = ['LibreWolf', 'Good', 'Other', 'Launcher-Test', 'Skipped']
+    self.assertEqual(report.failed_apps(errors, selected), ['Launcher-Test', 'LibreWolf', 'Skipped'])
+
+  def test_retry_roundtrip(self):
+    with tempfile.TemporaryDirectory() as tmp:
+      root = Path(tmp)
+      env = {'GITHUB_RUN_ID': '123', 'GITHUB_RUN_ATTEMPT': '2', 'GITHUB_REF': 'refs/heads/main',
+             'GITHUB_OUTPUT': str(root / 'output'), 'GITHUB_ENV': str(root / 'env'),
+             'GITHUB_REPOSITORY': 'owner/bucket'}
+      (root / 'selected.json').write_text('["LibreWolf", "Good"]')
+      rows = []
+      with patch.dict(os.environ, env):
+        report.save_retry(root, self.parse('LibreWolf: The remote server returned an error: (403) Forbidden.',
+                                          'URL https://librewolf.dev/api is not valid'), rows)
+        self.assertIn('retry=true', (root / 'output').read_text())
+        self.assertIn('Re-run failed jobs', ' '.join(rows))
+        (root / 'previous').mkdir()
+        (root / 'failed.json').rename(root / 'previous' / 'failed.json')
+        os.environ['GITHUB_RUN_ATTEMPT'] = '3'
+        with patch.object(subprocess, 'run') as download:
+          report.restore_retry(root)
+          self.assertIn('excavator-failed-2', download.call_args.args[0])
+        self.assertEqual((root / 'env').read_text(), 'EXCAVATOR_APP=LibreWolf\n')
+
+  def test_retry_cannot_expand_scope(self):
+    with tempfile.TemporaryDirectory() as tmp, patch.object(subprocess, 'run'):
+      root = Path(tmp)
+      (root / 'previous').mkdir()
+      env = {'GITHUB_RUN_ID': '123', 'GITHUB_RUN_ATTEMPT': '2', 'GITHUB_REF': 'refs/heads/main',
+             'GITHUB_ENV': str(root / 'env'), 'GITHUB_REPOSITORY': 'owner/bucket'}
+      with patch.dict(os.environ, env):
+        with self.assertRaises(FileNotFoundError):
+          report.restore_retry(root)
+        for apps in ([], ['*'], ['Fast,*'], ['Fast\nFORCE=true'], ['Old?'], 'Old', [None]):
+          data = {'run': '123', 'attempt': '1', 'apps': apps}
+          (root / 'previous' / 'failed.json').write_text(json.dumps(data))
+          with self.assertRaises(ValueError):
+            report.restore_retry(root)
+        for key in ('attempt', 'run'):
+          data = {'run': '123', 'attempt': '1', 'apps': ['Fast'], key: '999'}
+          (root / 'previous' / 'failed.json').write_text(json.dumps(data))
+          with self.assertRaises(ValueError):
+            report.restore_retry(root)
+        self.assertFalse((root / 'env').exists())
+
   def test_report_success_and_failure(self):
     with tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()):
       path = Path(tmp)
