@@ -69,9 +69,7 @@
         "Copy-Item -LiteralPath (Join-Path $source 'ADB-Explorer.cmd'), (Join-Path $source 'Start-ADBExplorer.ps1') -Destination $dir -ErrorAction Stop",
         "[IO.File]::WriteAllText((Join-Path $dir 'platform-tools-path.txt'), $adbDir, [Text.Encoding]::UTF8)"
     ],
-    "pre_uninstall": [
-        "if (Get-Process -Name 'ADB Explorer' -ErrorAction SilentlyContinue) { error 'ADB Explorer is running. Close it before updating or uninstalling.'; break }"
-    ],
+    "pre_uninstall": "if (Get-Process -Name 'ADB Explorer' -ErrorAction SilentlyContinue) { error 'ADB Explorer is running. Close it before updating or uninstalling.'; break }",
     "shortcuts": [
         [
             "ADB-Explorer.cmd",
