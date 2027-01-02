@@ -1,5 +1,5 @@
 {
-    "version": "0.62.0",
+    "version": "0.63.0",
     "description": "gitoxide: an idiomatic, lean, fast and safe pure Rust implementation of Git (gix and ein), the small build: optimised for size: no parallelism (much slower), no network transports and no ein tools.",
     "homepage": "https://github.com/GitoxideLabs/gitoxide",
     "license": {
@@ -14,19 +14,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip",
-            "hash": "74776f6b15ed3db2da4a5c85417037cec3cf4c6415bbda2263b8979b7f389410",
-            "extract_dir": "gitoxide-small-v0.62.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-small-v0.63.0-x86_64-pc-windows-msvc.zip",
+            "hash": "6e2a917bac1b252985fdeb44fc9c940389079eebdfc74642b85ed01e8aa775bb",
+            "extract_dir": "gitoxide-small-v0.63.0-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-i686-pc-windows-msvc.zip",
-            "hash": "2c45134ebdd8834b40c18cde68d82ebe87d37f9666a3acbadb24213c343c48e5",
-            "extract_dir": "gitoxide-small-v0.62.0-i686-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-small-v0.63.0-i686-pc-windows-msvc.zip",
+            "hash": "3c41cfc8a449764140d28b40cc3897f8276da2b2b04fb7c87810435fe57d988b",
+            "extract_dir": "gitoxide-small-v0.63.0-i686-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-aarch64-pc-windows-msvc.zip",
-            "hash": "97a985ec00bdc50cd7bbb52e72c12c36663f6742af411e51c4f541610434bb49",
-            "extract_dir": "gitoxide-small-v0.62.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-small-v0.63.0-aarch64-pc-windows-msvc.zip",
+            "hash": "1ba58f730e9700bf059e479b82dcf59cda85a5957db7cb456f2c1604b7dc5a2b",
+            "extract_dir": "gitoxide-small-v0.63.0-aarch64-pc-windows-msvc"
         }
     },
     "suggest": {
