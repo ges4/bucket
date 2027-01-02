@@ -1,5 +1,5 @@
 {
-    "version": "202701011308",
+    "version": "202701021143",
     "description": "Chocolate4U Iran-v2ray-rules: geo files for Xray and V2Ray tuned for Iran (geoip:ir, geosite:ir, Persian ads), with malware, phishing and cryptominer block lists and lite and MaxMind (.mmdb) variants, rebuilt daily. 3X-UI's geoip_IR.dat and geosite_IR.dat.",
     "homepage": "https://github.com/Chocolate4U/Iran-v2ray-rules",
     "license": {
@@ -16,30 +16,30 @@
         "Built from MaxMind GeoLite2 (https://www.maxmind.com) and IP2Location LITE (https://lite.ip2location.com) data, CC BY-SA 4.0."
     ],
     "url": [
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/geoip.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/geosite.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/geoip-lite.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/geosite-lite.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/geoip-services.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/security.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/security-ip.dat",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/Country.mmdb",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/Country-lite.mmdb",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/Services.mmdb",
-        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701011308/Security-ip.mmdb"
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/geoip.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/geosite.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/geoip-lite.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/geosite-lite.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/geoip-services.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/security.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/security-ip.dat",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/Country.mmdb",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/Country-lite.mmdb",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/Services.mmdb",
+        "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202701021143/Security-ip.mmdb"
     ],
     "hash": [
-        "5bdb1a4a669e6495864f0e397fb18451af40851b90a6a1088625cca7fc627b00",
-        "b6ca42073ef118ce3f2507f7b7fa1d082d6a8aca737c040ea3cfdeaf2bf31e92",
+        "8478223524c1d4229f2c2f301503d8db6625588ef7553e2f63fef849afca1bdd",
+        "2c36181c1517ecf97d0fa9490c8393db9bf7a40de87253f9b9d0ddc422ae53e8",
         "326ef58c98967d33f7103e650a732bcf522ae875e17dc9ac1170d6911b9444ff",
-        "cb8f8fbb20457ee3bbd9cbd975e04398fe89d55e6a12b068abbfccaf211a294b",
-        "e3a30faad057c2999634547b9ef1c6f54949114d0c4b3a35bc9dd867aaa19e1d",
-        "a4e6f95b998efbdc577f4c18db4a13c36d4ffd8a7502eed7aca18844fcb8933d",
-        "eeb4f07ad49fc10be8da7865b07ff6ef7f02d9876d37516a34633fcf01454a42",
-        "b48e3c035ca73d3b4a0919056ab52e4e3a5e3f4b0959d2caa116b1371789b857",
-        "cff5745fa00fc368651b52ca6c4edadc561507bda2d9eaf4c1b126f12cb7ba92",
-        "eac8e23c7113ccb354b4b259607d1cbc800f1842d52c4fb9c6ad7bc7db9e7555",
-        "68861f16d1ee9604f3898c24776aa43cb53045712572d32ff7616a18f1ac2b03"
+        "13669c8834546de9ab268bba6f9c2d4e96ac0b3bc29f3f211d29287e973fe619",
+        "9b4044f8c8ac1e5e588e451f06b1b18ffeddfc40cf38bfda4155abe23729d98f",
+        "5dc03e92bae66d978be8b3b1897916f5c12aa165dd61aabca42add034d5609a1",
+        "eab7b04a7aace0fa130f948105bcffac971eac8641ca8e526558a3371f2af129",
+        "214185ba06ab51724da5517e69a2228dc82364df8f0bec83e33238eebd223423",
+        "18f5eb302271893ff27d26133ae3fc4e56b6dc60e81341760ba7a4dff744bf8e",
+        "9b933919ff54a83bbe90864d9338be37c9ad2a980b19692944feb8abfea50881",
+        "77b3ad1a76e047ec9198897ffd7fc0e4a4c36ec8410b04b4526fcbeed676e445"
     ],
     "installer": {
         "script": [
