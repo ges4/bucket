@@ -1,5 +1,5 @@
 {
-    "version": "20270101-1043",
+    "version": "20270102-0954",
     "description": "Daily aggregated GeoIP and GeoSite routing data for Xray and V2Ray, combining global and Russian sources.",
     "homepage": "https://github.com/Ground-Zerro/Geo-Aggregator",
     "license": {
@@ -13,12 +13,12 @@
         "No automatic changes are made to Xray, V2Ray or 3X-UI."
     ],
     "url": [
-        "https://github.com/Ground-Zerro/Geo-Aggregator/releases/download/geodat-20270101-1043/geoip_GA.dat",
-        "https://github.com/Ground-Zerro/Geo-Aggregator/releases/download/geodat-20270101-1043/geosite_GA.dat"
+        "https://github.com/Ground-Zerro/Geo-Aggregator/releases/download/geodat-20270102-0954/geoip_GA.dat",
+        "https://github.com/Ground-Zerro/Geo-Aggregator/releases/download/geodat-20270102-0954/geosite_GA.dat"
     ],
     "hash": [
-        "e53430fe93638bcac6c30e17745fee8809a64fd1f7ed1d6319eab04c8310edf3",
-        "fd45474bb6b6d8abc3aa3092f22592c8adc92849c82b1c0d90e2fd0f30b29397"
+        "e8f2024938e7dbdabf3688d93ca2046f90f569f635f3781376103c4564d11f0b",
+        "7ee55161a783b62f444685527e7f7a461e1243c0aff29ecc1a20fb974683c8a3"
     ],
     "pre_install": [
         "# Data only: the shortcut opens this micro-launcher, which lists the files.",
