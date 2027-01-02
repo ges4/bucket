@@ -27,6 +27,8 @@ e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@0
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 15b1fb75f8a3065bb48ed688abbf0d99369d42453c2666e25cb0bf03090f058e  Chocolate4U-Iran-v2ray-rules@202612311240/geoip.dat
+339d773e896b2258c7c8ac1fef092a2ef1109e04a93022bd36810efee73c6b41  Chocolate4U-Iran-v2ray-rules@202612311240/geosite-lite.dat
+efde8f1bab988207879ace11fc8f2982c8ba335ef86ce061cfcbeb8938188891  Chocolate4U-Iran-v2ray-rules@202612311240/geoip-services.dat
 7b7ab8fb99bf7dc1f08888160061f9cc12347a7c5cc30995e2a2494a08c2c0a4  Chocolate4U-Iran-v2ray-rules@202612311240/security.dat
 27df4820bef0106d6da153db75111d77a342fdfdf424c3cd6b75ae25d88b7501  Chocolate4U-Iran-v2ray-rules@202612311240/security-ip.dat
 6f0a75b0f93ec865bf1592106b0488dbc8893fd3c47d89b9d04277a049e246e5  Chocolate4U-Iran-v2ray-rules@202612311240/Country.mmdb
@@ -35,8 +37,6 @@ e33908cca9515ca5e8f943605b8210f446bf32d844885e166a7e8b9c2c4f1c2a  Chocolate4U-Ir
 aac967f22df78e0da438d9eb3ea18537e0ca535026c5138e716538e135846a39  Chocolate4U-Iran-v2ray-rules@202612311240/Security-ip.mmdb
 2a3fc334eb86a8ea4584a437b9043de8acf6aafa9cc43b849aa813d39281e2a7  Chocolate4U-Iran-v2ray-rules@202612311240/geosite.dat
 326ef58c98967d33f7103e650a732bcf522ae875e17dc9ac1170d6911b9444ff  Chocolate4U-Iran-v2ray-rules@202612311240/geoip-lite.dat
-339d773e896b2258c7c8ac1fef092a2ef1109e04a93022bd36810efee73c6b41  Chocolate4U-Iran-v2ray-rules@202612311240/geosite-lite.dat
-efde8f1bab988207879ace11fc8f2982c8ba335ef86ce061cfcbeb8938188891  Chocolate4U-Iran-v2ray-rules@202612311240/geoip-services.dat
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
 62aaa21a9a2c26d7df6e02f2c519088c2d47cab6ce1fde8cfec8549d3fd42341  CircuitPython-Community-Bundle@20261230/circuitpython-community-bundle-11.x-mpy-20261230.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
@@ -92,9 +92,9 @@ eb40731df0c046657e269a554acbeb1c4d3dd78f218561cad02b079be4e2dd43  Firefox-Develo
 655f0a25764a1c04ef147111dca9cb1edde83352679c149657eb7300e46936c7  Firefox-ESR@153.8.0/32bit/Firefox Setup 153.8.0esr.exe
 a32e94b7f43447cf76527fc27fad966c34d869e48095ea9b24462beb0b605eb8  Firefox-ESR@153.8.0/64bit/Firefox Setup 153.8.0esr.exe
 9bcc61cd9368c8849f84b58a49b1972baf80a84055d94db74ae54a10ea45fec2  Firefox-ESR@153.8.0/arm64/Firefox Setup 153.8.0esr.exe
-c68a3b0c722680c651d61eb5674b53e83f1613e13ea3dd5dc2034ca7c202b4ee  Firefox-Nightly@164.0a1.20261231213711/32bit/firefox-164.0a1.en-US.win32.installer.exe
-17208a2fdefe8683ece906a2a1701857483e578051841fabf36c005da2a53683  Firefox-Nightly@164.0a1.20261231213711/64bit/firefox-164.0a1.en-US.win64.installer.exe
-0b4faee6351c0f492401b26bdf21839649ab63c9cf9948bfa722fc84c4502f7a  Firefox-Nightly@164.0a1.20261231213711/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+dba84cdf74e5bb5b70526193b05b05f1d407d0e989ae73aee5e2c22bec446a59  Firefox-Nightly@164.0a1.20270101095048/32bit/firefox-164.0a1.en-US.win32.installer.exe
+62af8d8f83849fca678202e96bf4b3eed48857903a4b37bc46e5cff83679dfa7  Firefox-Nightly@164.0a1.20270101095048/64bit/firefox-164.0a1.en-US.win64.installer.exe
+e45c31fc721977a3b75627ec83780d665a9c0d3687d358fd9eab4ebb38a1e717  Firefox-Nightly@164.0a1.20270101095048/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 93c91c32a4597e9386dec03d918c31cbd92536f14f16320d63c751a348e7a2a3  Firefox@162.0.1/32bit/Firefox Setup 162.0.1.exe
 bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9  Firefox@162.0.1/64bit/Firefox Setup 162.0.1.exe
 55f6094fa5cc7a6cb8b565ed26860abfb405c4e8a1a8e62d399450d2eb6afcba  Firefox@162.0.1/arm64/Firefox Setup 162.0.1.exe
@@ -116,8 +116,8 @@ de343c4c8aea1f06c6930ec8957b50038f2029498b3408424b431eb569979250  Google-Chrome-
 a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76  Google-Chrome@159.0.8154.108/64bit/159.0.8154.108_chrome_installer_uncompressed.exe
 a115c172d07af47f113bb432871c0b891e4981c91bd2ef2437a5a5da6ecc427d  Google-Chrome@159.0.8154.108/arm64/159.0.8154.108_chrome_installer_uncompressed.exe
 c79b4c13ac21dbcb35d75619daec1ce5c1147eef5c79224d437623900ea35549  Halloy@2026.10/64bit/halloy-installer.exe
-ef9b2bf1de9501cf9333403d2fd0e5d1eecce93d3395e150dcaa477d4655e8a5  Horizon-Launcher@0.2.181/64bit/horizon-launcher-windows-x64.zip
-0814ab84dad8ad2ec636268f539695428ab99c4cc06510da534af155abdc210f  Horizon-Launcher@0.2.181/arm64/horizon-launcher-windows-arm64.zip
+bdec5918d7697bfa3f21717db21a455e148fa05dca75c87d1bd465b0fada792c  Horizon-Launcher@0.2.185/64bit/horizon-launcher-windows-x64.zip
+5fcf694bb94ad67a878ef0a53d45fb4032639168e401ab2e18acc26635c00848  Horizon-Launcher@0.2.185/arm64/horizon-launcher-windows-arm64.zip
 86ecaf74112a3bc210c49b129a01978edc20e93dc00f2e28081bc8cc3346ecb6  iloader@2.4.8/64bit/iloader-windows-x64.exe
 828cf2796e35ffb2f3b56e9736a4c8a711520dde3f781a7bf47cb460c17db980  ILSpy@11.2.0.10050/64bit/ILSpy_windows_11.2.0.10050-x64.zip
 b668e18e47bbe5319c5a78c5aa606b1d57f317440cee556ecbb95f8f14f35b2e  ILSpy@11.2.0.10050/arm64/ILSpy_windows_11.2.0.10050-arm64.zip
@@ -235,7 +235,7 @@ bb3927253c26cfdff7268f28fdddaea72430c1b31ee5692e4a3c13c149094eb4  TeamViewer-Qui
 e5b603efad3138900df44735e7b430bfd1bc5e34a265c7e92c01e444e848b211  Total-Registry@0.9.8/TotalReg.exe
 128d166290565cce09afa98bf7fe552baea094e3c51902321b1b6f272e71a1b3  TrueConf@8.5.6.81/32bit/trueconf_client_x86.msi
 0e1cbce9c34c3ffa1e6210733f2ee6bcf2578e3ddab30d1daf7d474116f30818  TrueConf@8.5.6.81/64bit/trueconf_client_x64.msi
-1348511b7f8711e7c6f533847884f62c48269d86950663f58126c8ff0053468b  v2fly-domain-list-community@20261231063245/dlc.dat
+799f86272a7d1671c19d4b377e6ff991d29a19afc5db40ab2a1992fc503027e5  v2fly-domain-list-community@20270101043415/dlc.dat
 7b0117e6e20e9e349029c000a8a2715a52cf37c15b6bb697b2908e8bc7066cdf  VCRedist-14@14.52.37029.0/32bit/VC_redist.x86.exe
 9c02c9ed120f671b900e6b9471d890e3b2414117a7e53f4ae2e855466fa2b7c9  VCRedist-14@14.52.37029.0/64bit/VC_redist.x64.exe
 7b0117e6e20e9e349029c000a8a2715a52cf37c15b6bb697b2908e8bc7066cdf  VCRedist-14@14.52.37029.0/64bit/VC_redist.x86.exe

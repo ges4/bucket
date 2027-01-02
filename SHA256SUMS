@@ -69,6 +69,8 @@ feb51315b88eb119a99de760734ce3dc9a10c611a5fbf7670eaeefaf6fa28bdf  CADCraft@0.22.
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  CH9102-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Character-Map-UWP@2026.9.1.0/LICENSE
 5bdb1a4a669e6495864f0e397fb18451af40851b90a6a1088625cca7fc627b00  Chocolate4U-Iran-v2ray-rules@202701011308/geoip.dat
+b48e3c035ca73d3b4a0919056ab52e4e3a5e3f4b0959d2caa116b1371789b857  Chocolate4U-Iran-v2ray-rules@202701011308/Country.mmdb
+cff5745fa00fc368651b52ca6c4edadc561507bda2d9eaf4c1b126f12cb7ba92  Chocolate4U-Iran-v2ray-rules@202701011308/Country-lite.mmdb
 eac8e23c7113ccb354b4b259607d1cbc800f1842d52c4fb9c6ad7bc7db9e7555  Chocolate4U-Iran-v2ray-rules@202701011308/Services.mmdb
 68861f16d1ee9604f3898c24776aa43cb53045712572d32ff7616a18f1ac2b03  Chocolate4U-Iran-v2ray-rules@202701011308/Security-ip.mmdb
 b6ca42073ef118ce3f2507f7b7fa1d082d6a8aca737c040ea3cfdeaf2bf31e92  Chocolate4U-Iran-v2ray-rules@202701011308/geosite.dat
@@ -77,8 +79,6 @@ cb8f8fbb20457ee3bbd9cbd975e04398fe89d55e6a12b068abbfccaf211a294b  Chocolate4U-Ir
 e3a30faad057c2999634547b9ef1c6f54949114d0c4b3a35bc9dd867aaa19e1d  Chocolate4U-Iran-v2ray-rules@202701011308/geoip-services.dat
 a4e6f95b998efbdc577f4c18db4a13c36d4ffd8a7502eed7aca18844fcb8933d  Chocolate4U-Iran-v2ray-rules@202701011308/security.dat
 eeb4f07ad49fc10be8da7865b07ff6ef7f02d9876d37516a34633fcf01454a42  Chocolate4U-Iran-v2ray-rules@202701011308/security-ip.dat
-b48e3c035ca73d3b4a0919056ab52e4e3a5e3f4b0959d2caa116b1371789b857  Chocolate4U-Iran-v2ray-rules@202701011308/Country.mmdb
-cff5745fa00fc368651b52ca6c4edadc561507bda2d9eaf4c1b126f12cb7ba92  Chocolate4U-Iran-v2ray-rules@202701011308/Country-lite.mmdb
 ee434a25ee80583a667647f117bd9d18dfce4aefbb3b17bf05f5a54a63641a93  Chocolatey@2.8.0/2.8.0
 45a74b10b143bc40f9c251f62b91426ff6508dcb9e9e66648038804ed7b44476  CircuitPython-Community-Bundle@20270101/circuitpython-community-bundle-11.x-mpy-20270101.zip
 928334bc6a8232c83dd9f8dd743dbed6b48a86b2a8c2265af486fcb74732be49  CircuitPython-Library-Bundle@20261230/adafruit-circuitpython-bundle-11.x-mpy-20261230.zip
@@ -96,7 +96,7 @@ e54585592a031409aad11b62b8bfb1beb9db808b130627be5f31b94287e891ab  Claude-Desktop
 40c9f7c23e3b03caeb8191b83f4bb1da99d8fe55a4f468d06078270f5906d0cf  Cline@3.0.77/64bit/cli-windows-x64-3.0.77.tgz
 1f6de0404d9cf49a0b789383d48aff618628a7536d34e34ff6b39a3839b55ffd  Cline@3.0.77/arm64/cli-windows-arm64-3.0.77.tgz
 d03a441419def3aec5130d2a928d62d1679d9a95e4ff0c42d2177bc5c7580697  Codecraft-Lite@1.1.0/64bit/Codecraft-Lite_V1.1.0_setup_win.exe
-6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Codex-Desktop@26.1218.14179.0/LICENSE
+6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Codex-Desktop@26.1218.20922.0/LICENSE
 d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b  Codex@0.180.0/64bit/codex-package-x86_64-pc-windows-msvc.tar.gz
 9cffd269f31e71f7910ce3f1517a272a931cd9a57fedc087a6e31dbae67130bd  Codex@0.180.0/arm64/codex-package-aarch64-pc-windows-msvc.tar.gz
 1601e47339d4eda19b6f4890a00cbbe7fd00a7e5d5c3b613b9b2c8d3eeb04d19  CopyQ@17.0.0/64bit/copyq-17.0.0.zip
@@ -277,9 +277,9 @@ f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890  FilmCraft@0.21
 ea9da84c5d36074abddbba61e5449e5bdf46d9adfbc6ff016d0c92886f0e303d  Firefox-ESR@153.9.0/32bit/Firefox Setup 153.9.0esr.exe
 7d63bd167a5bd61fb3a2b3ce2e49f56c6f56a1a28472bb4284d63bfbefa002c0  Firefox-ESR@153.9.0/64bit/Firefox Setup 153.9.0esr.exe
 3709d9c6d82c2af9b343cf0cd4acedaeecbc4c923f122a48836ad01aa830c2a0  Firefox-ESR@153.9.0/arm64/Firefox Setup 153.9.0esr.exe
-dba84cdf74e5bb5b70526193b05b05f1d407d0e989ae73aee5e2c22bec446a59  Firefox-Nightly@164.0a1.20270101095048/32bit/firefox-164.0a1.en-US.win32.installer.exe
-62af8d8f83849fca678202e96bf4b3eed48857903a4b37bc46e5cff83679dfa7  Firefox-Nightly@164.0a1.20270101095048/64bit/firefox-164.0a1.en-US.win64.installer.exe
-e45c31fc721977a3b75627ec83780d665a9c0d3687d358fd9eab4ebb38a1e717  Firefox-Nightly@164.0a1.20270101095048/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
+20fc4defdfa18ece93f5232fbc5f4a1d9404e49d256d881700046132844c98a5  Firefox-Nightly@164.0a1.20270101213945/32bit/firefox-164.0a1.en-US.win32.installer.exe
+ef063ec043ccca4781f704cf5b6c5cd57980760107821f15c3597e0bb9a14766  Firefox-Nightly@164.0a1.20270101213945/64bit/firefox-164.0a1.en-US.win64.installer.exe
+68f854907ecff67166fd329d35d0106b6af09f4aee108c196b7a4d2448d7db0e  Firefox-Nightly@164.0a1.20270101213945/arm64/firefox-164.0a1.en-US.win64-aarch64.installer.exe
 b0639cbb5d4ba0eab09f2868d042dd07a8efbf6d8134ea4a28bbcc5ead6082f0  Firefox@162.0.2/32bit/Firefox Setup 162.0.2.exe
 5c5920bc40f1bc130adfefa1a97ccf39153f9fac7ebcacbb40788f605a7d7b93  Firefox@162.0.2/64bit/Firefox Setup 162.0.2.exe
 08270ce103929d3c62db96c49df01d0ff1816def3d7d1b8dbce1fac63b4897de  Firefox@162.0.2/arm64/Firefox Setup 162.0.2.exe
@@ -353,8 +353,8 @@ d0061a1e4253d2cc6e0fa62cf43bf5c9b9303f84426aaa7d3ea4099c6bb48c98  Halloy@2026.10
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-WiFi-Kit-32-V3-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V1.1-USB-Driver@1.0/LICENSE
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  Heltec-Wireless-Tracker-V2-USB-Driver@1.0/LICENSE
-bdec5918d7697bfa3f21717db21a455e148fa05dca75c87d1bd465b0fada792c  Horizon-Launcher@0.2.185/64bit/horizon-launcher-windows-x64.zip
-5fcf694bb94ad67a878ef0a53d45fb4032639168e401ab2e18acc26635c00848  Horizon-Launcher@0.2.185/arm64/horizon-launcher-windows-arm64.zip
+98777906423cb65b07f9d986d1846f5bfa8f47561a10ff26f5d4e65d0df3fd8a  Horizon-Launcher@0.2.186/64bit/horizon-launcher-windows-x64.zip
+c0f5b3fef950fc91e6779b93ea7755bca95addbc2ed560c5d6e93b62571876ac  Horizon-Launcher@0.2.186/arm64/horizon-launcher-windows-arm64.zip
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  IIS@10.0/LICENSE
 3ab7c601cd4c96c4155a4c06e1edaef40e1b10340a337d1b2e11874ac6b251a4  iloader@2.4.9/64bit/iloader-windows-x64.exe
 dc61dea1bc2569416500ef4c2d005d583b41b95388c093446a9dddb2f2eeacd3  ILSpy@11.3.0.10298/64bit/ILSpy_windows_11.3.0.10298-x64.zip
@@ -873,7 +873,7 @@ af7ca8f4c0ecd9c087bd52f11236cc3a3d15a596ea88d5088e6462a0d75b9d77  Unity-Assets-E
 6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e  USB-Serial-Drivers-All@1.0/LICENSE
 278c58e0d8d33eba7de51f8cbee78b09f9f3c0ee1c7aae601fd77c7ec69e28ef  UsbDk@1.0.22/32bit/UsbDk_1.0.22_x86.msi
 91f6f695e1e13c656024e6d3b55620bf08d8835ef05ee0496935ba6bb62466a5  UsbDk@1.0.22/64bit/UsbDk_1.0.22_x64.msi
-799f86272a7d1671c19d4b377e6ff991d29a19afc5db40ab2a1992fc503027e5  v2fly-domain-list-community@20270101043415/dlc.dat
+4dc8436a89cb498fdf5c263b10b649f0e309febd403d2c9f875c8963b6dbe35e  v2fly-domain-list-community@20270102015221/dlc.dat
 abfb82e23d03573848fd58c2504813a95ad409abec6e2b234f287a69bae54579  v2fly-GeoIP@202612300344/geoip.dat
 8d7156bb28f76e26eed184e39cf3f87e27300f0844086e998f448bb681ed62ba  v2fly-GeoIP@202612300344/geoip-only-cn-private.dat
 37d5b4f464305e0b3fa4efd99a1b8c7de51acd26daee483ce2e56b809a3ef96b  v2fly-GeoIP@202612300344/cn.dat
