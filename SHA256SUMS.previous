@@ -27,6 +27,8 @@ e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343  Bambu-Studio@0
 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2  CADCraft@0.21.0/64bit/cadcraft-0.21.0-windows-x64-portable.zip
 54dc4c247cf8ea7dbccdbd5c454bd699a053961bcc6f9a5bad4de9f9a8a2ce6a  CADCraft@0.21.0/arm64/cadcraft-0.21.0-windows-arm64-portable.zip
 15b1fb75f8a3065bb48ed688abbf0d99369d42453c2666e25cb0bf03090f058e  Chocolate4U-Iran-v2ray-rules@202612311240/geoip.dat
+6f0a75b0f93ec865bf1592106b0488dbc8893fd3c47d89b9d04277a049e246e5  Chocolate4U-Iran-v2ray-rules@202612311240/Country.mmdb
+e33908cca9515ca5e8f943605b8210f446bf32d844885e166a7e8b9c2c4f1c2a  Chocolate4U-Iran-v2ray-rules@202612311240/Country-lite.mmdb
 2bf0ca9677fa72181cd4ba672ad4c591fc0ca88307162ec68d5c00fe59cdc294  Chocolate4U-Iran-v2ray-rules@202612311240/Services.mmdb
 aac967f22df78e0da438d9eb3ea18537e0ca535026c5138e716538e135846a39  Chocolate4U-Iran-v2ray-rules@202612311240/Security-ip.mmdb
 2a3fc334eb86a8ea4584a437b9043de8acf6aafa9cc43b849aa813d39281e2a7  Chocolate4U-Iran-v2ray-rules@202612311240/geosite.dat
@@ -35,10 +37,8 @@ aac967f22df78e0da438d9eb3ea18537e0ca535026c5138e716538e135846a39  Chocolate4U-Ir
 efde8f1bab988207879ace11fc8f2982c8ba335ef86ce061cfcbeb8938188891  Chocolate4U-Iran-v2ray-rules@202612311240/geoip-services.dat
 7b7ab8fb99bf7dc1f08888160061f9cc12347a7c5cc30995e2a2494a08c2c0a4  Chocolate4U-Iran-v2ray-rules@202612311240/security.dat
 27df4820bef0106d6da153db75111d77a342fdfdf424c3cd6b75ae25d88b7501  Chocolate4U-Iran-v2ray-rules@202612311240/security-ip.dat
-6f0a75b0f93ec865bf1592106b0488dbc8893fd3c47d89b9d04277a049e246e5  Chocolate4U-Iran-v2ray-rules@202612311240/Country.mmdb
-e33908cca9515ca5e8f943605b8210f446bf32d844885e166a7e8b9c2c4f1c2a  Chocolate4U-Iran-v2ray-rules@202612311240/Country-lite.mmdb
 f86f99a18d236c2f99e6f67a20be7adc65c6c7756bf6cf3b43759e7ec0aa5839  Chocolatey@2.7.5/2.7.5
-62aaa21a9a2c26d7df6e02f2c519088c2d47cab6ce1fde8cfec8549d3fd42341  CircuitPython-Community-Bundle@20261230/circuitpython-community-bundle-11.x-mpy-20261230.zip
+45a74b10b143bc40f9c251f62b91426ff6508dcb9e9e66648038804ed7b44476  CircuitPython-Community-Bundle@20270101/circuitpython-community-bundle-11.x-mpy-20270101.zip
 b3a4acbaea326b6d91a1981bbf191653589b230f0f7edecbf53181c9bdd6ae52  CircuitPython-Library-Bundle@20261225/adafruit-circuitpython-bundle-11.x-mpy-20261225.zip
 3be5ad1bd64cb4da4e88828513d7a91d4e0c554571b70251a68fca162154ce18  Claude-Code@2.1.357/64bit/claude.exe
 a1479046b237a67b56ab0824985c6225abcee996bb8f040dc02a884ff49e2f1c  Claude-Code@2.1.357/arm64/claude.exe
@@ -170,8 +170,8 @@ e3f601d61cd03d73857a45826fee0292a6ed8b1bdec149953aed2527c7a4f6df  NodeJS@26.15.0
 454aafac3ede86b169ba262ca9e845991fd2e3830cfe83e3e7e54f5902dca9bf  Ollama-ROCm@0.40.25/64bit/ollama-windows-amd64-rocm.zip
 200af8fb0c11526e1f35fff6302edd18908e571da77d30a228eeed49a73b0ec1  Ollama@0.40.25/64bit/ollama-windows-amd64.zip
 52b7b14809a96b14f982600a73dac4d23b9d53bdda49ead6018ea0fdb8570d3a  Ollama@0.40.25/arm64/ollama-windows-arm64.zip
-aed0244c217945a354586161e6d349fe53da2acff4507a57820cfe335a4f19a8  OpenClaw-Hub@2026.12.1/64bit/OpenClawCompanion-Setup-x64.exe
-3f64037fc3a13bf8545d6081ae5ad2298a7d65b1cc7587c27ac7d919f1ed2815  OpenClaw-Hub@2026.12.1/arm64/OpenClawCompanion-Setup-arm64.exe
+ebb521fae99694c22aa8888d4eb1f3bf815987817d19783f30ef6b8f01013238  OpenClaw-Hub@2026.12.16/64bit/OpenClawCompanion-Setup-x64.exe
+26fa019674c166b6181f83330fe565aeccba0fe5e26fa3f5dcafb18cade7b64c  OpenClaw-Hub@2026.12.16/arm64/OpenClawCompanion-Setup-arm64.exe
 21efb93a2959a34aa14abcf35dc66c1f0e44bb2510b1176c20aaf5b629faf8c6  OpenClaw@2026.12.26/openclaw-2026.12.26.tgz
 a1c01f9824289eab1dbf34abcf0baf4c96d2bfcca121eb4f81ae53109b0c120c  OpenCode-Desktop@2.6.7/64bit/opencode-desktop-win-x64.exe
 52a9249926f3423c4d98e527fab2701c7536046e34faa0fa2f34721ee9f38912  OpenCode-Desktop@2.6.7/arm64/opencode-desktop-win-arm64.exe
@@ -196,7 +196,7 @@ a4d1e12e2ff22c5db931aaa0161b609d76ceb78d85e42c4caf4ce69dd4753676  PlanetSide-2-L
 5d4f395aeb6c344b300e0e1be37a0e1931622b642c3c3085eb19cdae211bc008  PrusaSlicer@2.9.7/64bit/PrusaSlicer-2.9.7.zip
 ad006e79c42ce080fab60cf88704b7a740981d85ad6c57e56ba91a7e26d022d2  Pumpkin@0.3.0/64bit/pumpkin-X64-Windows.exe
 c9cda62736b3d4a3e99f0f7a048dde1f44c67ee0c2072fb344eca20442329172  Pumpkin@0.3.0/arm64/pumpkin-ARM64-Windows.exe
-4f249447442ce1c186f42acfa397cbc7c7935a6993d8ce910ac5ec98a156cd1e  Qwen-Code@0.35.1/64bit/qwen-code-win-x64.zip
+00aaaf1552bec50f0c4926c8d82750bfb8f3fe9877ed3d131425ced13f0f5d3d  Qwen-Code@0.36.0/64bit/qwen-code-win-x64.zip
 3f8ac26e1b5585aebaa5977c1bd585c4755ab2becef132f1484c587904767318  runetfreedom-russia-v2ray-rules-dat@202701011141/geoip.dat
 40f4e0f615ad8f14a07bc5c7feef5a82c8dee950af8fefa9401c0eeb2510e9db  runetfreedom-russia-v2ray-rules-dat@202701011141/geosite.dat
 ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd  RustDesk-Service@1.5.4/64bit/rustdesk-1.5.4-x86_64.msi
