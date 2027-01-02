@@ -309,6 +309,7 @@ scoop install gesu/Impactor
 |---|---|---|
 | [`ADB-Explorer`](docs/packages/adb-explorer.md) | [Alex4SSB/ADB-Explorer](https://github.com/Alex4SSB/ADB-Explorer) (MIT) | Android file browser over ADB, native x64 and ARM64; requires .NET Desktop 10 |
 | [`Android-CLI`](docs/packages/android-cli.md) | [developer.android.com](https://developer.android.com/tools/agents/android-cli) (Google, proprietary) | Google's `android` command: projects, builds, SDK, devices, skills for coding agents |
+| [`avbroot`](docs/packages/avbroot.md) | [chenxiaolong/avbroot](https://github.com/chenxiaolong/avbroot) (GPL-3.0-only) | Inspect, patch and sign Android A/B OTA packages and AVB images |
 | [`EDLClient`](docs/packages/edlclient.md) | [bkerler/edl](https://github.com/bkerler/edl) | Qualcomm EDL client (Sahara/Firehose): read, write, erase; tracks upstream master |
 | [`Mi-Unlock`](docs/packages/mi-unlock.md)[`-7`](docs/packages/mi-unlock-7.md)[`.6.727.43-EN`](docs/packages/mi-unlock-7.6.727.43-en.md) | [miui.com/unlock](https://www.miui.com/unlock/) (Xiaomi, freeware) | Xiaomi bootloader unlock tool, newest build, English; also [`Mi-Unlock-7-EN`](docs/packages/mi-unlock-7-en.md) |
 | [`Mi-Unlock-7.6.727.43-CN`](docs/packages/mi-unlock-7.6.727.43-cn.md) | [miui.com/unlock](https://www.miui.com/unlock/) (Xiaomi, freeware) | The same, Chinese build for China-market phones; also [`Mi-Unlock-7-CN`](docs/packages/mi-unlock-7-cn.md) |
@@ -336,6 +337,7 @@ scoop install gesu/Impactor
 ```powershell
 scoop install gesu/ADB-Explorer         # requires .NET Desktop Runtime 10
 scoop install gesu/Android-CLI         # without Google's self-updating launcher; sets no ANDROID_HOME
+scoop install gesu/avbroot
 scoop install gesu/EDLClient           # builds with uv, needs internet; installs the loaders
 scoop install gesu/Mi-Unlock                  # alias: newest build, English (7.6.727.43)
 scoop install gesu/Mi-Unlock-7.6.727.43-CN    # Chinese build, for China-market phones

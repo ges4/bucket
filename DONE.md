@@ -2,6 +2,10 @@
 
 Entries moved out of [`TODO.md`](TODO.md): packages that were added, and entries that were dropped or replaced, newest first, each with what became of it.
 
+## 2 Jan 2027
+
+- [x] Added [avbroot](docs/packages/avbroot.md) 3.41.1 for Windows x64 and ARM64.
+
 ## 30 Dec 2026
 
 - [x] Added [ASIO4ALL](docs/packages/asio4all.md) 2.22 with global installation and an offline settings shortcut.
