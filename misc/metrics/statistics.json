@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "157e8867d7bebc7c1d4155394cd4d30527abd94739850b493f8fb60e6be7aa54",
-  "manifests": 670,
-  "applications": 552,
-  "aliases": 118,
+  "snapshot_sha256": "4d8927513dde491f9063f133fc2361c646408921d015897fef8bd8e7c326c3cf",
+  "manifests": 673,
+  "applications": 554,
+  "aliases": 119,
   "deprecated": 3,
-  "eligible": 552,
+  "eligible": 554,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,9 +13,9 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 588,
-      "applications": 470,
-      "aliases": 118,
+      "manifests": 591,
+      "applications": 472,
+      "aliases": 119,
       "application_names": [
         "3X-UI",
         "7zip",
@@ -137,6 +137,8 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
+        "GDLauncher-1",
+        "GDLauncher-2",
         "GLFW",
         "Geo-Aggregator",
         "Git",
@@ -515,6 +517,7 @@
         "Elecrow-ThinkNode-M3-USB-Driver",
         "FTDI-D2XX-Driver",
         "FTDI-VCP-Driver",
+        "GDLauncher",
         "Graphics-Library-Framework",
         "Heltec-Drivers-All",
         "Heltec-Mesh-Node-T096-USB-Driver",
@@ -608,7 +611,7 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 85.1
+      "application_percent": 85.2
     },
     "daily": {
       "manifests": 74,
@@ -715,7 +718,7 @@
     "x86": {
       "declared": 122,
       "unknown": 264,
-      "not_declared": 166,
+      "not_declared": 168,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1159,6 +1162,8 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
+        "GDLauncher-1",
+        "GDLauncher-2",
         "Gale",
         "Ghidra",
         "Git",
@@ -1276,7 +1281,7 @@
       ]
     },
     "x64": {
-      "declared": 290,
+      "declared": 292,
       "unknown": 262,
       "not_declared": 0,
       "declared_names": [
@@ -1363,6 +1368,8 @@
         "FreeCAD",
         "FreeCAD-Weekly",
         "Freesm-Launcher",
+        "GDLauncher-1",
+        "GDLauncher-2",
         "GLFW",
         "Gale",
         "Ghidra",
@@ -1840,7 +1847,7 @@
     "arm64": {
       "declared": 150,
       "unknown": 272,
-      "not_declared": 130,
+      "not_declared": 132,
       "declared_names": [
         "7zip",
         "ADB-Explorer",
@@ -2301,6 +2308,8 @@
         "FileBot",
         "Firestorm-Viewer",
         "Fopnu",
+        "GDLauncher-1",
+        "GDLauncher-2",
         "GLFW",
         "Gale",
         "Ghidra",
@@ -2404,11 +2413,11 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 392,
+    "floss": 393,
     "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
-    "unknown": 52,
+    "unknown": 53,
     "floss_names": [
       "3X-UI",
       "ADB-Explorer",
@@ -2505,6 +2514,7 @@
       "FreeCAD",
       "FreeCAD-Weekly",
       "Freesm-Launcher",
+      "GDLauncher-1",
       "GLFW",
       "Gale",
       "Geo-Aggregator",
@@ -2929,6 +2939,7 @@
       "Everything",
       "Everything-beta",
       "FastStone-Image-Viewer",
+      "GDLauncher-2",
       "Heltec-V4-USB-Driver",
       "Heltec-Wireless-Tracker-V1.1-USB-Driver",
       "Heltec-Wireless-Tracker-V2-USB-Driver",
@@ -2969,7 +2980,7 @@
       "gitoxide-small",
       "mpv-chapterskip"
     ],
-    "floss_percent": 71.0,
+    "floss_percent": 70.9,
     "identifiers": {
       "3X-UI": "GPL-3.0-only",
       "7zip": "BSD-2-Clause, BSD-3-Clause, LGPL-2.1-or-later",
@@ -3108,6 +3119,8 @@
       "FreeCAD": "LGPL-2.1-or-later",
       "FreeCAD-Weekly": "LGPL-2.1-or-later",
       "Freesm-Launcher": "GPL-3.0-only",
+      "GDLauncher-1": "GPL-3.0-only",
+      "GDLauncher-2": "LicenseRef-GDLauncher",
       "GLFW": "Zlib",
       "Gale": "GPL-3.0-only",
       "Geo-Aggregator": "GPL-3.0-only",
@@ -3525,10 +3538,10 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 453,
-  "autoupdate": 449,
-  "checkver_percent": 82.1,
-  "autoupdate_percent": 81.3,
+  "checkver": 454,
+  "autoupdate": 450,
+  "checkver_percent": 81.9,
+  "autoupdate_percent": 81.2,
   "alias_names": [
     "Action-Quake-2",
     "Android-Drivers-All",
@@ -3556,6 +3569,7 @@
     "Elecrow-ThinkNode-M3-USB-Driver",
     "FTDI-D2XX-Driver",
     "FTDI-VCP-Driver",
+    "GDLauncher",
     "Graphics-Library-Framework",
     "Heltec-Drivers-All",
     "Heltec-Mesh-Node-T096-USB-Driver",
@@ -3682,6 +3696,7 @@
     "Embedded-Drivers-All",
     "Espressif-Drivers-All",
     "FTDI-CDM-Driver",
+    "GDLauncher-1",
     "Heltec-V1-USB-Driver",
     "Heltec-V2-USB-Driver",
     "Heltec-V3-USB-Driver",
@@ -3784,6 +3799,7 @@
     "Embedded-Drivers-All",
     "Espressif-Drivers-All",
     "FTDI-CDM-Driver",
+    "GDLauncher-1",
     "Heltec-V1-USB-Driver",
     "Heltec-V2-USB-Driver",
     "Heltec-V3-USB-Driver",
