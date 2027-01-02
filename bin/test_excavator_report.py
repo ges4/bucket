@@ -1,13 +1,13 @@
 """Offline regression tests for the unified Excavator report."""
-from contextlib import redirect_stdout
 import io
 import json
 import os
-from pathlib import Path
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
 from unittest.mock import patch
 
 import excavator_report as report

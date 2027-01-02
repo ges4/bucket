@@ -1,24 +1,24 @@
 """Capture maintenance stages and publish a diagnostic summary without querying job logs."""
 import argparse
-from collections import defaultdict
-from dataclasses import dataclass
 import html
 import json
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
 import uuid
+from collections import defaultdict
+from dataclasses import dataclass
+from pathlib import Path
 from urllib.parse import urlsplit
 
 ANSI = re.compile(r'\x1b\[[0-?]*[ -/]*[@-~]')
-URL = re.compile(r'https?://[^\s<>"]+', re.I)
+URL = re.compile(r'https?://[^\s<>"]+', re.IGNORECASE)
 HTTP = re.compile(
   r'\b(?:HTTP(?: error| status(?: code)?)?|status code(?: does not indicate success)?|returned an error)'
   r'\s*[:=]?\s*\(?([45]\d\d)\b|\b([45]\d\d)\s+'
   r'(?:Forbidden|Unauthorized|Not Found|Too Many Requests|Service Unavailable|Bad Gateway|Internal Server Error|Gateway Timeout)\b',
-  re.I,
+  re.IGNORECASE,
 )
 APP = r'[\w.+-]+'
 STAGES = ('tier', 'launcher', 'rehash', 'stock', 'checksums', 'eol', 'handoff')
@@ -53,9 +53,9 @@ def source_kind(line):
 
 
 def http_category(line):
-  if re.search(r'\b(?:API rate limit exceeded|secondary rate limit|rate limit exceeded)\b', line, re.I):
+  if re.search(r'\b(?:API rate limit exceeded|secondary rate limit|rate limit exceeded)\b', line, re.IGNORECASE):
     return 'Rate limit'
-  if re.search(r'\b(?:Bad credentials|requires authentication|authentication (?:is )?required|authentication failed|invalid (?:credentials|token)|token expired|Resource not accessible by integration)\b', line, re.I):
+  if re.search(r'\b(?:Bad credentials|requires authentication|authentication (?:is )?required|authentication failed|invalid (?:credentials|token)|token expired|Resource not accessible by integration)\b', line, re.IGNORECASE):
     return 'Authentication'
   status = HTTP.search(line)
   return f'{source_kind(line)} {(status.group(1) or status.group(2))}' if status else None
@@ -116,7 +116,7 @@ def parse(stage, lines, sources, skipped):
     line = clean(raw).strip()
     if not line:
       continue
-    if pending_http and (line.startswith(('Autoupdating ', 'Writing updated ', 'No updates for ', 'EXCAVATOR_CHECKVER_')) or line.startswith('Computed hash:')):
+    if pending_http and line.startswith(('Autoupdating ', 'Writing updated ', 'No updates for ', 'EXCAVATOR_CHECKVER_', 'Computed hash:')):
       detail, name = pending_http
       add('error', http_category(detail), detail, name or app)
       pending_http = None
@@ -186,7 +186,7 @@ def parse(stage, lines, sources, skipped):
     if category and ('returned an error' in body or 'Response status code' in body) and not URL.search(body):
       pending_http = (body, named)
       continue
-    if body.startswith("couldn't ") or body.startswith('invalid version ') or body.startswith("'replace' requires"):
+    if body.startswith(("couldn't ", 'invalid version ', "'replace' requires")):
       empty_script = body.startswith("couldn't retrieve content from the output of script")
       if not empty_script or (named not in skipped and named not in deferred):
         add('error', 'Version lookup failed', body, named or app)
@@ -202,11 +202,11 @@ def parse(stage, lines, sources, skipped):
       candidates = sources.get(url, [])
       fallback = 'Falling back to checkver.script' in body
       add('warning' if fallback else 'error', 'URL lookup failed', body, named or app or ', '.join(candidates))
-    elif re.search(r'\b(?:timed out|timeout expired|connection refused|could not resolve host|name resolution failure)\b', body, re.I):
+    elif re.search(r'\b(?:timed out|timeout expired|connection refused|could not resolve host|name resolution failure)\b', body, re.IGNORECASE):
       add('error' if not line.startswith('WARNING:') else 'warning', 'Network error', body, named or app)
     elif 'line kept as it was' in line:
       add('error', 'Checksum not refreshed', line, named or app)
-    elif re.match(r'^(?:ERROR\s|WARNING:|Exception:|\w+Exception:|Traceback \(most recent call last\):|fatal:|error:|::error)', line, re.I):
+    elif re.match(r'^(?:ERROR\s|WARNING:|Exception:|\w+Exception:|Traceback \(most recent call last\):|fatal:|error:|::error)', line, re.IGNORECASE):
       # Stock Scoop errors are plain Write-Host output, not PowerShell error records.
       level = 'warning' if line.startswith('WARNING:') else 'error'
       if stage == 'eol' and line.startswith('::warning title=EOL check:'):
@@ -267,7 +267,7 @@ def rate(directory, label):
   else:
     try:
       response = subprocess.run(['gh', 'api', 'rate_limit'], env={**os.environ, 'GH_TOKEN': token, 'GH_HOST': 'github.com', 'GH_PROMPT_DISABLED': '1'},
-                                capture_output=True, text=True, encoding='utf-8', timeout=30)
+                                capture_output=True, text=True, encoding='utf-8', timeout=30, check=False)
       if response.returncode:
         result['error'] = safe_detail('https://api.github.com/rate_limit: ' + (response.stderr.strip() or 'Rate limit request failed.'))
       else:
@@ -407,7 +407,7 @@ def report(directory, outcomes, monthly):
     ):
       path = directory / (stage + '.log')
       if path.is_file():
-        value = re.search(pattern, path.read_text(encoding='utf-8'), re.M)
+        value = re.search(pattern, path.read_text(encoding='utf-8'), re.MULTILINE)
         if value:
           rows.append(f'- {label}: {value[1]}')
   rows += ['', '### GitHub API core rate limit', '']
@@ -463,13 +463,17 @@ def report(directory, outcomes, monthly):
       rows.append(f'- {len(writes)} distinct manifests reported written by stock Scoop (including unchanged rewrites).')
       ref = os.environ['GITHUB_REF_NAME']
       remote = git('ls-remote', '--exit-code', 'origin', 'refs/heads/' + ref).split()[0]
-      published = remote == head or subprocess.run(['git', 'merge-base', '--is-ancestor', head, remote], capture_output=True).returncode == 0
+      published = remote == head or subprocess.run(['git', 'merge-base', '--is-ancestor', head, remote], capture_output=True, check=False).returncode == 0
       rows.append('- Publication: ' + ('local HEAD is present on the remote branch.' if published else 'local HEAD could not be verified on the remote branch.'))
       if not published:
         events.append(Event('warning', 'publication', '(run)', 'Publication unverified', 'Remote branch does not match local HEAD or the remote commit is not available locally.'))
     except (OSError, subprocess.SubprocessError, KeyError, IndexError) as exc:
       rows.append('- Changes/publication unavailable.')
       events.append(Event('warning', 'publication', '(run)', 'Publication unverified', str(exc)))
+  return write_diagnostics(directory, events, rows, monthly)
+
+
+def write_diagnostics(directory, events, rows, monthly):
   grouped = {}
   for event in events:
     key = (event.severity, event.stage, event.app, event.category, event.detail)

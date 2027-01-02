@@ -18,7 +18,7 @@ param(
   [ValidatePattern('^[0-9a-fA-F]{64}$')]
   [string] $Sha256,
   [ValidatePattern('^firefox[0-9]+$')]
-  [string] $Profile = 'firefox160',
+  [Alias('Profile')] [string] $curlProfile = 'firefox160',
   [ValidateSet('https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip')]
   [string] $PayloadUrl = 'https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip'
 )
@@ -37,7 +37,7 @@ $vendorUrl = $PayloadUrl
 $apiUrl = 'https://www.silabs.com/sl/search/softwaredocumentsearchquery.json/ct-software/ct-software_cmsis-packs/soft-drivers_vcp-drivers.json'
 
 function Save-VendorFile([string] $Url, [string] $File) {
-  Save-CustomUrl -CurlPath $CurlPath -Profile $Profile -Url $Url -File $File
+  Save-CustomUrl -CurlPath $CurlPath -Profile $curlProfile -Url $Url -File $File
 }
 
 $base = if ($Action -eq 'Install') { (Get-Item -LiteralPath $Destination).FullName } else { [IO.Path]::GetTempPath() }

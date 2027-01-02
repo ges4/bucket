@@ -7,8 +7,8 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from urllib.error import HTTPError, URLError
 from unittest.mock import Mock
+from urllib.error import HTTPError, URLError
 
 spec = importlib.util.spec_from_file_location('archives', Path(__file__).with_name('check-upstream-archives.py'))
 archives = importlib.util.module_from_spec(spec)
@@ -51,7 +51,7 @@ class ArchiveTests(unittest.TestCase):
   def test_lookup_boolean_and_errors(self):
     opener = Mock()
     for value, expected in ((True, 'archived'), (False, 'not_archived'), ('true', 'unknown'), (None, 'unknown')):
-      opener.open.side_effect = lambda *a, **k: io.BytesIO(json.dumps({'archived': value}).encode())
+      opener.open.side_effect = lambda *a, value=value, **k: io.BytesIO(json.dumps({'archived': value}).encode())
       self.assertEqual(archives.lookup('owner/repo', 'fake-token', opener)[0], expected)
     for code, headers, stop in ((404, {}, False), (500, {}, False), (401, {}, True),
                                 (429, {}, True), (403, {'X-RateLimit-Remaining': '0'}, True)):

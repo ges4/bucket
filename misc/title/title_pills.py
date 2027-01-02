@@ -92,13 +92,13 @@ def make_capsules(rng):
     a = r * rng.uniform(1.5, 1.9)              # half-length of the straight part
     wraps = 1 if z < 0.65 else 2               # passes per loop: near ones sink twice as fast
     spins = rng.choice([-1, 1, -1, 1]) if z > 0.5 else rng.choice([-1, 1])
-    caps.append(dict(
-      z=z, r=r, a=a, wraps=wraps, spins=spins,
-      x0=rng.uniform(0, W), y0=rng.uniform(0, H + 2 * PAD),
-      sway=rng.uniform(4, 18) * z * SCALE, sway_n=int(rng.integers(1, 2)), sway_ph=rng.uniform(0, 2 * math.pi),
-      ang0=rng.uniform(0, 2 * math.pi),
-      tone=(0.035, 0.075) if rng.random() < 0.5 else (0.075, 0.035),
-    ))
+    caps.append({
+      "z": z, "r": r, "a": a, "wraps": wraps, "spins": spins,
+      "x0": rng.uniform(0, W), "y0": rng.uniform(0, H + 2 * PAD),
+      "sway": rng.uniform(4, 18) * z * SCALE, "sway_n": int(rng.integers(1, 2)), "sway_ph": rng.uniform(0, 2 * math.pi),
+      "ang0": rng.uniform(0, 2 * math.pi),
+      "tone": (0.035, 0.075) if rng.random() < 0.5 else (0.075, 0.035),
+    })
   return caps
 
 
@@ -111,8 +111,8 @@ def capsule_rgba(c, t):
   """
   cx, cy, ang = falling(c, t)
   r, a = c["r"], c["a"]
-  ext = int(math.ceil(a + r)) + 2
-  x0, y0 = int(math.floor(cx)) - ext, int(math.floor(cy)) - ext
+  ext = math.ceil(a + r) + 2
+  x0, y0 = math.floor(cx) - ext, math.floor(cy) - ext
   n = 2 * ext + 1
   g = (np.arange(n * SS, dtype=np.float32) + 0.5) / SS
   gy, gx = np.meshgrid(g, g, indexing="ij")
@@ -203,11 +203,11 @@ def to_gif_frames(rgb_frames):
   colored_sample = sample[(sample.max(axis=1) - sample.min(axis=1)) > 12]
   if len(colored_sample) == 0:
     return [Image.fromarray(f.mean(axis=2).round().astype(np.uint8), "L") for f in rgb_frames]
-  grays = list(range(0, 64)) + list(range(64, 256, 2))
+  grays = list(range(64)) + list(range(64, 256, 2))
   n_col = 256 - len(grays)
-  side = int(math.ceil(math.sqrt(len(colored_sample))))
+  side = math.ceil(math.sqrt(len(colored_sample)))
   filler = np.repeat(colored_sample[:1], side * side - len(colored_sample), axis=0)
-  square = np.concatenate([colored_sample, filler]).astype(np.uint8).reshape(side, side, 3)
+  square = np.concatenate([colored_sample, filler]).astype(np.uint8).reshape((side, side, 3))
   cpal = Image.fromarray(square, "RGB").quantize(colors=n_col, method=Image.Quantize.MEDIANCUT).getpalette()[:n_col * 3]
   palette = [v for g in grays for v in (g, g, g)] + cpal
   gray_lut = np.array([int(np.argmin([abs(g - v) for g in grays])) for v in range(256)], np.uint8)
@@ -237,7 +237,7 @@ def save(frames, out):
 
 def capsule_things(rng):
   """The capsules as things to draw: depth plus a renderer for a loop phase."""
-  return [dict(z=c["z"], render=lambda t, c=c: capsule_rgba(c, t)) for c in make_capsules(rng)]
+  return [{"z": c["z"], "render": lambda t, c=c: capsule_rgba(c, t)} for c in make_capsules(rng)]
 
 
 def main(argv=None, extra=None, default_out="title.gif"):

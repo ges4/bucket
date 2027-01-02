@@ -4,18 +4,19 @@
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import re
 import runpy
+from pathlib import Path
+
 from architecture_metrics import ARCHITECTURES, summarize_architectures
 from license_metrics import summarize_licenses
 from metric_badge import badge, ratio_color, ratio_message
 
 ROOT = Path(__file__).resolve().parents[1]
 DUMMY = re.compile(r'https://raw\.githubusercontent\.com/ges4/bucket/[0-9a-f]{40}/'
-                   r'(?:LICENSE|docs/packages/[a-z0-9._-]+\.md#/README\.md)', re.I)
+                   r'(?:LICENSE|docs/packages/[a-z0-9._-]+\.md#/README\.md)', re.IGNORECASE)
 GLOBAL_GUARD = re.compile(r'if\s*\(\s*!\s*\$global\s*\)\s*\{\s*error\s+"'
-                          r'(?:[^"$`\r\n]|\$app)*"\s*;\s*break\s*\}', re.I)
+                          r'(?:[^"$`\r\n]|\$app)*"\s*;\s*break\s*\}', re.IGNORECASE)
 
 
 def guard_only(hook):

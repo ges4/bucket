@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render the original bucket icon (requires Pillow)."""
 from pathlib import Path
+
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[2]

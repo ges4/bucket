@@ -196,7 +196,7 @@ switch ($Action) {
     Assert-NewOrOwned
     $properties = Get-MsiProperties
     Write-Warning 'The official MSI installs and starts a machine-wide TeamViewer service and configures firewall rules. Its terms-of-use property defaults to accepted. Review the vendor licence before installation.'
-    $args = @(
+    $msiArguments = @(
       '/i', ($quote + $msi + $quote), '/qn', '/norestart',
       ('INSTALLFOLDER=' + $quote + $folder + $quote),
       'DESKTOPSHORTCUTS=0', 'INSTALLDRIVERS=0', 'BLOCKVIRTUALMONITORINSTALL=1',
@@ -204,7 +204,7 @@ switch ($Action) {
       'INSTALLVIRTUALAUDIO=0', 'STARTWITHWINDOWS=0', 'ENABLEOUTLOOKPLUGIN=false',
       'REMOVE_TVSETTINGS=0'
     )
-    Invoke-Msi -Arguments $args
+    Invoke-Msi -Arguments $msiArguments
     $newOwner = [pscustomobject]@{ ProductCode = $properties.ProductCode; InstallFolder = $folder }
     Assert-Owned $newOwner
     $installedVersion = (Get-Item -LiteralPath $guiExe).VersionInfo

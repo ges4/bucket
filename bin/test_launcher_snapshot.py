@@ -1,13 +1,13 @@
+import io
 import json
 import os
 import tempfile
 import unittest
-import io
-import subprocess
+from pathlib import Path
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError
-from pathlib import Path
-from launcher_snapshot import API, BASE, plan, fetch, rewrite, hide, build_plan, git
+
+from launcher_snapshot import API, BASE, build_plan, fetch, git, hide, plan, rewrite
 
 
 class PlannerTests(unittest.TestCase):
@@ -102,7 +102,7 @@ class SparseTests(unittest.TestCase):
         p.write_text('{}')
       git(root, 'add', '.')
       git(root, 'commit', '-qm', 'fixture')
-      git(root, 'sparse-checkout', 'set', '--no-cone', '--stdin', input='/*\n/bucket/**\n!/bucket/Hidden.json\n')
+      git(root, 'sparse-checkout', 'set', '--no-cone', '--stdin', stdin_text='/*\n/bucket/**\n!/bucket/Hidden.json\n')
       hide(root, [paths[0]])
       self.assertFalse(paths[0].exists())
       self.assertTrue(paths[1].exists())

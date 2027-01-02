@@ -1,11 +1,11 @@
 """Offline selection and re-hash tests using a disposable Git worktree."""
 import json
 import os
-from pathlib import Path
 import shutil
 import subprocess
 import tempfile
 import unittest
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -38,7 +38,7 @@ class Selection(unittest.TestCase):
 
   def call(self, *args, ok=True, **env):
     result = subprocess.run(args, cwd=self.root, env={**os.environ, **env},
-                            text=True, capture_output=True)
+                            text=True, capture_output=True, check=False)
     self.assertEqual(result.returncode == 0, ok, result.stdout + result.stderr)
     return result.stdout.strip()
 

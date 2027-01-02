@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Offline tests for the coverage calculation and SVG rendering."""
 
-from pathlib import Path
 import runpy
 import unittest
+from pathlib import Path
 from xml.etree import ElementTree
 
 vt = runpy.run_path(str(Path(__file__).with_name('vt-coverage.py')))

@@ -2,6 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+
 from launcher_snapshot import API, BASE, plan
 
 

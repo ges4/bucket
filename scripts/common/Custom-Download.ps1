@@ -17,7 +17,7 @@ function Get-CustomDownload($Manifest) {
   if ($records.Count -ne 1 -or $records[0] -cnotmatch '^gesu-download-v1\|curl-impersonate\|(firefox[0-9]+)\|(https://[A-Za-z0-9.-]+/[A-Za-z0-9._~/-]+)\|([0-9a-f]{64})\|lookup-only$') {
     throw 'Invalid or unsupported custom download record.'
   }
-  $profile, $url, $hash = $Matches[1], $Matches[2], $Matches[3]
+  $curlProfile, $url, $hash = $Matches[1], $Matches[2], $Matches[3]
   if ($Manifest.PSObject.Properties['architecture'] -or
       $Manifest.url -isnot [string] -or
       $Manifest.url -cnotmatch '^https://raw\.githubusercontent\.com/ges4/bucket/[0-9a-f]{40}/LICENSE$' -or
@@ -30,14 +30,14 @@ function Get-CustomDownload($Manifest) {
       ($uri.AbsolutePath -split '/')[-1] -cnotmatch '^[A-Za-z0-9][A-Za-z0-9._-]*$') {
     throw 'Invalid custom HTTPS download URL.'
   }
-  [pscustomobject]@{ Url = $url; Hash = $hash; Profile = $profile; Policy = 'lookup-only' }
+  [pscustomobject]@{ Url = $url; Hash = $hash; Profile = $curlProfile; Policy = 'lookup-only' }
 }
 
 function Save-CustomUrl {
   [CmdletBinding()]
   param(
     [Parameter(Mandatory)] [string] $CurlPath,
-    [Parameter(Mandatory)] [ValidatePattern('^firefox[0-9]+$')] [string] $Profile,
+    [Parameter(Mandatory)] [ValidatePattern('^firefox[0-9]+$')] [Alias('Profile')] [string] $curlProfile,
     [Parameter(Mandatory)] [string] $Url,
     [Parameter(Mandatory)] [string] $File,
     [ValidateRange(1, 3600)] [int] $TimeoutSec = 120,
@@ -49,7 +49,7 @@ function Save-CustomUrl {
     throw 'Custom download requires a public HTTPS URL.'
   }
   # -q disables user configuration; no TLS verification bypass.
-  & $CurlPath -q --compressed --impersonate $Profile --fail --location --silent --show-error --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time $TimeoutSec --max-filesize $MaxBytes --output $File -- $Url
+  & $CurlPath -q --compressed --impersonate $curlProfile --fail --location --silent --show-error --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time $TimeoutSec --max-filesize $MaxBytes --output $File -- $Url
   if ($LASTEXITCODE -ne 0) { throw "Custom download failed (curl exit code $LASTEXITCODE)." }
   $item = Get-Item -LiteralPath $File -ErrorAction Stop
   if ($item.Length -lt 1 -or $item.Length -gt $MaxBytes) { throw 'Custom download is empty or too large.' }

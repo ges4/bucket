@@ -2,6 +2,7 @@
 """Offline licence-policy regression tests."""
 
 import unittest
+
 from license_metrics import classify_license, summarize_licenses
 
 

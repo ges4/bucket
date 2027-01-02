@@ -1,0 +1,4 @@
+---
+# Ignore only generated badges. Keep their generators, tests and data in scope.
+exclude_paths:
+  - 'misc/metrics/*.svg'

@@ -76,8 +76,8 @@ $originalHash = Get-BytesSha256 $bytes
 if (!$profiles.ContainsKey($originalHash)) {
   throw "Unreviewed ASAR SHA256: $originalHash. No changes written."
 }
-$profile = $profiles[$originalHash]
-if ($bytes.Length -ne $profile.Size) { throw 'Unexpected ASAR size.' }
+$patchProfile = $profiles[$originalHash]
+if ($bytes.Length -ne $patchProfile.Size) { throw 'Unexpected ASAR size.' }
 
 # Chromium Pickle header: size of header pickle, JSON length, JSON, file data.
 $headerSize = [long] [BitConverter]::ToUInt32($bytes, 4)
@@ -106,10 +106,10 @@ $background = New-Object byte[] $size
 $oldBackgroundHash = Get-BytesSha256 $background
 
 $hasIntegrity = $null -ne $entry.PSObject.Properties['integrity']
-if ($hasIntegrity -ne $profile.Integrity) { throw 'Unexpected integrity metadata.' }
-if ($profile.Integrity) {
+if ($hasIntegrity -ne $patchProfile.Integrity) { throw 'Unexpected integrity metadata.' }
+if ($patchProfile.Integrity) {
   $integrity = $entry.integrity
-  if ($oldBackgroundHash -cne $profile.OriginalBackground -or
+  if ($oldBackgroundHash -cne $patchProfile.OriginalBackground -or
       $integrity.algorithm -cne 'SHA256' -or
       $integrity.hash -cne $oldBackgroundHash -or
       @($integrity.blocks).Count -ne 1 -or
@@ -122,22 +122,22 @@ if ($profile.Integrity) {
 }
 
 # Match the scheduled application updater call, not its definition or firmware logic.
-$pattern = '(?<=setTimeout\(\(\)=>\{)' + [regex]::Escape($profile.Call) +
-  '(?=,' + [regex]::Escape($profile.Timer) + '=null\},1e4\))'
+$pattern = '(?<=setTimeout\(\(\)=>\{)' + [regex]::Escape($patchProfile.Call) +
+  '(?=,' + [regex]::Escape($patchProfile.Timer) + '=null\},1e4\))'
 $matchesFound = [regex]::Matches($latin1.GetString($background), $pattern)
 if ($matchesFound.Count -ne 1) {
   throw "Expected exactly one updater call in background.js; found $($matchesFound.Count)."
 }
 $hit = $matchesFound[0]
-if ($profile.ContainsKey('Offset') -and $offset + $hit.Index -ne $profile.Offset) {
+if ($patchProfile.ContainsKey('Offset') -and $offset + $hit.Index -ne $patchProfile.Offset) {
   throw 'Unexpected absolute updater call offset.'
 }
 $patch = [Text.Encoding]::ASCII.GetBytes('void 0'.PadRight($hit.Length))
 [Array]::Copy($patch, 0, $background, $hit.Index, $hit.Length)
 $newBackgroundHash = Get-BytesSha256 $background
 
-if ($profile.Integrity) {
-  if ($newBackgroundHash -cne $profile.PatchedBackground) {
+if ($patchProfile.Integrity) {
+  if ($newBackgroundHash -cne $patchProfile.PatchedBackground) {
     throw 'Unexpected patched background.js hash.'
   }
   if ([regex]::Matches($json, [regex]::Escape($oldBackgroundHash)).Count -ne 2) {
@@ -154,7 +154,7 @@ if ($profile.Integrity) {
 }
 [Array]::Copy($background, 0, $bytes, $offset, $size)
 $patchedHash = Get-BytesSha256 $bytes
-if ($patchedHash -cne $profile.Patched) {
+if ($patchedHash -cne $patchProfile.Patched) {
   throw "Unexpected patched ASAR SHA256: $patchedHash. No changes written."
 }
 
@@ -162,13 +162,13 @@ $destination = if ($Apply) { $source } else { "$source.patched.verified" }
 if (!$Apply -and (Test-Path -LiteralPath $destination)) {
   throw 'Verified test output already exists. Move it away before retrying.'
 }
-if (!$PSCmdlet.ShouldProcess($profile.Name, 'Write verified ASAR patch')) { return }
+if (!$PSCmdlet.ShouldProcess($patchProfile.Name, 'Write verified ASAR patch')) { return }
 
 # Write to a sibling temporary file first; never write a partial ASAR in place.
 $temp = "$source.$([guid]::NewGuid().ToString('N')).tmp"
 try {
   [IO.File]::WriteAllBytes($temp, $bytes)
-  if ((Get-FileHash -LiteralPath $temp -Algorithm SHA256).Hash -ne $profile.Patched) {
+  if ((Get-FileHash -LiteralPath $temp -Algorithm SHA256).Hash -ne $patchProfile.Patched) {
     throw 'Temporary ASAR hash verification failed.'
   }
   if ((Get-FileHash -LiteralPath $source -Algorithm SHA256).Hash -ne $originalHash) {
@@ -184,10 +184,10 @@ try {
 }
 
 [PSCustomObject]@{
-  Package = $profile.Name
+  Package = $patchProfile.Name
   OriginalHash = $originalHash
   PatchedHash = $patchedHash
   Size = $bytes.Length
-  Integrity = if ($profile.Integrity) { 'Recomputed and verified' } else { 'Not present' }
+  Integrity = if ($patchProfile.Integrity) { 'Recomputed and verified' } else { 'Not present' }
   Applied = [bool] $Apply
 }

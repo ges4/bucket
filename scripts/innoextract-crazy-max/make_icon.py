@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Original artwork, distributed under the bucket license.
-from pathlib import Path
 from io import BytesIO
+from pathlib import Path
 
 import cairosvg
 from PIL import Image

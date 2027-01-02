@@ -2,6 +2,7 @@
 """Offline tests for declared architecture metrics."""
 
 import unittest
+
 from architecture_metrics import classify_architectures, summarize_architectures
 
 

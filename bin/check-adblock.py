@@ -131,7 +131,7 @@ def parse(name, text):
     if not pattern or not applies(options):
       continue
     try:
-      rules.append((name, line, re.compile(to_regex(pattern), re.I), exception))
+      rules.append((name, line, re.compile(to_regex(pattern), re.IGNORECASE), exception))
     except re.error:
       continue
   return rules
@@ -142,7 +142,8 @@ def markdown_images(root):
   urls = set()
   for md in glob.glob(os.path.join(root, "**", "*.md"), recursive=True):
     rel_md = os.path.relpath(md, root).replace(os.sep, "/")
-    text = open(md, encoding="utf-8", errors="replace").read()
+    with open(md, encoding="utf-8", errors="replace") as source:
+      text = source.read()
     for m in re.finditer(r'!\[[^\]]*\]\(([^)\s]+)|<img[^>]+src="([^"]+)"', text):
       src = m.group(1) or m.group(2)
       if src.startswith(("http://", "https://")):

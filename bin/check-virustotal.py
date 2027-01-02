@@ -6,19 +6,20 @@ Set VIRUSTOTAL_API_KEY in the environment. Public API limits: 4/min, 500/day.
 """
 
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
-from fnmatch import fnmatchcase
 import json
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
 import time
+from collections import Counter
+from datetime import datetime, timezone
+from fnmatch import fnmatchcase
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+
 from custom_downloads import custom_download, download_nodes
 
 ROOT = Path(__file__).resolve().parents[1]

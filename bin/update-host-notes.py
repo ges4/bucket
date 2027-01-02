@@ -235,7 +235,10 @@ def update_hosts(path, samples, round_robin_samples):
 
 def download(url, target):
   """Downloads url to target, following redirects; returns (size, sha256, md5)."""
-  sha256, md5, size = hashlib.sha256(), hashlib.md5(), 0
+  if urllib.parse.urlsplit(url).scheme not in ('http', 'https'):
+    raise urllib.error.URLError('Expected an HTTP or HTTPS download')
+  # MD5 is legacy metadata only. Manifest and mirror checks use SHA-256.
+  sha256, md5, size = hashlib.sha256(), hashlib.md5(usedforsecurity=False), 0
   req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
   with urllib.request.urlopen(req, timeout=120) as resp, open(target, 'wb') as out:
     for chunk in iter(lambda: resp.read(1 << 20), b''):

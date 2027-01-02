@@ -16,7 +16,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parents[1]
 SELF = 'ges4/bucket'
-REPO = re.compile(r'[a-z0-9][a-z0-9-]*/[a-z0-9_.-]+', re.I)
+REPO = re.compile(r'[a-z0-9][a-z0-9-]*/[a-z0-9_.-]+', re.IGNORECASE)
 RESERVED = {'about', 'account', 'apps', 'collections', 'contact', 'customer-stories',
             'enterprise', 'events', 'explore', 'features', 'issues', 'login', 'marketplace',
             'new', 'notifications', 'orgs', 'organizations', 'pricing', 'pulls', 'search',

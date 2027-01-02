@@ -2,20 +2,21 @@
 """Preview or submit public, manifest-verified downloads with no VT report."""
 
 import argparse
-from collections import Counter
 import hashlib
 import importlib.util
 import json
 import os
-from pathlib import Path
 import re
 import secrets
 import sys
 import tempfile
 import time
+from collections import Counter
+from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import unquote, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from urllib.error import HTTPError
+
 from custom_downloads import custom_download, download_nodes
 
 SPEC = importlib.util.spec_from_file_location('vt_lookup', Path(__file__).with_name('check-virustotal.py'))
@@ -223,8 +224,8 @@ def run(rows, session, output, *, fetch=download):
           size = fetch(source, path)
           row['size'] = size
 
-          def before_post():
-            row['status'] = 'SUBMISSION_UNCERTAIN'
+          def before_post(current=row):
+            current['status'] = 'SUBMISSION_UNCERTAIN'
             save()
 
           row['analysis_id'] = submit(session, row, path, size, before_post)

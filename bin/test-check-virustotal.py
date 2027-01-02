@@ -5,10 +5,9 @@ import contextlib
 import importlib.util
 import io
 import json
-from pathlib import Path
 import tempfile
-import time
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
 
@@ -141,9 +140,9 @@ class CacheTests(unittest.TestCase):
     with patch.object(vt.subprocess, 'run', side_effect=outputs) as run:
       self.assertEqual(vt.get_tiers(), {'foo': 'daily'})
     self.assertIn('Watch-Tiers.ps1', run.call_args.args[0][-1])
-    with patch.object(vt.subprocess, 'run', return_value=subprocess.CompletedProcess([], 0, stdout='true\n')) as run:
-      with self.assertRaises(ValueError):
-        vt.get_tiers()
+    result = subprocess.CompletedProcess([], 0, stdout='true\n')
+    with patch.object(vt.subprocess, 'run', return_value=result) as run, self.assertRaises(ValueError):
+      vt.get_tiers()
     self.assertEqual(run.call_count, 1)
 
   def test_quota_snapshot_and_shared_limits(self):
@@ -163,9 +162,10 @@ class CacheTests(unittest.TestCase):
   def test_quota_malformed_and_failure_redaction(self):
     with self.assertRaises((ValueError, KeyError)):
       vt.quota_snapshot({'data': {'api_requests_daily': {'user': {'allowed': True, 'used': 0}}}})
-    with patch('urllib.request.OpenerDirector.open', side_effect=HTTPError('secret-key', 403, '', {}, None)):
-      with self.assertRaisesRegex(ValueError, '^Quota lookup failed: HTTP 403$'):
-        vt.fetch_quota(vt.build_opener(vt.NoRedirect()), 'secret-key')
+    error = HTTPError('secret-key', 403, '', {}, None)
+    with patch('urllib.request.OpenerDirector.open', side_effect=error), \
+         self.assertRaisesRegex(ValueError, '^Quota lookup failed: HTTP 403$'):
+      vt.fetch_quota(vt.build_opener(vt.NoRedirect()), 'secret-key')
 
   def test_quota_reserve_and_cached_results(self):
     budget = vt.QuotaBudget()

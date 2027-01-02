@@ -2,10 +2,10 @@
 """Offline regression tests for manifest statistics."""
 
 import json
-from pathlib import Path
 import runpy
 import tempfile
 import unittest
+from pathlib import Path
 from xml.etree import ElementTree
 
 stats = runpy.run_path(str(Path(__file__).with_name('bucket-statistics.py')))

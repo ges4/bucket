@@ -5,9 +5,9 @@ import hashlib
 import importlib.util
 import io
 import json
-from pathlib import Path
 import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import Mock, patch
 
 SPEC = importlib.util.spec_from_file_location('vt_add', Path(__file__).with_name('submit-virustotal.py'))

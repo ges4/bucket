@@ -20,7 +20,6 @@ Usage:
 """
 
 import argparse
-import io
 import shutil
 import struct
 import subprocess

@@ -1,8 +1,8 @@
 """Classify declared package licences using a pinned, offline policy."""
 
 import json
-from pathlib import Path
 import re
+from pathlib import Path
 
 POLICY = json.loads(Path(__file__).with_name('license-policy.json').read_text(encoding='utf-8'))
 FREE = {name.casefold() for name in (*POLICY['free_ids'], *POLICY['reviewed_free'])}

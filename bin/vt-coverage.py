@@ -2,13 +2,14 @@
 """Publish VirusTotal coverage from the existing report cache, without API calls."""
 
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
 import hashlib
 import json
-from pathlib import Path
 import runpy
 import time
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
 from metric_badge import badge, ratio_color, ratio_message
 
 ROOT = Path(__file__).resolve().parents[1]

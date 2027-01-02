@@ -38,13 +38,13 @@ def make_cups(rng):
   cups = []
   for _ in range(CUPS):
     z = rng.uniform(0.4, 1.0) ** 0.8
-    cups.append(dict(
-      z=z, size=(62 * z + 14) * bp.SCALE, wraps=1 if z < 0.75 else 2, spins=rng.choice([-1, 1]),
-      axial=int(rng.choice([-1, 1, -1, 1])), spin0=rng.uniform(0, 2 * math.pi),
-      x0=rng.uniform(0, bp.W), y0=rng.uniform(0, bp.H + 2 * bp.PAD),
-      sway=rng.uniform(4, 14) * z * bp.SCALE, sway_n=int(rng.integers(1, 2)), sway_ph=rng.uniform(0, 2 * math.pi),
-      ang0=rng.uniform(0, 2 * math.pi),
-    ))
+    cups.append({
+      "z": z, "size": (62 * z + 14) * bp.SCALE, "wraps": 1 if z < 0.75 else 2, "spins": rng.choice([-1, 1]),
+      "axial": int(rng.choice([-1, 1, -1, 1])), "spin0": rng.uniform(0, 2 * math.pi),
+      "x0": rng.uniform(0, bp.W), "y0": rng.uniform(0, bp.H + 2 * bp.PAD),
+      "sway": rng.uniform(4, 14) * z * bp.SCALE, "sway_n": int(rng.integers(1, 2)), "sway_ph": rng.uniform(0, 2 * math.pi),
+      "ang0": rng.uniform(0, 2 * math.pi),
+    })
   return cups
 
 
@@ -67,8 +67,8 @@ def cup_rgba(c, t):
   spin = c["spin0"] + 2 * math.pi * c["axial"] * t
   sc = c["size"] / 1.55                       # px per model unit
   mid = 0.24                                  # model point placed at (cx, cy)
-  ext = int(math.ceil(0.80 * sc)) + 2
-  x0, y0 = int(math.floor(cx)) - ext, int(math.floor(cy)) - ext
+  ext = math.ceil(0.80 * sc) + 2
+  x0, y0 = math.floor(cx) - ext, math.floor(cy) - ext
   n = 2 * ext + 1
   g = (np.arange(n * bp.SS, dtype=np.float32) + 0.5) / bp.SS
   gy, gx = np.meshgrid(g, g, indexing="ij")
@@ -140,7 +140,7 @@ def cup_rgba(c, t):
 
 def cup_things(rng):
   """The cups as things to draw, for title_pills.main."""
-  return [dict(z=c["z"], render=lambda t, c=c: cup_rgba(c, t)) for c in make_cups(rng)]
+  return [{"z": c["z"], "render": lambda t, c=c: cup_rgba(c, t)} for c in make_cups(rng)]
 
 
 if __name__ == "__main__":

@@ -3,10 +3,10 @@ import argparse
 import json
 import os
 import re
-import urllib.request
-import urllib.error
-import time
 import subprocess
+import time
+import urllib.error
+import urllib.request
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -128,8 +128,8 @@ def build_plan(bucket, apps=None):
     return [{'app': p.stem, 'status': 'error', 'reason': str(exc)} for p in paths]
 
 
-def git(root, *args, input=None):
-  return subprocess.run(['git', *args], cwd=root, input=input, text=True, capture_output=True, check=True).stdout
+def git(root, *args, stdin_text=None):
+  return subprocess.run(['git', *args], cwd=root, input=stdin_text, text=True, capture_output=True, check=True).stdout
 
 
 def rewrite(path, row):
@@ -138,7 +138,7 @@ def rewrite(path, row):
   expected = json.loads(text)
   for key in ('version', 'url', 'hash'):
     pattern = r'(?m)^    "' + key + r'": "[^"\r\n]*"(?=,?\r?$)'
-    text, count = re.subn(pattern, lambda _: '    "' + key + '": ' + json.dumps(row[key]), text)
+    text, count = re.subn(pattern, lambda _, key=key: '    "' + key + '": ' + json.dumps(row[key]), text)
     if count != 1:
       raise ValueError(f'Unexpected formatting: {path.name}: {key}')
     expected[key] = row[key]
@@ -148,10 +148,10 @@ def rewrite(path, row):
 
 
 def hide(root, paths):
-  enabled = subprocess.run(['git', 'config', '--bool', 'core.sparseCheckout'], cwd=root, text=True, capture_output=True).stdout.strip() == 'true'
+  enabled = subprocess.run(['git', 'config', '--bool', 'core.sparseCheckout'], cwd=root, text=True, capture_output=True, check=False).stdout.strip() == 'true'
   patterns = git(root, 'sparse-checkout', 'list').splitlines() if enabled else ['/*', '/bucket/**']
   patterns += ['!/bucket/' + p.name for p in paths]
-  git(root, 'sparse-checkout', 'set', '--no-cone', '--stdin', input='\n'.join(patterns) + '\n')
+  git(root, 'sparse-checkout', 'set', '--no-cone', '--stdin', stdin_text='\n'.join(patterns) + '\n')
   if any(p.exists() for p in paths) or git(root, 'status', '--porcelain', '-uno'):
     raise RuntimeError('Launcher sparse checkout did not leave a clean worktree')
 
