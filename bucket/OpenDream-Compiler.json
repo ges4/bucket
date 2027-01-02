@@ -1,5 +1,5 @@
 {
-    "version": "20261231.2310",
+    "version": "20270102.1838",
     "description": "OpenDream's DMCompiler: compiles games written in BYOND's DM language for the OpenDream server (an open-source reimplementation of BYOND). Rolling build of upstream's main branch.",
     "homepage": "https://github.com/OpenDreamProject/OpenDream",
     "license": {
@@ -15,7 +15,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/OpenDreamProject/OpenDream/releases/download/latest/DMCompiler_win-x64.tar.gz",
-            "hash": "0a04aa3ad123aba9a333dcf34c135909d44df49d5e3a7f67db8ed0567e050911"
+            "hash": "5df7a4ccb096d21c7a4a89f993951ac7bffd6a913e1f189f46b983b586b933f2"
         }
     },
     "extract_dir": "DMCompiler_win-x64",
