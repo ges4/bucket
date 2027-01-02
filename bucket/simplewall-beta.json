@@ -1,5 +1,5 @@
 {
-    "version": "3.9.3",
+    "version": "3.9.3.1",
     "description": "Beta builds of simplewall, a firewall that configures the Windows Filtering Platform (WFP) directly: block or allow programs, services and Store apps.",
     "homepage": "https://github.com/henrypp/simplewall",
     "license": {
@@ -24,8 +24,8 @@
         "",
         "Do not run a second firewall (Fort Firewall, TinyWall, Portmaster) next to it: their rules stack up."
     ],
-    "url": "https://github.com/henrypp/simplewall/releases/download/v.3.9.3/simplewall-3.9.3-bin.7z",
-    "hash": "fc4813d71ffd081084802a03d9be5479ed8d15ecf4fcc198fc09771814f3a083",
+    "url": "https://github.com/henrypp/simplewall/releases/download/v.3.9.3.1/simplewall-3.9.3.1-bin.7z",
+    "hash": "bc8d862922ff6a35971f778994329c2da84059ca08a99a02f5df2a76d587e97b",
     "architecture": {
         "64bit": {
             "extract_dir": "simplewall\\64"
