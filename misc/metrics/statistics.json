@@ -1,10 +1,10 @@
 {
-  "snapshot_sha256": "801c8ce39821bfbfc776780d8adb3ff987f9ccecab478b1a6775fbc80a92033c",
-  "manifests": 669,
-  "applications": 551,
+  "snapshot_sha256": "db3de528b2c2c695fef1c9c4bae6d0e0d1927be14643d0284faefe4b5db21a95",
+  "manifests": 670,
+  "applications": 552,
   "aliases": 118,
   "deprecated": 3,
-  "eligible": 551,
+  "eligible": 552,
   "deprecated_names": [
     "MATLAB",
     "MTKClient-Release",
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 590,
-      "applications": 472,
+      "manifests": 591,
+      "applications": 473,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -455,6 +455,7 @@
         "arduino-cli",
         "aria2",
         "auxtools",
+        "avbroot",
         "bareiron",
         "cosmocc",
         "curl",
@@ -707,14 +708,14 @@
         "innoextract"
       ],
       "alias_names": [],
-      "application_percent": 1.5
+      "application_percent": 1.4
     }
   },
   "architectures": {
     "x86": {
       "declared": 122,
       "unknown": 264,
-      "not_declared": 165,
+      "not_declared": 166,
       "declared_names": [
         "7zip",
         "DarkMX",
@@ -1252,6 +1253,7 @@
         "XiaoMiTool-V2",
         "YubiKey-Manager",
         "Zed",
+        "avbroot",
         "bareiron",
         "cosmocc",
         "curl",
@@ -1274,7 +1276,7 @@
       ]
     },
     "x64": {
-      "declared": 289,
+      "declared": 290,
       "unknown": 262,
       "not_declared": 0,
       "declared_names": [
@@ -1532,6 +1534,7 @@
         "Zed",
         "arduino-cli",
         "aria2",
+        "avbroot",
         "bareiron",
         "cosmocc",
         "curl",
@@ -1835,7 +1838,7 @@
       "not_declared_names": []
     },
     "arm64": {
-      "declared": 149,
+      "declared": 150,
       "unknown": 272,
       "not_declared": 130,
       "declared_names": [
@@ -1972,6 +1975,7 @@
         "Xray-core",
         "Zed",
         "arduino-cli",
+        "avbroot",
         "curl",
         "curl-impersonate",
         "gitoxide",
@@ -2400,7 +2404,7 @@
   "licenses": {
     "spdx_version": "3.29.0",
     "source": "https://github.com/spdx/license-list-data/blob/v3.29.0/json/licenses.json",
-    "floss": 391,
+    "floss": 392,
     "proprietary": 108,
     "source_available": 0,
     "mixed": 0,
@@ -2759,6 +2763,7 @@
       "arduino-cli",
       "aria2",
       "auxtools",
+      "avbroot",
       "bareiron",
       "cosmocc",
       "curl",
@@ -3473,6 +3478,7 @@
       "arduino-cli": "GPL-3.0-or-later",
       "aria2": "GPL-2.0-or-later",
       "auxtools": "GPL-3.0-only",
+      "avbroot": "GPL-3.0-only",
       "bareiron": "GPL-3.0",
       "cosmocc": "ISC",
       "curl": "curl",
@@ -3519,9 +3525,9 @@
       "zapret2": "MIT"
     }
   },
-  "checkver": 452,
-  "autoupdate": 448,
-  "checkver_percent": 82.0,
+  "checkver": 453,
+  "autoupdate": 449,
+  "checkver_percent": 82.1,
   "autoupdate_percent": 81.3,
   "alias_names": [
     "Action-Quake-2",
