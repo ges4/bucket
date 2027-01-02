@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "aa09045c89a39bc9457fd428b7ea2fdb0f7fb2ae1d15e6f71b5a47dffb2b5e0b",
+  "snapshot_sha256": "157e8867d7bebc7c1d4155394cd4d30527abd94739850b493f8fb60e6be7aa54",
   "manifests": 670,
   "applications": 552,
   "aliases": 118,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 590,
-      "applications": 472,
+      "manifests": 588,
+      "applications": 470,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -349,7 +349,6 @@
         "Pumpkin",
         "Python-2",
         "Python-3",
-        "Qualcomm-QDLoader-Driver",
         "Qwen-Code",
         "RTL-SDR-Blog",
         "RenderDoc",
@@ -398,7 +397,6 @@
         "TextureCraft",
         "Thonny",
         "TigerVNC-Viewer",
-        "TinyWall",
         "Tixati",
         "TortoiseSVN",
         "Total-Registry",
@@ -610,11 +608,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 85.5
+      "application_percent": 85.1
     },
     "daily": {
-      "manifests": 72,
-      "applications": 72,
+      "manifests": 74,
+      "applications": 74,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -659,6 +657,7 @@
         "Privoxy",
         "PuTTY",
         "QDL",
+        "Qualcomm-QDLoader-Driver",
         "Radmin-VPN",
         "RealiTLScanner",
         "RealiTLScanner-GUI",
@@ -672,6 +671,7 @@
         "TG-WS-Proxy",
         "Tabby",
         "Tftpd64",
+        "TinyWall",
         "UAD-ng",
         "UltraDefrag",
         "UsbDk",
@@ -691,7 +691,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 13.0
+      "application_percent": 13.4
     },
     "eol": {
       "manifests": 8,
