@@ -1,5 +1,5 @@
 {
-  "snapshot_sha256": "a154567318dee65203a0fd413af7dbc2b19417c0ce4be1f2b8f812883164a7cb",
+  "snapshot_sha256": "aa09045c89a39bc9457fd428b7ea2fdb0f7fb2ae1d15e6f71b5a47dffb2b5e0b",
   "manifests": 670,
   "applications": 552,
   "aliases": 118,
@@ -13,8 +13,8 @@
   "deprecated_percent": 0.5,
   "tiers": {
     "frequent": {
-      "manifests": 592,
-      "applications": 474,
+      "manifests": 590,
+      "applications": 472,
       "aliases": 118,
       "application_names": [
         "3X-UI",
@@ -68,7 +68,6 @@
         "Codecraft-Lite",
         "Codex",
         "Codex-Desktop",
-        "CopyQ",
         "Counter-Strike-Source",
         "Craft-Anything",
         "Cursor",
@@ -378,7 +377,6 @@
         "SenseCAP-Node-Configuration-Tool",
         "SenseCAP-One-Configuration-Tool",
         "Sensor-Hub-Configuration-Tool-NG",
-        "ShareX",
         "SiLabs-CP210x-Driver",
         "SignTool",
         "Soulshale",
@@ -612,11 +610,11 @@
         "zapret-discord-youtube",
         "zapret-discord-youtube-rc"
       ],
-      "application_percent": 85.9
+      "application_percent": 85.5
     },
     "daily": {
-      "manifests": 70,
-      "applications": 70,
+      "manifests": 72,
+      "applications": 72,
       "aliases": 0,
       "application_names": [
         "Apple-Mobile-Device-Support",
@@ -625,6 +623,7 @@
         "Bulk-Crap-Uninstaller",
         "CKAN",
         "CKAN-NetFx",
+        "CopyQ",
         "Cromite",
         "Cygwin-Runtime",
         "DarkMX",
@@ -666,6 +665,7 @@
         "RustDesk-Server",
         "RustDesk-Server-Service",
         "STM32CubeIDE",
+        "ShareX",
         "Shawl",
         "SumatraPDF",
         "System-Informer",
@@ -691,7 +691,7 @@
         "zapret"
       ],
       "alias_names": [],
-      "application_percent": 12.7
+      "application_percent": 13.0
     },
     "eol": {
       "manifests": 8,
