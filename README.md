@@ -141,6 +141,7 @@ Each package has a page with its notes: requirements, what the manifest does dif
 | 📌 [`NBT-Studio`](docs/packages/nbt-studio.md) | [tryashtar/nbt-studio](https://github.com/tryashtar/nbt-studio) | NBT editor for Minecraft |
 | [`NBT-Explorer`](docs/packages/nbt-explorer.md) | [jaquadro/NBTExplorer](https://github.com/jaquadro/NBTExplorer) | NBT editor for Minecraft (the classic NBTExplorer) |
 | 📌 [`Freesm-Launcher`](docs/packages/freesm-launcher.md) | [FreesmTeam/FreesmLauncher](https://github.com/FreesmTeam/FreesmLauncher) | Minecraft launcher, a Prism Launcher fork |
+| [`GDLauncher-2`](docs/packages/gdlauncher-2.md) | [gorilla-devs/GDLauncher-Carbon](https://github.com/gorilla-devs/GDLauncher-Carbon) | GDLauncher Carbon, Minecraft instances and modpacks |
 | [`GDLauncher-1`](docs/packages/gdlauncher-1.md) | [gorilla-devs/GDLauncher](https://github.com/gorilla-devs/GDLauncher) | Original Minecraft launcher, portable and discontinued |
 | [`Pomme`](docs/packages/pomme.md) | [PommeMC/Client](https://github.com/PommeMC/Client) | Minecraft: Java Edition client in Rust and Vulkan; vanilla servers 1.20 to 26.3 |
 | [`Horizon-Launcher`](docs/packages/horizon-launcher.md) | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Launcher for Horizon, Minecraft 26.3 rewritten in Rust; telemetry off |
@@ -156,6 +157,7 @@ Each package has a page with its notes: requirements, what the manifest does dif
 scoop install gesu/NBT-Studio
 scoop install gesu/NBT-Explorer
 scoop install gesu/Freesm-Launcher
+scoop install gesu/GDLauncher-2
 scoop install gesu/GDLauncher-1
 scoop install gesu/Pomme              # Minecraft client in Rust
 scoop install gesu/Horizon-Launcher   # Minecraft rewritten in Rust, needs your copy of 26.3
