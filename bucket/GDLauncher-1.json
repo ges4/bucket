@@ -1,0 +1,45 @@
+{
+    "version": "1.1.30",
+    "description": "GDLauncher Legacy: original Minecraft launcher with modpack support. Portable x64 build, discontinued.",
+    "homepage": "https://github.com/gorilla-devs/GDLauncher",
+    "license": {
+        "identifier": "GPL-3.0-only",
+        "url": "https://github.com/gorilla-devs/GDLauncher/blob/HEAD/LICENSE"
+    },
+    "notes": [
+        "Legacy is no longer maintained. Use gesu/GDLauncher-2 for Carbon.",
+        "Install per user. Scoop keeps the portable data folder in %USERPROFILE%\\scoop\\persist\\GDLauncher-1\\data.",
+        "Release channel settings in %APPDATA%\\gdlauncher_next are outside Scoop.",
+        "Both editions can claim gdlauncher:// links. Close one before opening the other."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/gorilla-devs/GDLauncher/releases/download/v1.1.30/GDLauncher-win-portable.zip",
+            "hash": "043bef548ea9c618054e84773539dd235d04739747ce4a66ad40277377e460c3"
+        }
+    },
+    "pre_install": [
+        "if ($global) { error \"Install $app without -g to keep game data private. Use 'scoop uninstall -g $app' to clean up the failed install.\"; break }",
+        "$roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
+        "$other = Get-ChildItem $roots -ErrorAction SilentlyContinue | Get-ItemProperty -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^GDLauncher(?: (?:Carbon|Legacy))?(?: [\\d.]+)?$' } | Select-Object -First 1",
+        "if ($other -or (Test-Path -LiteralPath \"$env:LOCALAPPDATA\\Programs\\GDLauncher\\GDLauncher.exe\")) {",
+        "  error \"A standalone GDLauncher installation can claim the same links or share game data. Back up your instances and settings, then remove that copy before installing $app. Retry 'scoop install $app' or use 'scoop uninstall $app' to clear the failed install.\"",
+        "  break",
+        "}",
+        "if (!(Test-Path -LiteralPath \"$dir\\GDLauncher.exe\" -PathType Leaf)) { throw 'GDLauncher.exe missing.' }"
+    ],
+    "shortcuts": [
+        [
+            "GDLauncher.exe",
+            "GDLauncher Legacy"
+        ]
+    ],
+    "persist": "data",
+    "pre_uninstall": [
+        "$bucketDir = if ($bucket) { Find-BucketDirectory -Name $bucket -Root } else { $null }",
+        "$busyCheck = if ($bucketDir) { Join-Path $bucketDir 'scripts\\common\\Test-AppBusy.ps1' } else { $null }",
+        "if (!$busyCheck -or !(Test-Path -LiteralPath $busyCheck)) { warn \"Cannot check whether GDLauncher is running: the bucket helper is missing.\"; return }",
+        "$busy = @(& $busyCheck -ProcessName 'GDLauncher')",
+        "if ($busy) { error \"GDLauncher is running. Close it and try again:`n  $($busy -join \"`n  \")\"; break }"
+    ]
+}
