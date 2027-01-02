@@ -1,5 +1,5 @@
 {
-    "version": "0.17.4",
+    "version": "0.18.0",
     "description": "SteelMC (Steel): Minecraft: Java Edition server written in Rust, tracking the latest Java release (26.3). Lock-free, multicore design. Pre-alpha.",
     "homepage": "https://steelmc.dev/",
     "license": {
@@ -20,8 +20,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Steel-Foundation/SteelMC/releases/download/v0.17.4+mc26.3/steel-windows.exe#/steel.exe",
-            "hash": "b5ccd4e9ff97b98ccc507c88ff394e8f8e5bf9ffbdccfd6f5c3d2b20e1d136fb"
+            "url": "https://github.com/Steel-Foundation/SteelMC/releases/download/v0.18.0+mc26.4.1/steel-windows.exe#/steel.exe",
+            "hash": "32d24d8cd467002842c13fb4db94964c2cebbd85c547f83ebe5ce62c507bb9cb"
         }
     },
     "installer": {
