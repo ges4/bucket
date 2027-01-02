@@ -34,15 +34,15 @@ Existing unpackaged settings stay in place. Use Scoop for package updates, not A
 
 ## Verification
 
-Stable [v1.1.26120](https://github.com/Alex4SSB/ADB-Explorer/releases/tag/v1.1.26120): both archives downloaded through HTTPS and independently SHA-256 checked against the GitHub release asset digests. Both archives were fully decoded; the payload contains one framework-named directory and the expected PE machine types (x64 0x8664, ARM64 0xaa64). Both runtime configuration files require Microsoft.NETCore.App and Microsoft.WindowsDesktop.App 10.0.0, with major roll-forward. No adb.exe or bundled .NET host was found. Autoupdate follows GitHub stable releases and asset digests.
+Stable [v1.2.27010](https://github.com/Alex4SSB/ADB-Explorer/releases/tag/v1.2.27010): both archives downloaded through HTTPS and independently SHA-256 checked against the GitHub release asset digests. Both archives were fully decoded; the payload contains one framework-named directory and the expected PE machine types (x64 0x8664, ARM64 0xaa64). Both runtime configuration files require Microsoft.NETCore.App and Microsoft.WindowsDesktop.App 10.0.0, with major roll-forward. No adb.exe or bundled .NET host was found. Autoupdate targets the Windows archives and uses GitHub release asset digests. The signed SHA256SUMS file for this release covers only Linux builds.
 
 | Architecture | Bytes | SHA-256 |
 |---|---:|---|
-| x64 | 15,090,858 | [`9d16cde8f14d5f7454d1b101b8fe67d0a59c10d79b19c38643b3f90e709a1bf9`](https://www.virustotal.com/gui/file/9d16cde8f14d5f7454d1b101b8fe67d0a59c10d79b19c38643b3f90e709a1bf9) |
-| ARM64 | 14,538,733 | [`a8202004f49172dd3cea2ab1837ce8f44cfa1b72b04e8680428acf7ba4499031`](https://www.virustotal.com/gui/file/a8202004f49172dd3cea2ab1837ce8f44cfa1b72b04e8680428acf7ba4499031) |
+| x64 | 16,222,674 | [`a57d70c88e3218c39097e8d77c58f1fa5cb46063dd1eccdbb3aa9a53b0085758`](https://www.virustotal.com/gui/file/a57d70c88e3218c39097e8d77c58f1fa5cb46063dd1eccdbb3aa9a53b0085758) |
+| ARM64 | 15,630,226 | [`bbc3a3e5b4eac5978b5547e39a68fd35b84a14aedcc17a67118a4191f3a78d2b`](https://www.virustotal.com/gui/file/bbc3a3e5b4eac5978b5547e39a68fd35b84a14aedcc17a67118a4191f3a78d2b) |
 
-Both VirusTotal lookups returned HTTP 403, so no verdict was established. The manifest passed the current Scoop JSON schema; its PowerShell hooks and launcher parsed in PowerShell 7.7.1 on Linux and a mocked install and launch passed. The version and generated asset URLs/hashes were compared with the current release metadata. Windows clean install, launch, ADB signature validation, update and uninstall, and Scoop wrapper and forced-autoupdate tests remain pending. HTTPS worked using the environment's trusted proxy CA; direct certificate-chain validation was not performed. No independently verified mirror was identified. Scoop.sh search and GitHub code search identified Lemon as a matching bucket; no other exact match was observed.
+Both VirusTotal lookups returned HTTP 403. No verdict was established. The manifest passed Scoop schema validation. Windows installation, launch, update and removal remain untested for this release.
 
-[Lemon](https://github.com/hoilc/scoop-lemon/blob/HEAD/bucket/adb-explorer.json) has the same version and archives but uses a direct EXE shortcut, does not declare either dependency, and deletes shared data on purge. See [compared](../compared.md).
+[Lemon](https://github.com/hoilc/scoop-lemon/blob/HEAD/bucket/adb-explorer.json) at 1.1.26120 uses a direct EXE shortcut, does not declare either dependency, and deletes shared data on purge. See [compared](../compared.md).
 
 [All packages](../../README.md#packages)
