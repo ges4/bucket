@@ -1,5 +1,5 @@
 {
-    "version": "0.62.0",
+    "version": "0.63.0",
     "description": "gitoxide: an idiomatic, lean, fast and safe pure Rust implementation of Git (gix and ein), the lean build: smaller, with a simpler progress line instead of the full-screen CLI.",
     "homepage": "https://github.com/GitoxideLabs/gitoxide",
     "license": {
@@ -14,19 +14,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-x86_64-pc-windows-msvc.zip",
-            "hash": "0101250e038fb185050437b0eee1ff4e04189ae49608ec12173ed02e2219f488",
-            "extract_dir": "gitoxide-lean-v0.62.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-lean-v0.63.0-x86_64-pc-windows-msvc.zip",
+            "hash": "9c21341ff5c6ef18a1c06b5683a2c0c1240a4b9f5ad9af1cdff969f93b2a818a",
+            "extract_dir": "gitoxide-lean-v0.63.0-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-i686-pc-windows-msvc.zip",
-            "hash": "00063e8d65e4fb52dedb8b332732a51e9eb572dfc2c3d92c4610d7e19603bde0",
-            "extract_dir": "gitoxide-lean-v0.62.0-i686-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-lean-v0.63.0-i686-pc-windows-msvc.zip",
+            "hash": "6517c1be699fc1fe5bd1cecd119d8e9bdce1f053a05da573be72550913baf619",
+            "extract_dir": "gitoxide-lean-v0.63.0-i686-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-aarch64-pc-windows-msvc.zip",
-            "hash": "ad2fac204c4162087935a1930e92a21b7dc8c8276719ef8d1c237cc1b96bfad0",
-            "extract_dir": "gitoxide-lean-v0.62.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-lean-v0.63.0-aarch64-pc-windows-msvc.zip",
+            "hash": "9b9e9a189dbb2f6ae4fad54366885061b466fa230e5ff4a38a3aa2d6d9b2bf5c",
+            "extract_dir": "gitoxide-lean-v0.63.0-aarch64-pc-windows-msvc"
         }
     },
     "suggest": {
