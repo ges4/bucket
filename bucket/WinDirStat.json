@@ -1,5 +1,5 @@
 {
-    "version": "2.9.3",
+    "version": "2.10.9",
     "description": "Disk usage statistics viewer and cleanup tool: a directory tree, a file-type list and a treemap of every file, plus duplicate and large-file search.",
     "homepage": "https://windirstat.net/",
     "license": {
@@ -24,8 +24,8 @@
             "extract_dir": "arm64"
         }
     },
-    "url": "https://github.com/windirstat/windirstat/releases/download/release%2Fv2.9.3/WinDirStat.7z",
-    "hash": "e0509718e588ffae76e93f3db6bebaba48b93fa1b9972275de85876229806977",
+    "url": "https://github.com/windirstat/windirstat/releases/download/release%2Fv2.10.9/WinDirStat.7z",
+    "hash": "f8e1eb36ebcb1f3aac21f650f1439651b6bf6770adb16d9b34484ae339463538",
     "pre_install": [
         "# A copy from upstream's MSI or the Microsoft Store can stay: both run side by side, and that copy keeps its settings in the registry.",
         "$roots = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall', 'HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'",
