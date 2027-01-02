@@ -1,5 +1,5 @@
 {
-    "version": "0.62.0",
+    "version": "0.63.0",
     "description": "gitoxide: an idiomatic, lean, fast and safe pure Rust implementation of Git (gix and ein), the max-pure build: like max, but pure Rust (HTTP through reqwest and rustls, no curl).",
     "homepage": "https://github.com/GitoxideLabs/gitoxide",
     "license": {
@@ -14,19 +14,19 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc.zip",
-            "hash": "f7f4918b24b39b3d430ac0067b00a0575576a0cdc46b8c9440a26b0435a1b676",
-            "extract_dir": "gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-max-pure-v0.63.0-x86_64-pc-windows-msvc.zip",
+            "hash": "58d81b783d55f73fee51afe05332a80a1b8faa6e9c8a67c07da202ca70234f07",
+            "extract_dir": "gitoxide-max-pure-v0.63.0-x86_64-pc-windows-msvc"
         },
         "32bit": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-i686-pc-windows-msvc.zip",
-            "hash": "848f1952db674babd8bb4a58532ecfe795876b490e2427a363bd297f42108f0f",
-            "extract_dir": "gitoxide-max-pure-v0.62.0-i686-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-max-pure-v0.63.0-i686-pc-windows-msvc.zip",
+            "hash": "5991389a01b301daefe12dd51802dc25d5d47002630f9d71356450a082ae6551",
+            "extract_dir": "gitoxide-max-pure-v0.63.0-i686-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-pc-windows-msvc.zip",
-            "hash": "99979fa28cd6824d9ad914b212f73948853ff95e4e734662ee83809e5df1febb",
-            "extract_dir": "gitoxide-max-pure-v0.62.0-aarch64-pc-windows-msvc"
+            "url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.63.0/gitoxide-max-pure-v0.63.0-aarch64-pc-windows-msvc.zip",
+            "hash": "93cca01122535c88093f6276d304ff47745c09317eb5e16b61acc737abe4aa5d",
+            "extract_dir": "gitoxide-max-pure-v0.63.0-aarch64-pc-windows-msvc"
         }
     },
     "suggest": {
